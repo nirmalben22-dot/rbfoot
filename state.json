@@ -1,34 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "0d781b527832052d",
-  "f8f2a436b45f46cc",
-  "c22e0fe2c72d8590",
-  "fcc73548047e1120",
-  "277c273d565e5593",
-  "0a6ac7fcf75b0b48",
-  "b491d4ff6686f1e6",
-  "02690e7604cce3cf",
-  "7bd8e4650343fc23",
-  "0dde9fa0a2a6569b",
-  "77fce38f906c7e82",
-  "9e44ca0700086c5b",
-  "6adb9da8bb2bb1d0",
-  "150db6e91d470a61",
-  "73e121c3ac961466",
-  "422c13d4088bf91b",
-  "a2e82b189220e672",
-  "df3a594e1cc49c8a",
-  "dfa779d868a314e8",
-  "2875cc0b6f1821b4",
-  "fa5457f2e278a57f",
-  "440459e114d87077",
-  "92db28da938c1ca7",
-  "845e7a10182c0357",
-  "b9db8d66ac8c57f2",
-  "d0dd3ea9498a9066",
-  "7ce541e8b13ccb3d",
-  "03d664c04aa6a2d1",
   "a7daf01de4f36b60",
   "cb57ca5dcf5e2441",
   "797b04d589ffe52f",
@@ -800,32 +772,50 @@
   "d1273da7657b4280",
   "0068b0cb5abd0bbf",
   "3c2f5aad5386115b",
-  "fcbc5cc807abf860"
+  "fcbc5cc807abf860",
+  "e4fee439b4c4c408",
+  "11a7c6018d5966c9",
+  "ae19e6961dbcff62",
+  "db86b72bb0e65631",
+  "3f91d9011d46f9cf",
+  "82cb374d36ba6bd4",
+  "7cc64f6ff4077291",
+  "39c32688aa2e2431",
+  "3c9a83eb6e2601f8",
+  "a743d3b40961a44b",
+  "ab61599c7937df64",
+  "3d0d389da4b184ff",
+  "cd2213258eeecd7c",
+  "2e542e690e1a619a",
+  "1b7b580058f94a6e",
+  "162e58e5769f774b",
+  "3075aefb6f79873e",
+  "a6d979dff349ba32",
+  "ca477e393db919e8",
+  "ef0f4a2386591709",
+  "d0c92cf04851ace2",
+  "f565384b6cb3fb0e",
+  "fdae9c5154f57840",
+  "6111c28203da621c",
+  "5416da54744fe0ac",
+  "79bff5e6d52cac80",
+  "08479c847b21d0b9",
+  "dd3af39522ccd90f"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2026-12-17",
-   "n": 8
+   "jour": "2026-12-18",
+   "n": 2
   },
   "appels_api_football": {
-   "jour": "2026-12-17",
-   "n": 5
+   "jour": "2026-12-18",
+   "n": 1
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1797551319.4109778,
+ "dernier_passage_actus": 1797563163.800132,
  "evenements_vus": {},
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "José Mourinho tacle l arbitre après la défaite du Real Madrid (Foot Mercato)",
-   "t": 1795906766
-  },
-  {
-   "genre": "actu",
-   "resume": "La Liga condamne des insultes racistes contre les frères Williams (BBC Sport)",
-   "t": 1795906771
-  },
   {
    "genre": "actu",
    "resume": "Banderole raciste des ultras de la Lazio ciblant les Marseillais (Foot Mercato)",
@@ -1115,6 +1105,16 @@
    "genre": "actu",
    "resume": "Netflix décroche la diffusion des Coupes du monde 2030 et 2034 (L'Équipe)",
    "t": 1797551424
+  },
+  {
+   "genre": "actu",
+   "resume": "Coup dur pour le PSG sur la piste Antonio Nusa (Paris Supporters)",
+   "t": 1797563229
+  },
+  {
+   "genre": "actu",
+   "resume": "Manchester United vise Piero Ausilio pour sa direction sportive (Sky Sports)",
+   "t": 1797563234
   }
  ],
  "matchs": {},
