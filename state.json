@@ -1,39 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "fc5394ce69454fb2",
-  "1cea3e38569397fd",
-  "61d6b2defa65b7ee",
-  "700d2485a7a8141f",
-  "9674234f952e2910",
-  "2f4c1b7870d5f6e7",
-  "cedbe010470dfa56",
-  "f8def3b600b9bc31",
-  "ed7a122b24a11a14",
-  "b6d87059860131a9",
-  "932d5dd86d30fad3",
-  "285344a5fc3228bf",
-  "f9a0bd39448e3cd1",
-  "86b431ebc9644cd9",
-  "9f184b2dfef54416",
-  "25f08453282c1b02",
-  "b515240d9332e786",
-  "04b7e143d9997536",
-  "2c1531cc457b1264",
-  "6b25b8b22870c305",
-  "661df4e727a10f1f",
-  "6c798e3fae32438f",
-  "f13d06560b10dc33",
-  "ac47cde7fd2b2452",
-  "d779b6aed438fdf6",
-  "f0314514f8221ba3",
-  "c1a2b33d60d18fe7",
-  "f23a4454219a84ba",
-  "8df7c24c9a555644",
-  "b9f4fd35a22da4d8",
-  "ed44737ad774cacc",
-  "6400ccc707e4e441",
-  "ac0c4c2892fe02dc",
   "9c45a21829901fe8",
   "613d3228f493199a",
   "e91dc80df91e8a69",
@@ -800,27 +767,55 @@
   "3c2944f8047d5e97",
   "3d321fb44f14231b",
   "80c1d27eab6f8363",
-  "9d6f251ee9f0886a"
+  "9d6f251ee9f0886a",
+  "90bb44aa314066b6",
+  "f552304b4ce9764f",
+  "91aac3e120e8de3b",
+  "7bbe92d5aabc4111",
+  "9be3af4d06116edf",
+  "422fa769de05d95b",
+  "1ec5be56c778e421",
+  "6663019d0e911d5e",
+  "8e50e39d69ae55a7",
+  "d17389de711e3cd6",
+  "a5b454c521d439b7",
+  "50703d563f8f7044",
+  "a2a0457f708111d7",
+  "261b1c202301543f",
+  "f25f92d0235d68ef",
+  "b544608bf1d0819b",
+  "124ad70f20735317",
+  "e23a46b56b46b349",
+  "1ebf67ff44038078",
+  "a7d9d9ac955af398",
+  "56416cec2c226f64",
+  "8d186c063429a4e5",
+  "0e4acabaa67196db",
+  "66f086ce65a3e7c9",
+  "ca71bc067f6317ea",
+  "c779a090c8b959ab",
+  "2cc372ad410d9e9c",
+  "17bdd609c873c820",
+  "510f1bf1f8e90679",
+  "6daf48d5edea70ec",
+  "380ea7d0e56be1ce",
+  "f880788703bb36aa",
+  "7f19791a053c7388"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2026-12-18",
-   "n": 8
+   "jour": "2026-12-19",
+   "n": 1
   },
   "appels_api_football": {
-   "jour": "2026-12-18",
-   "n": 5
+   "jour": "2026-12-19",
+   "n": 1
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1797637862.0152318,
+ "dernier_passage_actus": 1797651641.603174,
  "evenements_vus": {},
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le directeur sportif de Lyon dénonce un vol après Monaco (RMC Sport)",
-   "t": 1796006407
-  },
   {
    "genre": "actu",
    "resume": "Rayan Cherki sanctionné par son entraîneur après la Ligue des champions (RMC Sport)",
@@ -1115,6 +1110,11 @@
    "genre": "actu",
    "resume": "L'AC Milan fonce sur Folarin Balogun pour le prochain mercato (Foot Mercato)",
    "t": 1797637965
+  },
+  {
+   "genre": "actu",
+   "resume": "Tom Cleverley sur le point de quitter Plymouth pour Rosenborg (BBC)",
+   "t": 1797651779
   }
  ],
  "matchs": {},
