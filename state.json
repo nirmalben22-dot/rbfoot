@@ -1,34 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "c255fd88723323df",
-  "0e71717c1468bb63",
-  "57ba1ffe1a65e75d",
-  "8780da7e1af42bc6",
-  "34b6e2069fd0f8a8",
-  "304034d1b01018aa",
-  "b75b2ebc491f10c4",
-  "f0f6798faf15032a",
-  "92d746b63d7d9118",
-  "740e8a46e6fa46e4",
-  "dccda93c3eb303b4",
-  "840112b050040986",
-  "9b4ea65bd253b2db",
-  "35f6455491e1c275",
-  "dffc716b9adc88b5",
-  "be23ddbb8070696e",
-  "828834c95c9b66d0",
-  "77895fd3bf7d28f4",
-  "a7e19aef3c2086e1",
-  "525b57aec4b689b5",
-  "9e38835dd5d6daa4",
-  "a62a9ba33f79d36f",
-  "740388c245b8046c",
-  "9fd61e34d83eaac6",
-  "7c5266cdcc77f377",
-  "adeebc1f53f4c8cc",
-  "748470b30be69fd9",
-  "25177f32fea587d5",
   "842140468f4767c4",
   "b255160444be7f76",
   "7551e0a838a3f31f",
@@ -800,27 +772,50 @@
   "500f476666a95b1b",
   "5e46cd6e86863821",
   "9f1cf0204c428526",
-  "bdb545a0d9e035d1"
+  "bdb545a0d9e035d1",
+  "6d5f8c58e3e8e338",
+  "78e257600f9f1992",
+  "e68e6bbda62ee675",
+  "78e07c7fe3e71d3f",
+  "5e6d0327354fa62f",
+  "c1d4d371de1dcca4",
+  "7ebb10284d6a1ab8",
+  "31813068ae73895b",
+  "04f45e09df16f33e",
+  "008679e2b3ea831a",
+  "c935680718186b21",
+  "a209130643b38fba",
+  "eb2803d3e2d47f69",
+  "26c1a19b77350ea0",
+  "4b6770aba7b4f4c8",
+  "81a4424ce274cf7e",
+  "6a62fa968daa9f75",
+  "75e67d0f2ceb911f",
+  "e914fa0ee82e5bb6",
+  "f65c3f10e60557b9",
+  "7aeb086ae84112a2",
+  "05dde1118cf1a575",
+  "2f0100cd853aeb9e",
+  "5126a57938c0041a",
+  "1e365a06d2b3a2bb",
+  "1b2d343b2ca8e585",
+  "1eae0dfaea8088de",
+  "50e218229180c0e3"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2026-12-20",
-   "n": 9
+   "jour": "2026-12-21",
+   "n": 1
   },
   "appels_api_football": {
-   "jour": "2026-12-20",
-   "n": 6
+   "jour": "2026-12-21",
+   "n": 1
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1797811022.7415493,
+ "dernier_passage_actus": 1797830144.5352044,
  "evenements_vus": {},
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Match complètement fou en Liga avec onze buts et une victoire du Betis (L'Équipe)",
-   "t": 1796598155
-  },
   {
    "genre": "actu",
    "resume": "Interpellations au Vélodrome après des propos racistes lors d'OM-Nice (RMC Sport)",
@@ -1115,6 +1110,11 @@
    "genre": "actu",
    "resume": "Le coup de gueule historique d'Aurelio De Laurentiis (L'Équipe)",
    "t": 1797811165
+  },
+  {
+   "genre": "actu",
+   "resume": "José Mourinho pousse un nouveau coup de gueule sur l'arbitrage (Foot Mercato)",
+   "t": 1797830190
   }
  ],
  "matchs": {},
