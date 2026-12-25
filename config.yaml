@@ -10,7 +10,7 @@ page:
   couleur_fond: "#0B1220"        # Couleur de fond des visuels
   couleur_accent: "#00E676"      # Couleur des titres (BUUUT !, etc.)
   fuseau_horaire: "America/Toronto"   # Sert aux heures de silence
-  hashtags: "#UchihaGhost #Foot #Football"    # Ajoutés à la fin de chaque publication
+  hashtags: "#UchihaGhost"       # Signature unique façon Football Autopsie
 
 # ---------------------------------------------------------------------
 #  DIRECT DES MATCHS (ESPN gratuit sans clé, ou API-Football)
@@ -21,7 +21,9 @@ direct:
   # "auto"         = essaie API-Football si la clé existe, sinon bascule sur ESPN
   # "api_football" = utilise uniquement API-Football
   source: "espn"
-  duree_suivi_minutes: 3          # surveille chaque minute pendant ~3 min s'il y a des matchs en cours
+  style_visuel: "carte"           # "carte" = visuel score signé UCHIHA GHOST (très partagé) ; "autopsie" = photo 1:1 pure
+  duree_suivi_minutes: 4          # surveille en boucle pendant ~4 min s'il y a des matchs en cours
+  intervalle_suivi_secondes: 45   # vérifie les matchs en direct toutes les 45 secondes
   photos_direct: true             # ajoute les photos du match et portraits des joueurs aux visuels
   # Réglages utilisés uniquement si source: "api_football" ou "auto" :
   forfait_api_football: "free"
@@ -57,16 +59,20 @@ direct:
 # ---------------------------------------------------------------------
 actualites:
   actif: true
-  photos_articles: true     # illustre les visuels d'actualité avec la photo de l'article
-  intervalle_minutes: 15    # le robot vérifie les actus toutes les 15 minutes
-  max_par_passage: 2        # publications maximum à chaque vérification
-  max_par_jour: 25          # au-delà, Facebook peut juger la page « spam »
-  heures_silence: [1, 7]    # aucune actu entre 1 h et 7 h (fuseau ci-dessus)
+  style_visuel: "autopsie"        # "autopsie" = photo 1:1 propre sans texte + split 50/50 (portée max) ; "carte" = texte sur image
+  premier_commentaire_debat: true # la page poste un 1er commentaire court pour déclencher les débats
+  photos_articles: true           # utilise la photo de l'article ou la vraie photo HD du joueur
+  intervalle_minutes: 5           # le robot vérifie les actus toutes les 5 minutes (réactivité maximale)
+  max_par_passage: 2              # publications maximum à chaque vérification
+  max_par_jour: 30                # rythme soutenu façon Football Autopsie (15-30 posts/jour)
+  heures_silence: [1, 7]          # aucune actu entre 1 h et 7 h (fuseau ci-dessus)
   ajouter_lien_source: false
   sujets: >-
-    transferts (officiels et rumeurs sérieuses), blessures importantes,
-    déclarations marquantes d'entraîneurs ou de joueurs, sanctions,
-    polémiques et scandales, records, limogeages d'entraîneurs
+    transferts (officiels, rumeurs sérieuses et fins de contrat),
+    déclarations chocs et provocations d'entraîneurs ou de joueurs,
+    actualité des stars africaines et du football africain francophone,
+    classements, Tops, Ballon d'Or et récompenses individuelles,
+    blessures importantes, sanctions, polémiques, records, limogeages d'entraîneurs
   flux_rss:
     - { nom: "L'Équipe",    url: "https://dwh.lequipe.fr/api/edito/rss?path=/Football/" }
     - { nom: "RMC Sport",   url: "https://rmcsport.bfmtv.com/rss/football/" }
@@ -101,6 +107,8 @@ actualites:
     - { nom: "Record (Portugal)",   recherche: "site:record.pt futebol", langue: pt }
     - { nom: "Voetbal International", recherche: "site:vi.nl",         langue: nl }
     - { nom: "CAF",                 recherche: "site:cafonline.com",   langue: en }
+    - { nom: "Afrik-Foot",          recherche: "site:afrik-foot.com",  langue: fr }
+    - { nom: "Foot Africa",         recherche: "site:foot-africa.com", langue: fr }
     # --- Comptes officiels ---
     - { nom: "UEFA",                recherche: "site:uefa.com",        langue: en }
     - { nom: "Premier League",      recherche: "site:premierleague.com", langue: en }

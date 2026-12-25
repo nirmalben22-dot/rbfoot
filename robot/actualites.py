@@ -21,7 +21,7 @@ from .services import UA, ErreurCritique, Gemini, Publieur, chercher_photo_sujet
 log = logging.getLogger("robot")
 ETIQUETTES_VALIDES = {"OFFICIEL", "TRANSFERT", "RUMEUR", "DECLARATION", "BLESSURE", "SCANDALE", "STAT", "INFO"}
 
-CONSIGNE = """Tu es le rédacteur en chef d'« Uchiha Ghost », une page Facebook francophone d'actualité football au style direct, percutant et viral (dans l'esprit de « Football Autopsie » / « Actu Foot »), suivie par des fans d'Afrique francophone, de France et du Québec.
+CONSIGNE = """Tu es le rédacteur en chef d'« Uchiha Ghost », une page Facebook francophone d'actualité football inspirée du style ultra-viral de « Football Autopsie » (suivie par des fans d'Afrique francophone, de France et du Québec).
 
 Compétitions suivies : {competitions}.
 Sujets qui intéressent la page : {sujets}.
@@ -33,25 +33,33 @@ Voici des articles récents (index, source, titre, résumé) :
 Publications déjà faites récemment par la page (à ne pas répéter, même si une autre source en parle) :
 {deja}
 
-Ta mission : choisis AU MAXIMUM {nb} articles qui méritent vraiment d'être publiés (grosses infos mercato, déclarations fortes, blessures majeures, polémiques, records, forte réaction attendue des fans). Si rien n'est assez important, renvoie une liste vide. Évite les doublons (même info dans deux sources = un seul choix).
+Ta mission : choisis AU MAXIMUM {nb} articles qui vont déclencher le plus de réactions et de commentaires (grosses infos mercato, déclarations fortes, stars africaines et européennes, classements/Tops, blessures majeures, polémiques, records). Si rien n'est assez fort, renvoie une liste vide. Évite les doublons (même info dans deux sources = un seul choix).
 
-Style éditorial « Football Autopsie » :
+Style rédactionnel EXACT façon « Football Autopsie » :
 - N'invente RIEN. Utilise uniquement les faits présents dans le titre et le résumé.
-- Phrases très courtes, nerveuses et directes (style dépêche / breaking news), 2 à 4 lignes maximum.
-- Mets en MAJUSCULES 1 ou 2 mots choc pour l'emphase quand c'est pertinent (ex. « NE VEUT PAS », « OFFICIEL », « ACCORD TOTAL », « PRÊT À », « BOMBE ») sans en abuser.
-- Commence par 1 émoji fort adapté : 🚨 (breaking/info chaude), 💣 (bombe mercato), ✍️ (officiel/contrat), 🗣️ (déclaration), 🤕 (blessure), 🔥 (record/stat), ⚠️ (polémique).
-- Pour une déclaration (étiquette DECLARATION) : cite la phrase marquante entre guillemets « ... » et renseigne "auteur_citation" (nom du joueur ou de l'entraîneur).
-- Cite toujours la source de façon concise entre parenthèses juste après l'info : ex. « (L'Équipe) » ou « (Sky Sports) ». Si l'article a été « trouvé en suivant » un journaliste ET que le titre montre que l'info vient de lui, écris « (Fabrizio Romano / média) ». N'attribue JAMAIS une info à un journaliste si l'article ne le dit pas.
-- Termine sur une nouvelle ligne par une question courte qui lance le débat en commentaires quand le sujet s'y prête (ex. « Vous validez ce choix ? 👇 », « Bonne recrue selon vous ? 🤔 », « D'accord avec lui ? »). Pas de hashtags (ils sont ajoutés automatiquement).
+- Ajoute le drapeau du pays juste après le nom du joueur quand sa nationalité est connue (ex. « Kylian Mbappé 🇫🇷 », « Achraf Hakimi 🇲🇦 », « Victor Osimhen 🇳🇬 », « Lamine Yamal 🇪🇸 »).
+- Format très court, nerveux et direct (1 à 4 lignes courtes maximum, zéro blabla) :
+  * Pour une DECLARATION :
+    🚨 [Joueur] [Drapeau] ([Club/Sélection]) :
+    🗣️ « [citation exacte traduite en français] »
+  * Pour un TRANSFERT / RUMEUR / INFO / BLESSURE :
+    🚨 [Fait principal très direct, avec 1 ou 2 mots forts en MAJUSCULES si choc : NE VEUT PAS, OFFICIEL, ACCORD TOTAL, PRÊT À, RÉSILIER, BOMBE].
+    [1 à 2 lignes courtes de contexte ou montant si présent dans l'article]
+  * Pour un classement / STAT :
+    🚨 [Titre du classement / record] :
+    [lignes courtes numérotées 1. 2. 3. ou puces •]
+- Termine le texte sur une nouvelle ligne par la source concise : « 📰 <source> » (ou « 📰 <Journaliste> via <média> » UNIQUEMENT si l'article montre que l'info vient de ce journaliste). Ne mets PAS de hashtags ni de question de débat dans "texte" (les hashtags sont ajoutés automatiquement, et la question va dans "commentaire_debat").
+- commentaire_debat : 1 question très courte et directe (ex. « Vous validez ce choix ? 👇 », « Bonne recrue selon vous ? 🤔 », « D'accord avec lui ? 👇 ») qui sera postée automatiquement en 1er commentaire par la page pour lancer le débat. Laisse "" (vide) pour les drames, blessures graves ou affaires judiciaires sensibles.
 - Les articles trouvés en suivant un compte peuvent être hors sujet (simple mention du nom) : ignore-les dans ce cas.
-- Étiquette : OFFICIEL seulement si la source confirme que c'est officiel ; RUMEUR pour une piste non confirmée (« selon nos infos », « pourrait », « proche de ») ; DECLARATION pour une prise de parole forte ; TRANSFERT, BLESSURE, SCANDALE, STAT ou INFO sinon.
-- Scandales et polémiques : ton neutre et factuel, présomption d'innocence (« accusé de », « visé par une enquête »), aucune insulte, rien sur la vie privée sans lien avec le football.
-- titre_visuel : 5 à 14 mots, très percutant, sans émoji, en français (pour une DECLARATION, la phrase choc entre guillemets).
-- mots_cles : 1 à 3 mots exacts tirés de titre_visuel à mettre en couleur accent sur le visuel (ex. nom du club, du joueur, montant, ou mot fort).
-- sujet_photo : nom complet du joueur ou de l'entraîneur principal de l'info (ex. "Mason Greenwood", "Kylian Mbappé", "Pep Guardiola"), ou du club si aucun joueur n'est central, pour afficher sa vraie photo sur le visuel.
+- Étiquette : OFFICIEL seulement si la source confirme que c'est officiel ; RUMEUR pour une piste non confirmée ; DECLARATION pour une prise de parole forte ; TRANSFERT, BLESSURE, SCANDALE, STAT ou INFO sinon.
+- Scandales et polémiques : ton neutre et factuel, présomption d'innocence (« accusé de », « visé par une enquête »), aucune insulte.
+- titre_visuel : 5 à 14 mots percutants sans émoji en français (utile si aucune photo n'est trouvée).
+- mots_cles : 1 à 3 mots exacts tirés de titre_visuel.
+- sujet_photo : nom complet du joueur ou de l'entraîneur principal (ex. "Mason Greenwood", "Kylian Mbappé") pour afficher sa vraie photo HD.
+- sujet_photo_2 : nom complet d'un 2e joueur ou entraîneur UNIQUEMENT s'il s'agit d'un duel, d'une comparaison ou d'un clash entre 2 personnes (permet un visuel split-screen 50/50). Sinon laisse "".
 
 Réponds UNIQUEMENT avec ce JSON :
-{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "titre_visuel": "...", "mots_cles": ["..."], "auteur_citation": "", "sujet_photo": "", "texte": "..."}}]}}"""
+{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "titre_visuel": "...", "mots_cles": ["..."], "auteur_citation": "", "sujet_photo": "", "sujet_photo_2": "", "commentaire_debat": "", "texte": "..."}}]}}"""
 
 
 GOOGLE_NEWS = {
@@ -286,36 +294,54 @@ class Actualites:
             etiquette = "RUMEUR"
         cite = a["source"].lower() in texte.lower() or (a.get("suivi") or "x" * 50).lower() in texte.lower()
         if not cite:
-            texte += f" ({a['source']})"
+            texte += f"\n\n📰 {a['source']}"
         if self.c.get("ajouter_lien_source") and a["lien"]:
             texte += f"\n🔗 {a['lien']}"
         tags = self.page.get("hashtags", "")
         if tags:
             texte += f"\n\n{tags}"
+
         photo = None
         photo_secours = None
+        photo_2 = None
         mots_cles = p.get("mots_cles") if isinstance(p.get("mots_cles"), list) else []
         auteur_citation = str(p.get("auteur_citation") or "").strip()
         sujet_photo = str(p.get("sujet_photo") or "").strip() or auteur_citation
+        sujet_photo_2 = str(p.get("sujet_photo_2") or "").strip()
+        commentaire_debat = str(p.get("commentaire_debat") or "").strip()
+        style = str(self.c.get("style_visuel", "autopsie")).lower()
+
         if self.c.get("photos_articles", True):
             img_rss = a.get("image")
-            # Ignore les vignettes génériques de type « paper-talk » / logo
             est_generique = bool(img_rss and any(m in img_rss.lower() for m in ("paper-talk", "default", "placeholder")))
-            if img_rss and not est_generique:
+            photo_sujet = chercher_photo_sujet(sujet_photo) if sujet_photo else None
+            if sujet_photo_2 and sujet_photo_2.lower() != sujet_photo.lower():
+                photo_2 = chercher_photo_sujet(sujet_photo_2)
+            # Pour un duel 50/50 (2 joueurs), privilégie les deux portraits propres ; sinon la photo RSS de l'article d'abord
+            if photo_2 and photo_sujet:
+                photo = photo_sujet
+                photo_secours = img_rss if (img_rss and not est_generique) else None
+            elif img_rss and not est_generique:
                 photo = img_rss
-            if sujet_photo:
-                photo_sujet = chercher_photo_sujet(sujet_photo)
-                if not photo:
-                    photo = photo_sujet
-                else:
-                    photo_secours = photo_sujet
+                photo_secours = photo_sujet
+            else:
+                photo = photo_sujet
+
         try:
-            image = visuels.carte_actu(
-                DOSSIER_SORTIE, self.page, etiquette, titre, a["source"],
-                photo_url=photo, photo_secours=photo_secours,
-                mots_cles=mots_cles, auteur_citation=auteur_citation,
-            )
-            self.pub.publier(image, texte)
+            image = None
+            if style == "autopsie":
+                image = visuels.photo_autopsie(
+                    DOSSIER_SORTIE, photo_url=photo, photo_url_2=photo_2, photo_secours=photo_secours
+                )
+            if image is None:
+                image = visuels.carte_actu(
+                    DOSSIER_SORTIE, self.page, etiquette, titre, a["source"],
+                    photo_url=photo, photo_secours=photo_secours,
+                    mots_cles=mots_cles, auteur_citation=auteur_citation,
+                )
+            post_id = self.pub.publier(image, texte)
+            if self.c.get("premier_commentaire_debat", True) and commentaire_debat and etiquette not in ("SCANDALE", "BLESSURE"):
+                self.pub.commenter(post_id, commentaire_debat)
         except ErreurCritique as e:
             log.error("Actualités : publication refusée : %s", e)
             self.pub.erreurs_critiques.append(str(e))

@@ -104,8 +104,9 @@ class Direct:
                 log.warning("Direct : quota gratuit du jour presque atteint, pause jusqu'à demain.")
                 return
 
-        # Suivi continu (ESPN gratuit ou API-Football Pro) : vérifie chaque minute
-        duree_min = float(self.c.get("duree_suivi_minutes", 3)) if (self.pro or self.sans_quota) else 0
+        # Suivi continu (ESPN gratuit ou API-Football Pro) : vérifie toutes les 45 s pendant ~4 min
+        duree_min = float(self.c.get("duree_suivi_minutes", 4)) if (self.pro or self.sans_quota) else 0
+        pas_sec = max(30, int(self.c.get("intervalle_suivi_secondes", 45)))
         fin = maintenant() + max(0.0, duree_min) * 60
         while True:
             d["dernier_appel_direct"] = maintenant()
@@ -114,9 +115,9 @@ class Direct:
                 self._traiter(m)
             self.etat.sauver()
             actifs = self._matchs_actifs()
-            if not actifs or maintenant() + 60 > fin:
+            if not actifs or maintenant() + pas_sec > fin:
                 break
-            time.sleep(60)
+            time.sleep(pas_sec)
 
     # ---------------------------------------------------------------------
     def _programme_du_jour(self) -> None:
@@ -252,17 +253,18 @@ class Direct:
         elif cat == "but_annule" and publier.get("buts_annules_var", True):
             self._poster(
                 "BUT ANNULÉ", comp, dom, ext, m,
-                f"🚨🚫 BUT ANNULÉ PAR LA VAR ! ({mn})\n{equipe}\n\n{ligne_score}\n🏆 {comp}\n\nBonne décision selon vous ? 👇\n\n{tags}".strip(),
+                f"🚨🚫 BUT ANNULÉ PAR LA VAR ! ({mn})\n{equipe}\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
                 f"VAR · {mn}", equipe, couleur=(255, 82, 82),
-                photo_fond=photo_match,
+                photo_fond=photo_match, commentaire="Bonne décision de la VAR selon vous ? 👇",
             )
 
         elif cat == "rouge" and publier.get("cartons_rouges", True):
             self._poster(
                 "CARTON ROUGE", comp, dom, ext, m,
-                f"🚨🟥 CARTON ROUGE ! {joueur} ({equipe}) est EXPULSÉ ({mn}) !\n\n{ligne_score}\n🏆 {comp}\n\nMérité ou sévère ? 👇\n\n{tags}".strip(),
+                f"🚨🟥 CARTON ROUGE ! {joueur} ({equipe}) est EXPULSÉ ({mn}) !\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
                 f"{joueur} {mn}", equipe, couleur=(255, 23, 68),
                 photo_fond=fond_utilise, photo_joueur=photo_joueur, photo_joueur_secours=photo_joueur_secours,
+                commentaire="Mérité ou sévère selon vous ? 👇",
             )
 
         elif cat == "occasion_manquee" and publier.get("occasions_manquees", True):
@@ -300,37 +302,45 @@ class Direct:
                 nom = (ev.get("player") or {}).get("name") or "?"
                 if not premier_buteur and nom != "?":
                     premier_buteur = nom
-                suffixe = " (csc)" if cat == "csc" else " (pen.)" if cat == "but_penalty" else ""
+                suffixe = " (CSC)" if cat == "csc" else " (P)" if cat == "but_penalty" else ""
                 buteurs.append(f"{nom} {_minute(ev)}{suffixe}")
         pen = (m.get("score") or {}).get("penalty") or {}
         ligne_tab = ""
         if pen.get("home") is not None:
             ligne_tab = f"Tirs au but : {pen['home']} - {pen['away']}"
-        texte = f"🔚 SCORE FINAL !\n\n{dom['nom']} {sc.replace(' ', '')} {ext['nom']}\n🏆 {comp}"
+        texte = f"TERMINÉ ⏱️\n\n{dom['nom']}  {sc}  {ext['nom']}"
         if ligne_tab:
             texte += f"\n🎯 {ligne_tab}"
         if buteurs:
-            texte += "\n\n⚽ " + "\n⚽ ".join(buteurs)
-        texte += f"\n\nVotre homme du match ? 👇\n\n{self.page.get('hashtags', '')}"
+            texte += "\n\n  ⚽️ " + "\n  ⚽️ ".join(buteurs)
+        texte += f"\n\n🏆 {comp}\n\n{self.page.get('hashtags', '')}"
         fond = photo_match
         if not fond and self.c.get("photos_direct", True) and premier_buteur:
             fond = chercher_photo_sujet(premier_buteur)
         self._poster(
             "SCORE FINAL", comp, dom, ext, m, texte.strip(), ligne_tab, ", ".join(buteurs[:4]),
-            couleur=(255, 255, 255), photo_fond=fond,
+            couleur=(255, 255, 255), photo_fond=fond, commentaire="Votre homme du match ? 👇",
         )
 
     def _poster(
         self, titre, comp, dom, ext, m, texte, ligne1, ligne2="",
         couleur=None, photo_fond=None, photo_joueur=None, photo_joueur_secours=None,
+        commentaire: str = "",
     ) -> None:
         try:
-            image = visuels.carte_match(
-                DOSSIER_SORTIE, self.page, titre, comp, dom, ext, _score(m), ligne1, ligne2,
-                logos=self.c.get("logos_des_clubs", True), couleur_titre=couleur,
-                photo_fond=photo_fond, photo_joueur=photo_joueur, photo_joueur_secours=photo_joueur_secours,
-            )
-            self.pub.publier(image, texte)
+            style = str(self.c.get("style_visuel", "carte")).lower()
+            image = None
+            if style == "autopsie":
+                image = visuels.photo_autopsie(DOSSIER_SORTIE, photo_url=photo_fond, photo_secours=photo_joueur_secours)
+            if image is None:
+                image = visuels.carte_match(
+                    DOSSIER_SORTIE, self.page, titre, comp, dom, ext, _score(m), ligne1, ligne2,
+                    logos=self.c.get("logos_des_clubs", True), couleur_titre=couleur,
+                    photo_fond=photo_fond, photo_joueur=photo_joueur, photo_joueur_secours=photo_joueur_secours,
+                )
+            post_id = self.pub.publier(image, texte)
+            if commentaire and self.cfg.get("actualites", {}).get("premier_commentaire_debat", True):
+                self.pub.commenter(post_id, commentaire)
         except ErreurCritique as e:
             log.error("Publication refusée (%s) : %s", titre, e)
             self.pub.erreurs_critiques.append(str(e))

@@ -451,3 +451,49 @@ def carte_actu(
     chemin = _nom_fichier(dossier, "actu", etiquette, titre, source, photo_url or "", ",".join(mots_cles or []))
     img.save(chemin, "PNG", optimize=True)
     return chemin
+
+
+def _ajuster_carre_propre(photo: Image.Image, taille: int = 1080) -> Image.Image:
+    """Ajuste une photo propre en carré 1:1 façon Football Autopsie (bandes sombres si très verticale)."""
+    rgb = photo.convert("RGB")
+    ratio = rgb.width / max(1, rgb.height)
+    if ratio < 0.72:
+        # Photo très verticale : centrée sur fond flou/sombre assorti (pas de visage coupé)
+        fond = ImageOps.fit(rgb, (taille, taille), centering=(0.5, 0.25))
+        voile = Image.new("RGBA", (taille, taille), (8, 12, 20, 210))
+        base = Image.alpha_composite(fond.convert("RGBA"), voile).convert("RGB")
+        avant = ImageOps.contain(rgb, (taille, taille))
+        base.paste(avant, ((taille - avant.width) // 2, (taille - avant.height) // 2))
+        return base
+    return ImageOps.fit(rgb, (taille, taille), centering=(0.5, 0.2))
+
+
+def photo_autopsie(
+    dossier: Path,
+    photo_url: str | None,
+    photo_url_2: str | None = None,
+    photo_secours: str | None = None,
+    photo_secours_2: str | None = None,
+) -> Path | None:
+    """Visuel 1:1 propre sans texte ni filigrane (ou split-screen 50/50 avec fin trait blanc)."""
+    im1 = _charger_photo(photo_url) or _charger_photo(photo_secours)
+    if im1 is None:
+        return None
+    im2 = _charger_photo(photo_url_2) or _charger_photo(photo_secours_2)
+
+    taille = 1080
+    if im2 is not None and (photo_url_2 or photo_secours_2) != (photo_url or photo_secours):
+        # Split-screen 50/50 séparé par un fin trait blanc vertical (format signature Football Autopsie)
+        demi = (taille - 6) // 2
+        gauche = ImageOps.fit(im1.convert("RGB"), (demi, taille), centering=(0.5, 0.2))
+        droite = ImageOps.fit(im2.convert("RGB"), (taille - demi - 6, taille), centering=(0.5, 0.2))
+        img = Image.new("RGB", (taille, taille), (255, 255, 255))
+        img.paste(gauche, (0, 0))
+        img.paste(droite, (demi + 6, 0))
+        chemin = _nom_fichier(dossier, "split", photo_url or photo_secours or "", photo_url_2 or photo_secours_2 or "")
+    else:
+        img = _ajuster_carre_propre(im1, taille)
+        chemin = _nom_fichier(dossier, "photo", photo_url or photo_secours or "")
+
+    img.save(chemin, "PNG", optimize=True)
+    return chemin

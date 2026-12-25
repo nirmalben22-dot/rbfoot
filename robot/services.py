@@ -689,3 +689,24 @@ class Publieur:
                 raise ErreurService(f"Facebook temporairement indisponible (HTTP {r.status_code}) : {err}")
             raise ErreurCritique(f"Facebook a refusé la publication : {err}")
         raise ErreurService("Facebook temporairement indisponible")
+
+    def commenter(self, post_id: str, texte: str) -> None:
+        """Publie un premier commentaire en tant que page (relance de débat façon Football Autopsie)."""
+        texte = (texte or "").strip()
+        if not texte or not post_id:
+            return
+        if self.test:
+            log.info("[TEST, 1er commentaire Auteur] %s", texte)
+            return
+        try:
+            r = requests.post(
+                f"https://graph.facebook.com/{self.version}/{post_id}/comments",
+                data={"message": texte, "access_token": self.jeton},
+                timeout=20,
+            )
+            if r.status_code == 200:
+                log.info("1er commentaire publié sous %s : %s", post_id, texte)
+            else:
+                log.warning("1er commentaire ignoré (HTTP %s) : %s", r.status_code, r.text[:150])
+        except requests.RequestException as e:
+            log.warning("1er commentaire réseau ignoré : %s", e)
