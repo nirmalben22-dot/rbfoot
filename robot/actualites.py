@@ -16,12 +16,12 @@ import requests
 
 from . import visuels
 from .base import DOSSIER_SORTIE, maintenant
-from .services import UA, ErreurCritique, Gemini, Publieur
+from .services import UA, ErreurCritique, Gemini, Publieur, chercher_photo_sujet
 
 log = logging.getLogger("robot")
-ETIQUETTES_VALIDES = {"OFFICIEL", "TRANSFERT", "RUMEUR", "BLESSURE", "SCANDALE", "INFO"}
+ETIQUETTES_VALIDES = {"OFFICIEL", "TRANSFERT", "RUMEUR", "DECLARATION", "BLESSURE", "SCANDALE", "STAT", "INFO"}
 
-CONSIGNE = """Tu es le rédacteur en chef d'une page Facebook francophone d'actualité football, suivie par des fans d'Afrique francophone, de France et du Québec.
+CONSIGNE = """Tu es le rédacteur en chef d'« Uchiha Ghost », une page Facebook francophone d'actualité football au style direct, percutant et viral (dans l'esprit de « Football Autopsie » / « Actu Foot »), suivie par des fans d'Afrique francophone, de France et du Québec.
 
 Compétitions suivies : {competitions}.
 Sujets qui intéressent la page : {sujets}.
@@ -33,19 +33,25 @@ Voici des articles récents (index, source, titre, résumé) :
 Publications déjà faites récemment par la page (à ne pas répéter, même si une autre source en parle) :
 {deja}
 
-Ta mission : choisis AU MAXIMUM {nb} articles qui méritent vraiment d'être publiés (grosses infos, forte réaction attendue des fans). Si rien n'est assez important, renvoie une liste vide. Évite les doublons (même info dans deux sources = un seul choix).
+Ta mission : choisis AU MAXIMUM {nb} articles qui méritent vraiment d'être publiés (grosses infos mercato, déclarations fortes, blessures majeures, polémiques, records, forte réaction attendue des fans). Si rien n'est assez important, renvoie une liste vide. Évite les doublons (même info dans deux sources = un seul choix).
 
-Règles strictes :
+Style éditorial « Football Autopsie » :
 - N'invente RIEN. Utilise uniquement les faits présents dans le titre et le résumé.
-- Attribue toujours l'info : termine le texte par « 📰 Selon <source> ». Si l'article a été « trouvé en suivant » un journaliste ou un compte ET que le titre montre que l'info vient de lui, écris « 📰 Selon <ce journaliste> (via <média>) ». Sinon, cite seulement le média. N'attribue JAMAIS une info à un journaliste si l'article ne le dit pas.
+- Phrases très courtes, nerveuses et directes (style dépêche / breaking news), 2 à 4 lignes maximum.
+- Mets en MAJUSCULES 1 ou 2 mots choc pour l'emphase quand c'est pertinent (ex. « NE VEUT PAS », « OFFICIEL », « ACCORD TOTAL », « PRÊT À », « BOMBE ») sans en abuser.
+- Commence par 1 émoji fort adapté : 🚨 (breaking/info chaude), 💣 (bombe mercato), ✍️ (officiel/contrat), 🗣️ (déclaration), 🤕 (blessure), 🔥 (record/stat), ⚠️ (polémique).
+- Pour une déclaration (étiquette DECLARATION) : cite la phrase marquante entre guillemets « ... » et renseigne "auteur_citation" (nom du joueur ou de l'entraîneur).
+- Cite toujours la source de façon concise entre parenthèses juste après l'info : ex. « (L'Équipe) » ou « (Sky Sports) ». Si l'article a été « trouvé en suivant » un journaliste ET que le titre montre que l'info vient de lui, écris « (Fabrizio Romano / média) ». N'attribue JAMAIS une info à un journaliste si l'article ne le dit pas.
+- Termine sur une nouvelle ligne par une question courte qui lance le débat en commentaires quand le sujet s'y prête (ex. « Vous validez ce choix ? 👇 », « Bonne recrue selon vous ? 🤔 », « D'accord avec lui ? »). Pas de hashtags (ils sont ajoutés automatiquement).
 - Les articles trouvés en suivant un compte peuvent être hors sujet (simple mention du nom) : ignore-les dans ce cas.
-- Étiquette : OFFICIEL seulement si la source dit que c'est officiel/confirmé ; RUMEUR pour une info non confirmée (« selon nos informations », « pourrait », « proche de ») ; TRANSFERT, BLESSURE, SCANDALE ou INFO sinon.
-- Scandales et polémiques : ton neutre et factuel, présomption d'innocence (« accusé de », « visé par une enquête », « selon <source> »), aucune insulte, rien sur la vie privée sans lien avec le football.
-- Texte en français, 2 à 4 lignes courtes, accrocheur, avec 1 à 3 émojis adaptés (🚨 ✍️ 🔥 🤕 ⚠️ 💰…). Pas de hashtags.
-- titre_visuel : 4 à 12 mots, percutant, sans émoji, en français.
+- Étiquette : OFFICIEL seulement si la source confirme que c'est officiel ; RUMEUR pour une piste non confirmée (« selon nos infos », « pourrait », « proche de ») ; DECLARATION pour une prise de parole forte ; TRANSFERT, BLESSURE, SCANDALE, STAT ou INFO sinon.
+- Scandales et polémiques : ton neutre et factuel, présomption d'innocence (« accusé de », « visé par une enquête »), aucune insulte, rien sur la vie privée sans lien avec le football.
+- titre_visuel : 5 à 14 mots, très percutant, sans émoji, en français (pour une DECLARATION, la phrase choc entre guillemets).
+- mots_cles : 1 à 3 mots exacts tirés de titre_visuel à mettre en couleur accent sur le visuel (ex. nom du club, du joueur, montant, ou mot fort).
+- sujet_photo : nom complet du joueur ou de l'entraîneur principal de l'info (ex. "Mason Greenwood", "Kylian Mbappé", "Pep Guardiola"), ou du club si aucun joueur n'est central, pour afficher sa vraie photo sur le visuel.
 
 Réponds UNIQUEMENT avec ce JSON :
-{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "titre_visuel": "...", "texte": "..."}}]}}"""
+{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "titre_visuel": "...", "mots_cles": ["..."], "auteur_citation": "", "sujet_photo": "", "texte": "..."}}]}}"""
 
 
 GOOGLE_NEWS = {
@@ -280,15 +286,35 @@ class Actualites:
             etiquette = "RUMEUR"
         cite = a["source"].lower() in texte.lower() or (a.get("suivi") or "x" * 50).lower() in texte.lower()
         if not cite:
-            texte += f"\n\n📰 Selon {a['source']}"
+            texte += f" ({a['source']})"
         if self.c.get("ajouter_lien_source") and a["lien"]:
             texte += f"\n🔗 {a['lien']}"
         tags = self.page.get("hashtags", "")
         if tags:
             texte += f"\n\n{tags}"
-        photo = a.get("image") if self.c.get("photos_articles", True) else None
+        photo = None
+        photo_secours = None
+        mots_cles = p.get("mots_cles") if isinstance(p.get("mots_cles"), list) else []
+        auteur_citation = str(p.get("auteur_citation") or "").strip()
+        sujet_photo = str(p.get("sujet_photo") or "").strip() or auteur_citation
+        if self.c.get("photos_articles", True):
+            img_rss = a.get("image")
+            # Ignore les vignettes génériques de type « paper-talk » / logo
+            est_generique = bool(img_rss and any(m in img_rss.lower() for m in ("paper-talk", "default", "placeholder")))
+            if img_rss and not est_generique:
+                photo = img_rss
+            if sujet_photo:
+                photo_sujet = chercher_photo_sujet(sujet_photo)
+                if not photo:
+                    photo = photo_sujet
+                else:
+                    photo_secours = photo_sujet
         try:
-            image = visuels.carte_actu(DOSSIER_SORTIE, self.page, etiquette, titre, a["source"], photo_url=photo)
+            image = visuels.carte_actu(
+                DOSSIER_SORTIE, self.page, etiquette, titre, a["source"],
+                photo_url=photo, photo_secours=photo_secours,
+                mots_cles=mots_cles, auteur_citation=auteur_citation,
+            )
             self.pub.publier(image, texte)
         except ErreurCritique as e:
             log.error("Actualités : publication refusée : %s", e)

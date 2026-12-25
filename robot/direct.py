@@ -6,7 +6,7 @@ import time
 
 from . import visuels
 from .base import DOSSIER_SORTIE, jour_utc, maintenant
-from .services import ApiFootball, ErreurCritique, EspnFootball, Publieur
+from .services import ApiFootball, ErreurCritique, EspnFootball, Publieur, chercher_photo_sujet
 
 log = logging.getLogger("robot")
 
@@ -211,7 +211,11 @@ class Direct:
     # ---------------------------------------------------------------------
     def _evenement(self, cat, ev, m, comp, dom, ext, publier, photo_match=None) -> None:
         joueur = (ev.get("player") or {}).get("name") or "?"
-        photo_joueur = (ev.get("player") or {}).get("photo") if self.c.get("photos_direct", True) else None
+        photos_actives = self.c.get("photos_direct", True)
+        photo_joueur = (ev.get("player") or {}).get("photo") if photos_actives else None
+        photo_joueur_secours = chercher_photo_sujet(joueur) if (photos_actives and joueur != "?") else None
+        # Si aucune photo du match n'est encore disponible en direct, on utilise la vraie photo du joueur en fond
+        fond_utilise = photo_match or photo_joueur_secours
         passeur = (ev.get("assist") or {}).get("name")
         equipe = (ev.get("team") or {}).get("name") or ""
         mn = _minute(ev)
@@ -221,32 +225,32 @@ class Direct:
 
         if cat in ("but", "but_penalty", "csc") and publier.get("buts", True):
             if cat == "csc":
-                titre, txt = "CSC !", f"😱 CSC de {joueur} ({mn})"
+                titre, txt = "CSC !", f"😱 BUT CONTRE SON CAMP de {joueur} ({mn}) !"
             elif cat == "but_penalty":
-                titre, txt = "BUUUT !", f"⚽ BUUUT sur penalty ! {joueur} {mn}"
+                titre, txt = "BUUUT !", f"🚨⚽ BUUUT SUR PENALTY ! {joueur} transforme à la {mn} !"
             else:
-                titre, txt = "BUUUT !", f"⚽ BUUUT ! {joueur} {mn}"
+                titre, txt = "BUUUT !", f"🚨⚽ BUUUT ! {joueur} fait trembler les filets ({mn}) !"
             l2 = f"Passe décisive : {passeur}" if passeur and cat == "but" else equipe
             texte = f"{txt}\n\n{ligne_score}\n🏆 {comp}"
             if passeur and cat == "but":
-                texte += f"\n🅰️ Passe décisive : {passeur}"
+                texte += f"\n🎯 Passe décisive : {passeur}"
             self._poster(
                 titre, comp, dom, ext, m, f"{texte}\n\n{tags}".strip(), f"{joueur} {mn}", l2,
-                photo_fond=photo_match, photo_joueur=photo_joueur,
+                photo_fond=fond_utilise, photo_joueur=photo_joueur, photo_joueur_secours=photo_joueur_secours,
             )
 
         elif cat == "penalty_rate" and publier.get("penaltys_rates", True):
             self._poster(
                 "PENALTY RATÉ", comp, dom, ext, m,
-                f"❌ Penalty raté par {joueur} ({equipe}) {mn}\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
+                f"🚨❌ PENALTY RATÉ ! {joueur} ({equipe}) manque sa tentative ({mn}) !\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
                 f"{joueur} {mn}", equipe, couleur=(255, 171, 0),
-                photo_fond=photo_match, photo_joueur=photo_joueur,
+                photo_fond=fond_utilise, photo_joueur=photo_joueur, photo_joueur_secours=photo_joueur_secours,
             )
 
         elif cat == "but_annule" and publier.get("buts_annules_var", True):
             self._poster(
                 "BUT ANNULÉ", comp, dom, ext, m,
-                f"🚫 BUT ANNULÉ par la VAR ! {mn}\n{equipe}\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
+                f"🚨🚫 BUT ANNULÉ PAR LA VAR ! ({mn})\n{equipe}\n\n{ligne_score}\n🏆 {comp}\n\nBonne décision selon vous ? 👇\n\n{tags}".strip(),
                 f"VAR · {mn}", equipe, couleur=(255, 82, 82),
                 photo_fond=photo_match,
             )
@@ -254,44 +258,50 @@ class Direct:
         elif cat == "rouge" and publier.get("cartons_rouges", True):
             self._poster(
                 "CARTON ROUGE", comp, dom, ext, m,
-                f"🟥 CARTON ROUGE ! {joueur} ({equipe}) {mn}\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
+                f"🚨🟥 CARTON ROUGE ! {joueur} ({equipe}) est EXPULSÉ ({mn}) !\n\n{ligne_score}\n🏆 {comp}\n\nMérité ou sévère ? 👇\n\n{tags}".strip(),
                 f"{joueur} {mn}", equipe, couleur=(255, 23, 68),
-                photo_fond=photo_match, photo_joueur=photo_joueur,
+                photo_fond=fond_utilise, photo_joueur=photo_joueur, photo_joueur_secours=photo_joueur_secours,
             )
 
     def _score_final(self, m, comp, dom, ext, photo_match=None) -> None:
         sc = _score(m)
         buteurs = []
+        premier_buteur = ""
         for ev in m.get("events") or []:
             cat = _categorie(ev)
             if cat in ("but", "but_penalty", "csc"):
                 nom = (ev.get("player") or {}).get("name") or "?"
+                if not premier_buteur and nom != "?":
+                    premier_buteur = nom
                 suffixe = " (csc)" if cat == "csc" else " (pen.)" if cat == "but_penalty" else ""
                 buteurs.append(f"{nom} {_minute(ev)}{suffixe}")
         pen = (m.get("score") or {}).get("penalty") or {}
         ligne_tab = ""
         if pen.get("home") is not None:
             ligne_tab = f"Tirs au but : {pen['home']} - {pen['away']}"
-        texte = f"🔚 SCORE FINAL\n\n{dom['nom']} {sc.replace(' ', '')} {ext['nom']}\n🏆 {comp}"
+        texte = f"🔚 SCORE FINAL !\n\n{dom['nom']} {sc.replace(' ', '')} {ext['nom']}\n🏆 {comp}"
         if ligne_tab:
             texte += f"\n🎯 {ligne_tab}"
         if buteurs:
             texte += "\n\n⚽ " + "\n⚽ ".join(buteurs)
-        texte += f"\n\n{self.page.get('hashtags', '')}"
+        texte += f"\n\nVotre homme du match ? 👇\n\n{self.page.get('hashtags', '')}"
+        fond = photo_match
+        if not fond and self.c.get("photos_direct", True) and premier_buteur:
+            fond = chercher_photo_sujet(premier_buteur)
         self._poster(
             "SCORE FINAL", comp, dom, ext, m, texte.strip(), ligne_tab, ", ".join(buteurs[:4]),
-            couleur=(255, 255, 255), photo_fond=photo_match,
+            couleur=(255, 255, 255), photo_fond=fond,
         )
 
     def _poster(
         self, titre, comp, dom, ext, m, texte, ligne1, ligne2="",
-        couleur=None, photo_fond=None, photo_joueur=None,
+        couleur=None, photo_fond=None, photo_joueur=None, photo_joueur_secours=None,
     ) -> None:
         try:
             image = visuels.carte_match(
                 DOSSIER_SORTIE, self.page, titre, comp, dom, ext, _score(m), ligne1, ligne2,
                 logos=self.c.get("logos_des_clubs", True), couleur_titre=couleur,
-                photo_fond=photo_fond, photo_joueur=photo_joueur,
+                photo_fond=photo_fond, photo_joueur=photo_joueur, photo_joueur_secours=photo_joueur_secours,
             )
             self.pub.publier(image, texte)
         except ErreurCritique as e:

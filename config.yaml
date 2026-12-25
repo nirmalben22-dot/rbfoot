@@ -10,7 +10,7 @@ page:
   couleur_fond: "#0B1220"        # Couleur de fond des visuels
   couleur_accent: "#00E676"      # Couleur des titres (BUUUT !, etc.)
   fuseau_horaire: "America/Toronto"   # Sert aux heures de silence
-  hashtags: "#Foot #Football"    # Ajoutés à la fin de chaque publication
+  hashtags: "#UchihaGhost #Foot #Football"    # Ajoutés à la fin de chaque publication
 
 # ---------------------------------------------------------------------
 #  DIRECT DES MATCHS (ESPN gratuit sans clé, ou API-Football)

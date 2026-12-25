@@ -11,7 +11,93 @@ from pathlib import Path
 import requests
 
 log = logging.getLogger("robot")
-UA = {"User-Agent": "Mozilla/5.0 (robot-foot; +https://github.com)"}
+UA = {"User-Agent": "robot-foot/1.0 (https://github.com/nirmalben22-dot/rbfoot)"}
+_CACHE_SUJETS: dict[str, str | None] = {}
+
+
+def _normaliser_recherche(s: str) -> str:
+    return re.sub(r"[^a-z0-9à-ÿ ]", " ", (s or "").lower()).strip()
+
+
+def _titre_correspond(sujet: str, titre: str) -> bool:
+    """Vérifie que la page Wikipédia trouvée correspond bien au joueur/club demandé."""
+    mots_sujet = [m for m in _normaliser_recherche(sujet).split() if len(m) >= 3]
+    if not mots_sujet:
+        return False
+    t_norm = _normaliser_recherche(titre)
+    # Le nom de famille (dernier mot significatif) ou au moins la moitié des mots doit figurer dans le titre
+    if mots_sujet[-1] in t_norm:
+        return True
+    communs = sum(1 for m in mots_sujet if m in t_norm)
+    return communs >= max(1, (len(mots_sujet) + 1) // 2)
+
+
+def chercher_photo_sujet(sujet: str, contexte: str = "football") -> str | None:
+    """Trouve une vraie photo HD (Wikimedia/Wikipédia, gratuit) du joueur, coach ou club nommé."""
+    sujet = (sujet or "").strip()
+    if len(sujet) < 3:
+        return None
+    cle = f"{sujet.lower()}|{contexte}"
+    if cle in _CACHE_SUJETS:
+        return _CACHE_SUJETS[cle]
+
+    resultat = None
+    for lang in ("fr", "en"):
+        requetes = [f"{sujet} {contexte}", sujet] if contexte else [sujet]
+        for req_txt in requetes:
+            try:
+                r = requests.get(
+                    f"https://{lang}.wikipedia.org/w/api.php",
+                    headers=UA,
+                    params={
+                        "action": "query",
+                        "list": "search",
+                        "srsearch": req_txt,
+                        "srlimit": 3,
+                        "format": "json",
+                    },
+                    timeout=10,
+                )
+                if r.status_code != 200:
+                    continue
+                hits = (r.json().get("query") or {}).get("search") or []
+            except Exception:  # noqa: BLE001
+                continue
+
+            for hit in hits:
+                titre = hit.get("title") or ""
+                if not _titre_correspond(sujet, titre):
+                    continue
+                try:
+                    ri = requests.get(
+                        f"https://{lang}.wikipedia.org/w/api.php",
+                        headers=UA,
+                        params={
+                            "action": "query",
+                            "titles": titre,
+                            "prop": "pageimages",
+                            "pithumbsize": 1080,
+                            "format": "json",
+                        },
+                        timeout=10,
+                    )
+                    if ri.status_code != 200:
+                        continue
+                    pages = (ri.json().get("query") or {}).get("pages") or {}
+                    pg = next(iter(pages.values()), {})
+                    url = (pg.get("thumbnail") or {}).get("source")
+                    if url and not url.lower().split("?")[0].endswith(".svg"):
+                        resultat = url
+                        break
+                except Exception:  # noqa: BLE001
+                    continue
+            if resultat:
+                break
+        if resultat:
+            break
+
+    _CACHE_SUJETS[cle] = resultat
+    return resultat
 
 
 class ErreurService(Exception):

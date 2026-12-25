@@ -195,6 +195,7 @@ def carte_match(
     couleur_titre=None,
     photo_fond: str | None = None,
     photo_joueur: str | None = None,
+    photo_joueur_secours: str | None = None,
 ) -> Path:
     """dom/ext = {"nom": ..., "logo": url}"""
     fond = _hex(page.get("couleur_fond"))
@@ -209,6 +210,8 @@ def carte_match(
     _centrer(d, 130, titre, _titre(165), coul_principale)
 
     im_joueur = _charger_photo(photo_joueur)
+    if im_joueur is None and photo_joueur_secours and photo_joueur_secours != photo_fond:
+        im_joueur = _charger_photo(photo_joueur_secours)
 
     # Logos + score (légèrement remontés si un portrait de joueur est affiché dessous)
     t = 225 if im_joueur is not None else 250
@@ -255,10 +258,75 @@ ETIQUETTES = {
     "OFFICIEL": (0, 200, 83),
     "TRANSFERT": (41, 121, 255),
     "RUMEUR": (255, 171, 0),
+    "DECLARATION": (255, 196, 0),
     "BLESSURE": (255, 87, 34),
     "SCANDALE": (213, 0, 0),
+    "STAT": (0, 188, 212),
     "INFO": (124, 77, 255),
 }
+
+LIBELLES_ETIQUETTES = {
+    "DECLARATION": "DÉCLARATION",
+}
+
+
+def _normaliser_mot(s: str) -> str:
+    return re.sub(r"[^a-z0-9à-ÿ€£$]", "", (s or "").lower())
+
+
+def _construire_tokens_colores(lignes: list[str], mots_cles: list[str] | None) -> list[list[tuple[str, bool]]]:
+    """Repère dans chaque ligne les mots à mettre en couleur accent (style Football Autopsie)."""
+    phrases = [
+        [_normaliser_mot(w) for w in str(mc).split() if _normaliser_mot(w)]
+        for mc in (mots_cles or [])
+    ]
+    phrases = [p for p in phrases if p]
+
+    mots_plats: list[tuple[int, int, str, str]] = []
+    for li_idx, li in enumerate(lignes):
+        for w_idx, mot in enumerate(li.split()):
+            mots_plats.append((li_idx, w_idx, mot, _normaliser_mot(mot)))
+
+    surlignes: set[tuple[int, int]] = set()
+    n = len(mots_plats)
+    for ph in phrases:
+        k = len(ph)
+        for i in range(n - k + 1):
+            if all(mots_plats[i + j][3] == ph[j] for j in range(k)):
+                for j in range(k):
+                    surlignes.add((mots_plats[i + j][0], mots_plats[i + j][1]))
+
+    resultat: list[list[tuple[str, bool]]] = []
+    for li_idx, li in enumerate(lignes):
+        resultat.append([(mot, (li_idx, w_idx) in surlignes) for w_idx, mot in enumerate(li.split())])
+    return resultat
+
+
+def _dessiner_lignes_surlignees(
+    d: ImageDraw.ImageDraw,
+    x: int,
+    y: int,
+    tokens_lignes: list[list[tuple[str, bool]]],
+    police: ImageFont.FreeTypeFont,
+    interligne: int,
+    coul_surlignage: tuple,
+    centrer: bool = False,
+) -> int:
+    espace = d.textlength(" ", font=police)
+    for ligne_tokens in tokens_lignes:
+        if not ligne_tokens:
+            y += interligne
+            continue
+        largeur_tot = sum(d.textlength(m, font=police) for m, _ in ligne_tokens) + espace * max(0, len(ligne_tokens) - 1)
+        cx = (L - largeur_tot) / 2 if centrer else x
+        for mot, est_cle in ligne_tokens:
+            coul = coul_surlignage if est_cle else (255, 255, 255)
+            # Légère ombre portée pour lisibilité parfaite sur photo
+            d.text((cx + 3, y + 3), mot, font=police, fill=(0, 0, 0))
+            d.text((cx, y), mot, font=police, fill=coul)
+            cx += d.textlength(mot, font=police) + espace
+        y += interligne
+    return y
 
 
 def carte_actu(
@@ -268,87 +336,117 @@ def carte_actu(
     titre: str,
     source: str,
     photo_url: str | None = None,
+    photo_secours: str | None = None,
+    mots_cles: list[str] | None = None,
+    auteur_citation: str = "",
 ) -> Path:
     fond = _hex(page.get("couleur_fond"))
     accent = _hex(page.get("couleur_accent"), (0, 230, 118))
     etiquette = (etiquette or "INFO").upper()
     coul = ETIQUETTES.get(etiquette, ETIQUETTES["INFO"])
+    libelle = LIBELLES_ETIQUETTES.get(etiquette, etiquette)
+    est_citation = etiquette == "DECLARATION"
+    coul_surlignage = (255, 214, 0) if etiquette in ("DECLARATION", "RUMEUR") else accent
     titre = _sans_emoji(titre).upper()
+    auteur_citation = _sans_emoji(auteur_citation).upper()
 
-    im_photo = _charger_photo(photo_url)
+    im_photo = _charger_photo(photo_url) or _charger_photo(photo_secours)
     if im_photo is not None:
-        # Mise en page éditoriale : grande photo en haut + fondu sombre + titre percutant en bas
-        img = Image.new("RGB", (L, H), fond)
-        h_photo = 760
-        cadre = ImageOps.fit(im_photo.convert("RGB"), (L, h_photo), centering=(0.5, 0.25))
-        img.paste(cadre, (0, 14))
+        # Style Football Autopsie : photo HD plein cadre + dégradé sombre cinématique en bas
+        img = ImageOps.fit(im_photo.convert("RGB"), (L, H - 96), centering=(0.5, 0.22))
+        toile = Image.new("RGB", (L, H), fond)
+        toile.paste(img, (0, 0))
 
-        # Dégradé doux vers la couleur de fond en bas de la photo + léger assombrissement en haut
         calque = Image.new("RGBA", (L, H), (0, 0, 0, 0))
         dc = ImageDraw.Draw(calque)
-        for y in range(14, 180):
-            alpha = int(120 * (1 - (y - 14) / 166))
+        # Léger assombrissement en haut pour le badge
+        for y in range(0, 190):
+            alpha = int(155 * (1 - y / 190))
             dc.line([(0, y), (L, y)], fill=(0, 0, 0, alpha))
+        # Fondu progressif puissant sur la moitié basse pour le texte
         debut_fondu = 430
-        for y in range(debut_fondu, h_photo + 14):
-            k = (y - debut_fondu) / max(1, (h_photo + 14 - debut_fondu))
-            alpha = int(255 * (k ** 1.45))
-            dc.line([(0, y), (L, y)], fill=(fond[0], fond[1], fond[2], alpha))
-        img = Image.alpha_composite(img.convert("RGBA"), calque).convert("RGB")
+        for y in range(debut_fondu, H - 96):
+            k = (y - debut_fondu) / max(1, (H - 96 - debut_fondu))
+            alpha = int(248 * (k ** 1.35))
+            dc.line([(0, y), (L, y)], fill=(fond[0], fond[1], fond[2], min(252, alpha)))
+        img = Image.alpha_composite(toile.convert("RGBA"), calque).convert("RGB")
         d = ImageDraw.Draw(img)
-        d.rectangle([0, 0, L, 14], fill=accent)
+        d.rectangle([0, 0, L, 12], fill=coul_surlignage)
 
-        # Étiquette en haut à gauche sur la photo
-        fe = _texte(42, 800)
-        w = d.textlength(etiquette, font=fe)
-        d.rounded_rectangle([60, 56, 60 + w + 58, 134], radius=39, fill=coul)
-        d.text((89, 68), etiquette, font=fe, fill=(255, 255, 255))
+        # Étiquette en haut à gauche
+        fe = _texte(38, 800)
+        w = d.textlength(libelle, font=fe)
+        d.rounded_rectangle([54, 46, 54 + w + 54, 118], radius=36, fill=coul)
+        d.text((81, 58), libelle, font=fe, fill=(10, 14, 24) if etiquette in ("DECLARATION", "RUMEUR") else (255, 255, 255))
 
-        # Titre dans la partie basse (de y=650 à y=1110)
-        y_zone_debut = 650
-        hauteur_dispo = 445
-        lignes, f, taille = [titre], _titre(66), 66
-        for taille in (108, 96, 86, 78, 70, 62, 54):
+        # Filigrane discret du nom de page en haut à droite
+        nom_page = _sans_emoji(page.get("nom", "")).upper()
+        if nom_page:
+            fp = _texte(26, 800)
+            wp = d.textlength(nom_page, font=fp)
+            d.text((L - wp - 54 + 2, 66 + 2), nom_page, font=fp, fill=(0, 0, 0))
+            d.text((L - wp - 54, 66), nom_page, font=fp, fill=(255, 255, 255))
+
+        # Zone texte en bas (entre y=675 et y=1140)
+        y_zone_debut = 690 if est_citation else 665
+        hauteur_dispo = 395 if (est_citation and auteur_citation) else 455
+        lignes, f, taille = [titre], _titre(62), 62
+        for taille in (104, 92, 82, 74, 66, 58, 52):
             f = _titre(taille)
             largeur_car = d.textlength("M", font=f) * 0.62
             lignes = textwrap.wrap(titre, max(10, int((L - 120) / largeur_car)))
             hauteur = len(lignes) * taille * 1.12
             if hauteur <= hauteur_dispo and all(d.textlength(li, font=f) <= L - 120 for li in lignes):
                 break
-        y = y_zone_debut + max(0, int((hauteur_dispo - len(lignes) * taille * 1.12) / 2))
-        for li in lignes[:5]:
-            d.text((60, y), li, font=f, fill=(255, 255, 255))
-            y += int(taille * 1.12)
 
-        d.rectangle([60, H - 206, 180, H - 198], fill=accent)
-        d.text((60, H - 182), f"Selon {_sans_emoji(source)}", font=_texte(34, 600), fill=(205, 214, 228))
+        lignes = lignes[:5]
+        hauteur_bloc = int(len(lignes) * taille * 1.12)
+        y_texte = y_zone_debut + max(0, int((hauteur_dispo - hauteur_bloc) / 2))
+
+        if est_citation:
+            fq = _titre(130)
+            d.text((54, y_texte - 96), "“", font=fq, fill=coul_surlignage)
+
+        tokens = _construire_tokens_colores(lignes, mots_cles)
+        y_apres = _dessiner_lignes_surlignees(d, 58, y_texte, tokens, f, int(taille * 1.12), coul_surlignage)
+
+        if est_citation and auteur_citation:
+            d.text((58, min(y_apres + 10, H - 245)), f"— {auteur_citation}", font=_texte(34, 800), fill=coul_surlignage)
+
+        d.rectangle([58, H - 188, 178, H - 180], fill=coul_surlignage)
+        d.text((58, H - 166), f"({_sans_emoji(source)})", font=_texte(32, 600), fill=(210, 218, 232))
         _pied(d, page.get("nom", ""), accent)
     else:
         img = _fond(fond, accent)
         d = ImageDraw.Draw(img)
 
-        fe = _texte(44, 800)
-        w = d.textlength(etiquette, font=fe)
-        d.rounded_rectangle([70, 110, 70 + w + 60, 190], radius=40, fill=coul)
-        d.text((100, 122), etiquette, font=fe, fill=(255, 255, 255))
+        fe = _texte(42, 800)
+        w = d.textlength(libelle, font=fe)
+        d.rounded_rectangle([70, 100, 70 + w + 58, 178], radius=39, fill=coul)
+        d.text((99, 112), libelle, font=fe, fill=(10, 14, 24) if etiquette in ("DECLARATION", "RUMEUR") else (255, 255, 255))
 
         lignes, f, taille = [titre], _titre(70), 70
-        for taille in (150, 132, 116, 102, 90, 80, 70):
+        for taille in (142, 126, 112, 98, 86, 76, 66):
             f = _titre(taille)
             largeur_car = d.textlength("M", font=f) * 0.62
             lignes = textwrap.wrap(titre, max(8, int((L - 140) / largeur_car)))
             hauteur = len(lignes) * taille * 1.12
-            if hauteur <= 820 and all(d.textlength(li, font=f) <= L - 140 for li in lignes):
+            if hauteur <= 780 and all(d.textlength(li, font=f) <= L - 140 for li in lignes):
                 break
         y = 260
-        for li in lignes:
-            d.text((70, y), li, font=f, fill=(255, 255, 255))
-            y += int(taille * 1.12)
+        if est_citation:
+            d.text((66, 185), "“", font=_titre(150), fill=coul_surlignage)
+            y = 300
+        tokens = _construire_tokens_colores(lignes, mots_cles)
+        y_apres = _dessiner_lignes_surlignees(d, 70, y, tokens, f, int(taille * 1.12), coul_surlignage)
 
-        d.rectangle([70, H - 220, 190, H - 212], fill=accent)
-        d.text((70, H - 195), f"Selon {_sans_emoji(source)}", font=_texte(36, 600), fill=(200, 208, 222))
+        if est_citation and auteur_citation:
+            d.text((70, min(y_apres + 24, H - 275)), f"— {auteur_citation}", font=_texte(40, 800), fill=coul_surlignage)
+
+        d.rectangle([70, H - 215, 190, H - 207], fill=coul_surlignage)
+        d.text((70, H - 190), f"({_sans_emoji(source)})", font=_texte(34, 600), fill=(205, 214, 228))
         _pied(d, page.get("nom", ""), accent)
 
-    chemin = _nom_fichier(dossier, "actu", etiquette, titre, source, photo_url or "")
+    chemin = _nom_fichier(dossier, "actu", etiquette, titre, source, photo_url or "", ",".join(mots_cles or []))
     img.save(chemin, "PNG", optimize=True)
     return chemin
