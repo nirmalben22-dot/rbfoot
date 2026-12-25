@@ -6,7 +6,7 @@ import time
 
 from . import visuels
 from .base import DOSSIER_SORTIE, jour_utc, maintenant
-from .services import ApiFootball, Publieur
+from .services import ApiFootball, ErreurCritique, EspnFootball, Publieur
 
 log = logging.getLogger("robot")
 
@@ -70,7 +70,7 @@ def _score(m: dict) -> str:
 
 
 class Direct:
-    def __init__(self, cfg: dict, etat, api: ApiFootball, pub: Publieur):
+    def __init__(self, cfg: dict, etat, api: ApiFootball | EspnFootball, pub: Publieur):
         self.cfg = cfg
         self.c = cfg.get("direct", {})
         self.page = cfg.get("page", {})
@@ -78,30 +78,36 @@ class Direct:
         self.api = api
         self.pub = pub
         self.noms = {int(x["id"]): x["nom"] for x in self.c.get("competitions", [])}
+        self.sans_quota = isinstance(api, EspnFootball)
         self.pro = str(self.c.get("forfait_api_football", "free")).lower() != "free"
+        self.source_nom = "espn" if self.sans_quota else "api_football"
 
     # ---------------------------------------------------------------------
     def lancer(self) -> None:
         self._programme_du_jour()
         actifs = self._matchs_actifs()
         if not actifs:
-            log.info("Direct : aucun match en cours dans vos compétitions.")
+            log.info("Direct (%s) : aucun match en cours dans vos compétitions.", self.source_nom)
             return
         d = self.etat.d
-        if not self.pro:
+        if not self.pro and not self.sans_quota:
             ecart = (maintenant() - d.get("dernier_appel_direct", 0)) / 60
             if ecart < float(self.c.get("intervalle_minutes_gratuit", 10)) - 0.5:
-                log.info("Direct (forfait gratuit) : prochain contrôle dans %.0f min.",
-                         float(self.c.get("intervalle_minutes_gratuit", 10)) - ecart)
+                log.info(
+                    "Direct (forfait gratuit) : prochain contrôle dans %.0f min.",
+                    float(self.c.get("intervalle_minutes_gratuit", 10)) - ecart,
+                )
                 return
             if self.etat.compteur("appels_api_football") >= 95:
                 log.warning("Direct : quota gratuit du jour presque atteint, pause jusqu'à demain.")
                 return
-        # Forfait Pro : contrôle chaque minute pendant ~4 min (le passage suivant prend le relais)
-        fin = maintenant() + (4 * 60 if self.pro else 0)
+
+        # Suivi continu (ESPN gratuit ou API-Football Pro) : vérifie chaque minute
+        duree_min = float(self.c.get("duree_suivi_minutes", 3)) if (self.pro or self.sans_quota) else 0
+        fin = maintenant() + max(0.0, duree_min) * 60
         while True:
             d["dernier_appel_direct"] = maintenant()
-            matchs = self.api.matchs_par_ids(actifs)
+            matchs = self.api.matchs_par_ids(actifs, d.get("matchs"))
             for m in matchs:
                 self._traiter(m)
             self.etat.sauver()
@@ -114,7 +120,11 @@ class Direct:
     def _programme_du_jour(self) -> None:
         d = self.etat.d
         jour = jour_utc()
-        if d.get("programme_jour") == jour and maintenant() - d.get("programme_maj", 0) < 6 * 3600:
+        if (
+            d.get("programme_jour") == jour
+            and d.get("programme_source") == self.source_nom
+            and maintenant() - d.get("programme_maj", 0) < 6 * 3600
+        ):
             return
         matchs = self.api.matchs_du_jour(jour, set(self.noms))
         for m in matchs:
@@ -124,21 +134,30 @@ class Direct:
             info.update(
                 coup_envoi=m["fixture"]["timestamp"],
                 competition=self.noms.get(m["league"]["id"], m["league"]["name"]),
+                league_id=m["league"]["id"],
                 affiche=f"{dom['nom']} - {ext['nom']}",
             )
+            if m.get("espn_slug"):
+                info["espn_slug"] = m["espn_slug"]
             if m["fixture"]["status"]["short"] in ANNULES:
                 info["fini"] = True
         d["programme_jour"] = jour
+        d["programme_source"] = self.source_nom
         d["programme_maj"] = maintenant()
-        log.info("Programme du jour : %d match(s) dans vos compétitions.", len(matchs))
+        log.info("Programme du jour (%s) : %d match(s) dans vos compétitions.", self.source_nom, len(matchs))
 
     def _matchs_actifs(self) -> list[int]:
         now = maintenant()
-        return [
-            int(fid)
-            for fid, m in self.etat.d["matchs"].items()
-            if not m.get("fini") and m.get("coup_envoi", 0) - 180 <= now <= m.get("coup_envoi", 0) + 190 * 60
-        ]
+        actifs = []
+        for fid, m in self.etat.d["matchs"].items():
+            if m.get("fini"):
+                continue
+            if self.sans_quota and not m.get("espn_slug"):
+                continue
+            if m.get("coup_envoi", 0) - 180 <= now <= m.get("coup_envoi", 0) + 190 * 60:
+                if str(fid).isdigit():
+                    actifs.append(int(fid))
+        return actifs
 
     # ---------------------------------------------------------------------
     def _traiter(self, m: dict) -> None:
@@ -151,6 +170,7 @@ class Direct:
         dom, ext = _equipes(m)
         publier = self.c.get("publier", {})
         delai = int(self.c.get("delai_max_minutes", 20))
+        photo_match = m.get("photo_match") if self.c.get("photos_direct", True) else None
 
         if statut in ANNULES:
             info["fini"] = True
@@ -164,6 +184,7 @@ class Direct:
                 self._poster(
                     "COUP D'ENVOI", comp, dom, ext, m,
                     f"🟢 C'est parti ! {dom['nom']} - {ext['nom']}\n🏆 {comp}", "",
+                    photo_fond=photo_match,
                 )
 
         for ev in m.get("events") or []:
@@ -177,19 +198,20 @@ class Direct:
             ev_min = (ev.get("time") or {}).get("elapsed") or 0
             if statut not in EN_COURS:
                 continue  # match terminé : les buteurs figurent dans le score final
-            if ecoule - ev_min > delai:
+            if ecoule > 0 and ecoule - ev_min > delai:
                 continue  # trop ancien : on ne publie pas en retard
-            self._evenement(cat, ev, m, comp, dom, ext, publier)
+            self._evenement(cat, ev, m, comp, dom, ext, publier, photo_match)
 
         if statut in TERMINES and not info.get("fini"):
             info["fini"] = True
             recent = maintenant() - info.get("coup_envoi", 0) < 150 * 60
             if publier.get("scores_finaux", True) and (info.get("suivi") or recent):
-                self._score_final(m, comp, dom, ext)
+                self._score_final(m, comp, dom, ext, photo_match)
 
     # ---------------------------------------------------------------------
-    def _evenement(self, cat, ev, m, comp, dom, ext, publier) -> None:
+    def _evenement(self, cat, ev, m, comp, dom, ext, publier, photo_match=None) -> None:
         joueur = (ev.get("player") or {}).get("name") or "?"
+        photo_joueur = (ev.get("player") or {}).get("photo") if self.c.get("photos_direct", True) else None
         passeur = (ev.get("assist") or {}).get("name")
         equipe = (ev.get("team") or {}).get("name") or ""
         mn = _minute(ev)
@@ -208,13 +230,17 @@ class Direct:
             texte = f"{txt}\n\n{ligne_score}\n🏆 {comp}"
             if passeur and cat == "but":
                 texte += f"\n🅰️ Passe décisive : {passeur}"
-            self._poster(titre, comp, dom, ext, m, f"{texte}\n\n{tags}".strip(), f"{joueur} {mn}", l2)
+            self._poster(
+                titre, comp, dom, ext, m, f"{texte}\n\n{tags}".strip(), f"{joueur} {mn}", l2,
+                photo_fond=photo_match, photo_joueur=photo_joueur,
+            )
 
         elif cat == "penalty_rate" and publier.get("penaltys_rates", True):
             self._poster(
                 "PENALTY RATÉ", comp, dom, ext, m,
                 f"❌ Penalty raté par {joueur} ({equipe}) {mn}\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
                 f"{joueur} {mn}", equipe, couleur=(255, 171, 0),
+                photo_fond=photo_match, photo_joueur=photo_joueur,
             )
 
         elif cat == "but_annule" and publier.get("buts_annules_var", True):
@@ -222,6 +248,7 @@ class Direct:
                 "BUT ANNULÉ", comp, dom, ext, m,
                 f"🚫 BUT ANNULÉ par la VAR ! {mn}\n{equipe}\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
                 f"VAR · {mn}", equipe, couleur=(255, 82, 82),
+                photo_fond=photo_match,
             )
 
         elif cat == "rouge" and publier.get("cartons_rouges", True):
@@ -229,9 +256,10 @@ class Direct:
                 "CARTON ROUGE", comp, dom, ext, m,
                 f"🟥 CARTON ROUGE ! {joueur} ({equipe}) {mn}\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
                 f"{joueur} {mn}", equipe, couleur=(255, 23, 68),
+                photo_fond=photo_match, photo_joueur=photo_joueur,
             )
 
-    def _score_final(self, m, comp, dom, ext) -> None:
+    def _score_final(self, m, comp, dom, ext, photo_match=None) -> None:
         sc = _score(m)
         buteurs = []
         for ev in m.get("events") or []:
@@ -250,18 +278,28 @@ class Direct:
         if buteurs:
             texte += "\n\n⚽ " + "\n⚽ ".join(buteurs)
         texte += f"\n\n{self.page.get('hashtags', '')}"
-        self._poster("SCORE FINAL", comp, dom, ext, m, texte.strip(), ligne_tab, ", ".join(buteurs[:4]),
-                     couleur=(255, 255, 255))
+        self._poster(
+            "SCORE FINAL", comp, dom, ext, m, texte.strip(), ligne_tab, ", ".join(buteurs[:4]),
+            couleur=(255, 255, 255), photo_fond=photo_match,
+        )
 
-    def _poster(self, titre, comp, dom, ext, m, texte, ligne1, ligne2="", couleur=None) -> None:
+    def _poster(
+        self, titre, comp, dom, ext, m, texte, ligne1, ligne2="",
+        couleur=None, photo_fond=None, photo_joueur=None,
+    ) -> None:
         try:
             image = visuels.carte_match(
                 DOSSIER_SORTIE, self.page, titre, comp, dom, ext, _score(m), ligne1, ligne2,
                 logos=self.c.get("logos_des_clubs", True), couleur_titre=couleur,
+                photo_fond=photo_fond, photo_joueur=photo_joueur,
             )
             self.pub.publier(image, texte)
-        except Exception as e:  # noqa: BLE001 — une erreur ne doit pas bloquer les autres matchs
-            log.error("Publication impossible (%s) : %s", titre, e)
+        except ErreurCritique as e:
+            log.error("Publication refusée (%s) : %s", titre, e)
+            self.pub.erreurs_critiques.append(str(e))
+            return
+        except Exception as e:  # noqa: BLE001 — panne passagère : avertissement uniquement
+            log.warning("Publication temporairement impossible (%s) : %s", titre, e)
             return
         self.etat.ajouter_historique("direct", texte.splitlines()[0] + " " + f"{dom['nom']}-{ext['nom']}")
         self.etat.sauver()

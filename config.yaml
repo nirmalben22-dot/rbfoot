@@ -6,20 +6,24 @@
 # =====================================================================
 
 page:
-  nom: "MA PAGE FOOT"            # Nom affiché en bas de chaque visuel
+  nom: "Uchiha Ghost"            # Nom affiché en bas de chaque visuel
   couleur_fond: "#0B1220"        # Couleur de fond des visuels
   couleur_accent: "#00E676"      # Couleur des titres (BUUUT !, etc.)
   fuseau_horaire: "America/Toronto"   # Sert aux heures de silence
   hashtags: "#Foot #Football"    # Ajoutés à la fin de chaque publication
 
 # ---------------------------------------------------------------------
-#  DIRECT DES MATCHS (API-Football)
+#  DIRECT DES MATCHS (ESPN gratuit sans clé, ou API-Football)
 # ---------------------------------------------------------------------
 direct:
   actif: true
-  # "free" = forfait gratuit (100 appels/jour) : le robot vérifie les
-  #          matchs toutes les 10 minutes environ pour ne pas dépasser.
-  # "pro"  = forfait Pro (7 500 appels/jour) : vérification chaque minute.
+  # "espn"         = gratuit, sans clé, sans limite quotidienne, avec photos (recommandé)
+  # "auto"         = essaie API-Football si la clé existe, sinon bascule sur ESPN
+  # "api_football" = utilise uniquement API-Football
+  source: "espn"
+  duree_suivi_minutes: 3          # surveille chaque minute pendant ~3 min s'il y a des matchs en cours
+  photos_direct: true             # ajoute les photos du match et portraits des joueurs aux visuels
+  # Réglages utilisés uniquement si source: "api_football" ou "auto" :
   forfait_api_football: "free"
   intervalle_minutes_gratuit: 10
   publier:
@@ -34,16 +38,16 @@ direct:
   # (évite de publier des buts « en retard » si le robot a raté un passage).
   delai_max_minutes: 20
   competitions:
-    - { id: 2,   nom: "Ligue des champions" }
-    - { id: 3,   nom: "Ligue Europa" }
-    - { id: 848, nom: "Ligue Conférence" }
-    - { id: 39,  nom: "Premier League" }
-    - { id: 140, nom: "Liga" }
-    - { id: 61,  nom: "Ligue 1" }
-    - { id: 135, nom: "Serie A" }
-    - { id: 88,  nom: "Eredivisie" }
-    - { id: 94,  nom: "Liga Portugal" }
-    - { id: 203, nom: "Süper Lig" }
+    - { id: 2,   nom: "Ligue des champions", espn_slug: "uefa.champions" }
+    - { id: 3,   nom: "Ligue Europa",        espn_slug: "uefa.europa" }
+    - { id: 848, nom: "Ligue Conférence",    espn_slug: "uefa.europa.conf" }
+    - { id: 39,  nom: "Premier League",      espn_slug: "eng.1" }
+    - { id: 140, nom: "Liga",                espn_slug: "esp.1" }
+    - { id: 61,  nom: "Ligue 1",             espn_slug: "fra.1" }
+    - { id: 135, nom: "Serie A",             espn_slug: "ita.1" }
+    - { id: 88,  nom: "Eredivisie",          espn_slug: "ned.1" }
+    - { id: 94,  nom: "Liga Portugal",       espn_slug: "por.1" }
+    - { id: 203, nom: "Süper Lig",           espn_slug: "tur.1" }
 
 # ---------------------------------------------------------------------
 #  ACTUALITÉS : transferts, blessures, déclarations, scandales
@@ -51,6 +55,7 @@ direct:
 # ---------------------------------------------------------------------
 actualites:
   actif: true
+  photos_articles: true     # illustre les visuels d'actualité avec la photo de l'article
   intervalle_minutes: 15    # le robot vérifie les actus toutes les 15 minutes
   max_par_passage: 2        # publications maximum à chaque vérification
   max_par_jour: 25          # au-delà, Facebook peut juger la page « spam »

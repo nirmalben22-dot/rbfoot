@@ -16,7 +16,7 @@ import requests
 
 from . import visuels
 from .base import DOSSIER_SORTIE, maintenant
-from .services import UA, Gemini, Publieur
+from .services import UA, ErreurCritique, Gemini, Publieur
 
 log = logging.getLogger("robot")
 ETIQUETTES_VALIDES = {"OFFICIEL", "TRANSFERT", "RUMEUR", "BLESSURE", "SCANDALE", "INFO"}
@@ -75,6 +75,30 @@ def liste_flux(c: dict) -> list[dict]:
     return flux
 
 
+def _ameliorer_url_image(url: str) -> str:
+    # BBC Sport fournit souvent une miniature /240/ qu'on peut demander en /976/
+    if "ichef.bbci.co.uk/ace/standard/240/" in url:
+        return url.replace("/ace/standard/240/", "/ace/standard/976/")
+    return url
+
+
+def _extraire_image(entry) -> str | None:
+    for champ in ("media_content", "media_thumbnail"):
+        for item in entry.get(champ) or []:
+            url = item.get("url")
+            if url and str(url).startswith("http"):
+                return _ameliorer_url_image(str(url))
+    for enc in entry.get("enclosures") or []:
+        url = enc.get("href") or enc.get("url")
+        typ = (enc.get("type") or "").lower()
+        if url and str(url).startswith("http") and (not typ or typ.startswith("image/")):
+            return _ameliorer_url_image(str(url))
+    for lk in entry.get("links") or []:
+        if (lk.get("type") or "").lower().startswith("image/") and lk.get("href"):
+            return _ameliorer_url_image(str(lk["href"]))
+    return None
+
+
 def lire_un_flux(flux: dict, limite: float) -> list[dict]:
     try:
         r = requests.get(flux["url"], headers=UA, timeout=20)
@@ -113,6 +137,7 @@ def lire_un_flux(flux: dict, limite: float) -> list[dict]:
             "titre": titre,
             "resume": "" if flux.get("genre") == "google" else _nettoyer(e.get("summary", ""), 400),
             "lien": lien,
+            "image": _extraire_image(e),
             "date": ts,
         })
     return res
@@ -150,7 +175,6 @@ class Actualites:
         if ecart < float(self.c.get("intervalle_minutes", 15)) - 0.5:
             log.info("Actualités : prochain passage dans %.0f min.", float(self.c.get("intervalle_minutes", 15)) - ecart)
             return
-        self.etat.d["dernier_passage_actus"] = maintenant()
 
         articles = self._lire_flux()
         vus = set(self.etat.d["actus_vues"])
@@ -158,19 +182,31 @@ class Actualites:
             # Premier passage : on mémorise l'existant sans rien publier (évite une avalanche).
             self.etat.d["actus_vues"] += [a["id"] for a in articles]
             self.etat.d["actus_initialisees"] = True
+            self.etat.d["dernier_passage_actus"] = maintenant()
             log.info("Actualités : %d articles mémorisés au premier passage (non publiés).", len(articles))
             return
 
         nouveaux = [a for a in articles if a["id"] not in vus]
-        self.etat.d["actus_vues"] += [a["id"] for a in nouveaux]
         if not nouveaux:
+            self.etat.d["dernier_passage_actus"] = maintenant()
             log.info("Actualités : aucun nouvel article.")
             return
+
         nouveaux = sorted(nouveaux, key=lambda a: a["date"], reverse=True)[:40]
         log.info("Actualités : %d nouvel(s) article(s) à évaluer.", len(nouveaux))
 
         nb = min(int(self.c.get("max_par_passage", 2)), restant_jour)
         choix = self._choisir(nouveaux, nb)
+        if choix is None:
+            # Panne passagère de Gemini : on ne marque PAS les articles comme vus
+            log.warning("Actualités : articles conservés pour le prochain passage (Gemini n'a pas répondu).")
+            return
+
+        # Réponse valide de Gemini : on marque maintenant les articles évalués comme vus
+        self.etat.d["actus_vues"] += [a["id"] for a in nouveaux]
+        self.etat.d["dernier_passage_actus"] = maintenant()
+        self.etat.sauver()
+
         for p in choix[:nb]:
             self._publier(p, nouveaux)
 
@@ -198,7 +234,7 @@ class Actualites:
                 articles.append(a)
         return articles
 
-    def _choisir(self, articles: list[dict], nb: int) -> list[dict]:
+    def _choisir(self, articles: list[dict], nb: int) -> list[dict] | None:
         comps = ", ".join(x["nom"] for x in self.cfg.get("direct", {}).get("competitions", []))
         lignes = []
         for i, a in enumerate(articles):
@@ -214,11 +250,19 @@ class Actualites:
         )
         try:
             rep = self.gemini.json(consigne)
+        except ErreurCritique:
+            raise
         except Exception as e:  # noqa: BLE001
-            log.error("Actualités : Gemini indisponible : %s", e)
-            return []
+            log.warning("Actualités : Gemini temporairement indisponible : %s", e)
+            return None
+        if not isinstance(rep, (dict, list)):
+            log.warning("Actualités : format de réponse Gemini inattendu.")
+            return None
         pubs = rep.get("publications") if isinstance(rep, dict) else rep
-        return [p for p in (pubs or []) if isinstance(p, dict)]
+        if not isinstance(pubs, list):
+            log.warning("Actualités : clé 'publications' absente de la réponse Gemini.")
+            return None
+        return [p for p in pubs if isinstance(p, dict)]
 
     def _publier(self, p: dict, articles: list[dict]) -> None:
         try:
@@ -242,11 +286,16 @@ class Actualites:
         tags = self.page.get("hashtags", "")
         if tags:
             texte += f"\n\n{tags}"
+        photo = a.get("image") if self.c.get("photos_articles", True) else None
         try:
-            image = visuels.carte_actu(DOSSIER_SORTIE, self.page, etiquette, titre, a["source"])
+            image = visuels.carte_actu(DOSSIER_SORTIE, self.page, etiquette, titre, a["source"], photo_url=photo)
             self.pub.publier(image, texte)
+        except ErreurCritique as e:
+            log.error("Actualités : publication refusée : %s", e)
+            self.pub.erreurs_critiques.append(str(e))
+            return
         except Exception as e:  # noqa: BLE001
-            log.error("Actualités : publication impossible : %s", e)
+            log.warning("Actualités : publication temporairement impossible : %s", e)
             return
         self.etat.incrementer("actus_publiees")
         self.etat.ajouter_historique("actu", f"{titre} ({a['source']})")

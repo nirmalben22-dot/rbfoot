@@ -1,9 +1,11 @@
-"""Connexions aux services extérieurs : API-Football, Gemini, Facebook."""
+"""Connexions aux services extérieurs : ESPN (gratuit), API-Football, Gemini, Facebook."""
 from __future__ import annotations
 
 import json
 import logging
+import re
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
@@ -13,11 +15,357 @@ UA = {"User-Agent": "Mozilla/5.0 (robot-foot; +https://github.com)"}
 
 
 class ErreurService(Exception):
-    pass
+    """Erreur passagère (panne réseau, surcharge, 5xx) : avertissement uniquement."""
+
+
+class ErreurCritique(ErreurService):
+    """Erreur bloquante (clé invalide, compte suspendu, refus Facebook)."""
+
+
+# Correspondance entre identifiants API-Football et slugs publics ESPN
+SLUGS_ESPN: dict[int, str] = {
+    2: "uefa.champions",
+    3: "uefa.europa",
+    848: "uefa.europa.conf",
+    39: "eng.1",
+    140: "esp.1",
+    61: "fra.1",
+    135: "ita.1",
+    88: "ned.1",
+    94: "por.1",
+    203: "tur.1",
+}
 
 
 # =========================================================================
-#  API-FOOTBALL
+#  ESPN SOCCER (gratuit, sans clé, sans quota quotidien, avec photos)
+# =========================================================================
+def _parse_horloge(texte: str, valeur_sec: float | None = None) -> tuple[int, int | None]:
+    """Convertit une horloge ESPN ('45'+3'', '36'', '90'+5'') en (minute, additionnel)."""
+    s = (texte or "").replace("'", "").strip()
+    m = re.match(r"^(\d+)\s*\+\s*(\d+)$", s)
+    if m:
+        return int(m.group(1)), int(m.group(2))
+    m = re.match(r"^(\d+)$", s)
+    if m:
+        return int(m.group(1)), None
+    if valeur_sec is not None and valeur_sec > 0:
+        return max(1, int(round(valeur_sec / 60))), None
+    return 0, None
+
+
+def _statut_espn(status: dict) -> tuple[str, int]:
+    st_type = status.get("type") or {}
+    name = (st_type.get("name") or "").upper()
+    state = (st_type.get("state") or "").lower()
+    elapsed, extra = _parse_horloge(status.get("displayClock", ""), status.get("clock"))
+    minute = elapsed + (extra or 0)
+
+    if "POSTPONED" in name:
+        return "PST", 0
+    if "CANCELED" in name or "CANCELLED" in name:
+        return "CANC", 0
+    if "ABANDONED" in name:
+        return "ABD", 0
+
+    if state == "pre":
+        return "NS", 0
+    if state == "post" or st_type.get("completed"):
+        if "PEN" in name:
+            return "PEN", minute or 120
+        if "AET" in name or "EXTRA" in name:
+            return "AET", minute or 120
+        return "FT", minute or 90
+    if state == "in":
+        if "HALFTIME" in name:
+            return "HT", 45
+        if "FIRST_HALF" in name:
+            return "1H", minute
+        if "SECOND_HALF" in name:
+            return "2H", minute
+        if "EXTRA" in name or "OVERTIME" in name:
+            return "ET", minute
+        if "SHOOTOUT" in name or "PEN" in name:
+            return "P", minute or 120
+        if "DELAY" in name or "SUSP" in name or "INT" in name:
+            return "INT", minute
+        return "LIVE", minute
+    return "NS", 0
+
+
+def _timestamp_iso(date_str: str) -> int:
+    if not date_str:
+        return 0
+    try:
+        dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return int(dt.timestamp())
+    except ValueError:
+        return 0
+
+
+def _photo_headshot_espn(athlete_id: str | None, headshots: dict[str, str]) -> str | None:
+    if not athlete_id:
+        return None
+    aid = str(athlete_id)
+    if aid in headshots:
+        return headshots[aid]
+    if aid.isdigit():
+        return f"https://a.espncdn.com/i/headshots/soccer/players/full/{aid}.png"
+    return None
+
+
+def _extraire_photo_match(summary: dict) -> str | None:
+    article = summary.get("article") or {}
+    for img in article.get("images") or []:
+        url = img.get("url")
+        if url:
+            return url
+    for vid in summary.get("videos") or []:
+        url = vid.get("thumbnail")
+        if url:
+            return url
+    venue = (summary.get("gameInfo") or {}).get("venue") or {}
+    for img in venue.get("images") or []:
+        url = img.get("href") or img.get("url")
+        if url:
+            return url
+    return None
+
+
+def _extraire_evenements_espn(summary: dict, headshots: dict[str, str], teams_by_id: dict[str, str]) -> list[dict]:
+    events = []
+    raw_list = summary.get("keyEvents") or []
+    for ke in raw_list:
+        t = ke.get("type") or {}
+        type_text = (t.get("text") or "").lower()
+        type_slug = (t.get("type") or "").lower()
+        full_text = (ke.get("text") or "").lower()
+        short_text = (ke.get("shortText") or "").lower()
+        combined = f"{type_text} {type_slug} {short_text}"
+
+        # Ignore les tirs au but de fin de match (affichés dans le score final)
+        if ke.get("shootout") or "shootout" in combined:
+            continue
+
+        ev_type = None
+        ev_detail = ""
+        if ke.get("scoringPlay") or ("goal" in type_text and "disallow" not in combined and "cancel" not in combined and "no goal" not in full_text):
+            ev_type = "Goal"
+            if ke.get("ownGoal") or "own goal" in combined or "own goal" in full_text:
+                ev_detail = "Own Goal"
+            elif ke.get("penaltyKick") or "penalty" in combined:
+                ev_detail = "Penalty"
+            else:
+                ev_detail = "Normal Goal"
+        elif "penalty" in combined and any(w in combined or w in full_text for w in ("miss", "saved", "failed", "wide", "bar", "post")):
+            ev_type = "Goal"
+            ev_detail = "Missed Penalty"
+        elif ke.get("redCard") or "red card" in combined or "second yellow" in combined:
+            ev_type = "Card"
+            ev_detail = "Red Card"
+        elif ("var" in combined or "var decision" in full_text) and any(
+            w in combined or w in full_text for w in ("disallow", "cancel", "no goal", "overturn")
+        ):
+            ev_type = "Var"
+            ev_detail = "Goal cancelled"
+
+        if not ev_type:
+            continue
+
+        clk = ke.get("clock") or {}
+        elapsed, extra = _parse_horloge(clk.get("displayValue", ""), clk.get("value"))
+        parts = ke.get("participants") or []
+        p0 = (parts[0].get("athlete") or {}) if len(parts) >= 1 and isinstance(parts[0], dict) else {}
+        p1 = (parts[1].get("athlete") or {}) if len(parts) >= 2 and isinstance(parts[1], dict) else {}
+        team_obj = ke.get("team") or {}
+        tid = str(team_obj.get("id") or "")
+        tname = team_obj.get("displayName") or teams_by_id.get(tid, "")
+        pid = str(p0.get("id") or "")
+
+        events.append({
+            "type": ev_type,
+            "detail": ev_detail,
+            "time": {"elapsed": elapsed, "extra": extra},
+            "player": {
+                "id": pid or p0.get("displayName"),
+                "name": p0.get("displayName") or p0.get("shortName") or "?",
+                "photo": _photo_headshot_espn(pid, headshots),
+            },
+            "assist": {
+                "id": str(p1.get("id") or "") or None,
+                "name": p1.get("displayName") or p1.get("shortName") or None,
+            },
+            "team": {"id": tid, "name": tname},
+        })
+    return events
+
+
+class EspnFootball:
+    """Source gratuite et sans clé pour le direct des matchs (API publique ESPN)."""
+
+    BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
+
+    def __init__(self, competitions: list[dict]):
+        self.slugs: dict[int, str] = {}
+        self.noms: dict[int, str] = {}
+        for c in competitions:
+            cid = int(c["id"])
+            slug = c.get("espn_slug") or SLUGS_ESPN.get(cid)
+            if slug:
+                self.slugs[cid] = slug
+                self.noms[cid] = c.get("nom", slug)
+        self._match_meta: dict[str, tuple[str, int]] = {}
+
+    def _get_json(self, url: str, **params) -> dict:
+        try:
+            r = requests.get(url, headers=UA, params=params or None, timeout=20)
+        except requests.RequestException as e:
+            raise ErreurService(f"ESPN réseau indisponible : {e}") from e
+        if r.status_code != 200:
+            raise ErreurService(f"ESPN HTTP {r.status_code}")
+        try:
+            return r.json()
+        except ValueError as e:
+            raise ErreurService(f"ESPN JSON invalide : {e}") from e
+
+    def statut(self) -> dict:
+        slug = next(iter(self.slugs.values()), "eng.1")
+        data = self._get_json(f"{self.BASE}/{slug}/scoreboard")
+        league = ((data.get("leagues") or [{}])[0]).get("name", slug)
+        return {"source": "ESPN (gratuit, sans clé)", "test_ligue": league, "nb_ligues": len(self.slugs)}
+
+    def _normaliser_depuis_competition(
+        self,
+        eid: str,
+        date_str: str,
+        comp: dict,
+        league_id: int,
+        slug: str,
+        events: list[dict] | None = None,
+        photo_match: str | None = None,
+    ) -> dict:
+        competitors = comp.get("competitors") or []
+        home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0] if competitors else {})
+        away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1] if len(competitors) > 1 else {})
+
+        def _team(c: dict) -> dict:
+            t = c.get("team") or {}
+            logo = t.get("logo")
+            if not logo and t.get("logos"):
+                logo = (t["logos"][0] or {}).get("href")
+            return {
+                "id": str(t.get("id") or ""),
+                "name": t.get("displayName") or t.get("shortDisplayName") or t.get("name") or "?",
+                "logo": logo,
+            }
+
+        def _int_opt(val) -> int | None:
+            if val is None or val == "":
+                return None
+            try:
+                return int(val)
+            except (TypeError, ValueError):
+                return None
+
+        short, elapsed = _statut_espn(comp.get("status") or {})
+        pen_h = _int_opt(home.get("shootoutScore"))
+        pen_a = _int_opt(away.get("shootoutScore"))
+
+        return {
+            "fixture": {
+                "id": int(eid) if str(eid).isdigit() else eid,
+                "timestamp": _timestamp_iso(date_str or comp.get("date", "")),
+                "status": {"short": short, "elapsed": elapsed},
+            },
+            "league": {"id": league_id, "name": self.noms.get(league_id, slug)},
+            "teams": {"home": _team(home), "away": _team(away)},
+            "goals": {"home": _int_opt(home.get("score")), "away": _int_opt(away.get("score"))},
+            "score": {"penalty": {"home": pen_h, "away": pen_a}},
+            "events": events or [],
+            "espn_slug": slug,
+            "photo_match": photo_match,
+        }
+
+    def matchs_du_jour(self, jour: str, ids_competitions: set[int]) -> list[dict]:
+        date_espn = jour.replace("-", "")
+        resultats: list[dict] = []
+        echecs = 0
+        cibles = [(cid, slug) for cid, slug in self.slugs.items() if not ids_competitions or cid in ids_competitions]
+        for cid, slug in cibles:
+            try:
+                data = self._get_json(f"{self.BASE}/{slug}/scoreboard", dates=date_espn)
+            except ErreurService as e:
+                log.warning("ESPN (%s) temporairement indisponible : %s", self.noms.get(cid, slug), e)
+                echecs += 1
+                continue
+            for ev in data.get("events") or []:
+                eid = str(ev.get("id") or "")
+                comps = ev.get("competitions") or []
+                if not eid or not comps:
+                    continue
+                self._match_meta[eid] = (slug, cid)
+                resultats.append(
+                    self._normaliser_depuis_competition(eid, ev.get("date", ""), comps[0], cid, slug)
+                )
+        if cibles and echecs == len(cibles):
+            raise ErreurService("ESPN temporairement indisponible sur toutes les compétitions.")
+        return resultats
+
+    def matchs_par_ids(self, ids: list[int], meta_par_id: dict[str, dict] | None = None) -> list[dict]:
+        resultats: list[dict] = []
+        echecs = 0
+        for mid in ids:
+            sid = str(mid)
+            meta = (meta_par_id or {}).get(sid, {})
+            slug = meta.get("espn_slug") or (self._match_meta.get(sid) or (None, 0))[0]
+            cid = int(meta.get("league_id") or (self._match_meta.get(sid) or ("", 0))[1] or 0)
+            if not slug:
+                continue
+            try:
+                summary = self._get_json(f"{self.BASE}/{slug}/summary", event=sid)
+            except ErreurService as e:
+                log.warning("ESPN détail match %s indisponible : %s", sid, e)
+                echecs += 1
+                continue
+            header = summary.get("header") or {}
+            comps = header.get("competitions") or []
+            if not comps:
+                continue
+            comp = comps[0]
+
+            # Photos des joueurs depuis les feuilles de match
+            headshots: dict[str, str] = {}
+            for r in summary.get("rosters") or []:
+                for entry in r.get("roster") or []:
+                    ath = entry.get("athlete") or {}
+                    aid = str(ath.get("id") or "")
+                    hs = ath.get("headshot")
+                    url = hs.get("href") if isinstance(hs, dict) else (hs if isinstance(hs, str) else None)
+                    if aid and url:
+                        headshots[aid] = url
+
+            teams_by_id = {}
+            for c in comp.get("competitors") or []:
+                t = c.get("team") or {}
+                if t.get("id"):
+                    teams_by_id[str(t["id"])] = t.get("displayName") or t.get("name") or ""
+
+            events = _extraire_evenements_espn(summary, headshots, teams_by_id)
+            photo_match = _extraire_photo_match(summary)
+            resultats.append(
+                self._normaliser_depuis_competition(
+                    sid, comp.get("date", ""), comp, cid, slug, events=events, photo_match=photo_match
+                )
+            )
+        if ids and echecs == len(ids):
+            raise ErreurService("ESPN temporairement indisponible pour le suivi en direct.")
+        return resultats
+
+
+# =========================================================================
+#  API-FOOTBALL (optionnel si vous réactivez votre compte)
 # =========================================================================
 class ApiFootball:
     BASE = "https://v3.football.api-sports.io"
@@ -28,17 +376,22 @@ class ApiFootball:
         self.restant: int | None = None
 
     def get(self, chemin: str, **params) -> list:
-        r = requests.get(
-            f"{self.BASE}/{chemin}",
-            headers={"x-apisports-key": self.cle},
-            params=params,
-            timeout=25,
-        )
+        try:
+            r = requests.get(
+                f"{self.BASE}/{chemin}",
+                headers={"x-apisports-key": self.cle},
+                params=params,
+                timeout=25,
+            )
+        except requests.RequestException as e:
+            raise ErreurService(f"API-Football réseau : {e}") from e
         if self.etat is not None and chemin != "status":
             self.etat.incrementer("appels_api_football")
         rest = r.headers.get("x-ratelimit-requests-remaining")
         if rest is not None and rest.lstrip("-").isdigit():
             self.restant = int(rest)
+        if r.status_code in (401, 403):
+            raise ErreurCritique(f"API-Football clé refusée (HTTP {r.status_code}) : {r.text[:200]}")
         if r.status_code != 200:
             raise ErreurService(f"API-Football HTTP {r.status_code} : {r.text[:200]}")
         data = r.json()
@@ -51,23 +404,31 @@ class ApiFootball:
             if isinstance(erreurs, dict) and "plan" in erreurs:
                 msg += (
                     "  →  Votre forfait gratuit API-Football ne donne pas accès à cette saison. "
-                    "Passez au forfait Pro pour le direct."
+                    "Utilisez source: espn dans config.yaml."
                 )
+            bas = msg.lower()
+            if (isinstance(erreurs, dict) and any(k in erreurs for k in ("token", "access"))) or any(
+                m in bas for m in ("suspended", "invalid", "not valid", "unauthorized")
+            ):
+                raise ErreurCritique(f"API-Football : {msg}")
             raise ErreurService(f"API-Football : {msg}")
         return data.get("response") or []
 
     def statut(self) -> dict:
-        r = requests.get(f"{self.BASE}/status", headers={"x-apisports-key": self.cle}, timeout=20)
+        try:
+            r = requests.get(f"{self.BASE}/status", headers={"x-apisports-key": self.cle}, timeout=20)
+        except requests.RequestException as e:
+            raise ErreurService(f"API-Football réseau : {e}") from e
         data = r.json()
         if data.get("errors"):
-            raise ErreurService(f"API-Football : {data['errors']}")
+            raise ErreurCritique(f"API-Football : {data['errors']}")
         return data.get("response") or {}
 
     def matchs_du_jour(self, jour: str, ids_competitions: set[int]) -> list:
         tous = self.get("fixtures", date=jour, timezone="UTC")
         return [m for m in tous if m.get("league", {}).get("id") in ids_competitions]
 
-    def matchs_par_ids(self, ids: list[int]) -> list:
+    def matchs_par_ids(self, ids: list[int], meta_par_id: dict[str, dict] | None = None) -> list:
         res = []
         for i in range(0, len(ids), 20):  # 20 matchs maximum par appel
             lot = ids[i : i + 20]
@@ -104,8 +465,13 @@ class Gemini:
             except requests.RequestException as e:
                 derniere = f"{modele} : {e}"
                 continue
-            if r.status_code in (404, 429, 500, 503) or (
-                r.status_code == 400 and "model" in r.text.lower()
+            txt_bas = r.text.lower()
+            if r.status_code in (401, 403) or (
+                r.status_code == 400 and ("api_key_invalid" in txt_bas or "api key not valid" in txt_bas)
+            ):
+                raise ErreurCritique(f"Clé Gemini invalide (HTTP {r.status_code}) : {r.text[:200]}")
+            if r.status_code in (404, 429, 500, 502, 503, 504) or (
+                r.status_code == 400 and "model" in txt_bas
             ):
                 derniere = f"{modele} : HTTP {r.status_code}"
                 log.info("Gemini %s indisponible (HTTP %s), modèle suivant…", modele, r.status_code)
@@ -140,40 +506,53 @@ class Publieur:
         self.sortie = dossier_sortie
         self.sortie.mkdir(parents=True, exist_ok=True)
         self.nb = 0
+        self.erreurs_critiques: list[str] = []
 
     def verifier(self) -> str:
-        r = requests.get(
-            f"https://graph.facebook.com/{self.version}/{self.page_id}",
-            params={"fields": "name,id", "access_token": self.jeton},
-            timeout=20,
-        )
+        try:
+            r = requests.get(
+                f"https://graph.facebook.com/{self.version}/{self.page_id}",
+                params={"fields": "name,id", "access_token": self.jeton},
+                timeout=20,
+            )
+        except requests.RequestException as e:
+            raise ErreurService(f"Facebook réseau indisponible : {e}") from e
         data = r.json()
         if "error" in data:
-            raise ErreurService(f"Facebook : {data['error'].get('message')}")
+            raise ErreurCritique(f"Facebook : {data['error'].get('message')}")
         return data.get("name", "?")
 
     def publier(self, image: Path, texte: str) -> str:
-        self.nb += 1
         if self.test:
+            self.nb += 1
             (self.sortie / f"{image.stem}.txt").write_text(texte, encoding="utf-8")
             log.info("[TEST, non publié] %s\n%s", image.name, texte)
             return "test"
         for essai in range(3):
-            with open(image, "rb") as f:
-                r = requests.post(
-                    f"https://graph.facebook.com/{self.version}/{self.page_id}/photos",
-                    data={"message": texte, "published": "true", "access_token": self.jeton},
-                    files={"source": (image.name, f, "image/png")},
-                    timeout=60,
-                )
+            try:
+                with open(image, "rb") as f:
+                    r = requests.post(
+                        f"https://graph.facebook.com/{self.version}/{self.page_id}/photos",
+                        data={"message": texte, "published": "true", "access_token": self.jeton},
+                        files={"source": (image.name, f, "image/png")},
+                        timeout=60,
+                    )
+            except requests.RequestException as e:
+                if essai < 2:
+                    time.sleep(5)
+                    continue
+                raise ErreurService(f"Facebook réseau temporairement indisponible : {e}") from e
             data = r.json() if r.content else {}
             if r.status_code == 200 and "id" in data:
+                self.nb += 1
                 log.info("Publié sur Facebook (%s) : %s", data["id"], texte.splitlines()[0])
                 time.sleep(2)
                 return data["id"]
             err = (data.get("error") or {}).get("message", r.text[:200])
-            if r.status_code >= 500 and essai < 2:
-                time.sleep(5)
-                continue
-            raise ErreurService(f"Facebook a refusé la publication : {err}")
-        raise ErreurService("Facebook indisponible")
+            if r.status_code >= 500:
+                if essai < 2:
+                    time.sleep(5)
+                    continue
+                raise ErreurService(f"Facebook temporairement indisponible (HTTP {r.status_code}) : {err}")
+            raise ErreurCritique(f"Facebook a refusé la publication : {err}")
+        raise ErreurService("Facebook temporairement indisponible")

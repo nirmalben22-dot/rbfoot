@@ -2,19 +2,21 @@ name: Robot foot
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    # Secours GitHub : pour un horaire fiable toutes les 5-10 min,
+    # utilisez le déclencheur externe cron-job.org sur workflow_dispatch.
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "check = vérifier les clés ; run = lancer le robot"
+        description: "run = lancer le robot ; check = vérifier les clés"
         type: choice
-        options: [check, run]
-        default: check
+        options: [run, check]
+        default: run
       test:
-        description: "Mode test (true = ne publie rien, montre les visuels)"
+        description: "auto = suit la variable DRY_RUN ; true = test ; false = réel"
         type: choice
-        options: ["true", "false"]
-        default: "true"
+        options: ["auto", "true", "false"]
+        default: "auto"
 
 permissions:
   contents: write
@@ -29,7 +31,7 @@ jobs:
     timeout-minutes: 9
     env:
       MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'run' }}
-      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.test || vars.DRY_RUN || 'true' }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.test != 'auto' && inputs.test || vars.DRY_RUN || 'true' }}
     steps:
       - uses: actions/checkout@v4
 

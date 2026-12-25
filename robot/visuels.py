@@ -1,4 +1,4 @@
-"""Création des visuels (images 1080 x 1350) avec Pillow."""
+"""Création des visuels (images 1080 x 1350) avec Pillow et photos du direct / d'actualités."""
 from __future__ import annotations
 
 import hashlib
@@ -12,10 +12,12 @@ import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from .base import DOSSIER_POLICES
+from .services import UA
 
 log = logging.getLogger("robot")
 L, H = 1080, 1350
 _CACHE_LOGOS: dict[str, Image.Image | None] = {}
+_CACHE_PHOTOS: dict[str, Image.Image | None] = {}
 
 
 def _hex(c: str, defaut=(11, 18, 32)) -> tuple:
@@ -44,13 +46,31 @@ def _sans_emoji(s: str) -> str:
     return re.sub(r"[\U0001F000-\U0001FFFF☀-➿️]", "", s or "").strip()
 
 
+def _charger_photo(url: str | None) -> Image.Image | None:
+    if not url or not str(url).startswith("http"):
+        return None
+    if url not in _CACHE_PHOTOS:
+        try:
+            r = requests.get(url, headers=UA, timeout=12)
+            r.raise_for_status()
+            im = Image.open(io.BytesIO(r.content)).convert("RGBA")
+            if im.width < 80 or im.height < 80:
+                _CACHE_PHOTOS[url] = None
+            else:
+                _CACHE_PHOTOS[url] = im
+        except Exception as e:  # noqa: BLE001
+            log.info("Photo indisponible (%s)", e)
+            _CACHE_PHOTOS[url] = None
+    return _CACHE_PHOTOS[url]
+
+
 def _fond(couleur_fond, accent) -> Image.Image:
     img = Image.new("RGB", (L, H), couleur_fond)
     d = ImageDraw.Draw(img)
     # léger dégradé vertical
     for y in range(H):
         k = y / H
-        c = tuple(int(couleur_fond[i] * (1 - 0.35 * k) + 0 * k) for i in range(3))
+        c = tuple(int(couleur_fond[i] * (1 - 0.35 * k)) for i in range(3))
         d.line([(0, y), (L, y)], fill=c)
     # bandes diagonales discrètes
     calque = Image.new("RGBA", (L, H), (0, 0, 0, 0))
@@ -63,10 +83,62 @@ def _fond(couleur_fond, accent) -> Image.Image:
     return img
 
 
+def _fond_photo_match(couleur_fond, accent, photo: Image.Image) -> Image.Image:
+    """Fond illustré par la photo du match en direct avec voile sombre dégradé lisible."""
+    base = ImageOps.fit(photo.convert("RGB"), (L, H), centering=(0.5, 0.35)).convert("RGBA")
+    voile = Image.new("RGBA", (L, H), (0, 0, 0, 0))
+    dv = ImageDraw.Draw(voile)
+    for y in range(H):
+        k = y / H
+        # Sombre en haut (titre), un peu plus transparent au milieu (photo visible), très sombre en bas (infos)
+        if k < 0.28:
+            alpha = int(195 - 50 * (k / 0.28))
+        elif k < 0.58:
+            alpha = int(145 + 35 * ((k - 0.28) / 0.30))
+        else:
+            alpha = int(180 + 62 * ((k - 0.58) / 0.42))
+        dv.line([(0, y), (L, y)], fill=(couleur_fond[0], couleur_fond[1], couleur_fond[2], min(245, alpha)))
+    img = Image.alpha_composite(base, voile).convert("RGB")
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, L, 14], fill=accent)
+    return img
+
+
+def _medaillon_joueur(photo: Image.Image, taille: int, bordure: tuple) -> Image.Image:
+    """Portrait circulaire du joueur (buteur / carton rouge) encadré."""
+    cercle = Image.new("RGBA", (taille, taille), (0, 0, 0, 0))
+    dc = ImageDraw.Draw(cercle)
+    dc.ellipse([4, 4, taille - 5, taille - 5], fill=(18, 28, 48, 235))
+
+    interieur = taille - 16
+    portrait = ImageOps.fit(photo.convert("RGBA"), (interieur, interieur), centering=(0.5, 0.2))
+    masque = Image.new("L", (interieur, interieur), 0)
+    ImageDraw.Draw(masque).ellipse([0, 0, interieur - 1, interieur - 1], fill=255)
+    cercle.paste(portrait, (8, 8), masque)
+    dc.ellipse([3, 3, taille - 4, taille - 4], outline=bordure, width=6)
+    return cercle
+
+
+def _redimensionner(police: ImageFont.FreeTypeFont, taille: int) -> ImageFont.FreeTypeFont:
+    axes = None
+    try:
+        axes = police.get_variation_axes()
+        valeurs = police.get_variation_coords()
+    except Exception:  # noqa: BLE001
+        valeurs = None
+    nouvelle = police.font_variant(size=taille)
+    if axes and valeurs:
+        try:
+            nouvelle.set_variation_by_axes(valeurs)
+        except Exception:  # noqa: BLE001
+            pass
+    return nouvelle
+
+
 def _centrer(d: ImageDraw.ImageDraw, y: int, texte: str, police, couleur, largeur_max=L - 120) -> int:
     texte = _sans_emoji(texte)
     while police.size > 20 and d.textlength(texte, font=police) > largeur_max:
-        police = police.font_variant(size=police.size - 4)
+        police = _redimensionner(police, police.size - 4)
     w = d.textlength(texte, font=police)
     d.text(((L - w) / 2, y), texte, font=police, fill=couleur)
     bbox = d.textbbox((0, 0), texte, font=police)
@@ -78,7 +150,7 @@ def _logo(url: str | None, nom: str, taille: int, accent) -> Image.Image:
     if url:
         if url not in _CACHE_LOGOS:
             try:
-                r = requests.get(url, timeout=10)
+                r = requests.get(url, headers=UA, timeout=10)
                 r.raise_for_status()
                 _CACHE_LOGOS[url] = Image.open(io.BytesIO(r.content)).convert("RGBA")
             except Exception as e:  # noqa: BLE001
@@ -121,45 +193,60 @@ def carte_match(
     ligne2: str = "",
     logos: bool = True,
     couleur_titre=None,
+    photo_fond: str | None = None,
+    photo_joueur: str | None = None,
 ) -> Path:
     """dom/ext = {"nom": ..., "logo": url}"""
     fond = _hex(page.get("couleur_fond"))
     accent = _hex(page.get("couleur_accent"), (0, 230, 118))
-    img = _fond(fond, accent)
+    coul_principale = couleur_titre or accent
+
+    im_fond = _charger_photo(photo_fond)
+    img = _fond_photo_match(fond, accent, im_fond) if im_fond is not None else _fond(fond, accent)
     d = ImageDraw.Draw(img)
 
-    _centrer(d, 80, competition.upper(), _texte(36, 600), (190, 200, 215))
-    _centrer(d, 150, titre, _titre(170), couleur_titre or accent)
+    _centrer(d, 70, competition.upper(), _texte(36, 600), (210, 220, 235))
+    _centrer(d, 130, titre, _titre(165), coul_principale)
 
-    # Logos + score
-    t = 250
-    y_logos = 470
+    im_joueur = _charger_photo(photo_joueur)
+
+    # Logos + score (légèrement remontés si un portrait de joueur est affiché dessous)
+    t = 225 if im_joueur is not None else 250
+    y_logos = 390 if im_joueur is not None else 455
     for equipe, cx in ((dom, L * 0.2), (ext, L * 0.8)):
         lg = _logo(equipe.get("logo") if logos else None, equipe.get("nom", ""), t, accent)
         img.paste(lg, (int(cx - lg.width / 2), int(y_logos + (t - lg.height) / 2)), lg)
         nom = _sans_emoji(equipe.get("nom", ""))
-        f = _texte(38, 700)
+        f = _texte(36, 700)
         while d.textlength(nom, font=f) > 330 and f.size > 22:
-            f = f.font_variant(size=f.size - 2)
+            f = _texte(f.size - 2, 700)
         w = d.textlength(nom, font=f)
-        d.text((cx - w / 2, y_logos + t + 30), nom, font=f, fill=(255, 255, 255))
+        d.text((cx - w / 2, y_logos + t + 24), nom, font=f, fill=(255, 255, 255))
 
-    fs = _titre(150)
+    fs = _titre(148)
     w = d.textlength(score, font=fs)
     bb = d.textbbox((0, 0), score, font=fs)
     d.text(((L - w) / 2, y_logos + (t - (bb[3] - bb[1])) / 2 - bb[1]), score, font=fs, fill=(255, 255, 255))
 
-    y = 900
+    y = 895
+    if im_joueur is not None:
+        med = _medaillon_joueur(im_joueur, 190, coul_principale)
+        img.paste(med, (int((L - med.width) / 2), 710), med)
+        y = 935
+
     if ligne1:
-        d.rounded_rectangle([60, y - 20, L - 60, y + 110], radius=24, fill=(255, 255, 255, 255))
-        _centrer(d, y + 8, ligne1, _texte(56, 800), fond, largeur_max=L - 180)
-        y += 150
+        d.rounded_rectangle([60, y - 16, L - 60, y + 104], radius=24, fill=(255, 255, 255))
+        _centrer(d, y + 10, ligne1, _texte(54, 800), fond, largeur_max=L - 180)
+        y += 140
     if ligne2:
         for morceau in textwrap.wrap(_sans_emoji(ligne2), 42)[:2]:
-            y = _centrer(d, y, morceau, _texte(38, 500), (215, 222, 235)) + 16
+            y = _centrer(d, y, morceau, _texte(36, 600), (225, 232, 242)) + 14
     _pied(d, page.get("nom", ""), accent)
 
-    chemin = _nom_fichier(dossier, "direct", titre, competition, dom.get("nom"), ext.get("nom"), score, ligne1, ligne2)
+    chemin = _nom_fichier(
+        dossier, "direct", titre, competition, dom.get("nom"), ext.get("nom"),
+        score, ligne1, ligne2, photo_fond or "", photo_joueur or "",
+    )
     img.save(chemin, "PNG", optimize=True)
     return chemin
 
@@ -174,37 +261,94 @@ ETIQUETTES = {
 }
 
 
-def carte_actu(dossier: Path, page: dict, etiquette: str, titre: str, source: str) -> Path:
+def carte_actu(
+    dossier: Path,
+    page: dict,
+    etiquette: str,
+    titre: str,
+    source: str,
+    photo_url: str | None = None,
+) -> Path:
     fond = _hex(page.get("couleur_fond"))
     accent = _hex(page.get("couleur_accent"), (0, 230, 118))
-    img = _fond(fond, accent)
-    d = ImageDraw.Draw(img)
-
     etiquette = (etiquette or "INFO").upper()
     coul = ETIQUETTES.get(etiquette, ETIQUETTES["INFO"])
-    fe = _texte(44, 800)
-    w = d.textlength(etiquette, font=fe)
-    d.rounded_rectangle([70, 110, 70 + w + 60, 190], radius=40, fill=coul)
-    d.text((100, 122), etiquette, font=fe, fill=(255, 255, 255))
-
     titre = _sans_emoji(titre).upper()
-    # Taille de police adaptée à la longueur du titre
-    for taille in (150, 132, 116, 102, 90, 80, 70):
-        f = _titre(taille)
-        largeur_car = d.textlength("M", font=f) * 0.62
-        lignes = textwrap.wrap(titre, max(8, int((L - 140) / largeur_car)))
-        hauteur = len(lignes) * taille * 1.12
-        if hauteur <= 820 and all(d.textlength(li, font=f) <= L - 140 for li in lignes):
-            break
-    y = 260
-    for li in lignes:
-        d.text((70, y), li, font=f, fill=(255, 255, 255))
-        y += int(taille * 1.12)
 
-    d.rectangle([70, H - 220, 190, H - 212], fill=accent)
-    d.text((70, H - 195), f"Selon {_sans_emoji(source)}", font=_texte(36, 600), fill=(200, 208, 222))
-    _pied(d, page.get("nom", ""), accent)
+    im_photo = _charger_photo(photo_url)
+    if im_photo is not None:
+        # Mise en page éditoriale : grande photo en haut + fondu sombre + titre percutant en bas
+        img = Image.new("RGB", (L, H), fond)
+        h_photo = 760
+        cadre = ImageOps.fit(im_photo.convert("RGB"), (L, h_photo), centering=(0.5, 0.25))
+        img.paste(cadre, (0, 14))
 
-    chemin = _nom_fichier(dossier, "actu", etiquette, titre, source)
+        # Dégradé doux vers la couleur de fond en bas de la photo + léger assombrissement en haut
+        calque = Image.new("RGBA", (L, H), (0, 0, 0, 0))
+        dc = ImageDraw.Draw(calque)
+        for y in range(14, 180):
+            alpha = int(120 * (1 - (y - 14) / 166))
+            dc.line([(0, y), (L, y)], fill=(0, 0, 0, alpha))
+        debut_fondu = 430
+        for y in range(debut_fondu, h_photo + 14):
+            k = (y - debut_fondu) / max(1, (h_photo + 14 - debut_fondu))
+            alpha = int(255 * (k ** 1.45))
+            dc.line([(0, y), (L, y)], fill=(fond[0], fond[1], fond[2], alpha))
+        img = Image.alpha_composite(img.convert("RGBA"), calque).convert("RGB")
+        d = ImageDraw.Draw(img)
+        d.rectangle([0, 0, L, 14], fill=accent)
+
+        # Étiquette en haut à gauche sur la photo
+        fe = _texte(42, 800)
+        w = d.textlength(etiquette, font=fe)
+        d.rounded_rectangle([60, 56, 60 + w + 58, 134], radius=39, fill=coul)
+        d.text((89, 68), etiquette, font=fe, fill=(255, 255, 255))
+
+        # Titre dans la partie basse (de y=650 à y=1110)
+        y_zone_debut = 650
+        hauteur_dispo = 445
+        lignes, f, taille = [titre], _titre(66), 66
+        for taille in (108, 96, 86, 78, 70, 62, 54):
+            f = _titre(taille)
+            largeur_car = d.textlength("M", font=f) * 0.62
+            lignes = textwrap.wrap(titre, max(10, int((L - 120) / largeur_car)))
+            hauteur = len(lignes) * taille * 1.12
+            if hauteur <= hauteur_dispo and all(d.textlength(li, font=f) <= L - 120 for li in lignes):
+                break
+        y = y_zone_debut + max(0, int((hauteur_dispo - len(lignes) * taille * 1.12) / 2))
+        for li in lignes[:5]:
+            d.text((60, y), li, font=f, fill=(255, 255, 255))
+            y += int(taille * 1.12)
+
+        d.rectangle([60, H - 206, 180, H - 198], fill=accent)
+        d.text((60, H - 182), f"Selon {_sans_emoji(source)}", font=_texte(34, 600), fill=(205, 214, 228))
+        _pied(d, page.get("nom", ""), accent)
+    else:
+        img = _fond(fond, accent)
+        d = ImageDraw.Draw(img)
+
+        fe = _texte(44, 800)
+        w = d.textlength(etiquette, font=fe)
+        d.rounded_rectangle([70, 110, 70 + w + 60, 190], radius=40, fill=coul)
+        d.text((100, 122), etiquette, font=fe, fill=(255, 255, 255))
+
+        lignes, f, taille = [titre], _titre(70), 70
+        for taille in (150, 132, 116, 102, 90, 80, 70):
+            f = _titre(taille)
+            largeur_car = d.textlength("M", font=f) * 0.62
+            lignes = textwrap.wrap(titre, max(8, int((L - 140) / largeur_car)))
+            hauteur = len(lignes) * taille * 1.12
+            if hauteur <= 820 and all(d.textlength(li, font=f) <= L - 140 for li in lignes):
+                break
+        y = 260
+        for li in lignes:
+            d.text((70, y), li, font=f, fill=(255, 255, 255))
+            y += int(taille * 1.12)
+
+        d.rectangle([70, H - 220, 190, H - 212], fill=accent)
+        d.text((70, H - 195), f"Selon {_sans_emoji(source)}", font=_texte(36, 600), fill=(200, 208, 222))
+        _pied(d, page.get("nom", ""), accent)
+
+    chemin = _nom_fichier(dossier, "actu", etiquette, titre, source, photo_url or "")
     img.save(chemin, "PNG", optimize=True)
     return chemin

@@ -68,6 +68,13 @@ class Etat:
     def incrementer(self, nom: str, n: int = 1) -> None:
         self.d["compteurs"][nom] = {"jour": jour_utc(), "n": self.compteur(nom) + n}
 
+    # --- alerte critique (au maximum 1 échec GitHub par jour) ------------
+    def alerte_critique_envoyee(self) -> bool:
+        return self.d.get("derniere_alerte_jour") == jour_utc()
+
+    def marquer_alerte_critique(self) -> None:
+        self.d["derniere_alerte_jour"] = jour_utc()
+
     # --- historique des publications -------------------------------------
     def ajouter_historique(self, genre: str, resume: str) -> None:
         self.d["historique"].append({"t": int(maintenant()), "genre": genre, "resume": resume[:200]})
