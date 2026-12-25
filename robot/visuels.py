@@ -12,7 +12,7 @@ import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 from .base import DOSSIER_POLICES
-from .services import UA
+from .services import UA, UA_WIKI
 
 log = logging.getLogger("robot")
 L, H = 1080, 1350
@@ -51,7 +51,8 @@ def _charger_photo(url: str | None) -> Image.Image | None:
         return None
     if url not in _CACHE_PHOTOS:
         try:
-            r = requests.get(url, headers=UA, timeout=12)
+            entetes = UA_WIKI if ("wikimedia.org" in url or "wikipedia.org" in url) else UA
+            r = requests.get(url, headers=entetes, timeout=12)
             r.raise_for_status()
             im = Image.open(io.BytesIO(r.content)).convert("RGBA")
             if im.width < 80 or im.height < 80:

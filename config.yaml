@@ -32,7 +32,9 @@ direct:
     penaltys_rates: true
     buts_annules_var: true
     cartons_rouges: true
+    occasions_manquees: true        # poteaux, barres transversales et grosses occasions à bout portant
     scores_finaux: true
+  max_occasions_par_match: 3        # évite le spam Facebook lors des matchs très ouverts
   logos_des_clubs: true
   # Un événement plus vieux que ce nombre de minutes n'est plus publié
   # (évite de publier des buts « en retard » si le robot a raté un passage).

@@ -53,6 +53,8 @@ def _categorie(ev: dict) -> str | None:
         return "rouge"
     if typ == "var" and "goal" in det and ("cancel" in det or "disallow" in det):
         return "but_annule"
+    if typ == "chance":
+        return "occasion_manquee"
     return None
 
 
@@ -200,7 +202,7 @@ class Direct:
                 continue  # match terminé : les buteurs figurent dans le score final
             if ecoule > 0 and ecoule - ev_min > delai:
                 continue  # trop ancien : on ne publie pas en retard
-            self._evenement(cat, ev, m, comp, dom, ext, publier, photo_match)
+            self._evenement(cat, ev, m, comp, dom, ext, publier, info, photo_match)
 
         if statut in TERMINES and not info.get("fini"):
             info["fini"] = True
@@ -209,7 +211,7 @@ class Direct:
                 self._score_final(m, comp, dom, ext, photo_match)
 
     # ---------------------------------------------------------------------
-    def _evenement(self, cat, ev, m, comp, dom, ext, publier, photo_match=None) -> None:
+    def _evenement(self, cat, ev, m, comp, dom, ext, publier, info, photo_match=None) -> None:
         joueur = (ev.get("player") or {}).get("name") or "?"
         photos_actives = self.c.get("photos_direct", True)
         photo_joueur = (ev.get("player") or {}).get("photo") if photos_actives else None
@@ -260,6 +262,31 @@ class Direct:
                 "CARTON ROUGE", comp, dom, ext, m,
                 f"🚨🟥 CARTON ROUGE ! {joueur} ({equipe}) est EXPULSÉ ({mn}) !\n\n{ligne_score}\n🏆 {comp}\n\nMérité ou sévère ? 👇\n\n{tags}".strip(),
                 f"{joueur} {mn}", equipe, couleur=(255, 23, 68),
+                photo_fond=fond_utilise, photo_joueur=photo_joueur, photo_joueur_secours=photo_joueur_secours,
+            )
+
+        elif cat == "occasion_manquee" and publier.get("occasions_manquees", True):
+            max_occ = int(self.c.get("max_occasions_par_match", 3))
+            if info.get("occasions_publiees", 0) >= max_occ:
+                return
+            det = (ev.get("detail") or "").lower()
+            if "crossbar" in det:
+                titre = "LA BARRE !"
+                accroche = f"😱🔥 LA BARRE TRANSVERSALE ! {joueur} ({equipe}) était tout proche du but ({mn}) !"
+                l2 = f"Barre transversale · {equipe}" if equipe else "Barre transversale"
+            elif "post" in det:
+                titre = "LE POTEAU !"
+                accroche = f"😱🔥 LE POTEAU ! {joueur} ({equipe}) trouve le montant ({mn}) !"
+                l2 = f"Poteau · {equipe}" if equipe else "Poteau"
+            else:
+                titre = "OCCASION MANQUÉE"
+                accroche = f"😱🔥 QUEL RATÉ ! {joueur} ({equipe}) manque une ÉNORME occasion à bout portant ({mn}) !"
+                l2 = f"À bout portant · {equipe}" if equipe else "Grosse occasion manquée"
+            info["occasions_publiees"] = info.get("occasions_publiees", 0) + 1
+            self._poster(
+                titre, comp, dom, ext, m,
+                f"{accroche}\n\n{ligne_score}\n🏆 {comp}\n\n{tags}".strip(),
+                f"{joueur} {mn}", l2, couleur=(255, 171, 0),
                 photo_fond=fond_utilise, photo_joueur=photo_joueur, photo_joueur_secours=photo_joueur_secours,
             )
 

@@ -11,7 +11,8 @@ from pathlib import Path
 import requests
 
 log = logging.getLogger("robot")
-UA = {"User-Agent": "robot-foot/1.0 (https://github.com/nirmalben22-dot/rbfoot)"}
+UA = {"User-Agent": "Mozilla/5.0 (robot-foot; +https://github.com/nirmalben22-dot/rbfoot)"}
+UA_WIKI = {"User-Agent": "robot-foot/1.0 (https://github.com/nirmalben22-dot/rbfoot)"}
 _CACHE_SUJETS: dict[str, str | None] = {}
 
 
@@ -48,7 +49,7 @@ def chercher_photo_sujet(sujet: str, contexte: str = "football") -> str | None:
             try:
                 r = requests.get(
                     f"https://{lang}.wikipedia.org/w/api.php",
-                    headers=UA,
+                    headers=UA_WIKI,
                     params={
                         "action": "query",
                         "list": "search",
@@ -71,7 +72,7 @@ def chercher_photo_sujet(sujet: str, contexte: str = "football") -> str | None:
                 try:
                     ri = requests.get(
                         f"https://{lang}.wikipedia.org/w/api.php",
-                        headers=UA,
+                        headers=UA_WIKI,
                         params={
                             "action": "query",
                             "titles": titre,
@@ -285,6 +286,52 @@ def _extraire_evenements_espn(summary: dict, headshots: dict[str, str], teams_by
             },
             "team": {"id": tid, "name": tname},
         })
+
+    # Grosses occasions manquées (poteau, barre transversale, raté à bout portant) depuis le fil commentaire
+    headshots_par_nom = {}
+    for r in summary.get("rosters") or []:
+        for entry in r.get("roster") or []:
+            ath = entry.get("athlete") or {}
+            nom_a = (ath.get("displayName") or "").lower().strip()
+            aid_a = str(ath.get("id") or "")
+            if nom_a and aid_a:
+                headshots_par_nom[nom_a] = (aid_a, _photo_headshot_espn(aid_a, headshots))
+
+    for c in summary.get("commentary") or []:
+        play = c.get("play") or {}
+        ptype = ((play.get("type") or {}).get("text") or "").lower()
+        txt = (c.get("text") or "").lower()
+        detail = None
+        if ptype == "shot hit woodwork" or "hits the left post" in txt or "hits the right post" in txt or "hits the bar" in txt:
+            detail = "Crossbar" if "bar" in txt else "Post"
+        elif ptype == "shot off target" and ("very close range" in txt or "six yard box" in txt):
+            detail = "Big Miss"
+        if not detail:
+            continue
+
+        t_disp = (c.get("time") or {}).get("displayValue", "")
+        elapsed, extra = _parse_horloge(t_disp)
+        parts = play.get("participants") or []
+        p0 = (parts[0].get("athlete") or {}) if len(parts) >= 1 and isinstance(parts[0], dict) else {}
+        p_nom = p0.get("displayName") or p0.get("shortName") or "?"
+        aid_trouve, photo_trouvee = headshots_par_nom.get(p_nom.lower().strip(), ("", None))
+        pid = str(p0.get("id") or aid_trouve or "")
+        team_obj = play.get("team") or {}
+        tid = str(team_obj.get("id") or "")
+        tname = team_obj.get("displayName") or teams_by_id.get(tid, "")
+        events.append({
+            "type": "Chance",
+            "detail": detail,
+            "time": {"elapsed": elapsed, "extra": extra},
+            "player": {
+                "id": pid or p_nom,
+                "name": p_nom,
+                "photo": photo_trouvee or _photo_headshot_espn(pid, headshots),
+            },
+            "assist": {"id": None, "name": None},
+            "team": {"id": tid, "name": tname},
+        })
+
     return events
 
 
