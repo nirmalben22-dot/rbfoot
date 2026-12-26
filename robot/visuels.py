@@ -46,12 +46,18 @@ def _sans_emoji(s: str) -> str:
     return re.sub(r"[\U0001F000-\U0001FFFF☀-➿️]", "", s or "").strip()
 
 
+_UA_IMAGE = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+}
+
+
 def _charger_photo(url: str | None) -> Image.Image | None:
     if not url or not str(url).startswith("http"):
         return None
     if url not in _CACHE_PHOTOS:
         try:
-            entetes = UA_WIKI if ("wikimedia.org" in url or "wikipedia.org" in url) else UA
+            entetes = UA_WIKI if ("wikimedia.org" in url or "wikipedia.org" in url) else _UA_IMAGE
             r = requests.get(url, headers=entetes, timeout=12)
             r.raise_for_status()
             im = Image.open(io.BytesIO(r.content)).convert("RGBA")
@@ -455,19 +461,35 @@ def carte_actu(
 
 
 
-def _ajuster_carre_propre(photo: Image.Image, taille: int = 1080) -> Image.Image:
-    """Ajuste une photo propre en carré 1:1 façon Football Autopsie (bandes sombres si très verticale)."""
+def _ajuster_photo_propre(photo: Image.Image) -> Image.Image:
+    """Conserve le cadrage naturel de la photo (sans JAMAIS couper les côtés sur les photos 16:9 / 3:2 / 4:3).
+    - Paysage/carré/portrait standard (ratio 0.78 à 1.95) : gardé intégralement, redimensionné proprement en HD.
+    - Très vertical (ratio < 0.78) : centré dans un cadre 4:5 (1080x1350) avec bandes assorties.
+    - Très panoramique (ratio > 1.95) : recadré doucement en 16:9 (1280x720).
+    """
     rgb = photo.convert("RGB")
-    ratio = rgb.width / max(1, rgb.height)
-    if ratio < 0.72:
-        # Photo très verticale : centrée sur fond flou/sombre assorti (pas de visage coupé)
-        fond = ImageOps.fit(rgb, (taille, taille), centering=(0.5, 0.25))
-        voile = Image.new("RGBA", (taille, taille), (8, 12, 20, 210))
+    w, h = rgb.width, max(1, rgb.height)
+    ratio = w / h
+
+    if ratio < 0.78:
+        # Photo très verticale : cadre 4:5 avec fond sombre/assorti (zéro visage coupé)
+        tw, th = 1080, 1350
+        fond = ImageOps.fit(rgb, (tw, th), centering=(0.5, 0.25))
+        voile = Image.new("RGBA", (tw, th), (8, 12, 20, 215))
         base = Image.alpha_composite(fond.convert("RGBA"), voile).convert("RGB")
-        avant = ImageOps.contain(rgb, (taille, taille))
-        base.paste(avant, ((taille - avant.width) // 2, (taille - avant.height) // 2))
+        avant = ImageOps.contain(rgb, (tw, th))
+        base.paste(avant, ((tw - avant.width) // 2, (th - avant.height) // 2))
         return base
-    return ImageOps.fit(rgb, (taille, taille), centering=(0.5, 0.2))
+
+    if ratio > 1.95:
+        return ImageOps.fit(rgb, (1280, 720), centering=(0.5, 0.3))
+
+    # Ratio normal (4:5, 1:1, 4:3, 3:2, 16:9) : AUCUN recadrage sur les côtés !
+    cible_largeur = 1080 if ratio <= 1.2 else 1200
+    if w != cible_largeur:
+        nouv_h = max(1, int(round(h * (cible_largeur / w))))
+        return rgb.resize((cible_largeur, nouv_h), Image.Resampling.LANCZOS)
+    return rgb
 
 
 def photo_autopsie(
@@ -477,24 +499,24 @@ def photo_autopsie(
     photo_secours: str | None = None,
     photo_secours_2: str | None = None,
 ) -> Path | None:
-    """Visuel 1:1 propre sans texte ni filigrane (ou split-screen 50/50 avec fin trait blanc)."""
+    """Visuel propre sans texte ni filigrane, sans couper les côtés (ou split-screen 50/50)."""
     im1 = _charger_photo(photo_url) or _charger_photo(photo_secours)
     if im1 is None:
         return None
     im2 = _charger_photo(photo_url_2) or _charger_photo(photo_secours_2)
 
-    taille = 1080
     if im2 is not None and (photo_url_2 or photo_secours_2) != (photo_url or photo_secours):
-        # Split-screen 50/50 séparé par un fin trait blanc vertical (format signature Football Autopsie)
-        demi = (taille - 6) // 2
-        gauche = ImageOps.fit(im1.convert("RGB"), (demi, taille), centering=(0.5, 0.2))
-        droite = ImageOps.fit(im2.convert("RGB"), (taille - demi - 6, taille), centering=(0.5, 0.2))
-        img = Image.new("RGB", (taille, taille), (255, 255, 255))
+        # Split-screen 50/50 format 4:3 (1200x900) : plus large par joueur pour ne pas couper les épaules
+        tw, th = 1200, 900
+        demi = (tw - 6) // 2
+        gauche = ImageOps.fit(im1.convert("RGB"), (demi, th), centering=(0.5, 0.2))
+        droite = ImageOps.fit(im2.convert("RGB"), (tw - demi - 6, th), centering=(0.5, 0.2))
+        img = Image.new("RGB", (tw, th), (255, 255, 255))
         img.paste(gauche, (0, 0))
         img.paste(droite, (demi + 6, 0))
         chemin = _nom_fichier(dossier, "split", photo_url or photo_secours or "", photo_url_2 or photo_secours_2 or "")
     else:
-        img = _ajuster_carre_propre(im1, taille)
+        img = _ajuster_photo_propre(im1)
         chemin = _nom_fichier(dossier, "photo", photo_url or photo_secours or "")
 
     img.save(chemin, "PNG", optimize=True)
