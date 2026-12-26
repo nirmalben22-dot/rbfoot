@@ -1168,6 +1168,308 @@
    "league_id": 39
   }
  },
+ "memoire_actus": [
+  {
+   "resume": "Netflix décroche la diffusion des Coupes du monde 2030 et 2034 (L'Équipe)",
+   "sujet": "",
+   "t": 1797551424
+  },
+  {
+   "resume": "Coup dur pour le PSG sur la piste Antonio Nusa (Paris Supporters)",
+   "sujet": "",
+   "t": 1797563229
+  },
+  {
+   "resume": "Manchester United vise Piero Ausilio pour sa direction sportive (Sky Sports)",
+   "sujet": "",
+   "t": 1797563234
+  },
+  {
+   "resume": "L'OM saisit le TAS après les lourdes sanctions de l'UEFA (RMC Sport)",
+   "sujet": "",
+   "t": 1797609519
+  },
+  {
+   "resume": "Roberto Martínez proche de s'engager avec les États-Unis (Foot Mercato)",
+   "sujet": "",
+   "t": 1797609525
+  },
+  {
+   "resume": "Kai Havertz ouvert à une signature au Bayern Munich (Foot Mercato)",
+   "sujet": "",
+   "t": 1797625742
+  },
+  {
+   "resume": "Deux matchs de suspension infligés à Joao Cancelo (Foot Mercato)",
+   "sujet": "",
+   "t": 1797625747
+  },
+  {
+   "resume": "Le Real Madrid et Manchester United bouclent le dossier JJ Gabriel (Foot Mercato)",
+   "sujet": "",
+   "t": 1797637959
+  },
+  {
+   "resume": "L'AC Milan fonce sur Folarin Balogun pour le prochain mercato (Foot Mercato)",
+   "sujet": "",
+   "t": 1797637965
+  },
+  {
+   "resume": "Tom Cleverley sur le point de quitter Plymouth pour Rosenborg (BBC)",
+   "sujet": "",
+   "t": 1797651779
+  },
+  {
+   "resume": "Carlo Ancelotti pourrait quitter la sélection du Brésil (Foot Mercato)",
+   "sujet": "",
+   "t": 1797693402
+  },
+  {
+   "resume": "Manu Koné sur le marché pour 50 millions d'euros (Sport.fr)",
+   "sujet": "",
+   "t": 1797693408
+  },
+  {
+   "resume": "Inquiétude pour Mario Gila sorti sur civière face à Côme (L'Équipe)",
+   "sujet": "",
+   "t": 1797707491
+  },
+  {
+   "resume": "Enzo Maresca sous le choc après la boulette de Donnarumma (Sky Sports)",
+   "sujet": "",
+   "t": 1797707497
+  },
+  {
+   "resume": "Gonçalo Ramos siffle et conspué par les supporters de l'AC Milan (Foot Mercato)",
+   "sujet": "",
+   "t": 1797718432
+  },
+  {
+   "resume": "Ollie Watkins attirerait l'attention de clubs de Premier League (BBC Sport)",
+   "sujet": "",
+   "t": 1797718437
+  },
+  {
+   "resume": "Coup dur pour Joan Garcia au FC Barcelone (Foot Mercato)",
+   "sujet": "",
+   "t": 1797728928
+  },
+  {
+   "resume": "Lucas Hernandez désigne le PSG comme son meilleur club (Foot Mercato)",
+   "sujet": "",
+   "t": 1797728933
+  },
+  {
+   "resume": "Antony poursuivi par la justice brésilienne pour violences (RMC Sport)",
+   "sujet": "",
+   "t": 1797770755
+  },
+  {
+   "resume": "Le Soudan réclame une qualification directe pour le Mondial 2030 (RMC Sport)",
+   "sujet": "",
+   "t": 1797770760
+  },
+  {
+   "resume": "Coup dur pour l'AC Milan avec Mario Gila (Foot Mercato)",
+   "sujet": "",
+   "t": 1797787972
+  },
+  {
+   "resume": "Gary O'Neil prend la porte à Ipswich Town (BBC Sport)",
+   "sujet": "",
+   "t": 1797799427
+  },
+  {
+   "resume": "Mauricio Pochettino qualifie la situation de Manchester United de désastre (Sky Sports)",
+   "sujet": "",
+   "t": 1797799433
+  },
+  {
+   "resume": "Rio Ngumoha vers un départ pour le Bayern Munich (TOP Mercato)",
+   "sujet": "",
+   "t": 1797811159
+  },
+  {
+   "resume": "Le coup de gueule historique d'Aurelio De Laurentiis (L'Équipe)",
+   "sujet": "",
+   "t": 1797811165
+  },
+  {
+   "resume": "José Mourinho pousse un nouveau coup de gueule sur l'arbitrage (Foot Mercato)",
+   "sujet": "",
+   "t": 1797830190
+  },
+  {
+   "resume": "Dénouement imminent pour Manchester City et ses accusations financières (BBC Sport)",
+   "sujet": "",
+   "t": 1797889597
+  },
+  {
+   "resume": "Jean-Philippe Mateta tenté par Manchester United cet hiver (Tribuna.com)",
+   "sujet": "",
+   "t": 1797889602
+  },
+  {
+   "resume": "Le verdict final pour Manchester City attendu dès janvier (L'Équipe)",
+   "sujet": "",
+   "t": 1797908225
+  },
+  {
+   "resume": "Hicham Boudaoui sur le point de quitter Nice pour Monaco (L'Équipe)",
+   "sujet": "",
+   "t": 1797960796
+  },
+  {
+   "resume": "Six membres de l équipe médicale de Maradona reconnus coupables (BBC Sport)",
+   "sujet": "",
+   "t": 1797960802
+  },
+  {
+   "resume": "Vinicius Junior se confie sur sa période difficile au Real Madrid (Foot Mercato)",
+   "sujet": "",
+   "t": 1797978467
+  },
+  {
+   "resume": "Le FC Barcelone revoit son prix et ouvre la porte pour Alejandro Balde (Foot Mercato)",
+   "sujet": "",
+   "t": 1797978472
+  },
+  {
+   "resume": "La Lazio frappe fort et s'empare de la Supercoupe d'Italie (RMC Sport)",
+   "sujet": "",
+   "t": 1797994055
+  },
+  {
+   "resume": "L'OM écrit à Canal+ après les propos de Tony Chapron (L'Équipe)",
+   "sujet": "",
+   "t": 1797994060
+  },
+  {
+   "resume": "La peine de prison de Quincy Promes alourdie (BBC Sport)",
+   "sujet": "",
+   "t": 1798044413
+  },
+  {
+   "resume": "Inquiétude autour de la convalescence d'Hugo Ekitiké (RMC Sport)",
+   "sujet": "",
+   "t": 1798044418
+  },
+  {
+   "resume": "Afonso Figueiredo placé dans le coma après un arrêt cardiaque (L'Équipe)",
+   "sujet": "",
+   "t": 1798062036
+  },
+  {
+   "resume": "Tensions vives entre Gianni Infantino et Philippe Diallo (L'Équipe)",
+   "sujet": "",
+   "t": 1798062042
+  },
+  {
+   "resume": "Arsenal s'apprête à rappeler Ethan Nwaneri de son prêt (Foot Mercato)",
+   "sujet": "",
+   "t": 1798077544
+  },
+  {
+   "resume": "Coup dur pour Crystal Palace et Jean-Philippe Mateta (L'Équipe)",
+   "sujet": "",
+   "t": 1798077549
+  },
+  {
+   "resume": "Gros doute sur le retour de Jamal Musiala avec le Bayern (L'Équipe)",
+   "sujet": "",
+   "t": 1798127899
+  },
+  {
+   "resume": "L'Espagne sous pression face au Maroc pour la finale du Mondial 2030 (Foot Mercato)",
+   "sujet": "",
+   "t": 1798127904
+  },
+  {
+   "resume": "Fronde de plusieurs clubs de Ligue 1 contre l'influence du PSG (L'Équipe)",
+   "sujet": "",
+   "t": 1798146957
+  },
+  {
+   "resume": "Abdelhamid Aït Boudlal prolonge son contrat au Stade Rennais (Dailysports)",
+   "sujet": "",
+   "t": 1798146962
+  },
+  {
+   "resume": "Loïs Openda vers un départ de l OL cet hiver (MadeInFoot)",
+   "sujet": "",
+   "t": 1798162218
+  },
+  {
+   "resume": "Harry Kane sacré joueur de l année par The Guardian (RMC Sport)",
+   "sujet": "",
+   "t": 1798162223
+  },
+  {
+   "resume": "Eden Hazard s'exprime sur sa comparaison avec Cristiano Ronaldo (L'Équipe)",
+   "sujet": "",
+   "t": 1798213231
+  },
+  {
+   "resume": "L'Algérie prépare une offre XXL pour Leonardo Jardim (Foot Mercato)",
+   "sujet": "",
+   "t": 1798213237
+  },
+  {
+   "resume": "Iñigo Martínez prépare déjà son départ d Al-Nassr (Foot Mercato)",
+   "sujet": "",
+   "t": 1798232118
+  },
+  {
+   "resume": "Thierno Barry rêve ouvertement de l Équipe de France (L'Équipe)",
+   "sujet": "",
+   "t": 1798232123
+  },
+  {
+   "resume": "Raphinha estime que égaler le record de Messi n est pas fou (L'Équipe)",
+   "sujet": "",
+   "t": 1798244245
+  },
+  {
+   "resume": "Dejan Lovren prend la défense de Mohamed Salah après la polémique (RMC Sport)",
+   "sujet": "",
+   "t": 1798244253
+  },
+  {
+   "resume": "Amine Gouiri convoité par un cador anglais après le Bayer Munich (Foot-Africa.com)",
+   "sujet": "",
+   "t": 1798244829
+  },
+  {
+   "resume": "Leonardo Bonucci refuse le poste d entraîneur de Lecce (L'Équipe)",
+   "sujet": "",
+   "t": 1798244835
+  },
+  {
+   "resume": "Kerem Aktürkoğlu en Égypte au chevet des enfants palestiniens (Record)",
+   "sujet": "",
+   "t": 1798245406
+  },
+  {
+   "resume": "Eden Hazard estime avoir autant de talent que Cristiano Ronaldo (Elbotola)",
+   "sujet": "",
+   "t": 1798246660
+  },
+  {
+   "resume": "Lamine Camara veut quitter Monaco et rejoindre Liverpool dès le mois de janvier (Tribuna.com)",
+   "sujet": "",
+   "t": 1798249099
+  },
+  {
+   "resume": "Lionel Messi célèbre les fêtes de Noël en famille (Tribuna.com)",
+   "sujet": "",
+   "t": 1798249681
+  },
+  {
+   "resume": "Ilaix Moriba poussé vers la sortie par le Celta Vigo (Guineefoot)",
+   "sujet": "",
+   "t": 1798249691
+  }
+ ],
  "programme_jour": "2026-12-26",
  "programme_maj": 1798244024.31339,
  "programme_source": "espn"
