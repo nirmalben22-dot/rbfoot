@@ -36,7 +36,7 @@ direct:
     penaltys_rates: true
     buts_annules_var: true
     cartons_rouges: true
-    occasions_manquees: true        # poteaux, barres transversales et grosses occasions à bout portant
+    occasions_manquees: false       # désactivé (pas de photo de l'action manquée en direct)
     scores_finaux: true
     stats_joueurs: true             # fiche stats « Masterclass » après une grosse perf (façon Football Autopsie)
   heure_programme_paris: 10         # heure minimale (Paris) pour publier le programme du jour
