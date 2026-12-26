@@ -1166,12 +1166,14 @@
   "8b42dbccaae61b5a",
   "45b3b9f6156133d1",
   "6c948b8afda014dd",
-  "383ecca3d6d9f00e"
+  "383ecca3d6d9f00e",
+  "93af48528dff8182",
+  "2963b2a8d2b1bb60"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 37
+   "n": 38
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1186,8 +1188,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798301569.63915,
- "dernier_passage_actus": 1798301322.3445776,
+ "dernier_appel_direct": 1798301860.6204987,
+ "dernier_passage_actus": 1798301911.300299,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367"
@@ -1195,7 +1197,8 @@
   "401878734": [
    "Goal|Normal Goal|6|None|328011|331",
    "Chance|Big Miss|19|None|387655|",
-   "Goal|Normal Goal|50|None|328011|331"
+   "Goal|Normal Goal|50|None|328011|331",
+   "Goal|Normal Goal|57|None|387655|331"
   ],
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1211,16 +1214,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Soudan réclame une qualification directe pour le Mondial 2030 (RMC Sport)",
-   "t": 1797770760
-  },
-  {
-   "genre": "actu",
-   "resume": "Coup dur pour l'AC Milan avec Mario Gila (Foot Mercato)",
-   "t": 1797787972
-  },
   {
    "genre": "actu",
    "resume": "Gary O'Neil prend la porte à Ipswich Town (BBC Sport)",
@@ -1610,6 +1603,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jack Hinshelwood fait trembler les filets (50') ! Fulham-Brighton & Hove Albion",
    "t": 1798301433
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Charalambos Kostoulas fait trembler les filets (57') ! Fulham-Brighton & Hove Albion",
+   "t": 1798301869
+  },
+  {
+   "genre": "actu",
+   "resume": "Anis Hadj Moussa donne son accord pour rejoindre Besiktas (Foot-Africa.com)",
+   "t": 1798301920
   }
  ],
  "matchs": {
@@ -2117,6 +2120,11 @@
    "resume": "Unai Emery confirme les envies de départ d'Alejandro Garnacho (Foot Mercato)",
    "sujet": "Alejandro Garnacho",
    "t": 1798300839
+  },
+  {
+   "resume": "Anis Hadj Moussa donne son accord pour rejoindre Besiktas (Foot-Africa.com)",
+   "sujet": "Anis Hadj Moussa",
+   "t": 1798301920
   }
  ],
  "programme_jour": "2026-12-26",
