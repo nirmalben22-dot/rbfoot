@@ -118,6 +118,7 @@ SLUGS_ESPN: dict[int, str] = {
     140: "esp.1",
     61: "fra.1",
     135: "ita.1",
+    78: "ger.1",
     88: "ned.1",
     94: "por.1",
     203: "tur.1",

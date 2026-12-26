@@ -49,6 +49,7 @@ direct:
     - { id: 140, nom: "Liga",                espn_slug: "esp.1" }
     - { id: 61,  nom: "Ligue 1",             espn_slug: "fra.1" }
     - { id: 135, nom: "Serie A",             espn_slug: "ita.1" }
+    - { id: 78,  nom: "Bundesliga",          espn_slug: "ger.1" }
     - { id: 88,  nom: "Eredivisie",          espn_slug: "ned.1" }
     - { id: 94,  nom: "Liga Portugal",       espn_slug: "por.1" }
     - { id: 203, nom: "Süper Lig",           espn_slug: "tur.1" }
