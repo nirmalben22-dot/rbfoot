@@ -974,12 +974,52 @@
   "7f7ba2199b734fda",
   "7c328bb88e7e035e",
   "b3e75d431d66ec01",
-  "7c2f5eb1c77b6121"
+  "7c2f5eb1c77b6121",
+  "9eac9d81e5430014",
+  "6bcd944e91d5fe70",
+  "3fa210e99a41ba9c",
+  "5498e2570b289bac",
+  "e0851c184b451085",
+  "75556e08196cab4c",
+  "7e785f319f45640d",
+  "89e20441de0e3352",
+  "87d840ae30fe2c8c",
+  "53b058a65190cd90",
+  "0fb8b251bf081349",
+  "1bafb2d77024a8c6",
+  "6e4182d6bbaa4d2d",
+  "b97228af182af297",
+  "816808ffda5138e7",
+  "fcedb95e070646b9",
+  "592ddd4ead86cfc1",
+  "915d52a042f06b99",
+  "185c9fe2899674f2",
+  "550aeb67e0f58662",
+  "d213db7c092b33f8",
+  "72303dec8f3bb679",
+  "97fd819d3672caeb",
+  "bef13d26ae07ca8a",
+  "42e7b7e64cf0df8a",
+  "fc64f7b020c474c3",
+  "cdbb9c636dcf49f3",
+  "2fde4037f5cbb83f",
+  "6bf3cf13950d660e",
+  "432c06e3b60f094c",
+  "853f87ef5375171a",
+  "a5b417bee8b18073",
+  "0827d8e8741c0c0c",
+  "f842289d0f5c8d0e",
+  "b2dc5591ad8f4a59",
+  "95f090c1aa31ace1",
+  "f9b7b8c7ae75ac8a",
+  "682b33dc9b48fdc2",
+  "7120a07970b55822",
+  "cb302d17e256d6b6"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 19
+   "n": 21
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -987,12 +1027,14 @@
   },
   "stories_publiees": {
    "jour": "2026-12-26",
-   "n": 11
+   "n": 13
   }
  },
- "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798287778.4610522,
- "evenements_vus": {},
+ "dernier_appel_direct": 1798288451.0689676,
+ "dernier_passage_actus": 1798288560.5730703,
+ "evenements_vus": {
+  "401878737": []
+ },
  "historique": [
   {
    "genre": "actu",
@@ -1348,6 +1390,16 @@
    "genre": "actu",
    "resume": "Romelu Lukaku courtise par le Celta et la Bundesliga cet hiver (Tribuna.com)",
    "t": 1798287803
+  },
+  {
+   "genre": "actu",
+   "resume": "Trent Alexander-Arnold annonce dans le viseur du Bayern Munich (BBC Sport)",
+   "t": 1798288573
+  },
+  {
+   "genre": "actu",
+   "resume": "Thierno Barry utilise ChatGPT pour fixer ses objectifs et viser Lukaku (RMC Sport)",
+   "t": 1798288586
   }
  ],
  "matchs": {
@@ -1383,8 +1435,10 @@
    "affiche": "Aston Villa - Leeds United",
    "competition": "Premier League",
    "coup_envoi": 1798288200,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879196": {
    "affiche": "Ipswich Town - Brentford",
@@ -1751,6 +1805,16 @@
    "resume": "Romelu Lukaku courtise par le Celta et la Bundesliga cet hiver (Tribuna.com)",
    "sujet": "Romelu Lukaku",
    "t": 1798287803
+  },
+  {
+   "resume": "Trent Alexander-Arnold annonce dans le viseur du Bayern Munich (BBC Sport)",
+   "sujet": "Trent Alexander-Arnold",
+   "t": 1798288573
+  },
+  {
+   "resume": "Thierno Barry utilise ChatGPT pour fixer ses objectifs et viser Lukaku (RMC Sport)",
+   "sujet": "Thierno Barry",
+   "t": 1798288586
   }
  ],
  "programme_jour": "2026-12-26",
