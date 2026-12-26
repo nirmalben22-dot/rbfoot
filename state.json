@@ -1080,12 +1080,17 @@
   "6956242eee315c14",
   "20b3e7cf8700557d",
   "1fc6388b06728248",
-  "3129dcc0fcef7b3e"
+  "3129dcc0fcef7b3e",
+  "b9646c0380ca235a",
+  "9f4d7b76534b3d3f",
+  "47491e521a389529",
+  "701ddd5674dc6a92",
+  "3693daea788f1596"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 26
+   "n": 27
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1096,8 +1101,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798292070.0657523,
- "dernier_passage_actus": 1798292225.2359347,
+ "dernier_appel_direct": 1798292836.3083177,
+ "dernier_passage_actus": 1798292897.7776833,
  "evenements_vus": {
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1105,11 +1110,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Netflix décroche la diffusion des Coupes du monde 2030 et 2034 (L'Équipe)",
-   "t": 1797551424
-  },
   {
    "genre": "actu",
    "resume": "Coup dur pour le PSG sur la piste Antonio Nusa (Paris Supporters)",
@@ -1504,6 +1504,11 @@
    "genre": "actu",
    "resume": "Mohamed Ali Diadié — L OM sous le charme du jeune international mauritanien Mohamed Ali Diadie (Afrik-Foot)",
    "t": 1798292242
+  },
+  {
+   "genre": "actu",
+   "resume": "Samu Aghehowa affole la Premier League avant le mercato (Foot Mercato)",
+   "t": 1798292904
   }
  ],
  "matchs": {
@@ -1944,6 +1949,11 @@
    "resume": "Mohamed Ali Diadié — L OM sous le charme du jeune international mauritanien Mohamed Ali Diadie (Afrik-Foot)",
    "sujet": "Mohamed Ali Diadié",
    "t": 1798292242
+  },
+  {
+   "resume": "Samu Aghehowa affole la Premier League avant le mercato (Foot Mercato)",
+   "sujet": "Samu Aghehowa",
+   "t": 1798292904
   }
  ],
  "programme_jour": "2026-12-26",
