@@ -1090,7 +1090,12 @@
   "a4f09d93c0606ab5",
   "3b9180d23d32cce5",
   "55e00a7bcf1f70bd",
-  "4c72646d18d2fc6c"
+  "4c72646d18d2fc6c",
+  "0392d9c1bb675560",
+  "45b1484dc31edc4e",
+  "e0f81931f6199ff2",
+  "5734f36c27aae2f1",
+  "8b41d9f8b826ae0d"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1101,13 +1106,17 @@
    "jour": "2026-12-25",
    "n": 4
   },
+  "compos_publiees": {
+   "jour": "2026-12-26",
+   "n": 1
+  },
   "stories_publiees": {
    "jour": "2026-12-26",
    "n": 15
   }
  },
- "dernier_appel_direct": 1798293546.2230554,
- "dernier_passage_actus": 1798293651.6249933,
+ "dernier_appel_direct": 1798294266.3568885,
+ "dernier_passage_actus": 1798294319.7623177,
  "evenements_vus": {
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1116,11 +1125,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Roberto Martínez proche de s'engager avec les États-Unis (Foot Mercato)",
-   "t": 1797609525
-  },
   {
    "genre": "actu",
    "resume": "Kai Havertz ouvert à une signature au Bayern Munich (Foot Mercato)",
@@ -1515,12 +1519,18 @@
    "genre": "actu",
    "resume": "Le CSC record d'Ilia Gruev plus lointain que 99 pourcent des buts de Premier League (懂球帝)",
    "t": 1798293661
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Tottenham Hotspur-AFC Bournemouth",
+   "t": 1798294040
   }
  ],
  "matchs": {
   "401878731": {
    "affiche": "Tottenham Hotspur - AFC Bournemouth",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798297200,
    "espn_slug": "eng.1",
    "league_id": 39
