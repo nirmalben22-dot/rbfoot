@@ -255,6 +255,7 @@ def carte_match(
     return chemin
 
 
+
 ETIQUETTES = {
     "OFFICIEL": (0, 200, 83),
     "TRANSFERT": (41, 121, 255),
@@ -453,6 +454,7 @@ def carte_actu(
     return chemin
 
 
+
 def _ajuster_carre_propre(photo: Image.Image, taille: int = 1080) -> Image.Image:
     """Ajuste une photo propre en carré 1:1 façon Football Autopsie (bandes sombres si très verticale)."""
     rgb = photo.convert("RGB")
@@ -497,6 +499,7 @@ def photo_autopsie(
 
     img.save(chemin, "PNG", optimize=True)
     return chemin
+
 
 
 def carte_programme(
@@ -545,6 +548,7 @@ def carte_programme(
     chemin = _nom_fichier(dossier, "programme", date_libelle, len(affiches))
     img.save(chemin, "PNG", optimize=True)
     return chemin
+
 
 
 def carte_compo(
@@ -609,5 +613,216 @@ def carte_compo(
     _pied(d, page.get("nom", ""), accent)
 
     chemin = _nom_fichier(dossier, "compo", competition, dom.get("nom"), ext.get("nom"))
+    img.save(chemin, "PNG", optimize=True)
+    return chemin
+
+
+def grille_2x2(dossier: Path, urls: list[str | None]) -> Path | None:
+    """Grille 2x2 carrée 1080x1080 propre séparée par de fines lignes blanches (façon Football Autopsie)."""
+    images = []
+    for u in urls:
+        im = _charger_photo(u)
+        if im is not None:
+            images.append(im)
+        if len(images) == 4:
+            break
+    if len(images) < 4:
+        return None
+    taille = 1080
+    sep = 6
+    case = (taille - sep) // 2
+    img = Image.new("RGB", (taille, taille), (255, 255, 255))
+    positions = [(0, 0), (case + sep, 0), (0, case + sep), (case + sep, case + sep)]
+    for im, (x, y) in zip(images, positions):
+        tuile = ImageOps.fit(im.convert("RGB"), (case, case), centering=(0.5, 0.2))
+        img.paste(tuile, (x, y))
+    chemin = _nom_fichier(dossier, "grille2x2", *urls[:4])
+    img.save(chemin, "PNG", optimize=True)
+    return chemin
+
+
+# Couleurs officielles des principaux pays (bandes verticales ou horizontales) pour dessiner de vrais drapeaux nets
+_DRAPEAUX: dict[str, tuple[str, list[tuple[int, int, int]]]] = {
+    "FR": ("v", [(0, 35, 149), (255, 255, 255), (237, 41, 57)]),
+    "IT": ("v", [(0, 146, 70), (255, 255, 255), (206, 43, 55)]),
+    "BE": ("v", [(20, 20, 20), (253, 218, 36), (239, 51, 64)]),
+    "CI": ("v", [(247, 127, 0), (255, 255, 255), (0, 158, 96)]),
+    "SN": ("v", [(0, 133, 63), (253, 239, 66), (227, 27, 35)]),
+    "CM": ("v", [(0, 122, 94), (206, 17, 38), (252, 209, 22)]),
+    "ML": ("v", [(20, 181, 58), (252, 209, 22), (206, 17, 38)]),
+    "NG": ("v", [(0, 135, 81), (255, 255, 255), (0, 135, 81)]),
+    "DZ": ("v", [(0, 98, 51), (255, 255, 255)]),
+    "PT": ("v", [(0, 102, 0), (255, 0, 0), (255, 0, 0)]),
+    "DE": ("h", [(20, 20, 20), (221, 0, 0), (255, 206, 0)]),
+    "ES": ("h", [(170, 21, 27), (241, 191, 0), (170, 21, 27)]),
+    "NL": ("h", [(174, 28, 40), (255, 255, 255), (33, 70, 139)]),
+    "AR": ("h", [(116, 172, 223), (255, 255, 255), (116, 172, 223)]),
+    "HR": ("h", [(255, 0, 0), (255, 255, 255), (23, 23, 150)]),
+    "CO": ("h", [(252, 209, 22), (0, 56, 147), (206, 17, 38)]),
+    "GH": ("h", [(206, 17, 38), (252, 209, 22), (0, 107, 63)]),
+    "EG": ("h", [(206, 17, 38), (255, 255, 255), (20, 20, 20)]),
+    "UA": ("h", [(0, 87, 183), (255, 215, 0)]),
+    "PL": ("h", [(255, 255, 255), (220, 20, 60)]),
+    "AT": ("h", [(237, 41, 57), (255, 255, 255), (237, 41, 57)]),
+    "HU": ("h", [(205, 42, 62), (255, 255, 255), (67, 111, 77)]),
+    "BR": ("h", [(0, 156, 59), (255, 223, 0), (0, 156, 59)]),
+    "MA": ("h", [(193, 39, 45), (0, 98, 51), (193, 39, 45)]),
+    "EN": ("h", [(255, 255, 255), (206, 17, 36), (255, 255, 255)]),
+    "GB": ("h", [(1, 33, 105), (200, 16, 46), (1, 33, 105)]),
+    "UY": ("h", [(0, 56, 168), (255, 255, 255), (0, 56, 168)]),
+    "CD": ("h", [(0, 127, 255), (206, 16, 33), (247, 214, 24)]),
+    "TN": ("h", [(231, 0, 19), (255, 255, 255), (231, 0, 19)]),
+    "TR": ("h", [(227, 10, 23), (255, 255, 255), (227, 10, 23)]),
+    "NO": ("h", [(186, 12, 47), (0, 32, 91), (186, 12, 47)]),
+    "SE": ("h", [(0, 106, 167), (254, 204, 0), (0, 106, 167)]),
+    "DK": ("h", [(198, 12, 48), (255, 255, 255), (198, 12, 48)]),
+    "CH": ("h", [(213, 43, 30), (255, 255, 255), (213, 43, 30)]),
+    "JP": ("h", [(255, 255, 255), (188, 0, 45), (255, 255, 255)]),
+    "KR": ("h", [(255, 255, 255), (205, 46, 58), (0, 71, 160)]),
+    "US": ("h", [(10, 49, 97), (179, 25, 66), (255, 255, 255)]),
+    "MX": ("v", [(0, 104, 71), (255, 255, 255), (206, 17, 38)]),
+    "RS": ("h", [(198, 54, 60), (12, 64, 118), (255, 255, 255)]),
+    "SI": ("h", [(255, 255, 255), (0, 92, 230), (237, 28, 36)]),
+    "SC": ("h", [(0, 94, 184), (255, 255, 255), (0, 94, 184)]),
+    "WAL": ("h", [(255, 255, 255), (211, 7, 49), (0, 173, 54)]),
+    "EC": ("h", [(255, 221, 0), (3, 78, 162), (237, 28, 36)]),
+    "CL": ("h", [(255, 255, 255), (0, 57, 166), (213, 43, 30)]),
+    "GA": ("h", [(0, 158, 96), (252, 209, 22), (58, 117, 196)]),
+    "GN": ("v", [(206, 17, 38), (252, 209, 22), (0, 148, 96)]),
+    "BF": ("h", [(239, 43, 45), (0, 158, 73)]),
+    "BJ": ("v", [(0, 135, 81), (252, 209, 22), (232, 17, 45)]),
+    "TG": ("h", [(0, 106, 78), (255, 206, 0), (210, 16, 52)]),
+}
+
+
+def _dessiner_pastille_pays(img: Image.Image, cx: int, cy: int, code: str, r: int = 38) -> None:
+    """Dessine un badge circulaire drapeau + code pays ultra-net sur le terrain tactique."""
+    code = (code or "?").upper().strip()[:3]
+    diam = r * 2
+    pastille = Image.new("RGBA", (diam, diam), (0, 0, 0, 0))
+    dp = ImageDraw.Draw(pastille)
+    info = _DRAPEAUX.get(code)
+    if info:
+        sens, bandes = info
+        n = len(bandes)
+        for i, coul in enumerate(bandes):
+            if sens == "v":
+                x0, x1 = int(i * diam / n), int((i + 1) * diam / n)
+                dp.rectangle([x0, 0, x1, diam], fill=coul + (255,))
+            else:
+                y0, y1 = int(i * diam / n), int((i + 1) * diam / n)
+                dp.rectangle([0, y0, diam, y1], fill=coul + (255,))
+    else:
+        dp.rectangle([0, 0, diam, diam], fill=(32, 52, 84, 255))
+
+    # Masque circulaire + bordure blanche propre
+    masque = Image.new("L", (diam, diam), 0)
+    ImageDraw.Draw(masque).ellipse([0, 0, diam - 1, diam - 1], fill=255)
+    cercle = Image.new("RGBA", (diam, diam), (0, 0, 0, 0))
+    cercle.paste(pastille, (0, 0), masque)
+    dc = ImageDraw.Draw(cercle)
+    dc.ellipse([1, 1, diam - 2, diam - 2], outline=(255, 255, 255, 240), width=4)
+    img.paste(cercle, (cx - r, cy - r), cercle)
+
+    # Étiquette code pays sous le drapeau
+    d = ImageDraw.Draw(img)
+    f = _texte(22, 800)
+    w = d.textlength(code, font=f)
+    d.rounded_rectangle([cx - w / 2 - 12, cy + r + 5, cx + w / 2 + 12, cy + r + 35], radius=10, fill=(10, 16, 28))
+    d.text((cx - w / 2, cy + r + 7), code, font=f, fill=(255, 255, 255))
+
+
+def carte_quiz_equipe(
+    dossier: Path,
+    page: dict,
+    formation: str,
+    lignes_codes: list[list[str]],
+    indice: str = "",
+) -> Path:
+    """Quiz tactique 1080x1080 « DEVINEZ L'ÉQUIPE ! » (format record de commentaires sur Football Autopsie)."""
+    fond = _hex(page.get("couleur_fond"))
+    accent = _hex(page.get("couleur_accent"), (0, 230, 118))
+    taille = 1080
+    img = Image.new("RGB", (taille, taille), (12, 86, 44))
+    d = ImageDraw.Draw(img)
+
+    # Pelouse à bandes alternées
+    for i in range(10):
+        c = (15, 102, 52) if i % 2 == 0 else (12, 88, 44)
+        d.rectangle([0, i * 108, taille, (i + 1) * 108], fill=c)
+
+    # Lignes du terrain
+    lc = (255, 255, 255)
+    d.rectangle([42, 168, taille - 42, taille - 108], outline=lc, width=4)
+    d.line([(42, 570), (taille - 42, 570)], fill=lc, width=3)
+    d.ellipse([taille // 2 - 90, 480, taille // 2 + 90, 660], outline=lc, width=3)
+    d.rectangle([taille // 2 - 200, taille - 240, taille // 2 + 200, taille - 108], outline=lc, width=3)
+    d.rectangle([taille // 2 - 200, 168, taille // 2 + 200, 275], outline=lc, width=3)
+
+    # Bandeau supérieur titre
+    d.rectangle([0, 0, taille, 162], fill=fond)
+    d.rectangle([0, 0, taille, 10], fill=accent)
+    _centrer(d, 18, "DEVINEZ L'ÉQUIPE !", _titre(76), accent)
+    sous = f"{formation}  ·  {indice}" if indice else formation
+    _centrer(d, 120, sous.upper(), _texte(24, 700), (210, 222, 238))
+
+    # Placement des lignes tactiques (attaquants en haut -> gardien en bas)
+    nb_lignes = max(1, len(lignes_codes))
+    y_haut, y_bas = 245, 865
+    for idx, ligne in enumerate(lignes_codes):
+        cy = int(y_haut + idx * (y_bas - y_haut) / max(1, nb_lignes - 1))
+        k = len(ligne)
+        for j, code in enumerate(ligne):
+            cx = int(125 + (j + 0.5) * (taille - 250) / max(1, k))
+            _dessiner_pastille_pays(img, cx, cy, code, r=38)
+
+    # Bandeau bas
+    d.rectangle([0, taille - 82, taille, taille], fill=(0, 0, 0))
+    _centrer(d, taille - 64, page.get("nom", "").upper(), _texte(34, 800), accent)
+
+    chemin = _nom_fichier(dossier, "quiz_equipe", formation, str(lignes_codes), indice)
+    img.save(chemin, "PNG", optimize=True)
+    return chemin
+
+
+def carte_quiz_joueur(
+    dossier: Path,
+    page: dict,
+    parcours: list[str],
+    indices: list[str],
+) -> Path:
+    """Quiz 1080x1080 « QUI EST CE JOUEUR ? » (parcours de clubs + indices)."""
+    fond = _hex(page.get("couleur_fond"))
+    accent = _hex(page.get("couleur_accent"), (0, 230, 118))
+    taille = 1080
+    img = Image.new("RGB", (taille, taille), fond)
+    d = ImageDraw.Draw(img)
+    for y in range(taille):
+        k = y / taille
+        d.line([(0, y), (taille, y)], fill=tuple(int(fond[i] * (1 - 0.35 * k)) for i in range(3)))
+    d.rectangle([0, 0, taille, 12], fill=accent)
+
+    _centrer(d, 34, "QUI EST CE JOUEUR ?", _titre(84), accent)
+    _centrer(d, 152, "PARCOURS DE CLUBS", _texte(26, 700), (175, 195, 220))
+
+    # Étapes de clubs
+    y = 205
+    clubs = [_sans_emoji(c) for c in parcours[:6] if c]
+    for i, club in enumerate(clubs):
+        d.rounded_rectangle([110, y, taille - 110, y + 74], radius=16, fill=(22, 34, 58), outline=accent if i == len(clubs) - 1 else (48, 68, 102), width=3)
+        _centrer(d, y + 18, f"{i + 1}.  {club.upper()}", _texte(32, 800), (255, 255, 255), largeur_max=taille - 260)
+        y += 88
+
+    # Indices bonus
+    y_ind = max(y + 18, 760)
+    for ind in indices[:2]:
+        txt = _sans_emoji(ind)
+        if txt:
+            y_ind = _centrer(d, y_ind, f"• {txt}", _texte(28, 700), (255, 214, 0), largeur_max=taille - 120) + 14
+
+    d.rectangle([0, taille - 82, taille, taille], fill=(0, 0, 0))
+    _centrer(d, taille - 64, page.get("nom", "").upper(), _texte(34, 800), accent)
+
+    chemin = _nom_fichier(dossier, "quiz_joueur", "|".join(clubs), "|".join(indices))
     img.save(chemin, "PNG", optimize=True)
     return chemin

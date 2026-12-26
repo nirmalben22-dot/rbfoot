@@ -6,11 +6,11 @@
 # =====================================================================
 
 page:
-  nom: "Uchiha Ghost"            # Nom affiché en bas de chaque visuel
+  nom: "Verdict Foot"            # Nom affiché en bas de chaque visuel
   couleur_fond: "#0B1220"        # Couleur de fond des visuels
   couleur_accent: "#00E676"      # Couleur des titres (BUUUT !, etc.)
   fuseau_horaire: "America/Toronto"   # Sert aux heures de silence
-  hashtags: "#UchihaGhost"       # Signature unique façon Football Autopsie
+  hashtags: "#VerdictFoot"       # Signature unique façon Football Autopsie
 
 # ---------------------------------------------------------------------
 #  DIRECT DES MATCHS (ESPN gratuit sans clé, ou API-Football)
@@ -120,8 +120,9 @@ actualites:
   premier_commentaire_debat: false # désactivé (évite les appels commentaires inutiles)
   photos_articles: true           # utilise la photo de l'article ou la vraie photo HD du joueur
   intervalle_minutes: 5           # le robot vérifie les actus toutes les 5 minutes (réactivité maximale)
-  max_par_passage: 2              # publications maximum à chaque vérification
-  max_par_jour: 30                # rythme soutenu façon Football Autopsie (15-30 posts/jour)
+  max_par_passage: 2              # publications max par passage en journée
+  max_par_passage_soiree: 3       # accélération en soirée (18h-23h Paris) comme Football Autopsie
+  max_par_jour: 42                # cadence soutenue façon Football Autopsie (40-50 posts/jour)
   heures_silence: [1, 7]          # aucune actu entre 1 h et 7 h (fuseau ci-dessus)
   ajouter_lien_source: false
   sujets: >-
@@ -184,6 +185,13 @@ actualites:
     - { nom: "Romain Molina",       recherche: '"Romain Molina"',      langue: fr, jamais_officiel: true }
     - { nom: "Dale Johnson (ESPN)", recherche: '"Dale Johnson" VAR',   langue: en }
     - { nom: "OptaJean",            recherche: '"OptaJean" OR "selon Opta"', langue: fr }
+
+# ---------------------------------------------------------------------
+#  QUIZ QUOTIDIEN INTERACTIF (format record de commentaires sur FA)
+# ---------------------------------------------------------------------
+quiz:
+  actif: true
+  heure_paris: 18                 # publié 1 fois par jour en début de soirée (pic d'audience)
 
 # ---------------------------------------------------------------------
 #  INTELLIGENCE ARTIFICIELLE (Gemini, gratuit)

@@ -7,7 +7,7 @@ import html
 import logging
 import re
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from urllib.parse import quote_plus
 from zoneinfo import ZoneInfo
 
@@ -21,7 +21,7 @@ from .services import UA, ErreurCritique, Gemini, Publieur, chercher_photo_sujet
 log = logging.getLogger("robot")
 ETIQUETTES_VALIDES = {"OFFICIEL", "TRANSFERT", "RUMEUR", "DECLARATION", "BLESSURE", "SCANDALE", "STAT", "INFO"}
 
-CONSIGNE = """Tu es le rédacteur en chef d'« Uchiha Ghost », une page Facebook francophone d'actualité football inspirée du style ultra-viral de « Football Autopsie » (suivie par des fans d'Afrique francophone, de France et du Québec).
+CONSIGNE = """Tu es le rédacteur en chef de « Verdict Foot », une page Facebook francophone d'actualité football inspirée du style ultra-viral de « Football Autopsie » (suivie par des fans d'Afrique francophone, de France et du Québec).
 
 Compétitions suivies : {competitions}.
 Sujets qui intéressent la page : {sujets}.
@@ -33,12 +33,17 @@ Voici des articles récents (index, source, titre, résumé) :
 Publications déjà faites récemment par la page (à ne pas répéter, même si une autre source en parle) :
 {deja}
 
-Ta mission : choisis AU MAXIMUM {nb} articles qui vont déclencher le plus de réactions et de commentaires (grosses infos mercato, déclarations fortes, stars africaines et européennes, classements/Tops, blessures majeures, polémiques, records). Si rien n'est assez fort, renvoie une liste vide. Évite les doublons (même info dans deux sources = un seul choix).
+Ta mission : choisis AU MAXIMUM {nb} articles à TRÈS FORT POTENTIEL DE RÉACTIONS ET DE COMMENTAIRES.
+PRIORITÉ ABSOLUE :
+1. Real Madrid, FC Barcelone, PSG, Manchester City, Arsenal, Liverpool, Bayern, OM, Inter, AC Milan.
+2. Superstars ultra-virales : Cristiano Ronaldo, Lionel Messi, Kylian Mbappé, Vinícius Jr., Lamine Yamal, Erling Haaland, Jude Bellingham, Neymar, et grandes stars africaines (Salah, Hakimi, Osimhen, Mané, Lookman, Guirassy, Camavinga, Olise, Doumbé…).
+3. Formats qui déclenchent le plus de débats : déclarations provocantes ou piquantes, polémiques d'arbitrage/VAR, offres mercato concrètes ou prix chocs, classements/Tops/Opta, records historiques, moments insolites/hors-terrain marquants.
+ÉVITE les rumeurs mercato secondaires et floues sans offre concrète sur des clubs mineurs. Si rien n'est assez fort, renvoie une liste vide. Évite les doublons (même info dans deux sources = un seul choix).
 
 Style rédactionnel EXACT façon « Football Autopsie » :
 - N'invente RIEN. Utilise uniquement les faits présents dans le titre et le résumé.
 - Ajoute le drapeau du pays juste après le nom du joueur quand sa nationalité est connue (ex. « Kylian Mbappé 🇫🇷 », « Achraf Hakimi 🇲🇦 », « Victor Osimhen 🇳🇬 », « Lamine Yamal 🇪🇸 »).
-- Format très court, nerveux et direct (1 à 4 lignes courtes maximum, zéro blabla) :
+- Format court, nerveux et aéré (2 à 5 courts paragraphes maximum, zéro blabla) :
   * Pour une DECLARATION :
     🚨 [Joueur] [Drapeau] ([Club/Sélection]) :
     🗣️ « [citation exacte traduite en français] »
@@ -48,18 +53,18 @@ Style rédactionnel EXACT façon « Football Autopsie » :
   * Pour un classement / STAT :
     🚨 [Titre du classement / record] :
     [lignes courtes numérotées 1. 2. 3. ou puces •]
-- Termine le texte sur une nouvelle ligne par la source concise : « 📰 <source> » (ou « 📰 <Journaliste> via <média> » UNIQUEMENT si l'article montre que l'info vient de ce journaliste). Ne mets PAS de hashtags ni de question de débat dans "texte" (les hashtags sont ajoutés automatiquement, et la question va dans "commentaire_debat").
-- commentaire_debat : 1 question très courte et directe (ex. « Vous validez ce choix ? 👇 », « Bonne recrue selon vous ? 🤔 », « D'accord avec lui ? 👇 ») qui sera postée automatiquement en 1er commentaire par la page pour lancer le débat. Laisse "" (vide) pour les drames, blessures graves ou affaires judiciaires sensibles.
+- Termine le texte sur une nouvelle ligne par le nom simple de la source (ex. « L'Équipe », « Sky Sports », « AS », « Fabrizio Romano / Foot Mercato » — n'attribue JAMAIS à un journaliste si l'article ne le dit pas). Ne mets PAS de hashtags (ils sont ajoutés automatiquement).
 - Les articles trouvés en suivant un compte peuvent être hors sujet (simple mention du nom) : ignore-les dans ce cas.
 - Étiquette : OFFICIEL seulement si la source confirme que c'est officiel ; RUMEUR pour une piste non confirmée ; DECLARATION pour une prise de parole forte ; TRANSFERT, BLESSURE, SCANDALE, STAT ou INFO sinon.
 - Scandales et polémiques : ton neutre et factuel, présomption d'innocence (« accusé de », « visé par une enquête »), aucune insulte.
 - titre_visuel : 5 à 14 mots percutants sans émoji en français (utile si aucune photo n'est trouvée).
 - mots_cles : 1 à 3 mots exacts tirés de titre_visuel.
 - sujet_photo : nom complet du joueur ou de l'entraîneur principal (ex. "Mason Greenwood", "Kylian Mbappé") pour afficher sa vraie photo HD.
-- sujet_photo_2 : nom complet d'un 2e joueur ou entraîneur UNIQUEMENT s'il s'agit d'un duel, d'une comparaison ou d'un clash entre 2 personnes (permet un visuel split-screen 50/50). Sinon laisse "".
+- sujet_photo_2 : nom complet d'un 2e joueur ou entraîneur UNIQUEMENT s'il s'agit d'un duel, d'une comparaison ou d'un clash entre 2 personnes (visuel split-screen 50/50). Sinon laisse "".
+- sujets_grille : liste de 4 noms complets de joueurs UNIQUEMENT si l'article est un classement / Top / Ballon d'Or / liste de plusieurs stars (visuel grille 2x2 de 4 photos). Sinon laisse [].
 
 Réponds UNIQUEMENT avec ce JSON :
-{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "titre_visuel": "...", "mots_cles": ["..."], "auteur_citation": "", "sujet_photo": "", "sujet_photo_2": "", "commentaire_debat": "", "texte": "..."}}]}}"""
+{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "titre_visuel": "...", "mots_cles": ["..."], "auteur_citation": "", "sujet_photo": "", "sujet_photo_2": "", "sujets_grille": [], "texte": "..."}}]}}"""
 
 
 GOOGLE_NEWS = {
@@ -209,7 +214,16 @@ class Actualites:
         nouveaux = sorted(nouveaux, key=lambda a: a["date"], reverse=True)[:40]
         log.info("Actualités : %d nouvel(s) article(s) à évaluer.", len(nouveaux))
 
-        nb = min(int(self.c.get("max_par_passage", 2)), restant_jour)
+        # Pic horaire soirée (18h-23h heure de Paris) : accélère le rythme comme Football Autopsie
+        max_passage = int(self.c.get("max_par_passage", 2))
+        try:
+            h_paris = datetime.now(ZoneInfo("Europe/Paris")).hour
+        except Exception:  # noqa: BLE001
+            h_paris = datetime.now(timezone(timedelta(hours=1))).hour
+        if 18 <= h_paris <= 23:
+            max_passage = int(self.c.get("max_par_passage_soiree", max(max_passage, 3)))
+
+        nb = min(max_passage, restant_jour)
         choix = self._choisir(nouveaux, nb)
         if choix is None:
             # Panne passagère de Gemini : on ne marque PAS les articles comme vus
@@ -294,7 +308,7 @@ class Actualites:
             etiquette = "RUMEUR"
         cite = a["source"].lower() in texte.lower() or (a.get("suivi") or "x" * 50).lower() in texte.lower()
         if not cite:
-            texte += f"\n\n📰 {a['source']}"
+            texte += f"\n\n{a['source']}"
         if self.c.get("ajouter_lien_source") and a["lien"]:
             texte += f"\n🔗 {a['lien']}"
         tags = self.page.get("hashtags", "")
@@ -304,14 +318,21 @@ class Actualites:
         photo = None
         photo_secours = None
         photo_2 = None
+        urls_grille: list[str | None] = []
         mots_cles = p.get("mots_cles") if isinstance(p.get("mots_cles"), list) else []
         auteur_citation = str(p.get("auteur_citation") or "").strip()
         sujet_photo = str(p.get("sujet_photo") or "").strip() or auteur_citation
         sujet_photo_2 = str(p.get("sujet_photo_2") or "").strip()
+        sujets_grille = [str(x).strip() for x in (p.get("sujets_grille") or []) if str(x).strip()] if isinstance(p.get("sujets_grille"), list) else []
         commentaire_debat = str(p.get("commentaire_debat") or "").strip()
         style = str(self.c.get("style_visuel", "autopsie")).lower()
 
         if self.c.get("photos_articles", True):
+            if style == "autopsie" and len(sujets_grille) >= 4:
+                for sj in sujets_grille[:4]:
+                    u = chercher_photo_sujet(sj)
+                    if u:
+                        urls_grille.append(u)
             img_rss = a.get("image")
             est_generique = bool(img_rss and any(m in img_rss.lower() for m in ("paper-talk", "default", "placeholder")))
             photo_sujet = chercher_photo_sujet(sujet_photo) if sujet_photo else None
@@ -329,7 +350,9 @@ class Actualites:
 
         try:
             image = None
-            if style == "autopsie":
+            if style == "autopsie" and len(urls_grille) == 4:
+                image = visuels.grille_2x2(DOSSIER_SORTIE, urls_grille)
+            if image is None and style == "autopsie":
                 image = visuels.photo_autopsie(
                     DOSSIER_SORTIE, photo_url=photo, photo_url_2=photo_2, photo_secours=photo_secours
                 )

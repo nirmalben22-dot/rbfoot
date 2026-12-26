@@ -8,6 +8,7 @@ import sys
 from .actualites import Actualites
 from .base import DOSSIER_SORTIE, Etat, charger_config, configurer_journal, jour_utc, secret
 from .direct import Direct
+from .quiz import QuizQuotidien
 from .services import ApiFootball, ErreurCritique, ErreurService, EspnFootball, Gemini, Publieur
 
 log = logging.getLogger("robot")
@@ -180,7 +181,10 @@ def lancer(cfg: dict, test: bool) -> int:
                 erreurs_critiques.append(msg)
         else:
             try:
-                Actualites(cfg, etat, Gemini(cle, cfg.get("gemini", {}).get("modeles", [])), pub).lancer()
+                gemini = Gemini(cle, cfg.get("gemini", {}).get("modeles", []))
+                Actualites(cfg, etat, gemini, pub).lancer()
+                if cfg.get("quiz", {}).get("actif", True):
+                    QuizQuotidien(cfg, etat, gemini, pub).lancer()
             except ErreurCritique as e:
                 log.error("Actualités (erreur critique) : %s", e)
                 erreurs_critiques.append(str(e))
