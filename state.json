@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "4f076170ffd3b090",
-  "1b366ed5c9c85f26",
-  "a9c41ced87ea1113",
-  "3088993c5f62e715",
-  "b773baae71f9b4ec",
-  "ebacce8f0bac2fce",
-  "b48db9c5c441618a",
   "73184c31a23f0b24",
   "c8902401c797301a",
   "c196e25baf2de1e2",
@@ -800,7 +793,14 @@
   "1cc4529ee02e1f8d",
   "3f6bc1a9f743e773",
   "7c7e20382758057a",
-  "5c4d74abd63e71c3"
+  "5c4d74abd63e71c3",
+  "7e61ee84eb8f2586",
+  "7769121e101141e5",
+  "d2c5878c5b46daf4",
+  "93e638dcdc4e521b",
+  "2e9617fad0770c37",
+  "aada89fba34988fd",
+  "4c135c9251fb42c9"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -813,7 +813,7 @@
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798245400.0686476,
+ "dernier_passage_actus": 1798246057.4810534,
  "evenements_vus": {},
  "historique": [
   {
