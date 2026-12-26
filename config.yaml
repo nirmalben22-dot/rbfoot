@@ -190,8 +190,8 @@ actualites:
 #  QUIZ QUOTIDIEN INTERACTIF (format record de commentaires sur FA)
 # ---------------------------------------------------------------------
 quiz:
-  actif: true
-  heure_paris: 18                 # publié 1 fois par jour en début de soirée (pic d'audience)
+  actif: false
+  heure_paris: 18                 # désactivé à la demande de l'utilisateur
 
 # ---------------------------------------------------------------------
 #  INTELLIGENCE ARTIFICIELLE (Gemini, gratuit)
