@@ -1303,7 +1303,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798312960.6650627,
+ "dernier_appel_direct": 1798313123.5136054,
  "dernier_passage_actus": 1798310006.4019294,
  "evenements_vus": {
   "401878731": [
@@ -1345,11 +1345,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Fronde de plusieurs clubs de Ligue 1 contre l'influence du PSG (L'Équipe)",
-   "t": 1798146957
-  },
   {
    "genre": "actu",
    "resume": "Abdelhamid Aït Boudlal prolonge son contrat au Stade Rennais (Dailysports)",
@@ -1744,6 +1739,11 @@
    "genre": "direct",
    "resume": "Compo officielle Newcastle United-Manchester City",
    "t": 1798311940
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Hull City-Liverpool",
+   "t": 1798313133
   }
  ],
  "matchs": {
@@ -1774,6 +1774,7 @@
    "coup_envoi": 1798306200,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
