@@ -1181,12 +1181,17 @@
   "2d43824954b5b8e3",
   "31f5c4c5fedcc728",
   "585e97881b438279",
-  "9b3f70b5c6e9ee90"
+  "9b3f70b5c6e9ee90",
+  "94b198fbfc1c78cf",
+  "7b2e729ad113691a",
+  "f7dad9346701dd52",
+  "146c4aa217b63f83",
+  "f0eb31915294dd7e"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 39
+   "n": 40
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1201,11 +1206,12 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798303080.2378542,
- "dernier_passage_actus": 1798302815.4525237,
+ "dernier_appel_direct": 1798303365.5845873,
+ "dernier_passage_actus": 1798303433.0095162,
  "evenements_vus": {
   "401878731": [
-   "Goal|Normal Goal|12|None|194450|367"
+   "Goal|Normal Goal|12|None|194450|367",
+   "Chance|Big Miss|84|None|102368|"
   ],
   "401878734": [
    "Goal|Normal Goal|6|None|328011|331",
@@ -1229,16 +1235,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "José Mourinho pousse un nouveau coup de gueule sur l'arbitrage (Foot Mercato)",
-   "t": 1797830190
-  },
-  {
-   "genre": "actu",
-   "resume": "Dénouement imminent pour Manchester City et ses accusations financières (BBC Sport)",
-   "t": 1797889597
-  },
   {
    "genre": "actu",
    "resume": "Jean-Philippe Mateta tenté par Manchester United cet hiver (Tribuna.com)",
@@ -1628,6 +1624,16 @@
    "genre": "direct",
    "resume": "Compo officielle Hull City-Liverpool",
    "t": 1798302943
+  },
+  {
+   "genre": "direct",
+   "resume": "😱🔥 QUEL RATÉ ! Evanilson (AFC Bournemouth) manque une ÉNORME occasion à bout portant (84') ! Tottenham Hotspur-AFC Bournemouth",
+   "t": 1798303320
+  },
+  {
+   "genre": "actu",
+   "resume": "Que devient Edinson Cavani toujours sans club a 39 ans (RMC Sport)",
+   "t": 1798303439
   }
  ],
  "matchs": {
@@ -1639,6 +1645,7 @@
    "envoi_publie": true,
    "espn_slug": "eng.1",
    "league_id": 39,
+   "occasions_publiees": 1,
    "suivi": true
   },
   "401878732": {
@@ -2147,6 +2154,11 @@
    "resume": "Roberto De Zerbi écarte Omar Marmoush de Tottenham (Foot Mercato)",
    "sujet": "Roberto De Zerbi",
    "t": 1798302501
+  },
+  {
+   "resume": "Que devient Edinson Cavani toujours sans club a 39 ans (RMC Sport)",
+   "sujet": "Edinson Cavani",
+   "t": 1798303439
   }
  ],
  "programme_jour": "2026-12-26",
