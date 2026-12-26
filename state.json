@@ -854,12 +854,52 @@
   "d00563de52c3b827",
   "e96cbfe59e48b5a3",
   "9f338a6855497cb7",
-  "56a12eee9cfd651d"
+  "56a12eee9cfd651d",
+  "ac80fc8fbe3432c6",
+  "f6e495540ccb701d",
+  "72749ac775b46ad8",
+  "76649174b97a9224",
+  "c03e2effca095e7d",
+  "8c241d555a61c299",
+  "8df73fe52b672507",
+  "984d9b673e4abed3",
+  "08174f62d301148f",
+  "d3780775b68dd4f7",
+  "ca006b607329fe50",
+  "50fa12d7d3c97524",
+  "1c57f2c7bb47aefe",
+  "f7078cb7b8a15250",
+  "b183b93a3d6f85a3",
+  "18aba4983881b7dc",
+  "295df3db5011fb39",
+  "d355a7c7db6b0a78",
+  "1bbee5a2543c577d",
+  "5022942b97a77f07",
+  "e99ed0da89e1af82",
+  "1576e0645fbacdf5",
+  "2126a5c40eefe3a0",
+  "606bd129a101291d",
+  "9dd87437fe10847d",
+  "d6a57f14cd6610ca",
+  "ea62e12e92cdc7cc",
+  "d063624f9b9c20a3",
+  "d721ab30b938305c",
+  "d60b9bd92628a018",
+  "624e264cb5a681fe",
+  "1b8f4649ed538a9e",
+  "0805faa52a7ac9ce",
+  "29eb7848f7d1a707",
+  "7ba65a33c3d51363",
+  "f863d18d5bc686a5",
+  "f4a9e2d0dcaf64ba",
+  "27e72bbaa7059432",
+  "c1f869f9f7d85343",
+  "139a56873708ca17"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 13
+   "n": 15
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -867,11 +907,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-26",
-   "n": 5
+   "n": 7
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798264649.8345273,
+ "dernier_passage_actus": 1798286602.5736837,
  "evenements_vus": {},
  "historique": [
   {
@@ -1198,6 +1238,16 @@
    "genre": "direct",
    "resume": "Programme du jour (7 affiches)",
    "t": 1798275637
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Real Madrid veut prolonger Kylian Mbappé et Jude Bellingham (RMC Sport)",
+   "t": 1798286616
+  },
+  {
+   "genre": "actu",
+   "resume": "Amine Ghimouz limogé par l Algérie malgré son parcours historique (Afrik-Foot)",
+   "t": 1798286629
   }
  ],
  "matchs": {
@@ -1571,6 +1621,16 @@
    "resume": "LE CLASSEMENT DES 20 FOOTBALLEURS LES PLUS CHERS DU MONDE DEVOILE (Zamin.uz)",
    "sujet": "",
    "t": 1798263486
+  },
+  {
+   "resume": "Le Real Madrid veut prolonger Kylian Mbappé et Jude Bellingham (RMC Sport)",
+   "sujet": "Kylian Mbappé",
+   "t": 1798286616
+  },
+  {
+   "resume": "Amine Ghimouz limogé par l Algérie malgré son parcours historique (Afrik-Foot)",
+   "sujet": "Amine Ghimouz",
+   "t": 1798286629
   }
  ],
  "programme_jour": "2026-12-26",
