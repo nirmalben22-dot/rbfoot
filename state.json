@@ -1130,7 +1130,19 @@
   "08154f2c4d96821d",
   "a59c787db68e7e42",
   "040527273dcd3b33",
-  "7c6387e7e5043733"
+  "7c6387e7e5043733",
+  "0dc7427b90b24497",
+  "75b87cdaa354452b",
+  "aa34464b1a3b28b6",
+  "7dfc5fdd5354f3d9",
+  "36636c555069ffd5",
+  "1ecfc96e2b0dc9c5",
+  "f5c8813412c146ac",
+  "f382049a06886af0",
+  "7ee844047fd5581d",
+  "bcea46734e8537f6",
+  "5256eb67d1b9a241",
+  "c2778cfe9e623042"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1150,11 +1162,13 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798297454.7716098,
- "dernier_passage_actus": 1798296713.3615043,
+ "dernier_appel_direct": 1798297754.0228417,
+ "dernier_passage_actus": 1798297871.3093085,
  "evenements_vus": {
   "401878731": [],
-  "401878734": [],
+  "401878734": [
+   "Goal|Normal Goal|6|None|328011|331"
+  ],
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
    "Goal|Own Goal|28|None|30116|362",
@@ -1164,11 +1178,6 @@
   "401879197": []
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Carlo Ancelotti pourrait quitter la sélection du Brésil (Foot Mercato)",
-   "t": 1797693402
-  },
   {
    "genre": "actu",
    "resume": "Manu Koné sur le marché pour 50 millions d'euros (Sport.fr)",
@@ -1563,6 +1572,11 @@
    "genre": "actu",
    "resume": "Federico Chiesa pourrait quitter Liverpool des cet hiver (Tribuna.com)",
    "t": 1798296721
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Jack Hinshelwood fait trembler les filets (6') ! Fulham-Brighton & Hove Albion",
+   "t": 1798297618
   }
  ],
  "matchs": {
