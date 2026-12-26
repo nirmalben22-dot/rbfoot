@@ -1085,12 +1085,17 @@
   "9f4d7b76534b3d3f",
   "47491e521a389529",
   "701ddd5674dc6a92",
-  "3693daea788f1596"
+  "3693daea788f1596",
+  "2dbdef9e5fe65801",
+  "a4f09d93c0606ab5",
+  "3b9180d23d32cce5",
+  "55e00a7bcf1f70bd",
+  "4c72646d18d2fc6c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 27
+   "n": 29
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1101,30 +1106,16 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798292836.3083177,
- "dernier_passage_actus": 1798292897.7776833,
+ "dernier_appel_direct": 1798293546.2230554,
+ "dernier_passage_actus": 1798293651.6249933,
  "evenements_vus": {
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
-   "Goal|Own Goal|28|None|30116|362"
+   "Goal|Own Goal|28|None|30116|362",
+   "Chance|Post|66|None|281125|"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Coup dur pour le PSG sur la piste Antonio Nusa (Paris Supporters)",
-   "t": 1797563229
-  },
-  {
-   "genre": "actu",
-   "resume": "Manchester United vise Piero Ausilio pour sa direction sportive (Sky Sports)",
-   "t": 1797563234
-  },
-  {
-   "genre": "actu",
-   "resume": "L'OM saisit le TAS après les lourdes sanctions de l'UEFA (RMC Sport)",
-   "t": 1797609519
-  },
   {
    "genre": "actu",
    "resume": "Roberto Martínez proche de s'engager avec les États-Unis (Foot Mercato)",
@@ -1509,6 +1500,21 @@
    "genre": "actu",
    "resume": "Samu Aghehowa affole la Premier League avant le mercato (Foot Mercato)",
    "t": 1798292904
+  },
+  {
+   "genre": "direct",
+   "resume": "😱🔥 LE POTEAU ! Ian Maatsen (Aston Villa) trouve le montant (66') ! Aston Villa-Leeds United",
+   "t": 1798293320
+  },
+  {
+   "genre": "actu",
+   "resume": "Le but gag incroyable d'Ilia Gruev avec Leeds contre Aston Villa (L'Équipe)",
+   "t": 1798293656
+  },
+  {
+   "genre": "actu",
+   "resume": "Le CSC record d'Ilia Gruev plus lointain que 99 pourcent des buts de Premier League (懂球帝)",
+   "t": 1798293661
   }
  ],
  "matchs": {
@@ -1547,6 +1553,7 @@
    "envoi_publie": true,
    "espn_slug": "eng.1",
    "league_id": 39,
+   "occasions_publiees": 1,
    "suivi": true
   },
   "401879196": {
@@ -1954,6 +1961,16 @@
    "resume": "Samu Aghehowa affole la Premier League avant le mercato (Foot Mercato)",
    "sujet": "Samu Aghehowa",
    "t": 1798292904
+  },
+  {
+   "resume": "Le but gag incroyable d'Ilia Gruev avec Leeds contre Aston Villa (L'Équipe)",
+   "sujet": "",
+   "t": 1798293656
+  },
+  {
+   "resume": "Le CSC record d'Ilia Gruev plus lointain que 99 pourcent des buts de Premier League (懂球帝)",
+   "sujet": "",
+   "t": 1798293661
   }
  ],
  "programme_jour": "2026-12-26",
