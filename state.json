@@ -1273,7 +1273,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798307560.0443785,
+ "dernier_appel_direct": 1798307859.8938415,
  "dernier_passage_actus": 1798307601.8723638,
  "evenements_vus": {
   "401878731": [
@@ -1281,7 +1281,10 @@
    "Chance|Big Miss|84|None|102368|",
    "Chance|Post|90|4|194115|"
   ],
-  "401878733": [],
+  "401878733": [
+   "Chance|Post|24|None|?|",
+   "Chance|Post|24|None|303338|"
+  ],
   "401878734": [
    "Goal|Normal Goal|6|None|328011|331",
    "Chance|Big Miss|19|None|387655|",
