@@ -1168,12 +1168,22 @@
   "6c948b8afda014dd",
   "383ecca3d6d9f00e",
   "93af48528dff8182",
-  "2963b2a8d2b1bb60"
+  "2963b2a8d2b1bb60",
+  "06b52c00ac449d2d",
+  "110e9efe30e97e4c",
+  "9e45cbf61a78adaa",
+  "4b359d710667d5b2",
+  "7ac94c452f300cac",
+  "389654fc144cecd1",
+  "ea67b59d5a61566c",
+  "17c3e0d3ee7face7",
+  "39308432ce3c0755",
+  "2d43824954b5b8e3"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 38
+   "n": 39
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1188,8 +1198,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798302168.7567322,
- "dernier_passage_actus": 1798301911.300299,
+ "dernier_appel_direct": 1798302452.2307932,
+ "dernier_passage_actus": 1798302494.5460448,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367"
@@ -1215,11 +1225,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Mauricio Pochettino qualifie la situation de Manchester United de désastre (Sky Sports)",
-   "t": 1797799433
-  },
   {
    "genre": "actu",
    "resume": "Rio Ngumoha vers un départ pour le Bayern Munich (TOP Mercato)",
@@ -1614,6 +1619,11 @@
    "genre": "direct",
    "resume": "😱🔥 QUEL RATÉ ! Jarrad Branthwaite (Everton) manque une ÉNORME occasion à bout portant (53') ! Everton-Sunderland",
    "t": 1798302123
+  },
+  {
+   "genre": "actu",
+   "resume": "Roberto De Zerbi écarte Omar Marmoush de Tottenham (Foot Mercato)",
+   "t": 1798302501
   }
  ],
  "matchs": {
@@ -2127,6 +2137,11 @@
    "resume": "Anis Hadj Moussa donne son accord pour rejoindre Besiktas (Foot-Africa.com)",
    "sujet": "Anis Hadj Moussa",
    "t": 1798301920
+  },
+  {
+   "resume": "Roberto De Zerbi écarte Omar Marmoush de Tottenham (Foot Mercato)",
+   "sujet": "Roberto De Zerbi",
+   "t": 1798302501
   }
  ],
  "programme_jour": "2026-12-26",
