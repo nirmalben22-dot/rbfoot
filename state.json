@@ -1122,12 +1122,20 @@
   "bc37e376e0849ef7",
   "2438bb9f159e7385",
   "72a9d29dc00feff3",
-  "99a3bad49dab6995"
+  "99a3bad49dab6995",
+  "556350d5fcc711ab",
+  "93010415b08113fe",
+  "c1ca9a27c8cc4d8d",
+  "d324c1238c6eaf8e",
+  "08154f2c4d96821d",
+  "a59c787db68e7e42",
+  "040527273dcd3b33",
+  "7c6387e7e5043733"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 32
+   "n": 33
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1143,7 +1151,7 @@
   }
  },
  "dernier_appel_direct": 1798294930.2488616,
- "dernier_passage_actus": 1798296105.9077847,
+ "dernier_passage_actus": 1798296713.3615043,
  "evenements_vus": {
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1152,11 +1160,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Tom Cleverley sur le point de quitter Plymouth pour Rosenborg (BBC)",
-   "t": 1797651779
-  },
   {
    "genre": "actu",
    "resume": "Carlo Ancelotti pourrait quitter la sélection du Brésil (Foot Mercato)",
@@ -1551,6 +1554,11 @@
    "genre": "actu",
    "resume": "Michael Olise au PSG avec l aide du Real Madrid (Tribuna.com)",
    "t": 1798296113
+  },
+  {
+   "genre": "actu",
+   "resume": "Federico Chiesa pourrait quitter Liverpool des cet hiver (Tribuna.com)",
+   "t": 1798296721
   }
  ],
  "matchs": {
@@ -2024,6 +2032,11 @@
    "resume": "Michael Olise au PSG avec l aide du Real Madrid (Tribuna.com)",
    "sujet": "Michael Olise",
    "t": 1798296113
+  },
+  {
+   "resume": "Federico Chiesa pourrait quitter Liverpool des cet hiver (Tribuna.com)",
+   "sujet": "Federico Chiesa",
+   "t": 1798296721
   }
  ],
  "programme_jour": "2026-12-26",
