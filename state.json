@@ -1151,12 +1151,14 @@
   "a4680e01e37858b0",
   "ad5c0e00d6ce1915",
   "913a08946fa2f1d7",
-  "e38152bac5737c40"
+  "e38152bac5737c40",
+  "0bd1b945afdbbc98",
+  "12e09633e6e9d1ab"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 34
+   "n": 35
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1171,8 +1173,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798298543.1355603,
- "dernier_passage_actus": 1798298589.9064467,
+ "dernier_appel_direct": 1798299113.3516283,
+ "dernier_passage_actus": 1798299156.1612046,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367"
@@ -1190,11 +1192,6 @@
   "401879197": []
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Gonçalo Ramos siffle et conspué par les supporters de l'AC Milan (Foot Mercato)",
-   "t": 1797718432
-  },
   {
    "genre": "actu",
    "resume": "Ollie Watkins attirerait l'attention de clubs de Premier League (BBC Sport)",
@@ -1589,6 +1586,11 @@
    "genre": "actu",
    "resume": "Lamine Yamal se rapproche d'un record historique détenu par Lionel Messi (Lente Desportiva)",
    "t": 1798298600
+  },
+  {
+   "genre": "actu",
+   "resume": "Manuel Neuer — Le Bayern Munich s active pour trouver un nouveau gardien titulaire (FootNews.BE)",
+   "t": 1798299164
   }
  ],
  "matchs": {
@@ -2081,6 +2083,11 @@
    "resume": "Lamine Yamal se rapproche d'un record historique détenu par Lionel Messi (Lente Desportiva)",
    "sujet": "Lamine Yamal",
    "t": 1798298600
+  },
+  {
+   "resume": "Manuel Neuer — Le Bayern Munich s active pour trouver un nouveau gardien titulaire (FootNews.BE)",
+   "sujet": "Manuel Neuer",
+   "t": 1798299164
   }
  ],
  "programme_jour": "2026-12-26",
