@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "54fe500b958c4693",
-  "4c8ccee3776cde1a",
-  "6523e38717afd5ff",
-  "79ae84f0e659f143",
-  "98a8ea070ab71eb8",
-  "48a3ba9c99817692",
-  "a7a1adc5f4bedd2f",
-  "906487067fec108a",
-  "4eb13d20dbaa0299",
-  "6e970f2a68690be8",
-  "7fd0e73e928ce674",
-  "602c1c6e9e60e7b2",
-  "ead562ca4f5f6d2f",
-  "7bf932ffa222d65d",
-  "e5ae152b73f3c4d1",
-  "b64c741a4963f003",
-  "b8c6399378eb5d84",
-  "f48e95b130c3ac6b",
-  "222f9bfbc654ad03",
-  "8769ea6701c07c83",
-  "e5fe93ee4dfb843b",
-  "7c36508586a4d696",
-  "b583355bd83d7796",
-  "d46d84eabb13c561",
-  "312a5f76cca7362a",
-  "5e0c06cf2fb75093",
-  "86c3a702913844a3",
-  "792cb6d33fb56149",
-  "d45427ea04eb8335",
-  "eb13dd8114391b07",
-  "28a522c265db17cd",
-  "369359a2034212ba",
-  "67212400b0fd2548",
-  "9401244af1edf1e3",
-  "515010ebb33fdaee",
-  "43abd61e5d8d97da",
-  "847af693a56d2283",
-  "f382049a06886af0",
-  "ff6958663f572eea",
-  "b0f11175644a3252",
   "9a2dafbe031e8f31",
   "1d505b8a1af7357b",
   "1e1c482e39738d21",
@@ -800,12 +760,52 @@
   "87711547b5978fec",
   "6dbffbe971e8a63e",
   "b588073a700e7e44",
-  "fca7e20c36a91772"
+  "fca7e20c36a91772",
+  "b9373f16834ee247",
+  "4a83ef4902a28e22",
+  "180e9d3c85fdc8b7",
+  "9797a8ba8f62e354",
+  "654454e2e5f6d1f1",
+  "b4a4b002b1d8e99c",
+  "f7706d545e9e335e",
+  "c6e695774bf62591",
+  "6660d4caab160860",
+  "2b59fe806546d7ad",
+  "a32b2a68c31abd09",
+  "f3f07ac6eea73944",
+  "42c9922ea0b2f6c0",
+  "1ed666d2a7113592",
+  "b26777686a11e707",
+  "c9f23ed7d1f08b65",
+  "fef2477905dd8c15",
+  "a351281ef67d4ddb",
+  "afe8b9a16103f33d",
+  "f478b8e3a13438d3",
+  "a790be9d78d3fee4",
+  "99970501e99b02d3",
+  "e32b97a04dbc94cc",
+  "64acd24645ef5577",
+  "5697a0ad366f5f0e",
+  "ad08561694c7821b",
+  "f61e6e86f945802e",
+  "aa38f2c566fbfa02",
+  "e532e5a458462520",
+  "286bdab86a76e70a",
+  "2491fec8cb854b57",
+  "bdf0257cdb24614c",
+  "65a6b8cc801fcaac",
+  "70c258d79ddd3cee",
+  "56f90f02e6bf90f7",
+  "941f3d9ba3a2b18e",
+  "ea3be1b826889669",
+  "3d5408787332300d",
+  "b8f061eced8cfada",
+  "12baa0d4b321c0f1"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2026-12-25",
-   "n": 6
+   "jour": "2026-12-26",
+   "n": 2
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -813,19 +813,9 @@
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798232044.7102015,
+ "dernier_passage_actus": 1798244237.293624,
  "evenements_vus": {},
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Les révélations de Leonardo Jardim sur les débuts de Kylian Mbappé (RMC Sport)",
-   "t": 1797461036
-  },
-  {
-   "genre": "actu",
-   "resume": "Grosse altercation en Coupe d'Italie avec Scott McTominay en sang (Foot Mercato)",
-   "t": 1797461042
-  },
   {
    "genre": "actu",
    "resume": "Joao Neves prend la défense d Ousmane Dembele au PSG (Foot Mercato)",
@@ -1115,9 +1105,70 @@
    "genre": "actu",
    "resume": "Thierno Barry rêve ouvertement de l Équipe de France (L'Équipe)",
    "t": 1798232123
+  },
+  {
+   "genre": "actu",
+   "resume": "Raphinha estime que égaler le record de Messi n est pas fou (L'Équipe)",
+   "t": 1798244245
+  },
+  {
+   "genre": "actu",
+   "resume": "Dejan Lovren prend la défense de Mohamed Salah après la polémique (RMC Sport)",
+   "t": 1798244253
   }
  ],
- "matchs": {},
- "programme_jour": "2026-10-31",
- "programme_maj": 1793476755.5841758
+ "matchs": {
+  "401878731": {
+   "affiche": "Tottenham Hotspur - AFC Bournemouth",
+   "competition": "Premier League",
+   "coup_envoi": 1798297200,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401878732": {
+   "affiche": "Newcastle United - Manchester City",
+   "competition": "Premier League",
+   "coup_envoi": 1798315200,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401878733": {
+   "affiche": "Hull City - Liverpool",
+   "competition": "Premier League",
+   "coup_envoi": 1798306200,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401878734": {
+   "affiche": "Fulham - Brighton & Hove Albion",
+   "competition": "Premier League",
+   "coup_envoi": 1798297200,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401878737": {
+   "affiche": "Aston Villa - Leeds United",
+   "competition": "Premier League",
+   "coup_envoi": 1798288200,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401879196": {
+   "affiche": "Ipswich Town - Brentford",
+   "competition": "Premier League",
+   "coup_envoi": 1798297200,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401879197": {
+   "affiche": "Everton - Sunderland",
+   "competition": "Premier League",
+   "coup_envoi": 1798297200,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  }
+ },
+ "programme_jour": "2026-12-26",
+ "programme_maj": 1798244024.31339,
+ "programme_source": "espn"
 }
