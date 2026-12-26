@@ -1303,7 +1303,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798322256.5662518,
+ "dernier_appel_direct": 1798322432.2110934,
  "dernier_passage_actus": 1798310006.4019294,
  "evenements_vus": {
   "401878731": [
@@ -1352,16 +1352,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Eden Hazard s'exprime sur sa comparaison avec Cristiano Ronaldo (L'Équipe)",
-   "t": 1798213231
-  },
-  {
-   "genre": "actu",
-   "resume": "L'Algérie prépare une offre XXL pour Leonardo Jardim (Foot Mercato)",
-   "t": 1798213237
-  },
   {
    "genre": "actu",
    "resume": "Iñigo Martínez prépare déjà son départ d Al-Nassr (Foot Mercato)",
@@ -1751,6 +1741,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jérémy Doku fait trembler les filets (44') ! Newcastle United-Manchester City",
    "t": 1798317951
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Newcastle United-Manchester City",
+   "t": 1798322440
+  },
+  {
+   "genre": "direct",
+   "resume": "Masterclass Erling Haaland (Manchester City-Newcastle United)",
+   "t": 1798322445
   }
  ],
  "matchs": {
@@ -1773,7 +1773,9 @@
    "coup_envoi": 1798315200,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
+   "masterclass_publiee": true,
    "suivi": true
   },
   "401878733": {
