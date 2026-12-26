@@ -38,6 +38,7 @@ direct:
     cartons_rouges: true
     occasions_manquees: true        # poteaux, barres transversales et grosses occasions à bout portant
     scores_finaux: true
+    stats_joueurs: true             # fiche stats « Masterclass » après une grosse perf (façon Football Autopsie)
   heure_programme_paris: 10         # heure minimale (Paris) pour publier le programme du jour
   max_compos_par_jour: 6            # évite le spam : uniquement les grandes affiches
   max_occasions_par_match: 3        # évite le spam Facebook lors des matchs très ouverts

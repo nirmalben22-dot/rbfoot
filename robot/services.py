@@ -590,6 +590,7 @@ class EspnFootball:
         events: list[dict] | None = None,
         photo_match: str | None = None,
         compos: dict | None = None,
+        stats_joueurs: list[dict] | None = None,
     ) -> dict:
         competitors = comp.get("competitors") or []
         home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0] if competitors else {})
@@ -632,6 +633,7 @@ class EspnFootball:
             "espn_slug": slug,
             "photo_match": photo_match,
             "compos": compos or {},
+            "stats_joueurs": stats_joueurs or [],
         }
 
     def matchs_du_jour(self, jour: str, ids_competitions: set[int]) -> list[dict]:
@@ -681,14 +683,24 @@ class EspnFootball:
                 continue
             comp = comps[0]
 
-            # Photos des joueurs + compositions officielles depuis les feuilles de match
+            # Photos des joueurs + compositions officielles + stats individuelles depuis les feuilles de match
             headshots: dict[str, str] = {}
             compos: dict[str, dict] = {}
+            stats_joueurs: list[dict] = []
             home_id = next((str((c.get("team") or {}).get("id") or "") for c in comp.get("competitors") or [] if c.get("homeAway") == "home"), "")
             away_id = next((str((c.get("team") or {}).get("id") or "") for c in comp.get("competitors") or [] if c.get("homeAway") == "away"), "")
 
+            def _stat_int(d_st: dict, cle_s: str) -> int:
+                try:
+                    return int(float(d_st.get(cle_s) or 0))
+                except (TypeError, ValueError):
+                    return 0
+
             for r in summary.get("rosters") or []:
-                tid_r = str((r.get("team") or {}).get("id") or "")
+                team_r = r.get("team") or {}
+                tid_r = str(team_r.get("id") or "")
+                tnom_r = team_r.get("displayName") or team_r.get("name") or ""
+                cote_r = "home" if (tid_r and tid_r == home_id) else ("away" if (tid_r and tid_r == away_id) else "")
                 titulaires = []
                 for entry in r.get("roster") or []:
                     ath = entry.get("athlete") or {}
@@ -707,9 +719,26 @@ class EspnFootball:
                             str(entry.get("jersey") or ""),
                             ath.get("shortName") or ath.get("displayName") or "?",
                         ))
+                    st_map = {s.get("name"): s.get("displayValue") for s in (entry.get("stats") or []) if s.get("name")}
+                    if st_map and (_stat_int(st_map, "appearances") > 0 or entry.get("starter") or entry.get("subbedIn")):
+                        stats_joueurs.append({
+                            "nom": ath.get("displayName") or ath.get("shortName") or "?",
+                            "equipe": tnom_r,
+                            "cote": cote_r,
+                            "poste": ((entry.get("position") or {}).get("abbreviation") or "").upper(),
+                            "remplacant": bool(not entry.get("starter") and (_stat_int(st_map, "subIns") > 0 or entry.get("subbedIn"))),
+                            "buts": _stat_int(st_map, "totalGoals"),
+                            "passes": _stat_int(st_map, "goalAssists"),
+                            "tirs": _stat_int(st_map, "totalShots"),
+                            "tirs_cadres": _stat_int(st_map, "shotsOnTarget"),
+                            "fautes_subies": _stat_int(st_map, "foulsSuffered"),
+                            "arrets": _stat_int(st_map, "saves"),
+                            "buts_encaisses": _stat_int(st_map, "goalsConceded"),
+                            "rouge": _stat_int(st_map, "redCards"),
+                        })
                 if len(titulaires) >= 11:
                     titulaires.sort(key=lambda x: x[0])
-                    cote = "home" if (tid_r and tid_r == home_id) else ("away" if (tid_r and tid_r == away_id) else ("home" if "home" not in compos else "away"))
+                    cote = cote_r or ("home" if "home" not in compos else "away")
                     compos[cote] = {
                         "formation": str(r.get("formation") or ""),
                         "titulaires": [{"num": num, "nom": nom} for _, num, nom in titulaires[:11]],
@@ -726,7 +755,7 @@ class EspnFootball:
             resultats.append(
                 self._normaliser_depuis_competition(
                     sid, comp.get("date", ""), comp, cid, slug,
-                    events=events, photo_match=photo_match, compos=compos,
+                    events=events, photo_match=photo_match, compos=compos, stats_joueurs=stats_joueurs,
                 )
             )
         if ids and echecs == len(ids):

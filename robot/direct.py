@@ -393,6 +393,7 @@ class Direct:
             recent = maintenant() - info.get("coup_envoi", 0) < 150 * 60
             if publier.get("scores_finaux", True) and (info.get("suivi") or recent):
                 self._score_final(m, comp, dom, ext, photo_match)
+                self._publier_masterclass(m, comp, dom, ext, info)
 
     # ---------------------------------------------------------------------
     def _evenement(self, cat, ev, m, comp, dom, ext, publier, info, photo_match=None) -> None:
@@ -506,6 +507,116 @@ class Direct:
             "SCORE FINAL", comp, dom, ext, m, texte.strip(), ligne_tab, ", ".join(buteurs[:4]),
             couleur=(255, 255, 255), photo_fond=fond, commentaire="Votre homme du match ? 👇",
         )
+
+    def _publier_masterclass(self, m: dict, comp: str, dom: dict, ext: dict, info: dict) -> None:
+        """Publie 1 fiche stats joueur façon Football Autopsie après une vraie grosse perf."""
+        if not self.c.get("publier", {}).get("stats_joueurs", True):
+            return
+        if info.get("masterclass_publiee"):
+            return
+        joueurs = m.get("stats_joueurs") or []
+        if not joueurs:
+            return
+
+        lid = int(m["league"]["id"])
+        est_grande_comp = lid in (1, 2, 5, 6)  # Mondial, LDC, Ligue des Nations, CAN
+
+        meilleur = None
+        meilleur_score = 0.0
+        for j in joueurs:
+            if j.get("rouge", 0) > 0 or not j.get("nom") or j["nom"] == "?":
+                continue
+            eq_bas = (j.get("equipe") or "").lower()
+            est_grand_club = est_grande_comp or any(cl in eq_bas for cl in self.clubs_compos)
+
+            buts = j.get("buts", 0)
+            passes = j.get("passes", 0)
+            arrets = j.get("arrets", 0)
+            clean_sheet = (j.get("poste") == "G" and j.get("buts_encaisses", 1) == 0)
+            decisif = buts + passes
+
+            # Critères stricts façon Football Autopsie (évite le spam sur les petits matchs)
+            qualifie = False
+            if est_grand_club:
+                if buts >= 2 or (buts >= 1 and passes >= 1) or passes >= 2 or (clean_sheet and arrets >= 5):
+                    qualifie = True
+            else:
+                # Hors grands clubs : uniquement une performance exceptionnelle (triplé, 2B+1P, ou gardien 7+ arrêts CS)
+                if buts >= 3 or (buts >= 2 and passes >= 1) or passes >= 3 or (clean_sheet and arrets >= 7):
+                    qualifie = True
+
+            if not qualifie:
+                continue
+
+            score_perf = buts * 4.0 + passes * 3.0 + (arrets * 0.9 if clean_sheet else 0.0) + j.get("tirs_cadres", 0) * 0.3
+            if j.get("remplacant") and decisif >= 1:
+                score_perf += 1.5
+            if score_perf > meilleur_score:
+                meilleur_score = score_perf
+                meilleur = j
+
+        if not meilleur:
+            return
+
+        nom = meilleur["nom"]
+        equipe = meilleur.get("equipe") or (dom["nom"] if meilleur.get("cote") == "home" else ext["nom"])
+        adversaire = ext["nom"] if (meilleur.get("cote") == "home" or equipe == dom["nom"]) else dom["nom"]
+        buts = meilleur.get("buts", 0)
+        passes = meilleur.get("passes", 0)
+        tirs = meilleur.get("tirs", 0)
+        cadres = meilleur.get("tirs_cadres", 0)
+        fautes = meilleur.get("fautes_subies", 0)
+        arrets = meilleur.get("arrets", 0)
+        clean_sheet = (meilleur.get("poste") == "G" and meilleur.get("buts_encaisses", 1) == 0)
+
+        if buts >= 3:
+            entete = f"🚨🔥 TRIPLÉ ET MASTERCLASS DE {nom} face à {adversaire} :"
+        elif meilleur.get("remplacant"):
+            entete = f"🤯🔥 Entrée décisive de {nom} face à {adversaire} :"
+        elif clean_sheet and arrets >= 5:
+            entete = f"🚨🧤 Muraille infranchissable ! {nom} face à {adversaire} :"
+        else:
+            entete = f"🚨🔥 Masterclass de {nom} face à {adversaire} :"
+
+        puces = []
+        if clean_sheet and arrets >= 5:
+            puces.append("• 🧤 Clean sheet")
+            puces.append(f"• 🧱 {arrets} arrêts")
+        if buts:
+            puces.append(f"• ⚽️ {buts} {'but' if buts == 1 else 'buts'}")
+        if passes:
+            puces.append(f"• 🎯 {passes} {'passe décisive' if passes == 1 else 'passes décisives'}")
+        if tirs:
+            detail_t = f" ({cadres} {'cadré' if cadres == 1 else 'cadrés'})" if cadres else ""
+            puces.append(f"• 🚀 {tirs} {'tir' if tirs == 1 else 'tirs'}{detail_t}")
+        if fautes >= 2:
+            puces.append(f"• 💪 {fautes} fautes provoquées")
+        puces.append("• 👑 Homme du match")
+
+        tags = self.page.get("hashtags", "")
+        texte = f"{entete}\n\n" + "\n".join(puces) + f"\n\n🏆 {comp}"
+        if tags:
+            texte += f"\n\n{tags}"
+
+        photo_url = chercher_photo_sujet(nom, club=equipe)
+        image = visuels.photo_autopsie(DOSSIER_SORTIE, photo_url=photo_url)
+        if image is None:
+            return
+
+        try:
+            self.pub.publier(image, texte)
+            self._publier_en_story(image, "MASTERCLASS", f"MASTERCLASS DE {nom} FACE À {adversaire}")
+        except ErreurCritique as e:
+            log.error("Masterclass refusée : %s", e)
+            self.pub.erreurs_critiques.append(str(e))
+            return
+        except Exception as e:  # noqa: BLE001
+            log.warning("Masterclass temporairement impossible : %s", e)
+            return
+
+        info["masterclass_publiee"] = True
+        self.etat.ajouter_historique("direct", f"Masterclass {nom} ({equipe}-{adversaire})")
+        self.etat.sauver()
 
     def _poster(
         self, titre, comp, dom, ext, m, texte, ligne1, ligne2="",
