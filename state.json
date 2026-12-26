@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "22e381f7f5eb3537",
-  "1a6ebc8edda0c6cc",
-  "245ee36cef9c0acf",
-  "d2745b4fc788ec9e",
-  "a587e7ce2b692bc4",
-  "3b6df8484c137ab6",
-  "907d3a40c4afc495",
   "70c38146eaf9dca2",
   "2b5fabe280a96bbf",
   "cb05d870cf7834a9",
@@ -800,12 +793,19 @@
   "c8753be70e7e5f51",
   "8a90f4b9d386d7ec",
   "02e509e098741472",
-  "052baf6f535f4356"
+  "052baf6f535f4356",
+  "0fdab72eef1b376c",
+  "3659f674eef24196",
+  "f28bc6aa075f941a",
+  "f4f7c7d37d26ecc1",
+  "ec2a633550342a30",
+  "283079b8ce1facd9",
+  "b4b1890441bb7a30"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 7
+   "n": 9
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -813,19 +813,9 @@
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798249090.4162285,
+ "dernier_passage_actus": 1798249670.260727,
  "evenements_vus": {},
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Révélations sur un projet de compte caché pour Gianni Infantino (L'Équipe)",
-   "t": 1797539300
-  },
-  {
-   "genre": "actu",
-   "resume": "Endrick réclame publiquement son départ du Real Madrid (L'Équipe)",
-   "t": 1797551418
-  },
   {
    "genre": "actu",
    "resume": "Netflix décroche la diffusion des Coupes du monde 2030 et 2034 (L'Équipe)",
@@ -1115,6 +1105,16 @@
    "genre": "actu",
    "resume": "Lamine Camara veut quitter Monaco et rejoindre Liverpool dès le mois de janvier (Tribuna.com)",
    "t": 1798249099
+  },
+  {
+   "genre": "actu",
+   "resume": "Lionel Messi célèbre les fêtes de Noël en famille (Tribuna.com)",
+   "t": 1798249681
+  },
+  {
+   "genre": "actu",
+   "resume": "Ilaix Moriba poussé vers la sortie par le Celta Vigo (Guineefoot)",
+   "t": 1798249691
   }
  ],
  "matchs": {
