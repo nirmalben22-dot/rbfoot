@@ -958,6 +958,60 @@ class Publieur:
             raise ErreurCritique(f"Facebook a refusé la publication : {err}")
         raise ErreurService("Facebook temporairement indisponible")
 
+    def publier_album(self, images: list[Path], texte: str) -> str:
+        """Publie plusieurs images dans un seul post Facebook (ex. 2 terrains tactiques de compos)."""
+        valides = [im for im in images if im is not None]
+        if not valides:
+            raise ErreurService("Aucune image à publier")
+        if len(valides) == 1:
+            return self.publier(valides[0], texte)
+        if self.test:
+            self.nb += 1
+            (self.sortie / f"{valides[0].stem}.txt").write_text(texte, encoding="utf-8")
+            log.info("[TEST, album non publié] %s\n%s", ", ".join(im.name for im in valides), texte)
+            return "test-album"
+
+        media_ids: list[str] = []
+        for img in valides:
+            try:
+                with open(img, "rb") as f:
+                    r = requests.post(
+                        f"https://graph.facebook.com/{self.version}/{self.page_id}/photos",
+                        data={"published": "false", "access_token": self.jeton},
+                        files={"source": (img.name, f, "image/png")},
+                        timeout=60,
+                    )
+                d = r.json() if r.content else {}
+                if r.status_code == 200 and d.get("id"):
+                    media_ids.append(str(d["id"]))
+            except requests.RequestException as e:
+                log.warning("Album upload photo échoué (%s) : %s", img.name, e)
+
+        if len(media_ids) < 2:
+            return self.publier(valides[0], texte)
+
+        payload = {"message": texte, "access_token": self.jeton}
+        for i, mid in enumerate(media_ids):
+            payload[f"attached_media[{i}]"] = json.dumps({"media_fbid": mid})
+
+        try:
+            r2 = requests.post(
+                f"https://graph.facebook.com/{self.version}/{self.page_id}/feed",
+                data=payload,
+                timeout=60,
+            )
+            d2 = r2.json() if r2.content else {}
+            if r2.status_code == 200 and d2.get("id"):
+                self.nb += 1
+                log.info("Album publié sur Facebook (%s, %d images) : %s", d2["id"], len(media_ids), texte.splitlines()[0])
+                time.sleep(2)
+                return str(d2["id"])
+            log.warning("Album refusé (HTTP %s), bascule sur photo simple : %s", r2.status_code, str(d2)[:180])
+        except requests.RequestException as e:
+            log.warning("Album réseau indisponible, bascule sur photo simple : %s", e)
+
+        return self.publier(valides[0], texte)
+
     def commenter(self, post_id: str, texte: str) -> None:
         """Publie un premier commentaire en tant que page (relance de débat façon Football Autopsie)."""
         texte = (texte or "").strip()

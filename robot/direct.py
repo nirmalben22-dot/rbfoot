@@ -326,12 +326,16 @@ class Direct:
                 f"🏆 {comp}\n\n{tags}"
             ).strip()
             try:
-                image = visuels.carte_compo(
-                    DOSSIER_SORTIE, self.page, comp, dom, ext, cd, ce,
+                img_dom = visuels.carte_compo_terrain(
+                    DOSSIER_SORTIE, self.page, comp, dom, ext, cd,
                     logos=self.c.get("logos_des_clubs", True),
                 )
-                self.pub.publier(image, texte)
-                self._publier_en_story(image, "COMPO", f"{dom['nom']} - {ext['nom']}")
+                img_ext = visuels.carte_compo_terrain(
+                    DOSSIER_SORTIE, self.page, comp, ext, dom, ce,
+                    logos=self.c.get("logos_des_clubs", True),
+                )
+                self.pub.publier_album([img_dom, img_ext], texte)
+                self._publier_en_story(img_dom, "COMPO", f"{dom['nom']} - {ext['nom']}")
             except ErreurCritique as e:
                 log.error("Compo officielle refusée : %s", e)
                 self.pub.erreurs_critiques.append(str(e))
