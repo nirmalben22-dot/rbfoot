@@ -1234,7 +1234,17 @@
   "f54e211b2c1a0baf",
   "656786fa9afd454b",
   "bf4b001a94174f86",
-  "2122441c5080ff63"
+  "2122441c5080ff63",
+  "ac7e6362eb0798f0",
+  "c07cdea68447c698",
+  "7a2d844b890e8fad",
+  "296609c754be888c",
+  "2c6809342b4946c7",
+  "7e92062e5c9ba99b",
+  "ee2688b6b951d11c",
+  "b57b464da3b802ae",
+  "ea6c49c35e19f6bb",
+  "2b2bc40c4a9114b9"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1254,8 +1264,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798306659.9526334,
- "dernier_passage_actus": 1798306403.031235,
+ "dernier_appel_direct": 1798306961.9226763,
+ "dernier_passage_actus": 1798307004.9589915,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
