@@ -894,12 +894,52 @@
   "f4a9e2d0dcaf64ba",
   "27e72bbaa7059432",
   "c1f869f9f7d85343",
-  "139a56873708ca17"
+  "139a56873708ca17",
+  "06b7f0d4ec1771f4",
+  "5743859c60e4304c",
+  "bb179b740201060c",
+  "009fd2f9c3d75ade",
+  "26f4b83a5dd61bc3",
+  "3f2941a83372f272",
+  "50ffc671ddab2cdb",
+  "f25f5c1c8511bd01",
+  "458b483c81b95745",
+  "df3247d79778e04b",
+  "706decd36f8afec8",
+  "737a75a3490b7d4f",
+  "97da1f9a103d8319",
+  "a1b0463ea2fd222d",
+  "3390f571dd393d6e",
+  "4c79a788f51a65bd",
+  "e5132acba7877c7a",
+  "3cffbe37bfd94cd8",
+  "e838a7c1118b0d8e",
+  "be3ffdbef5c72d0a",
+  "0e7e6dd2ec314145",
+  "081cce52e7bf76fa",
+  "99b754c53aa56a4e",
+  "a0b654cd4b79e653",
+  "6532169ba83b398c",
+  "f005cc1a3998a011",
+  "d9a5e642ab48784a",
+  "34e287060e18cfa9",
+  "ba52ffbb83469159",
+  "8836be375f2abb51",
+  "becc5e9a2d6f7b9f",
+  "5ffe5597e36ba3b7",
+  "6f65715be1939b83",
+  "dee1f4545ba5c8ea",
+  "4d30abdd0e3f307f",
+  "dd067d4ff722784a",
+  "d460529584217d52",
+  "74d35f62b42a5d23",
+  "e8d4c39be06c0a81",
+  "2e520549bf92ba0f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 15
+   "n": 17
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -907,11 +947,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-26",
-   "n": 7
+   "n": 9
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798286602.5736837,
+ "dernier_passage_actus": 1798287092.827479,
  "evenements_vus": {},
  "historique": [
   {
@@ -1248,6 +1288,16 @@
    "genre": "actu",
    "resume": "Amine Ghimouz limogé par l Algérie malgré son parcours historique (Afrik-Foot)",
    "t": 1798286629
+  },
+  {
+   "genre": "actu",
+   "resume": "Eliesse Ben Seghir va quitter le Bayer Leverkusen en prêt cet hiver (Foot Mercato)",
+   "t": 1798287107
+  },
+  {
+   "genre": "actu",
+   "resume": "AC Milan prépare de nouvelles discussions pour transférer Endrick du Real Madrid (Tribuna.com)",
+   "t": 1798287121
   }
  ],
  "matchs": {
@@ -1631,6 +1681,16 @@
    "resume": "Amine Ghimouz limogé par l Algérie malgré son parcours historique (Afrik-Foot)",
    "sujet": "Amine Ghimouz",
    "t": 1798286629
+  },
+  {
+   "resume": "Eliesse Ben Seghir va quitter le Bayer Leverkusen en prêt cet hiver (Foot Mercato)",
+   "sujet": "Eliesse Ben Seghir",
+   "t": 1798287107
+  },
+  {
+   "resume": "AC Milan prépare de nouvelles discussions pour transférer Endrick du Real Madrid (Tribuna.com)",
+   "sujet": "Endrick",
+   "t": 1798287121
   }
  ],
  "programme_jour": "2026-12-26",
