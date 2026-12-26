@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1aa9706b777377ef",
-  "5cc3ada535e3c2fb",
-  "92d6aedaefa7f388",
-  "c2169b3fa716189f",
-  "c24759b32f06193d",
-  "5adc32f2c92a71ab",
   "22e381f7f5eb3537",
   "1a6ebc8edda0c6cc",
   "245ee36cef9c0acf",
@@ -800,12 +794,18 @@
   "b549b56009ca4169",
   "85cc616dc632aa7a",
   "d9df3cc930b64a82",
-  "e0524d772b95c758"
+  "e0524d772b95c758",
+  "7907ca364a4cae58",
+  "72d430cd4b7068cf",
+  "c8753be70e7e5f51",
+  "8a90f4b9d386d7ec",
+  "02e509e098741472",
+  "052baf6f535f4356"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 6
+   "n": 7
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -813,14 +813,9 @@
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798248395.9926932,
+ "dernier_passage_actus": 1798249090.4162285,
  "evenements_vus": {},
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Coup de tonnerre avec un retrait de point pour l'OM (L'Équipe)",
-   "t": 1797539294
-  },
   {
    "genre": "actu",
    "resume": "Révélations sur un projet de compte caché pour Gianni Infantino (L'Équipe)",
@@ -1115,6 +1110,11 @@
    "genre": "actu",
    "resume": "Eden Hazard estime avoir autant de talent que Cristiano Ronaldo (Elbotola)",
    "t": 1798246660
+  },
+  {
+   "genre": "actu",
+   "resume": "Lamine Camara veut quitter Monaco et rejoindre Liverpool dès le mois de janvier (Tribuna.com)",
+   "t": 1798249099
   }
  ],
  "matchs": {
