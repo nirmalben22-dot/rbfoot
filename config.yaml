@@ -22,7 +22,7 @@ direct:
   # "api_football" = utilise uniquement API-Football
   source: "espn"
   style_visuel: "carte"           # "carte" = visuel score signé UCHIHA GHOST (très partagé) ; "autopsie" = photo 1:1 pure
-  duree_suivi_minutes: 4          # surveille en boucle pendant ~4 min s'il y a des matchs en cours
+  duree_suivi_minutes: 3          # surveille en boucle pendant ~3 min (termine avant le cron de 5 min)
   intervalle_suivi_secondes: 45   # vérifie les matchs en direct toutes les 45 secondes
   photos_direct: true             # ajoute les photos du match et portraits des joueurs aux visuels
   # Réglages utilisés uniquement si source: "api_football" ou "auto" :
