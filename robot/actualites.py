@@ -30,7 +30,7 @@ Ne traite PAS les résultats ou buts des matchs en cours (un autre système s'en
 Voici des articles récents (index, source, titre, résumé) :
 {articles}
 
-Publications déjà faites récemment par la page (à ne pas répéter, même si une autre source en parle) :
+Publications et affaires DÉJÀ TRAITÉES cette année par la page (NE JAMAIS RÉPÉTER la même info dans l'année — même reformulée par un autre média — SAUF s'il y a un VRAI FAIT NOUVEAU / CHANGEMENT CONCRET dans l'affaire : nouvelle offre chiffrée, accord officiel, signature, visite médicale, sanction tombée, retournement réel) :
 {deja}
 
 Ta mission : choisis AU MAXIMUM {nb} articles à TRÈS FORT POTENTIEL DE RÉACTIONS ET DE COMMENTAIRES.
@@ -38,7 +38,10 @@ PRIORITÉ ABSOLUE :
 1. Real Madrid, FC Barcelone, PSG, Manchester City, Arsenal, Liverpool, Bayern, OM, Inter, AC Milan.
 2. Superstars ultra-virales : Cristiano Ronaldo, Lionel Messi, Kylian Mbappé, Vinícius Jr., Lamine Yamal, Erling Haaland, Jude Bellingham, Neymar, et grandes stars africaines (Salah, Hakimi, Osimhen, Mané, Lookman, Guirassy, Camavinga, Olise, Doumbé…).
 3. Formats qui déclenchent le plus de débats : déclarations provocantes ou piquantes, polémiques d'arbitrage/VAR, offres mercato concrètes ou prix chocs, classements/Tops/Opta, records historiques, moments insolites/hors-terrain marquants.
-ÉVITE les rumeurs mercato secondaires et floues sans offre concrète sur des clubs mineurs. Si rien n'est assez fort, renvoie une liste vide. Évite les doublons (même info dans deux sources = un seul choix).
+RÈGLE ANTI-DOUBLON ANNUELLE STRICTE :
+- Si une affaire figure déjà dans la liste ci-dessus et que l'article ne fait que répéter la même rumeur ou le même constat sans changement concret, IGNORE-LE absolument.
+- Si l'article apporte une VRAIE ÉVOLUTION dans une affaire déjà publiée (ex. offre officielle, transfert bouclé, revirement), tu peux le publier en mettant en avant ce changement et en mettant "evolution_affaire": true.
+ÉVITE les rumeurs mercato secondaires et floues sans offre concrète sur des clubs mineurs. Si rien n'est assez fort ou nouveau, renvoie une liste vide. Évite les doublons dans un même passage (même info dans deux sources = un seul choix).
 
 Style rédactionnel EXACT façon « Football Autopsie » :
 - N'invente RIEN. Utilise uniquement les faits présents dans le titre et le résumé.
@@ -71,7 +74,7 @@ Style rédactionnel EXACT façon « Football Autopsie » :
   * sujets_grille : liste de 4 objets {{"nom": "Joueur", "club": "Club actuel"}} UNIQUEMENT si l'article est un classement / Top / Ballon d'Or / liste de plusieurs stars (visuel grille 2x2 de 4 photos). Sinon laisse [].
 
 Réponds UNIQUEMENT avec ce JSON :
-{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "titre_visuel": "...", "mots_cles": ["..."], "auteur_citation": "", "sujet_photo": "", "club_photo": "", "portrait_civil": false, "autoriser_archive": false, "sujet_photo_2": "", "club_photo_2": "", "sujets_grille": [], "texte": "..."}}]}}"""
+{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "evolution_affaire": false, "titre_visuel": "...", "mots_cles": ["..."], "auteur_citation": "", "sujet_photo": "", "club_photo": "", "portrait_civil": false, "autoriser_archive": false, "sujet_photo_2": "", "club_photo_2": "", "sujets_grille": [], "texte": "..."}}]}}"""
 
 
 GOOGLE_NEWS = {
@@ -269,6 +272,56 @@ class Actualites:
                 articles.append(a)
         return articles
 
+    def _extraire_memoire_pertinente(self, articles: list[dict]) -> str:
+        """Retourne les 30 derniers posts + TOUS les posts de l'année écoulée liés aux mêmes joueurs/clubs."""
+        memoire = self.etat.d.get("memoire_actus") or []
+        if not memoire:
+            memoire = [h for h in self.etat.d.get("historique", []) if h.get("genre") == "actu"]
+
+        # Mots significatifs présents dans le lot d'articles candidats
+        mots_stop = {
+            "pour", "avec", "dans", "sans", "plus", "vers", "etre", "faire", "fait",
+            "foot", "club", "match", "equipe", "ligue", "mercato", "transfert", "selon",
+            "apres", "avant", "entre", "contre", "tout", "tous", "cette", "sont", "mais",
+        }
+        mots_lot: set[str] = set()
+        for a in articles:
+            for mot in re.findall(r"[a-zà-ÿ]{4,}", (a.get("titre") or "").lower()):
+                if mot not in mots_stop:
+                    mots_lot.add(mot)
+
+        recents = memoire[-30:]
+        selection: list[dict] = []
+        vus_res: set[str] = set()
+
+        # 1. D'abord tous les anciens posts de l'année qui parlent d'un même sujet/joueur
+        for m in reversed(memoire[:-30]):
+            res = m.get("resume") or ""
+            suj = (m.get("sujet") or "").lower()
+            mots_m = set(re.findall(r"[a-zà-ÿ]{4,}", f"{suj} {res}".lower())) - mots_stop
+            if len(mots_m & mots_lot) >= 2 or (suj and any(tok in mots_lot for tok in suj.split() if len(tok) >= 4)):
+                if res not in vus_res:
+                    vus_res.add(res)
+                    selection.append(m)
+                if len(selection) >= 50:
+                    break
+
+        # 2. Ajoute les 30 publications les plus récentes
+        for m in recents:
+            res = m.get("resume") or ""
+            if res not in vus_res:
+                vus_res.add(res)
+                selection.append(m)
+
+        if not selection:
+            return "(aucune)"
+        selection.sort(key=lambda x: x.get("t", 0))
+        lignes_mem = []
+        for m in selection[-80:]:
+            dt = datetime.fromtimestamp(m.get("t", 0), tz=timezone.utc).strftime("%Y-%m-%d") if m.get("t") else "?"
+            lignes_mem.append(f"- [{dt}] {m.get('resume', '')}")
+        return "\n".join(lignes_mem)
+
     def _choisir(self, articles: list[dict], nb: int) -> list[dict] | None:
         comps = ", ".join(x["nom"] for x in self.cfg.get("direct", {}).get("competitions", []))
         lignes = []
@@ -276,9 +329,7 @@ class Actualites:
             suivi = f" ; trouvé en suivant : {a['suivi']}" if a.get("suivi") else ""
             lignes.append(f"[{i}] (média : {a['source']}{suivi}) {a['titre']} — {a['resume']}")
         liste = "\n".join(lignes)
-        deja = "\n".join(
-            f"- {h['resume']}" for h in self.etat.d["historique"][-30:] if h.get("genre") == "actu"
-        ) or "(aucune)"
+        deja = self._extraire_memoire_pertinente(articles)
         consigne = CONSIGNE.format(
             competitions=comps, sujets=" ".join(str(self.c.get("sujets", "")).split()),
             articles=liste, deja=deja, nb=nb,
@@ -329,16 +380,31 @@ class Actualites:
         mots_cles = p.get("mots_cles") if isinstance(p.get("mots_cles"), list) else []
         auteur_citation = str(p.get("auteur_citation") or "").strip()
         sujet_photo = str(p.get("sujet_photo") or "").strip() or auteur_citation
-        # Anti-doublon : évite de republier 2 fois sur le même joueur dans les 4 dernières heures
-        if sujet_photo and len(sujet_photo) >= 4:
-            nom_cle = re.sub(r"[^a-z0-9à-ÿ ]", " ", sujet_photo.lower()).strip()
-            limite_dup = maintenant() - 4 * 3600
-            for h in self.etat.d.get("historique") or []:
-                if h.get("genre") == "actu" and h.get("t", 0) >= limite_dup:
-                    res_bas = re.sub(r"[^a-z0-9à-ÿ ]", " ", (h.get("resume") or "").lower())
-                    if nom_cle in res_bas:
-                        log.info("Actualités : doublon récent ignoré pour « %s ».", sujet_photo)
-                        return
+        evolution_affaire = bool(p.get("evolution_affaire"))
+        # Anti-doublon annuel : bloque la répétition d'une même affaire sans vrai changement
+        if not evolution_affaire:
+            mots_stop = {
+                "pour", "avec", "dans", "sans", "plus", "vers", "etre", "faire", "fait",
+                "foot", "club", "match", "equipe", "ligue", "mercato", "transfert", "selon",
+                "apres", "avant", "entre", "contre", "tout", "tous", "cette", "sont", "mais",
+            }
+            mots_nouv = set(re.findall(r"[a-zà-ÿ]{4,}", f"{sujet_photo} {titre}".lower())) - mots_stop
+            nom_cle = re.sub(r"[^a-z0-9à-ÿ ]", " ", sujet_photo.lower()).strip() if len(sujet_photo) >= 4 else ""
+            memoire = self.etat.d.get("memoire_actus") or self.etat.d.get("historique") or []
+            limite_rapide = maintenant() - 12 * 3600
+            for h in memoire:
+                res_bas = re.sub(r"[^a-z0-9à-ÿ ]", " ", (h.get("resume") or "").lower())
+                suj_bas = re.sub(r"[^a-z0-9à-ÿ ]", " ", (h.get("sujet") or "").lower())
+                # Même joueur sur une actu non évolutive dans les 12 dernières heures
+                if nom_cle and h.get("t", 0) >= limite_rapide and (nom_cle in res_bas or nom_cle == suj_bas):
+                    log.info("Actualités : doublon récent (12h) ignoré pour « %s ».", sujet_photo)
+                    return
+                # Même affaire sur toute l'année (fort recouvrement de mots-clés + même joueur)
+                mots_anc = set(re.findall(r"[a-zà-ÿ]{4,}", f"{suj_bas} {res_bas}")) - mots_stop
+                communs = mots_nouv & mots_anc
+                if len(communs) >= 4 and (not nom_cle or nom_cle in res_bas or nom_cle == suj_bas):
+                    log.info("Actualités : affaire déjà publiée cette année ignorée (%s).", ", ".join(sorted(communs)[:4]))
+                    return
         club_photo = str(p.get("club_photo") or "").strip()
         portrait_civil = bool(p.get("portrait_civil"))
         autoriser_archive = bool(p.get("autoriser_archive"))
@@ -411,5 +477,5 @@ class Actualites:
             return
         self.etat.incrementer("actus_publiees")
         prefixe_sujet = f"{sujet_photo} — " if sujet_photo and sujet_photo.lower() not in titre.lower() else ""
-        self.etat.ajouter_historique("actu", f"{prefixe_sujet}{titre} ({a['source']})")
+        self.etat.ajouter_historique("actu", f"{prefixe_sujet}{titre} ({a['source']})", sujet=sujet_photo)
         self.etat.sauver()

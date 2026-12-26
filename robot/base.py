@@ -58,7 +58,17 @@ class Etat:
         self.d.setdefault("evenements_vus", {})
         self.d.setdefault("actus_vues", [])
         self.d.setdefault("historique", [])
+        self.d.setdefault("memoire_actus", [])
         self.d.setdefault("compteurs", {})
+        # Migration douce : initialise la mémoire annuelle depuis l'historique existant si vide
+        if not self.d["memoire_actus"] and self.d["historique"]:
+            for h in self.d["historique"]:
+                if h.get("genre") == "actu":
+                    self.d["memoire_actus"].append({
+                        "t": h.get("t", int(maintenant())),
+                        "sujet": "",
+                        "resume": h.get("resume", "")[:200],
+                    })
 
     # --- compteurs journaliers -------------------------------------------
     def compteur(self, nom: str) -> int:
@@ -76,9 +86,16 @@ class Etat:
         self.d["derniere_alerte_jour"] = jour_utc()
 
     # --- historique des publications -------------------------------------
-    def ajouter_historique(self, genre: str, resume: str) -> None:
-        self.d["historique"].append({"t": int(maintenant()), "genre": genre, "resume": resume[:200]})
-        self.d["historique"] = self.d["historique"][-60:]
+    def ajouter_historique(self, genre: str, resume: str, sujet: str = "") -> None:
+        ts = int(maintenant())
+        self.d["historique"].append({"t": ts, "genre": genre, "resume": resume[:200]})
+        self.d["historique"] = self.d["historique"][-80:]
+        if genre == "actu":
+            self.d["memoire_actus"].append({
+                "t": ts,
+                "sujet": (sujet or "")[:80],
+                "resume": resume[:200],
+            })
 
     def sauver(self) -> None:
         # Nettoyage : on oublie les matchs de plus de 2 jours.
@@ -86,7 +103,12 @@ class Etat:
         for fid in [k for k, m in self.d["matchs"].items() if m.get("coup_envoi", 0) < limite]:
             self.d["matchs"].pop(fid, None)
             self.d["evenements_vus"].pop(fid, None)
-        self.d["actus_vues"] = self.d["actus_vues"][-800:]
+        self.d["actus_vues"] = self.d["actus_vues"][-1500:]
+        # Mémoire anti-doublon conservée sur 365 jours (toute l'année glissante)
+        limite_an = int(maintenant() - 365 * 86400)
+        self.d["memoire_actus"] = [
+            m for m in self.d["memoire_actus"] if m.get("t", 0) >= limite_an
+        ][-2000:]
         tmp = self.chemin.with_suffix(".tmp")
         tmp.write_text(json.dumps(self.d, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
         tmp.replace(self.chemin)
