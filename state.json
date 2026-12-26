@@ -1303,7 +1303,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798317758.4485343,
+ "dernier_appel_direct": 1798318087.2686434,
  "dernier_passage_actus": 1798310006.4019294,
  "evenements_vus": {
   "401878731": [
@@ -1313,7 +1313,9 @@
   ],
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
-   "Chance|Big Miss|26|None|359651|"
+   "Chance|Big Miss|26|None|359651|",
+   "Goal|Normal Goal|41|None|172836|361",
+   "Goal|Normal Goal|44|None|283672|382"
   ],
   "401878733": [
    "Chance|Post|24|None|?|",
@@ -1349,16 +1351,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Loïs Openda vers un départ de l OL cet hiver (MadeInFoot)",
-   "t": 1798162218
-  },
-  {
-   "genre": "actu",
-   "resume": "Harry Kane sacré joueur de l année par The Guardian (RMC Sport)",
-   "t": 1798162223
-  },
   {
    "genre": "actu",
    "resume": "Eden Hazard s'exprime sur sa comparaison avec Cristiano Ronaldo (L'Équipe)",
@@ -1748,6 +1740,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Erling Haaland fait trembler les filets (17') ! Newcastle United-Manchester City",
    "t": 1798316433
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Jacob Murphy fait trembler les filets (41') ! Newcastle United-Manchester City",
+   "t": 1798317938
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Jérémy Doku fait trembler les filets (44') ! Newcastle United-Manchester City",
+   "t": 1798317951
   }
  ],
  "matchs": {
