@@ -848,12 +848,15 @@
   "4d4c57e8961dc0e3",
   "77632273ce39fa7e",
   "fd5cf04319c46278",
-  "b126e9f9c3f93575"
+  "b126e9f9c3f93575",
+  "dfcef13c6b91df8e",
+  "7e40a7109bdaa886",
+  "d00563de52c3b827"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 12
+   "n": 13
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -861,11 +864,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-26",
-   "n": 3
+   "n": 4
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798262850.6374311,
+ "dernier_passage_actus": 1798263475.915232,
  "evenements_vus": {},
  "historique": [
   {
@@ -1182,6 +1185,11 @@
    "genre": "actu",
    "resume": "Cristiano Ronaldo vise le cap historique des 1010 buts en carrière (Zamin.uz)",
    "t": 1798262284
+  },
+  {
+   "genre": "actu",
+   "resume": "LE CLASSEMENT DES 20 FOOTBALLEURS LES PLUS CHERS DU MONDE DEVOILE (Zamin.uz)",
+   "t": 1798263486
   }
  ],
  "matchs": {
@@ -1550,6 +1558,11 @@
    "resume": "Cristiano Ronaldo vise le cap historique des 1010 buts en carrière (Zamin.uz)",
    "sujet": "Cristiano Ronaldo",
    "t": 1798262284
+  },
+  {
+   "resume": "LE CLASSEMENT DES 20 FOOTBALLEURS LES PLUS CHERS DU MONDE DEVOILE (Zamin.uz)",
+   "sujet": "",
+   "t": 1798263486
   }
  ],
  "programme_jour": "2026-12-26",
