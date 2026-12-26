@@ -470,12 +470,14 @@ class Direct:
         sc = _score(m)
         buteurs = []
         premier_buteur = ""
+        equipe_premier_buteur = ""
         for ev in m.get("events") or []:
             cat = _categorie(ev)
             if cat in ("but", "but_penalty", "csc"):
                 nom = (ev.get("player") or {}).get("name") or "?"
                 if not premier_buteur and nom != "?":
                     premier_buteur = nom
+                    equipe_premier_buteur = (ev.get("team") or {}).get("name") or ""
                 suffixe = " (CSC)" if cat == "csc" else " (P)" if cat == "but_penalty" else ""
                 buteurs.append(f"{nom} {_minute(ev)}{suffixe}")
         pen = (m.get("score") or {}).get("penalty") or {}
@@ -490,7 +492,7 @@ class Direct:
         texte += f"\n\n🏆 {comp}\n\n{self.page.get('hashtags', '')}"
         fond = photo_match
         if not fond and self.c.get("photos_direct", True) and premier_buteur:
-            fond = chercher_photo_sujet(premier_buteur, club=dom["nom"])
+            fond = chercher_photo_sujet(premier_buteur, club=equipe_premier_buteur or dom["nom"])
         self._poster(
             "SCORE FINAL", comp, dom, ext, m, texte.strip(), ligne_tab, ", ".join(buteurs[:4]),
             couleur=(255, 255, 255), photo_fond=fond, commentaire="Votre homme du match ? 👇",
