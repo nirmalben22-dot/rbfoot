@@ -802,7 +802,9 @@
   "e0736ea9b92ec1b0",
   "a1636a9428f4c810",
   "2b8723ca726e912f",
-  "d852c9e438c58f12"
+  "d852c9e438c58f12",
+  "409d6bb691d1d4b9",
+  "8185c827e9f41837"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -815,7 +817,7 @@
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798252897.5749278,
+ "dernier_passage_actus": 1798253598.9007132,
  "evenements_vus": {},
  "historique": [
   {
