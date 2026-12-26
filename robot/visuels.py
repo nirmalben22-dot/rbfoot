@@ -1148,6 +1148,114 @@ def _nom_court_terrain(nom: str) -> str:
     return n[:14].upper()
 
 
+_DETECTEURS_VISAGE = None
+
+
+def _detecter_visage_bbox(im_rgb: Image.Image) -> tuple[int, int, int, int] | None:
+    """Détecte le rectangle exact (x, y, w, h) du visage pour un cadrage tête seule (zéro maillot d'un autre club)."""
+    global _DETECTEURS_VISAGE
+    try:
+        import cv2
+        import numpy as np
+        if _DETECTEURS_VISAGE is None:
+            base = cv2.data.haarcascades
+            cls = getattr(cv2, "CascadeClassifier", None) or getattr(getattr(cv2, "objdetect", None), "CascadeClassifier", None)
+            if cls is None:
+                _DETECTEURS_VISAGE = []
+                return None
+            # alt2 en premier : beaucoup moins de faux positifs sur les cols/écussons de maillot
+            _DETECTEURS_VISAGE = [
+                cls(base + "haarcascade_frontalface_alt2.xml"),
+                cls(base + "haarcascade_frontalface_default.xml"),
+                cls(base + "haarcascade_profileface.xml"),
+            ]
+        if not _DETECTEURS_VISAGE:
+            return None
+        arr = np.array(im_rgb)
+        gris = cv2.cvtColor(arr, cv2.COLOR_RGB2GRAY)
+        gris = cv2.equalizeHist(gris)
+        h_im, w_im = gris.shape[:2]
+        min_sz = max(24, int(min(w_im, h_im) * 0.14))
+
+        for clf in _DETECTEURS_VISAGE:
+            if clf.empty():
+                continue
+            faces = clf.detectMultiScale(gris, scaleFactor=1.1, minNeighbors=5, minSize=(min_sz, min_sz))
+            if len(faces) == 0:
+                continue
+            # Un visage sur un portrait sportif se trouve dans la moitié supérieure (rejette les écussons sur la poitrine)
+            candidats = [f for f in faces if (f[1] + f[3] * 0.5) <= h_im * 0.56 and f[1] <= h_im * 0.42]
+            if not candidats:
+                continue
+            meilleur = max(candidats, key=lambda f: int(f[2]) * int(f[3]) * (1.6 - (f[1] + f[3] * 0.5) / max(1, h_im)))
+            return int(meilleur[0]), int(meilleur[1]), int(meilleur[2]), int(meilleur[3])
+    except Exception:  # noqa: BLE001
+        return None
+    return None
+
+
+def _recadrer_tete_seule(photo: Image.Image) -> tuple[Image.Image, bool]:
+    """Recadre uniquement sur la TÊTE du joueur (front -> menton) pour ne jamais montrer un ancien/autre maillot."""
+    rgba = photo.convert("RGBA")
+    a_min, _ = rgba.split()[3].getextrema()
+    est_detoure = a_min < 30
+
+    if est_detoure:
+        bbox = rgba.getbbox()
+        if bbox:
+            rgba = rgba.crop(bbox)
+        # Pour la détection du visage sur un détourage PNG, compose sur fond neutre temporaire
+        fond_tmp = Image.new("RGB", rgba.size, (128, 128, 128))
+        fond_tmp.paste(rgba, (0, 0), rgba)
+        visage = _detecter_visage_bbox(fond_tmp)
+    else:
+        visage = _detecter_visage_bbox(rgba.convert("RGB"))
+
+    w, h = rgba.size
+    if visage is not None:
+        fx, fy, fw, fh = visage
+        # Cadrage serré sur la tête (cheveux/front inclus, coupe juste sous le menton avant le col du maillot)
+        cote = int(max(fw, fh) * 1.44)
+        cx = fx + fw * 0.50
+        cy = fy + fh * 0.42
+        x1 = int(round(cx - cote / 2))
+        y1 = int(round(cy - cote / 2))
+        x2 = x1 + cote
+        y2 = y1 + cote
+        # Ajuste proprement aux bords de l'image sans déformer
+        if x1 < 0:
+            x2 = min(w, x2 - x1)
+            x1 = 0
+        if x2 > w:
+            x1 = max(0, x1 - (x2 - w))
+            x2 = w
+        if y1 < 0:
+            y2 = min(h, y2 - y1)
+            y1 = 0
+        if y2 > h:
+            y1 = max(0, y1 - (y2 - h))
+            y2 = h
+        # Assure un carré propre
+        cw, ch = max(1, x2 - x1), max(1, y2 - y1)
+        if cw != ch:
+            s_min = min(cw, ch)
+            dx = (cw - s_min) // 2
+            x1 += dx
+            x2 = x1 + s_min
+            y2 = y1 + s_min
+        return rgba.crop((x1, y1, x2, y2)), est_detoure
+
+    # Secours sans détection faciale : zoom haut-centre serré sur la tête uniquement (pas le torse)
+    if est_detoure:
+        cote = int(min(w, h * 0.56))
+        x1 = max(0, (w - cote) // 2)
+        return rgba.crop((x1, 0, min(w, x1 + cote), min(h, cote))), True
+    cote = int(min(w, h) * 0.62)
+    x1 = max(0, (w - cote) // 2)
+    y1 = max(0, int(h * 0.04))
+    return rgba.crop((x1, y1, min(w, x1 + cote), min(h, y1 + cote))), False
+
+
 def _dessiner_portrait_joueur(
     photo: Image.Image,
     primaire: tuple[int, int, int],
@@ -1156,7 +1264,7 @@ def _dessiner_portrait_joueur(
     taille: int = 112,
     est_gk: bool = False,
 ) -> Image.Image:
-    """Dessine un médaillon portrait visage ultra-net aux couleurs du club + pastille numéro."""
+    """Dessine un médaillon TÊTE SEULE ultra-net aux couleurs du club + pastille numéro (zéro autre maillot)."""
     s = 2
     marge = 12 * s
     diam = taille * s
@@ -1181,7 +1289,7 @@ def _dessiner_portrait_joueur(
     ombre = ombre.filter(ImageFilter.GaussianBlur(radius=5 * s))
     canvas = Image.alpha_composite(canvas, ombre)
 
-    # Fond circulaire dégradé aux couleurs du club (utile surtout pour les détourages PNG transparents)
+    # Fond circulaire dégradé aux couleurs du club
     inter = diam - 10 * s
     disque = Image.new("RGBA", (inter, inter), (0, 0, 0, 0))
     dd = ImageDraw.Draw(disque)
@@ -1192,22 +1300,12 @@ def _dessiner_portrait_joueur(
         c = tuple(int(c_bg_haut[i] * (1 - k) + c_bg_bas[i] * k) for i in range(3))
         dd.line([(0, y), (inter, y)], fill=c + (255,))
 
-    # Recadrage intelligent centré sur le visage (gère détourages transparents ET portraits photo)
-    rgba = photo.convert("RGBA")
-    a_min, _ = rgba.split()[3].getextrema()
-    if a_min < 30:
-        # Détourage transparent PNG (TheSportsDB) : recadre proprement sur le sujet
-        bbox = rgba.getbbox()
-        if bbox:
-            rgba = rgba.crop(bbox)
-        # Zoom léger sur tête + haut des épaules
-        crop_h = int(min(rgba.height, rgba.width * 1.05))
-        rgba = rgba.crop((0, 0, rgba.width, max(1, crop_h)))
-        fit = ImageOps.contain(rgba, (int(inter * 0.96), int(inter * 0.96)), method=Image.Resampling.LANCZOS)
-        disque.paste(fit, ((inter - fit.width) // 2, max(2 * s, inter - fit.height)), fit)
+    # Recadrage TÊTE SEULE (front -> menton) : aucun autre maillot de club/sélection visible
+    tete, est_detoure = _recadrer_tete_seule(photo)
+    fit = ImageOps.fit(tete, (inter, inter), method=Image.Resampling.LANCZOS, centering=(0.5, 0.5))
+    if est_detoure:
+        disque.paste(fit, (0, 0), fit)
     else:
-        # Portrait photo classique (Wikipédia / presse) : zoom propre sur le visage
-        fit = ImageOps.fit(rgba, (inter, inter), method=Image.Resampling.LANCZOS, centering=(0.5, 0.16))
         disque.paste(fit, (0, 0))
 
     # Masque circulaire net + anneau extérieur aux couleurs du club
