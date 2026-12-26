@@ -1178,7 +1178,10 @@
   "ea67b59d5a61566c",
   "17c3e0d3ee7face7",
   "39308432ce3c0755",
-  "2d43824954b5b8e3"
+  "2d43824954b5b8e3",
+  "31f5c4c5fedcc728",
+  "585e97881b438279",
+  "9b3f70b5c6e9ee90"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1198,8 +1201,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798302452.2307932,
- "dernier_passage_actus": 1798302494.5460448,
+ "dernier_appel_direct": 1798302773.214957,
+ "dernier_passage_actus": 1798302815.4525237,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367"
@@ -1221,15 +1224,11 @@
   ],
   "401879197": [
    "Goal|Normal Goal|41|None|318090|366",
-   "Chance|Big Miss|53|None|286965|"
+   "Chance|Big Miss|53|None|286965|",
+   "Goal|Normal Goal|70|None|340240|366"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Rio Ngumoha vers un départ pour le Bayern Munich (TOP Mercato)",
-   "t": 1797811159
-  },
   {
    "genre": "actu",
    "resume": "Le coup de gueule historique d'Aurelio De Laurentiis (L'Équipe)",
@@ -1624,6 +1623,11 @@
    "genre": "actu",
    "resume": "Roberto De Zerbi écarte Omar Marmoush de Tottenham (Foot Mercato)",
    "t": 1798302501
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Noah Sadiki fait trembler les filets (70') ! Everton-Sunderland",
+   "t": 1798302637
   }
  ],
  "matchs": {
