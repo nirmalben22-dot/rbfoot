@@ -299,6 +299,126 @@ def chercher_photo_sujet(
 
 
 _CACHE_PORTRAITS: dict[str, str | None] = {}
+_CACHE_COACHS: dict[str, str] = {}
+
+
+def chercher_entraineur(club: str) -> str:
+    """Récupère l'entraîneur / sélectionneur actuel via Wikidata (propriété P286, toujours à jour)."""
+    club = (club or "").strip()
+    if len(club) < 2:
+        return ""
+    cle = club.lower()
+    if cle in _CACHE_COACHS:
+        return _CACHE_COACHS[cle]
+
+    nom_coach = ""
+    try:
+        # 1. Trouve l'identifiant Wikidata (QID) du club ou de la sélection via Wikipédia EN
+        titres_cands = [club, f"{club} F.C.", f"{club} CF", f"{club} national football team"]
+        qid = None
+        r1 = requests.get(
+            "https://en.wikipedia.org/w/api.php",
+            headers=UA_WIKI,
+            params={
+                "action": "query",
+                "titles": "|".join(titres_cands),
+                "redirects": 1,
+                "prop": "pageprops",
+                "ppprop": "wikibase_item",
+                "format": "json",
+            },
+            timeout=8,
+        )
+        if r1.status_code == 200:
+            pages = list(((r1.json().get("query") or {}).get("pages") or {}).values())
+            # Privilégie une page dont le titre évoque un club ou une sélection (pas le pays/ville seul)
+            pages.sort(
+                key=lambda p: any(
+                    k in (p.get("title") or "").lower()
+                    for k in ("f.c.", "fc", "cf", "football", "united", "city", "hotspur", "saint-germain", "madrid", "barcelona", "bayern", "inter", "milan", "juventus", "arsenal", "chelsea", "liverpool", "olympique", "borussia", "atletico", "atlético")
+                ),
+                reverse=True,
+            )
+            for pg in pages:
+                q_cand = (pg.get("pageprops") or {}).get("wikibase_item")
+                if q_cand:
+                    # Vérifie que cette entité a bien un P286 (entraîneur)
+                    rw = requests.get(
+                        "https://www.wikidata.org/w/api.php",
+                        headers=UA_WIKI,
+                        params={"action": "wbgetentities", "ids": q_cand, "props": "claims", "format": "json"},
+                        timeout=8,
+                    )
+                    if rw.status_code == 200:
+                        claims = (((rw.json().get("entities") or {}).get(q_cand) or {}).get("claims") or {}).get("P286") or []
+                        if claims:
+                            qid = q_cand
+                            actifs = [c for c in claims if not (c.get("qualifiers") or {}).get("P582")]
+                            chosen = next((c for c in actifs if c.get("rank") == "preferred"), actifs[-1] if actifs else claims[-1])
+                            cid = (((chosen.get("mainsnak") or {}).get("datavalue") or {}).get("value") or {}).get("id")
+                            if cid:
+                                rc = requests.get(
+                                    "https://www.wikidata.org/w/api.php",
+                                    headers=UA_WIKI,
+                                    params={"action": "wbgetentities", "ids": cid, "props": "labels", "languages": "fr|en", "format": "json"},
+                                    timeout=8,
+                                )
+                                if rc.status_code == 200:
+                                    lbls = (((rc.json().get("entities") or {}).get(cid) or {}).get("labels") or {})
+                                    nom_coach = (lbls.get("fr") or lbls.get("en") or {}).get("value") or ""
+                            break
+        # 2. Recherche de secours si aucun titre direct n'avait P286
+        if not nom_coach:
+            rs = requests.get(
+                "https://en.wikipedia.org/w/api.php",
+                headers=UA_WIKI,
+                params={
+                    "action": "query",
+                    "generator": "search",
+                    "gsrsearch": f"{club} football",
+                    "gsrlimit": 2,
+                    "prop": "pageprops",
+                    "ppprop": "wikibase_item",
+                    "format": "json",
+                },
+                timeout=8,
+            )
+            if rs.status_code == 200:
+                for pg in ((rs.json().get("query") or {}).get("pages") or {}).values():
+                    q_cand = (pg.get("pageprops") or {}).get("wikibase_item")
+                    if not q_cand:
+                        continue
+                    rw = requests.get(
+                        "https://www.wikidata.org/w/api.php",
+                        headers=UA_WIKI,
+                        params={"action": "wbgetentities", "ids": q_cand, "props": "claims", "format": "json"},
+                        timeout=8,
+                    )
+                    if rw.status_code != 200:
+                        continue
+                    claims = (((rw.json().get("entities") or {}).get(q_cand) or {}).get("claims") or {}).get("P286") or []
+                    if not claims:
+                        continue
+                    actifs = [c for c in claims if not (c.get("qualifiers") or {}).get("P582")]
+                    chosen = next((c for c in actifs if c.get("rank") == "preferred"), actifs[-1] if actifs else claims[-1])
+                    cid = (((chosen.get("mainsnak") or {}).get("datavalue") or {}).get("value") or {}).get("id")
+                    if cid:
+                        rc = requests.get(
+                            "https://www.wikidata.org/w/api.php",
+                            headers=UA_WIKI,
+                            params={"action": "wbgetentities", "ids": cid, "props": "labels", "languages": "fr|en", "format": "json"},
+                            timeout=8,
+                        )
+                        if rc.status_code == 200:
+                            lbls = (((rc.json().get("entities") or {}).get(cid) or {}).get("labels") or {})
+                            nom_coach = (lbls.get("fr") or lbls.get("en") or {}).get("value") or ""
+                    if nom_coach:
+                        break
+    except Exception:  # noqa: BLE001
+        nom_coach = ""
+
+    _CACHE_COACHS[cle] = nom_coach
+    return nom_coach
 
 
 def _sans_accents(s: str) -> str:
@@ -884,6 +1004,7 @@ class EspnFootball:
                 tnom_r = team_r.get("displayName") or team_r.get("name") or ""
                 cote_r = "home" if (tid_r and tid_r == home_id) else ("away" if (tid_r and tid_r == away_id) else "")
                 titulaires = []
+                remplacants = []
                 for entry in r.get("roster") or []:
                     ath = entry.get("athlete") or {}
                     aid = str(ath.get("id") or "")
@@ -903,6 +1024,13 @@ class EspnFootball:
                             ath.get("displayName") or ath.get("shortName") or "?",
                             _photo_headshot_espn(aid, headshots),
                         ))
+                    else:
+                        r_nom = ath.get("shortName") or ath.get("displayName") or ""
+                        if r_nom:
+                            remplacants.append({
+                                "num": str(entry.get("jersey") or ""),
+                                "nom": r_nom,
+                            })
                     st_map = {s.get("name"): s.get("displayValue") for s in (entry.get("stats") or []) if s.get("name")}
                     if st_map and (_stat_int(st_map, "appearances") > 0 or entry.get("starter") or entry.get("subbedIn")):
                         stats_joueurs.append({
@@ -929,6 +1057,7 @@ class EspnFootball:
                             {"num": num, "nom": nom, "nom_complet": nom_c, "photo": ph}
                             for _, num, nom, nom_c, ph in titulaires[:11]
                         ],
+                        "remplacants": remplacants[:12],
                     }
 
             teams_by_id = {}

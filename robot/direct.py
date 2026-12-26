@@ -13,6 +13,7 @@ from .services import (
     ErreurCritique,
     EspnFootball,
     Publieur,
+    chercher_entraineur,
     chercher_photo_sujet,
     chercher_portraits_equipe,
 )
@@ -333,6 +334,10 @@ class Direct:
                 f"🏆 {comp}\n\n{tags}"
             ).strip()
             try:
+                if not cd.get("entraineur"):
+                    cd["entraineur"] = chercher_entraineur(dom["nom"])
+                if not ce.get("entraineur"):
+                    ce["entraineur"] = chercher_entraineur(ext["nom"])
                 if self.c.get("photos_direct", True):
                     p_dom = chercher_portraits_equipe(cd.get("titulaires") or [], club=dom["nom"])
                     for j in cd.get("titulaires") or []:

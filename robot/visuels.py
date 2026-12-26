@@ -1398,14 +1398,6 @@ def carte_compo_terrain(
     lueur = lueur.filter(ImageFilter.GaussianBlur(radius=64))
     img = Image.alpha_composite(img.convert("RGBA"), lueur).convert("RGB")
 
-    # Filigrane ultra-discret du vrai blason du club dans le fond (non générique, 100 % club)
-    if vrai_logo_eq is not None:
-        wm = ImageOps.contain(vrai_logo_eq.convert("RGBA"), (520, 520))
-        rc, gc, bc, ac = wm.split()
-        ac = ac.point(lambda v: int(v * 0.06))
-        wm = Image.merge("RGBA", (rc, gc, bc, ac))
-        img.paste(wm, (int((L - wm.width) / 2), 450), wm)
-
     # 2. En-tête : compétition + formation à gauche, affiche à droite, VRAIS blasons au-dessus du titre
     d = ImageDraw.Draw(img)
     comp_txt = _sans_emoji(competition).upper()
@@ -1443,10 +1435,32 @@ def carte_compo_terrain(
     d.text(((L - wt) / 2 + 3, 206 + 4), titre_compo, font=ft, fill=(0, 0, 0))
     d.text(((L - wt) / 2, 206), titre_compo, font=ft, fill=(255, 255, 255))
 
-    # 3. Terrain tactique en perspective 3D (anti-aliasé 2x pour des lignes ultra-fines et naturelles)
+    # 3. Terrain tactique en perspective 3D (décalé à gauche si entraîneur / remplaçants à afficher à côté)
+    entraineur = _sans_emoji(str(compo.get("entraineur") or "")).strip()
+    remplacants = [
+        r for r in (compo.get("remplacants") or [])
+        if isinstance(r, dict) and _sans_emoji(str(r.get("nom") or "")).strip()
+    ][:10]
+    a_banc = bool(entraineur or remplacants)
+
     y_top, y_bot = 334, 1236
-    x_tl, x_tr = 232, L - 232
-    x_bl_p, x_br_p = 28, L - 28
+    if a_banc:
+        x_tl, x_tr = 122, 666
+        x_bl_p, x_br_p = 20, 768
+        cx_terrain = (x_bl_p + x_br_p) // 2
+    else:
+        x_tl, x_tr = 232, L - 232
+        x_bl_p, x_br_p = 28, L - 28
+        cx_terrain = L // 2
+
+    # Filigrane ultra-discret du vrai blason du club centré dans le terrain
+    if vrai_logo_eq is not None:
+        t_wm = 420 if a_banc else 520
+        wm = ImageOps.contain(vrai_logo_eq.convert("RGBA"), (t_wm, t_wm))
+        rc, gc, bc, ac = wm.split()
+        ac = ac.point(lambda v: int(v * 0.06))
+        wm = Image.merge("RGBA", (rc, gc, bc, ac))
+        img.paste(wm, (int(cx_terrain - wm.width / 2), 490 if a_banc else 450), wm)
 
     def proj(u: float, v: float, sc: float = 1.0) -> tuple[float, float]:
         vp = max(0.0, min(1.0, v)) ** 1.07
@@ -1481,11 +1495,73 @@ def carte_compo_terrain(
     rx_b = (proj(0.63, 0.80, 2)[0] - proj(0.37, 0.80, 2)[0]) / 2
     dt.arc([cx_b - rx_b, cy_b - rx_b * 0.48, cx_b + rx_b, cy_b + rx_b * 0.48], start=195, end=345, fill=lc, width=lw)
 
+    # Panneau latéral droit « ENTRAÎNEUR + REMPLAÇANTS » (verre fumé élégant sans photos)
+    if a_banc:
+        px1, py1, px2, py2 = 786, y_top, L - 22, y_bot
+        dt.rounded_rectangle(
+            [px1 * 2, py1 * 2, px2 * 2, py2 * 2],
+            radius=36,
+            fill=(6, 10, 20, 162),
+            outline=(255, 255, 255, 48),
+            width=4,
+        )
+
     calque_t = calque_t.resize((L, H), Image.Resampling.LANCZOS)
     img = Image.alpha_composite(img.convert("RGBA"), calque_t).convert("RGB")
     d = ImageDraw.Draw(img)
 
-    # 4. Placement tactique des 11 joueurs avec maillots réalistes + mini blason du club sur le cœur
+    # Remplit le panneau latéral droit (Entraîneur + Remplaçants sans photos)
+    if a_banc:
+        px1, py1, px2, py2 = 786, y_top, L - 22, y_bot
+        accent_pan = coul_lueur2 if _luminance(coul_lueur2) > 95 else (
+            coul_lueur if _luminance(coul_lueur) > 95 else (235, 240, 250)
+        )
+        # Liseré supérieur discret aux couleurs du club
+        d.rounded_rectangle([px1 + 24, py1 + 14, px2 - 24, py1 + 20], radius=3, fill=accent_pan)
+
+        y_cur = py1 + 38
+        largeur_pan = (px2 - px1) - 36
+        if entraineur:
+            d.text((px1 + 18, y_cur), "ENTRAÎNEUR", font=_texte(17, 800), fill=accent_pan)
+            y_cur += 28
+            nom_c_u = entraineur.upper()
+            fc = _texte(24, 800)
+            lignes_c = textwrap.wrap(nom_c_u, width=15)[:2]
+            for lc_txt in lignes_c:
+                while d.textlength(lc_txt, font=fc) > largeur_pan and fc.size > 16:
+                    fc = _texte(fc.size - 2, 800)
+            for lc_txt in lignes_c:
+                d.text((px1 + 18, y_cur), lc_txt, font=fc, fill=(255, 255, 255))
+                y_cur += fc.size + 6
+            y_cur += 14
+            d.line([(px1 + 18, y_cur), (px2 - 18, y_cur)], fill=(255, 255, 255), width=1)
+            y_cur += 22
+
+        if remplacants:
+            d.text((px1 + 18, y_cur), "REMPLAÇANTS", font=_texte(17, 800), fill=accent_pan)
+            y_cur += 34
+            dispo_h = max(120, (py2 - 20) - y_cur)
+            pas_r = min(64, max(42, dispo_h // max(1, len(remplacants))))
+            for idx_r, remp in enumerate(remplacants):
+                num_r = _sans_emoji(str(remp.get("num") or "")).strip()[:2]
+                nom_r = _nom_court_terrain(str(remp.get("nom") or ""))
+                if num_r:
+                    fn_r = _texte(19, 800)
+                    wn_r = d.textlength(num_r, font=fn_r)
+                    d.text((px1 + 18 + max(0, 26 - wn_r), y_cur + 2), num_r, font=fn_r, fill=accent_pan)
+                    x_nom_r = px1 + 56
+                else:
+                    x_nom_r = px1 + 18
+                max_w_r = (px2 - 16) - x_nom_r
+                fr = _texte(21, 700)
+                while d.textlength(nom_r, font=fr) > max_w_r and fr.size > 14:
+                    fr = _texte(fr.size - 1, 700)
+                d.text((x_nom_r, y_cur), nom_r, font=fr, fill=(242, 246, 252))
+                if idx_r < len(remplacants) - 1:
+                    d.line([(px1 + 18, y_cur + pas_r - 12), (px2 - 18, y_cur + pas_r - 12)], fill=(55, 68, 92), width=1)
+                y_cur += pas_r
+
+    # 4. Placement tactique des 11 joueurs avec portraits tête seule (secours maillot 3D)
     titulaires = list((compo.get("titulaires") or [])[:11])
     if not titulaires:
         chemin = _nom_fichier(dossier, "compo_terrain", competition, equipe.get("nom"))
@@ -1501,10 +1577,10 @@ def carte_compo_terrain(
 
     def placer_joueur(joueur: dict, u: float, v: float, est_gk: bool = False) -> None:
         px, py = proj(u, v)
-        echelle = 0.90 + 0.14 * v
+        echelle = (0.86 + 0.13 * v) if a_banc else (0.90 + 0.14 * v)
         photo_j = _charger_photo(joueur.get("photo"))
         if photo_j is not None:
-            t_p = int(104 * echelle)
+            t_p = int((92 if a_banc else 104) * echelle)
             badge = _dessiner_portrait_joueur(
                 photo_j,
                 gk_prim if est_gk else prim,
@@ -1518,7 +1594,7 @@ def carte_compo_terrain(
             img.paste(badge, (mx, my), badge)
             ny = my + badge.height - 10
         else:
-            t_m = int(116 * echelle)
+            t_m = int((102 if a_banc else 116) * echelle)
             maillot = _dessiner_maillot(
                 gk_prim if est_gk else prim,
                 gk_sec if est_gk else sec,
@@ -1533,11 +1609,13 @@ def carte_compo_terrain(
             ny = my + maillot.height - 6
 
         jnom = _nom_court_terrain(str(joueur.get("nom", "")))
-        fn = _titre(int(34 * (0.90 + 0.12 * v)))
-        while d.textlength(jnom, font=fn) > 225 and fn.size > 20:
+        fn = _titre(int((28 if a_banc else 34) * (0.90 + 0.12 * v)))
+        max_w_nom = 166 if a_banc else 225
+        while d.textlength(jnom, font=fn) > max_w_nom and fn.size > 17:
             fn = _titre(fn.size - 2)
         wn = d.textlength(jnom, font=fn)
-        nx = max(14.0, min(L - 14.0 - wn, px - wn / 2))
+        bord_droit = (x_br_p + 4) if a_banc else (L - 14)
+        nx = max(12.0, min(bord_droit - wn, px - wn / 2))
         for ox, oy in ((-2, 0), (2, 0), (0, -2), (0, 2), (2, 3)):
             d.text((nx + ox, ny + oy), jnom, font=fn, fill=(4, 8, 16))
         d.text((nx, ny), jnom, font=fn, fill=(255, 255, 255))
