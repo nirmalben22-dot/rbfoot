@@ -329,6 +329,16 @@ class Actualites:
         mots_cles = p.get("mots_cles") if isinstance(p.get("mots_cles"), list) else []
         auteur_citation = str(p.get("auteur_citation") or "").strip()
         sujet_photo = str(p.get("sujet_photo") or "").strip() or auteur_citation
+        # Anti-doublon : évite de republier 2 fois sur le même joueur dans les 4 dernières heures
+        if sujet_photo and len(sujet_photo) >= 4:
+            nom_cle = re.sub(r"[^a-z0-9à-ÿ ]", " ", sujet_photo.lower()).strip()
+            limite_dup = maintenant() - 4 * 3600
+            for h in self.etat.d.get("historique") or []:
+                if h.get("genre") == "actu" and h.get("t", 0) >= limite_dup:
+                    res_bas = re.sub(r"[^a-z0-9à-ÿ ]", " ", (h.get("resume") or "").lower())
+                    if nom_cle in res_bas:
+                        log.info("Actualités : doublon récent ignoré pour « %s ».", sujet_photo)
+                        return
         club_photo = str(p.get("club_photo") or "").strip()
         portrait_civil = bool(p.get("portrait_civil"))
         autoriser_archive = bool(p.get("autoriser_archive"))
@@ -400,5 +410,6 @@ class Actualites:
             log.warning("Actualités : publication temporairement impossible : %s", e)
             return
         self.etat.incrementer("actus_publiees")
-        self.etat.ajouter_historique("actu", f"{titre} ({a['source']})")
+        prefixe_sujet = f"{sujet_photo} — " if sujet_photo and sujet_photo.lower() not in titre.lower() else ""
+        self.etat.ajouter_historique("actu", f"{prefixe_sujet}{titre} ({a['source']})")
         self.etat.sauver()

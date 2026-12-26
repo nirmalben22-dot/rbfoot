@@ -462,26 +462,19 @@ def carte_actu(
 
 
 def _ajuster_photo_propre(photo: Image.Image) -> Image.Image:
-    """Conserve le cadrage naturel de la photo (sans JAMAIS couper les côtés sur les photos 16:9 / 3:2 / 4:3).
-    - Paysage/carré/portrait standard (ratio 0.78 à 1.95) : gardé intégralement, redimensionné proprement en HD.
-    - Très vertical (ratio < 0.78) : centré dans un cadre 4:5 (1080x1350) avec bandes assorties.
-    - Très panoramique (ratio > 1.95) : recadré doucement en 16:9 (1280x720).
+    """Envoie la photo propre bord à bord (ZÉRO bande noire sur les côtés, ZÉRO rognage sur les paysages).
+    - Ratio >= 0.78 (4:5, 1:1, 4:3, 3:2, 16:9) : 100 % de l'image conservée intacte, bord à bord en HD.
+    - Photo extrêmement haute (ratio < 0.78) : léger cadrage plein cadre 4:5 centré sur le visage (zéro bande noire).
     """
     rgb = photo.convert("RGB")
     w, h = rgb.width, max(1, rgb.height)
     ratio = w / h
 
     if ratio < 0.78:
-        # Photo très verticale : centrée en entier dans un cadre 4:5 sans rien couper
-        tw, th = 1080, 1350
-        fond = ImageOps.fit(rgb, (tw, th), centering=(0.5, 0.25))
-        voile = Image.new("RGBA", (tw, th), (8, 12, 20, 215))
-        base = Image.alpha_composite(fond.convert("RGBA"), voile).convert("RGB")
-        avant = ImageOps.contain(rgb, (tw, th))
-        base.paste(avant, ((tw - avant.width) // 2, (th - avant.height) // 2))
-        return base
+        # Plein cadre 4:5 centré sur le haut (visage préservé, aucune bande noire sur les côtés)
+        return ImageOps.fit(rgb, (1080, 1350), centering=(0.5, 0.18))
 
-    # AUCUN recadrage : on garde 100 % de l'image d'origine intacte en HD
+    # AUCUN recadrage et AUCUNE bande : 100 % de l'image d'origine intacte bord à bord
     cible_largeur = 1080 if ratio <= 1.2 else 1200
     if w > cible_largeur or w < 900:
         nouv_h = max(1, int(round(h * (cible_largeur / w))))
