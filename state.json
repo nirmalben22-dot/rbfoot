@@ -1186,12 +1186,16 @@
   "7b2e729ad113691a",
   "f7dad9346701dd52",
   "146c4aa217b63f83",
-  "f0eb31915294dd7e"
+  "f0eb31915294dd7e",
+  "0a3783c037fa3e36",
+  "77145fe1d517117e",
+  "6fa2173510dd4478",
+  "c039898d53343b76"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 40
+   "n": 41
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1206,18 +1210,20 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798303670.5824971,
- "dernier_passage_actus": 1798303433.0095162,
+ "dernier_appel_direct": 1798303982.5915494,
+ "dernier_passage_actus": 1798304027.0640023,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
-   "Chance|Big Miss|84|None|102368|"
+   "Chance|Big Miss|84|None|102368|",
+   "Chance|Post|90|4|194115|"
   ],
   "401878734": [
    "Goal|Normal Goal|6|None|328011|331",
    "Chance|Big Miss|19|None|387655|",
    "Goal|Normal Goal|50|None|328011|331",
-   "Goal|Normal Goal|57|None|387655|331"
+   "Goal|Normal Goal|57|None|387655|331",
+   "Goal|Normal Goal|90|None|304242|331"
   ],
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1226,7 +1232,8 @@
   ],
   "401879196": [
    "Chance|Big Miss|18|None|283086|",
-   "Chance|Big Miss|18|None|256607|"
+   "Chance|Big Miss|18|None|256607|",
+   "Chance|Crossbar|88|None|230963|"
   ],
   "401879197": [
    "Goal|Normal Goal|41|None|318090|366",
@@ -1236,26 +1243,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le verdict final pour Manchester City attendu dès janvier (L'Équipe)",
-   "t": 1797908225
-  },
-  {
-   "genre": "actu",
-   "resume": "Hicham Boudaoui sur le point de quitter Nice pour Monaco (L'Équipe)",
-   "t": 1797960796
-  },
-  {
-   "genre": "actu",
-   "resume": "Six membres de l équipe médicale de Maradona reconnus coupables (BBC Sport)",
-   "t": 1797960802
-  },
-  {
-   "genre": "actu",
-   "resume": "Vinicius Junior se confie sur sa période difficile au Real Madrid (Foot Mercato)",
-   "t": 1797978467
-  },
   {
    "genre": "actu",
    "resume": "Le FC Barcelone revoit son prix et ouvre la porte pour Alejandro Balde (Foot Mercato)",
@@ -1635,6 +1622,26 @@
    "genre": "direct",
    "resume": "😱🔥 QUEL RATÉ ! Thierno Barry (Everton) manque une ÉNORME occasion à bout portant (86') ! Everton-Sunderland",
    "t": 1798303580
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Yasin Ayari fait trembler les filets (90') ! Fulham-Brighton & Hove Albion",
+   "t": 1798303829
+  },
+  {
+   "genre": "direct",
+   "resume": "😱🔥 LA BARRE TRANSVERSALE ! Issa Diop (Ipswich Town) était tout proche du but (88') ! Ipswich Town-Brentford",
+   "t": 1798303838
+  },
+  {
+   "genre": "direct",
+   "resume": "😱🔥 LE POTEAU ! Dominic Solanke (Tottenham Hotspur) trouve le montant (90+4') ! Tottenham Hotspur-AFC Bournemouth",
+   "t": 1798303937
+  },
+  {
+   "genre": "actu",
+   "resume": "Accueil de star pour Jules Koundé en vacances au Bénin (RMC Sport)",
+   "t": 1798304034
   }
  ],
  "matchs": {
@@ -1646,7 +1653,7 @@
    "envoi_publie": true,
    "espn_slug": "eng.1",
    "league_id": 39,
-   "occasions_publiees": 1,
+   "occasions_publiees": 2,
    "suivi": true
   },
   "401878732": {
@@ -1692,6 +1699,7 @@
    "envoi_publie": true,
    "espn_slug": "eng.1",
    "league_id": 39,
+   "occasions_publiees": 1,
    "suivi": true
   },
   "401879197": {
@@ -2160,6 +2168,11 @@
    "resume": "Que devient Edinson Cavani toujours sans club a 39 ans (RMC Sport)",
    "sujet": "Edinson Cavani",
    "t": 1798303439
+  },
+  {
+   "resume": "Accueil de star pour Jules Koundé en vacances au Bénin (RMC Sport)",
+   "sujet": "Jules Koundé",
+   "t": 1798304034
   }
  ],
  "programme_jour": "2026-12-26",
