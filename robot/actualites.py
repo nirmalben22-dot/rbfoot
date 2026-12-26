@@ -468,6 +468,18 @@ class Actualites:
             post_id = self.pub.publier(image, texte)
             if self.c.get("premier_commentaire_debat", True) and commentaire_debat and etiquette not in ("SCANDALE", "BLESSURE"):
                 self.pub.commenter(post_id, commentaire_debat)
+            cfg_st = self.cfg.get("stories") or {}
+            if (
+                cfg_st.get("actif", True)
+                and cfg_st.get("inclure_actus", True)
+                and self.etat.compteur("stories_publiees") < int(cfg_st.get("max_par_jour", 15))
+            ):
+                try:
+                    img_st = visuels.carte_story(DOSSIER_SORTIE, self.page, image, etiquette, titre)
+                    if self.pub.publier_story(img_st):
+                        self.etat.incrementer("stories_publiees")
+                except Exception as e:  # noqa: BLE001
+                    log.warning("Story actu ignorée : %s", e)
         except ErreurCritique as e:
             log.error("Actualités : publication refusée : %s", e)
             self.pub.erreurs_critiques.append(str(e))

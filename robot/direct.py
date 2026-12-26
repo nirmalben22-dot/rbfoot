@@ -234,6 +234,7 @@ class Direct:
         try:
             image = visuels.carte_programme(DOSSIER_SORTIE, self.page, date_fr, top)
             self.pub.publier(image, texte)
+            self._publier_en_story(image, "AU PROGRAMME", f"Les affiches du {date_fr}")
         except ErreurCritique as e:
             log.error("Programme du jour refusé : %s", e)
             self.pub.erreurs_critiques.append(str(e))
@@ -311,6 +312,7 @@ class Direct:
                     logos=self.c.get("logos_des_clubs", True),
                 )
                 self.pub.publier(image, texte)
+                self._publier_en_story(image, "COMPO", f"{dom['nom']} - {ext['nom']}")
             except ErreurCritique as e:
                 log.error("Compo officielle refusée : %s", e)
                 self.pub.erreurs_critiques.append(str(e))
@@ -517,6 +519,7 @@ class Direct:
             post_id = self.pub.publier(image, texte)
             if commentaire and self.cfg.get("actualites", {}).get("premier_commentaire_debat", True):
                 self.pub.commenter(post_id, commentaire)
+            self._publier_en_story(image, "DIRECT", f"{titre} · {dom['nom']} {_score(m)} {ext['nom']}")
         except ErreurCritique as e:
             log.error("Publication refusée (%s) : %s", titre, e)
             self.pub.erreurs_critiques.append(str(e))
@@ -526,3 +529,16 @@ class Direct:
             return
         self.etat.ajouter_historique("direct", texte.splitlines()[0] + " " + f"{dom['nom']}-{ext['nom']}")
         self.etat.sauver()
+
+    def _publier_en_story(self, image, etiquette: str, titre: str) -> None:
+        cfg_st = self.cfg.get("stories") or {}
+        if not (cfg_st.get("actif", True) and cfg_st.get("inclure_direct", True)):
+            return
+        if self.etat.compteur("stories_publiees") >= int(cfg_st.get("max_par_jour", 15)):
+            return
+        try:
+            img_st = visuels.carte_story(DOSSIER_SORTIE, self.page, image, etiquette, titre)
+            if self.pub.publier_story(img_st):
+                self.etat.incrementer("stories_publiees")
+        except Exception as e:  # noqa: BLE001
+            log.warning("Story direct ignorée : %s", e)

@@ -9,7 +9,7 @@ import textwrap
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 from .base import DOSSIER_POLICES
 from .services import UA, UA_WIKI
@@ -836,5 +836,80 @@ def carte_quiz_joueur(
     _centrer(d, taille - 64, page.get("nom", "").upper(), _texte(34, 800), accent)
 
     chemin = _nom_fichier(dossier, "quiz_joueur", "|".join(clubs), "|".join(indices))
+    img.save(chemin, "PNG", optimize=True)
+    return chemin
+
+
+def carte_story(
+    dossier: Path,
+    page: dict,
+    image_source: Path,
+    etiquette: str,
+    titre: str,
+) -> Path:
+    """Crée une Story Facebook 9:16 (1080x1920) propre à partir du visuel du post (photo entière non coupée)."""
+    sw, sh = 1080, 1920
+    fond = _hex(page.get("couleur_fond"))
+    accent = _hex(page.get("couleur_accent"), (0, 230, 118))
+    etiquette = (etiquette or "ACTU").upper()
+    libelle = LIBELLES_ETIQUETTES.get(etiquette, etiquette)
+    coul_badge = ETIQUETTES.get(etiquette, accent)
+
+    src = Image.open(image_source).convert("RGB")
+    # Arrière-plan flouté et assombri issu de la photo du post
+    bg = ImageOps.fit(src, (sw, sh), centering=(0.5, 0.3)).filter(ImageFilter.GaussianBlur(radius=28))
+    voile = Image.new("RGBA", (sw, sh), (fond[0], fond[1], fond[2], 195))
+    img = Image.alpha_composite(bg.convert("RGBA"), voile).convert("RGB")
+    d = ImageDraw.Draw(img)
+
+    # Barre supérieure + signature marque + badge catégorie (zone sûre Story : sous y=150)
+    d.rectangle([0, 0, sw, 14], fill=accent)
+    nom_page = _sans_emoji(page.get("nom", "")).upper()
+    if nom_page:
+        _centrer(d, 130, nom_page, _texte(36, 800), accent)
+
+    fe = _texte(34, 800)
+    wb = d.textlength(libelle, font=fe)
+    bx = int((sw - (wb + 56)) / 2)
+    d.rounded_rectangle([bx, 195, bx + int(wb) + 56, 260], radius=32, fill=coul_badge)
+    coul_txt_badge = (10, 14, 24) if etiquette in ("DECLARATION", "RUMEUR", "DIRECT", "ACTU") else (255, 255, 255)
+    d.text((bx + 28, 206), libelle, font=fe, fill=coul_txt_badge)
+
+    # Photo du post ENTIÈRE (ImageOps.contain = zéro pixel coupé !) dans un cadre arrondi
+    zone_w, zone_h = sw - 96, 980
+    cadre_photo = ImageOps.contain(src, (zone_w, zone_h))
+    px = (sw - cadre_photo.width) // 2
+    py = 310 + (zone_h - cadre_photo.height) // 2
+
+    # Cadre arrondi + fine bordure lumineuse
+    masque = Image.new("L", cadre_photo.size, 0)
+    ImageDraw.Draw(masque).rounded_rectangle([0, 0, cadre_photo.width - 1, cadre_photo.height - 1], radius=28, fill=255)
+    img.paste(cadre_photo, (px, py), masque)
+    d.rounded_rectangle([px - 2, py - 2, px + cadre_photo.width + 2, py + cadre_photo.height + 2], radius=30, outline=(255, 255, 255), width=3)
+
+    # Titre / accroche sous la photo (zone y = py + h + 45 jusqu'à 1730)
+    titre_propre = _sans_emoji(titre).upper()
+    if titre_propre:
+        y_deb = max(py + cadre_photo.height + 48, 1320)
+        h_dispo = max(160, 1710 - y_deb)
+        lignes, f, taille = [titre_propre], _titre(56), 56
+        for taille in (84, 74, 66, 58, 52, 46):
+            f = _titre(taille)
+            largeur_car = d.textlength("M", font=f) * 0.62
+            lignes = textwrap.wrap(titre_propre, max(10, int((sw - 120) / largeur_car)))
+            if len(lignes) * taille * 1.14 <= h_dispo and all(d.textlength(li, font=f) <= sw - 120 for li in lignes):
+                break
+        y_t = y_deb
+        for li in lignes[:4]:
+            w_li = d.textlength(li, font=f)
+            d.text(((sw - w_li) / 2 + 3, y_t + 3), li, font=f, fill=(0, 0, 0))
+            d.text(((sw - w_li) / 2, y_t), li, font=f, fill=(255, 255, 255))
+            y_t += int(taille * 1.14)
+
+    # Bandeau bas incitatif (zone sûre au-dessus de la barre réponse Story)
+    d.rounded_rectangle([140, 1740, sw - 140, 1815], radius=37, fill=accent)
+    _centrer(d, 1758, "VOIR LE POST SUR LA PAGE", _texte(30, 800), fond)
+
+    chemin = _nom_fichier(dossier, "story", image_source.name, etiquette, titre_propre)
     img.save(chemin, "PNG", optimize=True)
     return chemin

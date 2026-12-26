@@ -187,6 +187,15 @@ actualites:
     - { nom: "OptaJean",            recherche: '"OptaJean" OR "selon Opta"', langue: fr }
 
 # ---------------------------------------------------------------------
+#  STORIES FACEBOOK AUTOMATIQUES (format 9:16)
+# ---------------------------------------------------------------------
+stories:
+  actif: true
+  max_par_jour: 15                # garde votre cercle Story actif 24h/24 sans fatiguer les abonnés
+  inclure_actus: true             # partage automatiquement les actus en Story 9:16
+  inclure_direct: true            # partage buts, scores finaux, compos et programme du jour en Story
+
+# ---------------------------------------------------------------------
 #  QUIZ QUOTIDIEN INTERACTIF (format record de commentaires sur FA)
 # ---------------------------------------------------------------------
 quiz:

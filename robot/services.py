@@ -947,3 +947,40 @@ class Publieur:
                 log.warning("1er commentaire ignoré (HTTP %s) : %s", r.status_code, r.text[:150])
         except requests.RequestException as e:
             log.warning("1er commentaire réseau ignoré : %s", e)
+
+    def publier_story(self, image: Path) -> str | None:
+        """Publie une image 9:16 en Story Facebook de la page (flux officiel en 2 étapes)."""
+        if self.test:
+            log.info("[TEST, Story non publiée] %s", image.name)
+            return "test-story"
+        try:
+            # Étape 1 : téléversement de la photo en mode non publié (published=false)
+            with open(image, "rb") as f:
+                r1 = requests.post(
+                    f"https://graph.facebook.com/{self.version}/{self.page_id}/photos",
+                    data={"published": "false", "access_token": self.jeton},
+                    files={"source": (image.name, f, "image/png")},
+                    timeout=60,
+                )
+            d1 = r1.json() if r1.content else {}
+            photo_id = d1.get("id")
+            if r1.status_code != 200 or not photo_id:
+                log.warning("Story étape 1 ignorée (HTTP %s) : %s", r1.status_code, str(d1)[:180])
+                return None
+
+            # Étape 2 : publication officielle en Story via /{page_id}/photo_stories
+            r2 = requests.post(
+                f"https://graph.facebook.com/{self.version}/{self.page_id}/photo_stories",
+                data={"photo_id": photo_id, "access_token": self.jeton},
+                timeout=30,
+            )
+            d2 = r2.json() if r2.content else {}
+            if r2.status_code == 200 and (d2.get("success") or d2.get("post_id")):
+                sid = str(d2.get("post_id") or photo_id)
+                log.info("Publié en Story Facebook (%s) : %s", sid, image.name)
+                return sid
+            log.warning("Story étape 2 ignorée (HTTP %s) : %s", r2.status_code, str(d2)[:180])
+            return None
+        except Exception as e:  # noqa: BLE001 — ne doit jamais bloquer le robot
+            log.warning("Story temporairement impossible : %s", e)
+            return None
