@@ -1194,14 +1194,14 @@
   },
   "compos_publiees": {
    "jour": "2026-12-26",
-   "n": 1
+   "n": 2
   },
   "stories_publiees": {
    "jour": "2026-12-26",
    "n": 15
   }
  },
- "dernier_appel_direct": 1798302773.214957,
+ "dernier_appel_direct": 1798303080.2378542,
  "dernier_passage_actus": 1798302815.4525237,
  "evenements_vus": {
   "401878731": [
@@ -1229,11 +1229,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le coup de gueule historique d'Aurelio De Laurentiis (L'Équipe)",
-   "t": 1797811165
-  },
   {
    "genre": "actu",
    "resume": "José Mourinho pousse un nouveau coup de gueule sur l'arbitrage (Foot Mercato)",
@@ -1628,6 +1623,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Noah Sadiki fait trembler les filets (70') ! Everton-Sunderland",
    "t": 1798302637
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Hull City-Liverpool",
+   "t": 1798302943
   }
  ],
  "matchs": {
@@ -1651,6 +1651,7 @@
   "401878733": {
    "affiche": "Hull City - Liverpool",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798306200,
    "espn_slug": "eng.1",
    "league_id": 39
