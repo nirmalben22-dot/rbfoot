@@ -1154,12 +1154,20 @@
   "e38152bac5737c40",
   "0bd1b945afdbbc98",
   "12e09633e6e9d1ab",
-  "da1b463352620ced"
+  "da1b463352620ced",
+  "81e21bc5b5cb5767",
+  "7e94c0c9ee52f943",
+  "2e85d01318aee9bf",
+  "f669bbe53c6a5d50",
+  "01155d12788006cb",
+  "288eb375d2fc35e3",
+  "767d31835103af8d",
+  "be57cbc17070df84"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 36
+   "n": 37
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1174,8 +1182,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798299781.6690989,
- "dernier_passage_actus": 1798300006.678406,
+ "dernier_appel_direct": 1798300608.2366595,
+ "dernier_passage_actus": 1798300833.5846841,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367"
@@ -1189,17 +1197,15 @@
    "Goal|Own Goal|28|None|30116|362",
    "Chance|Post|66|None|281125|"
   ],
-  "401879196": [],
+  "401879196": [
+   "Chance|Big Miss|18|None|283086|",
+   "Chance|Big Miss|18|None|256607|"
+  ],
   "401879197": [
    "Goal|Normal Goal|41|None|318090|366"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Lucas Hernandez désigne le PSG comme son meilleur club (Foot Mercato)",
-   "t": 1797728933
-  },
   {
    "genre": "actu",
    "resume": "Antony poursuivi par la justice brésilienne pour violences (RMC Sport)",
@@ -1594,6 +1600,11 @@
    "genre": "actu",
    "resume": "Diogo Costa ouvre la porte au retour de Cristiano Ronaldo (Record)",
    "t": 1798300014
+  },
+  {
+   "genre": "actu",
+   "resume": "Unai Emery confirme les envies de départ d'Alejandro Garnacho (Foot Mercato)",
+   "t": 1798300839
   }
  ],
  "matchs": {
@@ -2096,6 +2107,11 @@
    "resume": "Diogo Costa ouvre la porte au retour de Cristiano Ronaldo (Record)",
    "sujet": "Diogo Costa",
    "t": 1798300014
+  },
+  {
+   "resume": "Unai Emery confirme les envies de départ d'Alejandro Garnacho (Foot Mercato)",
+   "sujet": "Alejandro Garnacho",
+   "t": 1798300839
   }
  ],
  "programme_jour": "2026-12-26",
