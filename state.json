@@ -1271,7 +1271,12 @@
   "ce5e32486971ebf1",
   "45a7c3c8d83ffff7",
   "8f5473f8def96ee7",
-  "a52768c805fadbae"
+  "a52768c805fadbae",
+  "ef20cbd687eb33dc",
+  "0e10fabb9d34c11e",
+  "8171bb6ffb11c28b",
+  "2c99b8b629e11b6a",
+  "9ebb52427e06574a"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1291,8 +1296,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798309069.6103716,
- "dernier_passage_actus": 1798308805.5772772,
+ "dernier_appel_direct": 1798309363.4630206,
+ "dernier_passage_actus": 1798309407.9976835,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -2285,7 +2290,7 @@
   }
  ],
  "programme_jour": "2026-12-26",
- "programme_maj": 1798287623.414374,
+ "programme_maj": 1798309228.1021245,
  "programme_publie_jour": "2026-12-26",
  "programme_source": "espn"
 }
