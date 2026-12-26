@@ -838,12 +838,17 @@
   "0e950fbe65593b1e",
   "11da82a651f05665",
   "1a8db1b878eb1b50",
-  "e9bb41e700929b17"
+  "e9bb41e700929b17",
+  "92c8db81aad8cd56",
+  "024647153da59ffe",
+  "e1fa68a3f70cb47c",
+  "2fcb10c8a7522feb",
+  "3fa549c4147e4d70"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 11
+   "n": 12
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -851,11 +856,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-26",
-   "n": 2
+   "n": 3
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798261671.0354264,
+ "dernier_passage_actus": 1798262267.548176,
  "evenements_vus": {},
  "historique": [
   {
@@ -1167,6 +1172,11 @@
    "genre": "actu",
    "resume": "Fikayo Tomori reste au Milan jusqu'à la fin de la saison (Tu Futbolero)",
    "t": 1798259203
+  },
+  {
+   "genre": "actu",
+   "resume": "Cristiano Ronaldo vise le cap historique des 1010 buts en carrière (Zamin.uz)",
+   "t": 1798262284
   }
  ],
  "matchs": {
@@ -1530,6 +1540,11 @@
    "resume": "Fikayo Tomori reste au Milan jusqu'à la fin de la saison (Tu Futbolero)",
    "sujet": "Fikayo Tomori",
    "t": 1798259203
+  },
+  {
+   "resume": "Cristiano Ronaldo vise le cap historique des 1010 buts en carrière (Zamin.uz)",
+   "sujet": "Cristiano Ronaldo",
+   "t": 1798262284
   }
  ],
  "programme_jour": "2026-12-26",
