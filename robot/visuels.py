@@ -166,15 +166,18 @@ def _logo(url: str | None, nom: str, taille: int, accent) -> Image.Image:
         img = _CACHE_LOGOS[url]
     if img is not None:
         return ImageOps.contain(img, (taille, taille))
-    # Pas de logo : pastille avec les initiales
+    # Pas de logo : pastille contrastée avec les initiales
     p = Image.new("RGBA", (taille, taille), (0, 0, 0, 0))
     d = ImageDraw.Draw(p)
-    d.ellipse([0, 0, taille - 1, taille - 1], fill=(255, 255, 255, 30), outline=accent, width=6)
+    c_bord = accent if isinstance(accent, tuple) and len(accent) >= 3 else (255, 255, 255)
+    c_fond = c_bord[:3] + (230,)
+    c_txt = (16, 22, 34) if (0.299 * c_bord[0] + 0.587 * c_bord[1] + 0.114 * c_bord[2]) > 158 else (255, 255, 255)
+    d.ellipse([0, 0, taille - 1, taille - 1], fill=c_fond, outline=(255, 255, 255, 220), width=5)
     initiales = "".join(m[0] for m in re.findall(r"[A-Za-zÀ-ÿ]+", nom)[:3]).upper() or "?"
     f = _titre(int(taille * 0.38))
     w = d.textlength(initiales, font=f)
     bb = d.textbbox((0, 0), initiales, font=f)
-    d.text(((taille - w) / 2, (taille - (bb[3] - bb[1])) / 2 - bb[1]), initiales, font=f, fill=(255, 255, 255))
+    d.text(((taille - w) / 2, (taille - (bb[3] - bb[1])) / 2 - bb[1]), initiales, font=f, fill=c_txt)
     return p
 
 
@@ -563,6 +566,212 @@ def carte_programme(
 
 
 
+# Couleurs officielles (primaire, secondaire) des grands clubs et sélections
+_COULEURS_CLUBS: dict[str, tuple[tuple[int, int, int], tuple[int, int, int]]] = {
+    # Liga
+    "real madrid": ((242, 245, 250), (212, 175, 55)),
+    "barcelona": ((0, 77, 152), (165, 0, 68)),
+    "barcelone": ((0, 77, 152), (165, 0, 68)),
+    "atletico madrid": ((203, 53, 36), (28, 43, 99)),
+    "atlético": ((203, 53, 36), (28, 43, 99)),
+    "sevilla": ((240, 242, 246), (212, 27, 42)),
+    "valencia": ((242, 244, 248), (242, 121, 0)),
+    "villarreal": ((250, 212, 20), (0, 81, 158)),
+    "athletic": ((210, 24, 38), (255, 255, 255)),
+    "real sociedad": ((0, 103, 177), (255, 255, 255)),
+    "betis": ((0, 149, 76), (255, 255, 255)),
+    # Ligue 1
+    "paris saint-germain": ((0, 46, 93), (218, 41, 28)),
+    "psg": ((0, 46, 93), (218, 41, 28)),
+    "marseille": ((0, 158, 224), (255, 255, 255)),
+    "lyon": ((242, 245, 250), (20, 56, 127)),
+    "monaco": ((218, 26, 46), (255, 255, 255)),
+    "lille": ((224, 30, 42), (17, 34, 77)),
+    "lens": ((245, 200, 0), (208, 24, 36)),
+    "rennes": ((216, 28, 36), (20, 20, 24)),
+    "nice": ((208, 22, 34), (20, 20, 24)),
+    "strasbourg": ((0, 114, 188), (255, 255, 255)),
+    "nantes": ((245, 212, 18), (0, 138, 68)),
+    # Premier League
+    "arsenal": ((218, 20, 28), (255, 255, 255)),
+    "liverpool": ((200, 16, 46), (252, 209, 22)),
+    "manchester city": ((78, 158, 218), (255, 255, 255)),
+    "manchester united": ((208, 24, 30), (255, 205, 0)),
+    "chelsea": ((3, 70, 148), (255, 255, 255)),
+    "tottenham": ((240, 244, 250), (19, 34, 87)),
+    "newcastle": ((24, 28, 34), (255, 255, 255)),
+    "aston villa": ((103, 14, 54), (149, 191, 229)),
+    "west ham": ((122, 38, 58), (27, 177, 231)),
+    "brighton": ((0, 87, 184), (255, 255, 255)),
+    "bournemouth": ((198, 24, 34), (24, 24, 28)),
+    "leeds": ((246, 246, 248), (29, 66, 138)),
+    "everton": ((0, 51, 153), (255, 255, 255)),
+    "nottingham": ((214, 24, 42), (255, 255, 255)),
+    "crystal palace": ((27, 69, 143), (196, 18, 46)),
+    "fulham": ((242, 244, 248), (24, 24, 28)),
+    "wolverhampton": ((245, 168, 15), (24, 24, 28)),
+    "wolves": ((245, 168, 15), (24, 24, 28)),
+    "brentford": ((210, 24, 36), (255, 255, 255)),
+    "sunderland": ((214, 24, 36), (255, 255, 255)),
+    "burnley": ((108, 29, 69), (153, 214, 234)),
+    # Bundesliga
+    "bayern": ((216, 18, 46), (255, 255, 255)),
+    "dortmund": ((250, 216, 16), (20, 20, 22)),
+    "leverkusen": ((212, 20, 32), (22, 22, 26)),
+    "leipzig": ((242, 244, 248), (216, 18, 52)),
+    "frankfurt": ((208, 22, 32), (22, 22, 26)),
+    "stuttgart": ((242, 244, 248), (218, 28, 36)),
+    # Serie A
+    "inter": ((1, 32, 132), (20, 24, 32)),
+    "ac milan": ((204, 18, 28), (20, 20, 24)),
+    "milan": ((204, 18, 28), (20, 20, 24)),
+    "juventus": ((22, 24, 28), (255, 255, 255)),
+    "napoli": ((18, 142, 212), (255, 255, 255)),
+    "roma": ((142, 28, 44), (240, 188, 66)),
+    "lazio": ((118, 182, 226), (255, 255, 255)),
+    "atalanta": ((26, 94, 178), (20, 22, 28)),
+    "fiorentina": ((92, 42, 148), (255, 255, 255)),
+    # Autres Europe + Arabie Saoudite + MLS
+    "ajax": ((242, 244, 248), (208, 24, 36)),
+    "psv": ((214, 24, 34), (255, 255, 255)),
+    "feyenoord": ((210, 24, 34), (22, 22, 26)),
+    "benfica": ((212, 20, 32), (255, 255, 255)),
+    "porto": ((0, 74, 152), (255, 255, 255)),
+    "sporting": ((0, 128, 76), (255, 255, 255)),
+    "galatasaray": ((182, 24, 34), (248, 184, 20)),
+    "fenerbahce": ((18, 44, 108), (250, 214, 16)),
+    "fenerbahçe": ((18, 44, 108), (250, 214, 16)),
+    "besiktas": ((24, 26, 30), (255, 255, 255)),
+    "al nassr": ((250, 212, 16), (0, 62, 142)),
+    "al-nassr": ((250, 212, 16), (0, 62, 142)),
+    "al hilal": ((0, 72, 164), (255, 255, 255)),
+    "al-hilal": ((0, 72, 164), (255, 255, 255)),
+    "al ittihad": ((245, 204, 16), (20, 20, 24)),
+    "al-ittihad": ((245, 204, 16), (20, 20, 24)),
+    "al ahli": ((0, 132, 74), (255, 255, 255)),
+    "al-ahli": ((0, 132, 74), (255, 255, 255)),
+    "inter miami": ((236, 132, 168), (24, 24, 28)),
+    # Sélections nationales
+    "france": ((0, 42, 118), (236, 40, 56)),
+    "maroc": ((182, 28, 36), (0, 112, 62)),
+    "morocco": ((182, 28, 36), (0, 112, 62)),
+    "senegal": ((0, 134, 68), (250, 216, 28)),
+    "sénégal": ((0, 134, 68), (250, 216, 28)),
+    "algeria": ((0, 112, 60), (255, 255, 255)),
+    "algérie": ((0, 112, 60), (255, 255, 255)),
+    "ivory coast": ((236, 122, 18), (0, 146, 84)),
+    "côte d'ivoire": ((236, 122, 18), (0, 146, 84)),
+    "cameroon": ((0, 124, 78), (248, 208, 28)),
+    "cameroun": ((0, 124, 78), (248, 208, 28)),
+    "nigeria": ((0, 135, 81), (255, 255, 255)),
+    "egypt": ((196, 22, 36), (24, 24, 28)),
+    "guinea": ((206, 22, 38), (250, 212, 24)),
+    "guinée": ((206, 22, 38), (250, 212, 24)),
+    "brazil": ((248, 212, 20), (0, 146, 62)),
+    "argentina": ((104, 174, 228), (255, 255, 255)),
+    "spain": ((186, 20, 32), (246, 196, 24)),
+    "portugal": ((182, 20, 34), (0, 112, 58)),
+    "england": ((242, 245, 250), (206, 20, 38)),
+    "germany": ((242, 245, 250), (24, 26, 30)),
+    "italy": ((0, 96, 178), (255, 255, 255)),
+    "netherlands": ((236, 112, 16), (255, 255, 255)),
+    "belgium": ((198, 20, 34), (250, 210, 22)),
+}
+
+
+def _luminance(rgb: tuple[int, int, int]) -> float:
+    return 0.299 * rgb[0] + 0.587 * rgb[1] + 0.114 * rgb[2]
+
+
+def _distance_rgb(a: tuple[int, int, int], b: tuple[int, int, int]) -> float:
+    return ((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2 + (a[2] - b[2]) ** 2) ** 0.5
+
+
+def _ajuster_rgb(rgb: tuple[int, int, int], facteur: float) -> tuple[int, int, int]:
+    return tuple(max(0, min(255, int(c * facteur))) for c in rgb)
+
+
+def _texte_contraste(fond_rgb: tuple[int, int, int]) -> tuple[int, int, int]:
+    return (16, 22, 34) if _luminance(fond_rgb) > 158 else (255, 255, 255)
+
+
+def _hex_valide(c: str | None) -> tuple[int, int, int] | None:
+    s = (c or "").strip().lstrip("#")
+    if len(s) != 6 or not re.fullmatch(r"[0-9a-fA-F]{6}", s):
+        return None
+    return tuple(int(s[i : i + 2], 16) for i in (0, 2, 4))
+
+
+def _couleur_depuis_logo(logo_img: Image.Image | None) -> tuple[int, int, int] | None:
+    """Extrait la couleur chromatique dominante du blason si ESPN ne fournit pas de couleur."""
+    if logo_img is None:
+        return None
+    try:
+        mini = logo_img.convert("RGBA").resize((48, 48), Image.Resampling.BILINEAR)
+        buckets: dict[tuple[int, int, int], list[int]] = {}
+        for r, g, b, a in mini.getdata():
+            if a < 160:
+                continue
+            sat = max(r, g, b) - min(r, g, b)
+            lum = _luminance((r, g, b))
+            # Ignore le pur blanc/noir/gris si le logo contient de vraies couleurs
+            if sat < 28 or lum > 240 or lum < 18:
+                continue
+            cle = (r // 24, g // 24, b // 24)
+            acc = buckets.setdefault(cle, [0, 0, 0, 0])
+            acc[0] += r
+            acc[1] += g
+            acc[2] += b
+            acc[3] += 1
+        if not buckets:
+            return None
+        meilleur = max(buckets.values(), key=lambda x: x[3])
+        n = meilleur[3]
+        return (meilleur[0] // n, meilleur[1] // n, meilleur[2] // n)
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _couleurs_equipe(equipe: dict, logo_img: Image.Image | None, defaut: tuple[int, int, int]) -> tuple[tuple[int, int, int], tuple[int, int, int]]:
+    """Retourne (primaire, secondaire) aux vraies couleurs du club (catalogue -> ESPN -> logo)."""
+    nom_bas = (equipe.get("nom") or "").lower().strip()
+    for cle, paire in _COULEURS_CLUBS.items():
+        if cle in nom_bas:
+            return paire
+
+    prim = _hex_valide(equipe.get("couleur"))
+    sec = _hex_valide(equipe.get("couleur_alt"))
+    if prim is None:
+        prim = _couleur_depuis_logo(logo_img) or defaut
+    if sec is None or _distance_rgb(prim, sec) < 55:
+        sec = (22, 34, 62) if _luminance(prim) > 160 else (245, 247, 252)
+    return prim, sec
+
+
+def _dessiner_degrade_colonne(
+    img: Image.Image,
+    x0: int,
+    x1: int,
+    y0: int,
+    y1: int,
+    primaire: tuple[int, int, int],
+) -> None:
+    """Remplit une moitié du visuel avec un dégradé studio riche aux couleurs du club."""
+    d = ImageDraw.Draw(img)
+    est_clair = _luminance(primaire) > 165
+    if est_clair:
+        c_haut = _ajuster_rgb(primaire, 1.02)
+        c_bas = tuple(max(0, int(c * 0.84)) for c in primaire)
+    else:
+        c_haut = _ajuster_rgb(primaire, 1.06)
+        c_bas = _ajuster_rgb(primaire, 0.38)
+    h_tot = max(1, y1 - y0)
+    for y in range(y0, y1):
+        k = (y - y0) / h_tot
+        c = tuple(int(c_haut[i] * (1 - k) + c_bas[i] * k) for i in range(3))
+        d.line([(x0, y), (x1, y)], fill=c)
+
+
 def carte_compo(
     dossier: Path,
     page: dict,
@@ -573,56 +782,165 @@ def carte_compo(
     compo_ext: dict,
     logos: bool = True,
 ) -> Path:
-    """Visuel 1080x1350 des compositions officielles (XI de départ des 2 équipes)."""
-    fond = _hex(page.get("couleur_fond"))
-    accent = _hex(page.get("couleur_accent"), (0, 230, 118))
-    img = _fond(fond, accent)
+    """Visuel 1080x1350 des compositions officielles aux VRAIES couleurs des 2 clubs (split duel)."""
+    t_logo = 104
+    prim_d, sec_d = _couleurs_equipe(dom, None, (24, 64, 138))
+    prim_e, sec_e = _couleurs_equipe(ext, None, (186, 26, 42))
+
+    lg_dom = _logo(dom.get("logo") if logos else None, dom.get("nom", ""), t_logo, sec_d)
+    lg_ext = _logo(ext.get("logo") if logos else None, ext.get("nom", ""), t_logo, sec_e)
+
+    # Si le club n'était ni dans le catalogue ni dans ESPN, raffine la couleur depuis le blason téléchargé
+    if dom.get("logo") and not dom.get("couleur") and not any(k in (dom.get("nom") or "").lower() for k in _COULEURS_CLUBS):
+        prim_d, sec_d = _couleurs_equipe(dom, lg_dom, (24, 64, 138))
+    if ext.get("logo") and not ext.get("couleur") and not any(k in (ext.get("nom") or "").lower() for k in _COULEURS_CLUBS):
+        prim_e, sec_e = _couleurs_equipe(ext, lg_ext, (186, 26, 42))
+
+    # Évite deux moitiés de la même couleur (ex. Arsenal vs Liverpool -> passe l'extérieur en maillot secondaire)
+    if _distance_rgb(prim_d, prim_e) < 95:
+        if _distance_rgb(prim_d, sec_e) >= 95:
+            prim_e, sec_e = sec_e, prim_e
+        else:
+            prim_e = (26, 32, 46) if _luminance(prim_d) > 80 else (238, 242, 248)
+
+    img = Image.new("RGB", (L, H), (10, 14, 22))
+    _dessiner_degrade_colonne(img, 0, L // 2, 0, H - 96, prim_d)
+    _dessiner_degrade_colonne(img, L // 2, L, 0, H - 96, prim_e)
+
+    # Rayons diagonaux subtils + blasons géants en filigrane dans chaque moitié
+    calque = Image.new("RGBA", (L, H), (0, 0, 0, 0))
+    dc = ImageDraw.Draw(calque)
+    for x in range(-H, L, 95):
+        dc.line([(x, H), (x + H, 0)], fill=(255, 255, 255, 10), width=24)
+
+    for lg_src, cx_wm in ((lg_dom, L // 4), (lg_ext, 3 * L // 4)):
+        if lg_src is not None:
+            wm = ImageOps.contain(lg_src.convert("RGBA"), (390, 390))
+            r_c, g_c, b_c, a_c = wm.split()
+            a_c = a_c.point(lambda v: int(v * 0.11))
+            wm = Image.merge("RGBA", (r_c, g_c, b_c, a_c))
+            calque.paste(wm, (int(cx_wm - wm.width / 2), 640), wm)
+
+    # Bandeau d'en-tête broadcast sombre et élégant
+    dc.rectangle([0, 12, L, 178], fill=(8, 12, 22, 228))
+    # Séparateur central discret entre les deux clubs
+    dc.line([(L // 2, 178), (L // 2, H - 96)], fill=(255, 255, 255, 65), width=3)
+
+    img = Image.alpha_composite(img.convert("RGBA"), calque).convert("RGB")
     d = ImageDraw.Draw(img)
 
-    _centrer(d, 40, competition.upper(), _texte(30, 700), (195, 208, 226))
-    _centrer(d, 78, "COMPO OFFICIELLE", _titre(102), accent)
+    # Liserés haut & bas aux couleurs respectives des 2 clubs
+    barre_d = sec_d if _luminance(prim_d) > 165 else prim_d
+    barre_e = sec_e if _luminance(prim_e) > 165 else prim_e
+    d.rectangle([0, 0, L // 2, 12], fill=barre_d)
+    d.rectangle([L // 2, 0, L, 12], fill=barre_e)
+    d.rectangle([0, 176, L // 2, 182], fill=barre_d)
+    d.rectangle([L // 2, 176, L, 182], fill=barre_e)
 
-    # En-têtes des 2 équipes + logos + formations
-    y_entete = 215
-    t_logo = 110
+    _centrer(d, 26, competition.upper(), _texte(26, 700), (200, 212, 228))
+    _centrer(d, 64, "COMPO OFFICIELLE", _titre(88), (255, 255, 255))
+
+    # Colonnes des 2 équipes
     colonnes = (
-        (dom, compo_dom, 44, L // 2 - 12),
-        (ext, compo_ext, L // 2 + 12, L - 44),
+        (dom, compo_dom, lg_dom, prim_d, sec_d, 26, L // 2 - 14),
+        (ext, compo_ext, lg_ext, prim_e, sec_e, L // 2 + 14, L - 26),
     )
-    for equipe, compo, x1, x2 in colonnes:
+    y_entete = 198
+    for equipe, compo, lg, prim, sec, x1, x2 in colonnes:
         cx = (x1 + x2) / 2
-        d.rounded_rectangle([x1, y_entete, x2, H - 122], radius=22, fill=(18, 28, 46))
-        lg = _logo(equipe.get("logo") if logos else None, equipe.get("nom", ""), t_logo, accent)
-        img.paste(lg, (int(cx - lg.width / 2), y_entete + 18), lg)
+        est_clair = _luminance(prim) > 165
+        coul_txt = (16, 22, 34) if est_clair else (255, 255, 255)
 
-        nom = _sans_emoji(equipe.get("nom", ""))
-        fn = _texte(30, 800)
-        while d.textlength(nom, font=fn) > (x2 - x1 - 36) and fn.size > 18:
+        # Halo discret derrière le blason pour la lisibilité sur tous les fonds
+        r_halo = 60
+        halo_fill = (255, 255, 255) if not est_clair and _luminance(prim) < 42 else None
+        if halo_fill:
+            d.ellipse([cx - r_halo, y_entete + 2, cx + r_halo, y_entete + 2 + 2 * r_halo], fill=(255, 255, 255))
+        img.paste(lg, (int(cx - lg.width / 2), int(y_entete + 10 + (t_logo - lg.height) / 2)), lg)
+
+        # Nom du club
+        nom = _sans_emoji(equipe.get("nom", "")).upper()
+        fn = _texte(29, 800)
+        while d.textlength(nom, font=fn) > (x2 - x1 - 24) and fn.size > 17:
             fn = _texte(fn.size - 2, 800)
         wn = d.textlength(nom, font=fn)
-        d.text((cx - wn / 2, y_entete + 140), nom, font=fn, fill=(255, 255, 255))
+        if not est_clair:
+            d.text((cx - wn / 2 + 2, y_entete + 126 + 2), nom, font=fn, fill=(0, 0, 0))
+        d.text((cx - wn / 2, y_entete + 126), nom, font=fn, fill=coul_txt)
 
+        # Badge formation aux couleurs secondaires du club
         form = _sans_emoji(compo.get("formation", ""))
+        badge_bg = sec if _distance_rgb(prim, sec) >= 60 else ((20, 28, 44) if est_clair else (255, 255, 255))
+        badge_fg = _texte_contraste(badge_bg)
         if form:
-            ff = _texte(24, 800)
+            ff = _texte(22, 800)
             wf = d.textlength(form, font=ff)
-            d.text((cx - wf / 2, y_entete + 178), form, font=ff, fill=accent)
+            pw = wf + 36
+            d.rounded_rectangle(
+                [cx - pw / 2, y_entete + 165, cx + pw / 2, y_entete + 199],
+                radius=17,
+                fill=badge_bg,
+            )
+            d.text((cx - wf / 2, y_entete + 169), form, font=ff, fill=badge_fg)
 
-        d.line([(x1 + 24, y_entete + 216), (x2 - 24, y_entete + 216)], fill=(45, 62, 92), width=2)
+        # 11 titulaires en cartes harmonisées aux couleurs du club
+        overlay_rows = Image.new("RGBA", (L, H), (0, 0, 0, 0))
+        dr = ImageDraw.Draw(overlay_rows)
+        y_j = 414
+        pas = 75
+        h_carte = 63
+        row_fill = (255, 255, 255, 208) if est_clair else (8, 12, 22, 128)
+        row_outline = (0, 0, 0, 28) if est_clair else (255, 255, 255, 42)
+        for idx, j in enumerate((compo.get("titulaires") or [])[:11]):
+            ry = y_j + idx * pas
+            dr.rounded_rectangle([x1, ry, x2, ry + h_carte], radius=14, fill=row_fill, outline=row_outline, width=2)
+        img = Image.alpha_composite(img.convert("RGBA"), overlay_rows).convert("RGB")
+        d = ImageDraw.Draw(img)
 
-        # Liste des 11 titulaires
-        y_j = y_entete + 234
-        for j in (compo.get("titulaires") or [])[:11]:
-            num = _sans_emoji(str(j.get("num", ""))).rjust(2)
+        nom_j_coul = (16, 22, 34) if est_clair else (248, 250, 255)
+        accent_barre = badge_bg
+        for idx, j in enumerate((compo.get("titulaires") or [])[:11]):
+            ry = y_j + idx * pas
+            num = _sans_emoji(str(j.get("num", ""))).strip() or "•"
             jnom = _sans_emoji(str(j.get("nom", "")))
-            d.text((x1 + 26, y_j), num, font=_texte(26, 800), fill=accent)
-            fj = _texte(27, 700)
-            while d.textlength(jnom, font=fj) > (x2 - x1 - 96) and fj.size > 18:
-                fj = _texte(fj.size - 2, 700)
-            d.text((x1 + 78, y_j), jnom, font=fj, fill=(242, 246, 252))
-            y_j += 68
 
-    _pied(d, page.get("nom", ""), accent)
+            # Pastille numéro de maillot aux couleurs du club
+            bx1, by1, bx2, by2 = x1 + 10, ry + 9, x1 + 66, ry + h_carte - 9
+            d.rounded_rectangle([bx1, by1, bx2, by2], radius=10, fill=accent_barre)
+            fnum = _texte(25, 800)
+            wnum = d.textlength(num, font=fnum)
+            bbn = d.textbbox((0, 0), num, font=fnum)
+            d.text(
+                (bx1 + (bx2 - bx1 - wnum) / 2, by1 + ((by2 - by1) - (bbn[3] - bbn[1])) / 2 - bbn[1]),
+                num,
+                font=fnum,
+                fill=badge_fg,
+            )
+
+            # Nom du titulaire
+            fj = _texte(27, 700)
+            while d.textlength(jnom, font=fj) > (x2 - x1 - 96) and fj.size > 17:
+                fj = _texte(fj.size - 2, 700)
+            bbj = d.textbbox((0, 0), jnom, font=fj)
+            d.text(
+                (x1 + 80, ry + (h_carte - (bbj[3] - bbj[1])) / 2 - bbj[1]),
+                jnom,
+                font=fj,
+                fill=nom_j_coul,
+            )
+
+    # Pastille centrale « VS » entre les deux blasons
+    d.ellipse([L // 2 - 28, y_entete + 34, L // 2 + 28, y_entete + 90], fill=(10, 14, 24), outline=(255, 255, 255), width=3)
+    fvs = _texte(22, 800)
+    wvs = d.textlength("VS", font=fvs)
+    bbvs = d.textbbox((0, 0), "VS", font=fvs)
+    d.text((L // 2 - wvs / 2, y_entete + 62 - (bbvs[3] - bbvs[1]) / 2 - bbvs[1]), "VS", font=fvs, fill=(255, 255, 255))
+
+    # Pied de page propre + double liseré aux couleurs des deux clubs
+    d.rectangle([0, H - 96, L, H], fill=(8, 12, 22))
+    d.rectangle([0, H - 96, L // 2, H - 89], fill=barre_d)
+    d.rectangle([L // 2, H - 96, L, H - 89], fill=barre_e)
+    _centrer(d, H - 72, page.get("nom", "").upper(), _texte(36, 800), (255, 255, 255))
 
     chemin = _nom_fichier(dossier, "compo", competition, dom.get("nom"), ext.get("nom"))
     img.save(chemin, "PNG", optimize=True)

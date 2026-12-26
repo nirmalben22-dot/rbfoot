@@ -21,44 +21,16 @@ from .services import UA, ErreurCritique, Gemini, Publieur, chercher_photo_sujet
 log = logging.getLogger("robot")
 ETIQUETTES_VALIDES = {"OFFICIEL", "TRANSFERT", "RUMEUR", "DECLARATION", "BLESSURE", "SCANDALE", "STAT", "INFO"}
 
-# Sites putaclic / fermes à rumeurs creuses qui passent par Google Actualités
+# Uniquement les fermes étrangères/spam cassées qui passent par Google Actualités
 SOURCES_BLOQUEES = (
-    "tribuna", "zamin", "tu futbolero", "sport.fr", "le10sport",
-    "jeunesfooteux", "livefoot", "but! football", "but football",
-    "onze mondial", "planete psg", "planète psg", "le phoceen", "le phocéen",
-    "madeinfoot", "90min", "fichajes", "el nacional", "defensa central",
-    "teamtalk", "caughtoffside", "football insider", "dailysports",
-    "score.fr", "foot01", "top mercato", "foot sur 7", "media foot",
-    "hommedumatch", "sportune", "footlegend", "we are football",
-    "footballclubdemarseille", "coeur marseillais", "parisfans", "canal supporters",
+    "tribuna", "zamin", "tu futbolero", "dailysports",
 )
 
-# Titres putaclic qui cachent le nom d'un club ou d'un joueur, ou buzz creux
+# Bloque uniquement le pur putaclic anonyme qui cache le nom du club ou du joueur
 MOTIFS_CLICKBAIT_STRICT = tuple(re.compile(p, re.IGNORECASE) for p in (
     r"\bun\s+(?:cador|géant|geant|gros\s+club|grand\s+club|club\s+(?:anglais|espagnol|italien|allemand|saoudien|turc|français|francais|de\s+ligue\s+1|de\s+premier\s+league|de\s+liga|de\s+serie\s+a))\b",
     r"\b(?:un|une|cet|cette|ce)\s+(?:buteur|attaquant|joueur|milieu|défenseur|defenseur|gardien|ailier|pépite|pepite|star|crack|talent|prodige|cible|piste)\s+(?:suivi|pisté|piste|convoité|convoite|ciblé|cible|courtisé|courtise|voulu|visé|vise)\b",
-    r"\baffole\s+(?:la\s+premier\s+league|l['’]europe|le\s+mercato|les\s+cadors|la\s+ligue\s+1)\b",
-    r"\bsous\s+le\s+charme\s+d[eu']",
-    r"\b(?:un|une)\s+(?:ancien|ex)\s+(?:du\s+psg|de\s+l['’]om|du\s+barça|du\s+real)\s+(?:pourrait|serait)\b",
 ))
-
-# Rumeurs mercato vagues (« intéressé par », « suivi par »...) sans fait concret ni chiffre
-MOTIFS_RUMEUR_CREUSE = tuple(re.compile(p, re.IGNORECASE) for p in (
-    r"\b(?:intéressé|interesse|convoité|convoite|pisté|piste|suivi|courtisé|courtise|ciblé|cible)\s+par\b",
-    r"\bs['’]int[eé]resse\s+[àa]\b",
-    r"\b(?:dans\s+le\s+viseur|sur\s+les\s+tablettes|fait\s+de\s+l['’](?:œil|oeil)|garde\s+un\s+(?:œil|oeil)|se\s+penche\s+sur|lorgne\s+sur|surveille\s+de\s+près|suit\s+de\s+près|fonce\s+sur)\b",
-    r"\b(?:pense\s+à|songe\s+à|rêve\s+d[e']|veut\s+tenter\s+le\s+coup|a\s+tenté\s+le\s+coup)\b",
-    r"\b(?:interested\s+in|linked\s+with|keeping\s+tabs\s+on|eyeing\s+a\s+move|monitoring)\b",
-))
-
-MOTIF_FAIT_CONCRET = re.compile(
-    r"\b(?:officiel|official|officialise|signe|signé|signs|signed|signature|accord\s+total|accord\s+trouvé|"
-    r"deal\s+agreed|agrees|agreed|offre\s+de|bid|offer|propose\s+\d|visite\s+médicale|medical|"
-    r"clause\s+libératoire|release\s+clause|prolonge|prolongation|contract\s+extension|"
-    r"contrat\s+jusqu|résilie|licencié|limogé|sacked|prêt\s+avec\s+option|prêté\s+à)\b|"
-    r"\b\d+\s*(?:m€|m£|millions?\s*(?:d['’]euros?|€|£|\$))|[£€$]\s*\d+\s*m\b",
-    re.IGNORECASE,
-)
 
 MOTS_STOP = {
     "pour", "avec", "dans", "sans", "plus", "vers", "etre", "être", "faire", "fait",
@@ -80,13 +52,8 @@ def _est_source_bloquee(source: str) -> bool:
 
 
 def _est_article_inutile(titre: str, resume: str = "") -> bool:
-    texte = f"{titre} {resume}".strip()
-    if any(m.search(titre) for m in MOTIFS_CLICKBAIT_STRICT):
-        return True
-    if any(m.search(titre) for m in MOTIFS_RUMEUR_CREUSE):
-        if not MOTIF_FAIT_CONCRET.search(texte):
-            return True
-    return False
+    # Autorise toutes les vraies rumeurs mercato nommées ; bloque uniquement les titres anonymes putaclic
+    return any(m.search(titre) for m in MOTIFS_CLICKBAIT_STRICT)
 
 
 def _mots_significatifs(texte: str) -> set[str]:
@@ -123,16 +90,13 @@ PRIORITÉ ABSOLUE :
 1. Real Madrid, FC Barcelone, PSG, Manchester City, Arsenal, Liverpool, Bayern, OM, Inter, AC Milan.
 2. Superstars ultra-virales : Cristiano Ronaldo, Lionel Messi, Kylian Mbappé, Vinícius Jr., Lamine Yamal, Erling Haaland, Jude Bellingham, Neymar, et grandes stars africaines (Salah, Hakimi, Osimhen, Mané, Lookman, Guirassy, Camavinga, Olise, Doumbé…).
 3. Formats qui déclenchent le plus de débats : déclarations provocantes ou piquantes, polémiques d'arbitrage/VAR, offres mercato concrètes ou prix chocs, classements/Tops/Opta, records historiques, moments insolites/hors-terrain marquants.
-RÈGLE ANTI-DOUBLON ET QUALITÉ STRICTE (TRÈS IMPORTANT) :
+RÈGLE ANTI-DOUBLON STRICTE (ZÉRO RÉPÉTITION) :
+- Les rumeurs mercato, pistes, déclarations, blessures, stats et actus foot sont TOUTES les bienvenues (publie autant de vraies infos inédites que disponible jusqu'à {nb} par passage), MAIS avec ZÉRO DOUBLON :
 - Si une affaire figure déjà dans la liste ci-dessus (ou dans les événements [DIRECT] d'un match du jour) et que l'article ne fait que répéter la même info, le même but/CSC ou la même interview sous un autre angle, IGNORE-LE absolument.
-- Si l'article apporte une VRAIE ÉVOLUTION dans une affaire déjà publiée (ex. offre officielle chiffrée, transfert bouclé, signature, revirement confirmé), tu peux le publier en mettant en avant ce changement et en mettant "evolution_affaire": true.
-- REJETTE SYSTÉMATIQUEMENT les infos inutiles ou putaclic :
-  * Simple intérêt vague sans offre concrète ni chiffre (« le club X est intéressé par Y », « X fonce sur un joueur suivi par Y », « X dans le viseur de Y », « X sous le charme de Y », « X affole la Premier League »).
-  * Titres qui cachent le nom d'un club ou d'un joueur (« un cador de Ligue 1 », « un géant anglais », « un buteur pisté par l'OM »).
-  * Résumés ou réactions à un but, un CSC ou un fait de match d'aujourd'hui (le robot direct l'a déjà publié !).
-  * Petites rumeurs sur des clubs secondaires ou des jeunes inconnus.
+- Si l'article apporte une VRAIE ÉVOLUTION dans une affaire déjà publiée (ex. nouvelle offre chiffrée, accord, signature, revirement confirmé), tu peux le publier en mettant en avant ce changement et en mettant "evolution_affaire": true.
+- REJETTE les titres putaclic anonymes qui cachent le nom du joueur ou du club (« un cador de Ligue 1 », « un géant anglais », « un buteur suivi par l'OM ») ainsi que les résumés d'un but/CSC d'aujourd'hui déjà couvert en direct.
 - JAMAIS 2 publications sur le même joueur ou la même affaire dans le même passage.
-- Si AUCUN article n'est une vraie grosse info concrète et inédite, renvoie {{"publications": []}}. Mieux vaut 0 publication qu'une info inutile ou répétée !
+- Si aucun article n'est inédit, renvoie {{"publications": []}}.
 
 Style rédactionnel EXACT façon « Football Autopsie » :
 - N'invente RIEN. Utilise uniquement les faits présents dans le titre et le résumé.

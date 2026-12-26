@@ -120,10 +120,10 @@ actualites:
   style_visuel: "autopsie"        # "autopsie" = photo 1:1 propre sans texte + split 50/50 (portée max) ; "carte" = texte sur image
   premier_commentaire_debat: false # désactivé (évite les appels commentaires inutiles)
   photos_articles: true           # utilise la photo de l'article ou la vraie photo HD du joueur
-  intervalle_minutes: 15          # vérifie les actus toutes les 15 min (qualité > remplissage ; direct reste à 45 s)
-  max_par_passage: 1              # max 1 grosse info par passage en journée (évite les rumeurs inutiles)
-  max_par_passage_soiree: 2       # accélération en soirée (18h-23h Paris)
-  max_par_jour: 25                # 15 à 25 vraies grosses infos/jour (+ direct, compos, programme, masterclass)
+  intervalle_minutes: 5           # vérifie les actus toutes les 5 min (publie autant que nécessaire, zéro doublon)
+  max_par_passage: 2              # jusqu'à 2 infos/rumeurs distinctes par passage en journée
+  max_par_passage_soiree: 3       # accélération en soirée (18h-23h Paris)
+  max_par_jour: 45                # volume libre sans doublons (+ direct, compos, programme, masterclass)
   heures_silence: [1, 7]          # aucune actu entre 1 h et 7 h (fuseau ci-dessus)
   ajouter_lien_source: false
   sujets: >-

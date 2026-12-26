@@ -605,6 +605,8 @@ class EspnFootball:
                 "id": str(t.get("id") or ""),
                 "name": t.get("displayName") or t.get("shortDisplayName") or t.get("name") or "?",
                 "logo": logo,
+                "color": str(t.get("color") or "").lstrip("#"),
+                "alt_color": str(t.get("alternateColor") or "").lstrip("#"),
             }
 
         def _int_opt(val) -> int | None:

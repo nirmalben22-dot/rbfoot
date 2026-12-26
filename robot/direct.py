@@ -63,8 +63,20 @@ def _categorie(ev: dict) -> str | None:
 def _equipes(m: dict) -> tuple[dict, dict]:
     t = m["teams"]
     return (
-        {"nom": t["home"]["name"], "logo": t["home"].get("logo"), "id": t["home"]["id"]},
-        {"nom": t["away"]["name"], "logo": t["away"].get("logo"), "id": t["away"]["id"]},
+        {
+            "nom": t["home"]["name"],
+            "logo": t["home"].get("logo"),
+            "id": t["home"]["id"],
+            "couleur": t["home"].get("color") or "",
+            "couleur_alt": t["home"].get("alt_color") or "",
+        },
+        {
+            "nom": t["away"]["name"],
+            "logo": t["away"].get("logo"),
+            "id": t["away"]["id"],
+            "couleur": t["away"].get("color") or "",
+            "couleur_alt": t["away"].get("alt_color") or "",
+        },
     )
 
 
