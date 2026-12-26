@@ -1253,12 +1253,23 @@
   "94b9dd502ef6bc62",
   "ce2f9c2f1987dfe6",
   "1cf4176105e0821c",
-  "5365e2f838427341"
+  "5365e2f838427341",
+  "e070d430a0c59da0",
+  "36f139c77c8ba7f3",
+  "55476c35820f555d",
+  "d72b4ed250602076",
+  "79a3eae190e6328d",
+  "8167f1560c0152fd",
+  "66d9be29370bd630",
+  "4c3aad4009475657",
+  "ab8fef45127e6f2e",
+  "c234a26d563e852c",
+  "ed5bc94758b60091"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 41
+   "n": 43
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1273,8 +1284,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798307859.8938415,
- "dernier_passage_actus": 1798307601.8723638,
+ "dernier_appel_direct": 1798308165.8263724,
+ "dernier_passage_actus": 1798308229.660213,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1310,16 +1321,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Inquiétude autour de la convalescence d'Hugo Ekitiké (RMC Sport)",
-   "t": 1798044418
-  },
-  {
-   "genre": "actu",
-   "resume": "Afonso Figueiredo placé dans le coma après un arrêt cardiaque (L'Équipe)",
-   "t": 1798062036
-  },
   {
    "genre": "actu",
    "resume": "Tensions vives entre Gianni Infantino et Philippe Diallo (L'Équipe)",
@@ -1709,6 +1710,16 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Ipswich Town-Brentford",
    "t": 1798304214
+  },
+  {
+   "genre": "actu",
+   "resume": "LE BAYERN MUNICH ENVISAGE UNE OFFENSIVE POUR MARCUS RASHFORD (The New York Times)",
+   "t": 1798308239
+  },
+  {
+   "genre": "actu",
+   "resume": "LIVERPOOL ENVISAGE DE VENDRE JOE GOMEZ EN JANVIER (Demokratis.co.id)",
+   "t": 1798308247
   }
  ],
  "matchs": {
@@ -2246,6 +2257,16 @@
    "resume": "Accueil de star pour Jules Koundé en vacances au Bénin (RMC Sport)",
    "sujet": "Jules Koundé",
    "t": 1798304034
+  },
+  {
+   "resume": "LE BAYERN MUNICH ENVISAGE UNE OFFENSIVE POUR MARCUS RASHFORD (The New York Times)",
+   "sujet": "Marcus Rashford",
+   "t": 1798308239
+  },
+  {
+   "resume": "LIVERPOOL ENVISAGE DE VENDRE JOE GOMEZ EN JANVIER (Demokratis.co.id)",
+   "sujet": "Joe Gomez",
+   "t": 1798308247
   }
  ],
  "programme_jour": "2026-12-26",
