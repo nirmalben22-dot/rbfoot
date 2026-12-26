@@ -120,10 +120,10 @@ actualites:
   style_visuel: "autopsie"        # "autopsie" = photo 1:1 propre sans texte + split 50/50 (portée max) ; "carte" = texte sur image
   premier_commentaire_debat: false # désactivé (évite les appels commentaires inutiles)
   photos_articles: true           # utilise la photo de l'article ou la vraie photo HD du joueur
-  intervalle_minutes: 5           # le robot vérifie les actus toutes les 5 minutes (réactivité maximale)
-  max_par_passage: 2              # publications max par passage en journée
-  max_par_passage_soiree: 3       # accélération en soirée (18h-23h Paris) comme Football Autopsie
-  max_par_jour: 42                # cadence soutenue façon Football Autopsie (40-50 posts/jour)
+  intervalle_minutes: 15          # vérifie les actus toutes les 15 min (qualité > remplissage ; direct reste à 45 s)
+  max_par_passage: 1              # max 1 grosse info par passage en journée (évite les rumeurs inutiles)
+  max_par_passage_soiree: 2       # accélération en soirée (18h-23h Paris)
+  max_par_jour: 25                # 15 à 25 vraies grosses infos/jour (+ direct, compos, programme, masterclass)
   heures_silence: [1, 7]          # aucune actu entre 1 h et 7 h (fuseau ci-dessus)
   ajouter_lien_source: false
   sujets: >-
