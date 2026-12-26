@@ -1186,7 +1186,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798301253.7623472,
+ "dernier_appel_direct": 1798301569.63915,
  "dernier_passage_actus": 1798301322.3445776,
  "evenements_vus": {
   "401878731": [
@@ -1194,7 +1194,8 @@
   ],
   "401878734": [
    "Goal|Normal Goal|6|None|328011|331",
-   "Chance|Big Miss|19|None|387655|"
+   "Chance|Big Miss|19|None|387655|",
+   "Goal|Normal Goal|50|None|328011|331"
   ],
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1210,11 +1211,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Antony poursuivi par la justice brésilienne pour violences (RMC Sport)",
-   "t": 1797770755
-  },
   {
    "genre": "actu",
    "resume": "Le Soudan réclame une qualification directe pour le Mondial 2030 (RMC Sport)",
@@ -1609,6 +1605,11 @@
    "genre": "actu",
    "resume": "Unai Emery confirme les envies de départ d'Alejandro Garnacho (Foot Mercato)",
    "t": 1798300839
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Jack Hinshelwood fait trembler les filets (50') ! Fulham-Brighton & Hove Albion",
+   "t": 1798301433
   }
  ],
  "matchs": {
