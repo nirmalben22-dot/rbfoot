@@ -1291,7 +1291,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798308762.6126754,
+ "dernier_appel_direct": 1798309069.6103716,
  "dernier_passage_actus": 1798308805.5772772,
  "evenements_vus": {
   "401878731": [
@@ -1303,7 +1303,8 @@
    "Chance|Post|24|None|?|",
    "Chance|Post|24|None|303338|",
    "Chance|Post|39|None|235662|",
-   "Chance|Crossbar|39|None|235662|"
+   "Chance|Crossbar|39|None|235662|",
+   "Goal|Normal Goal|45|1|249299|364"
   ],
   "401878734": [
    "Goal|Normal Goal|6|None|328011|331",
@@ -1330,11 +1331,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Arsenal s'apprête à rappeler Ethan Nwaneri de son prêt (Foot Mercato)",
-   "t": 1798077544
-  },
   {
    "genre": "actu",
    "resume": "Coup dur pour Crystal Palace et Jean-Philippe Mateta (L'Équipe)",
@@ -1729,6 +1725,11 @@
    "genre": "actu",
    "resume": "Antonio — Lecce officialise l arrivee de son nouvel entraineur (Foot Mercato)",
    "t": 1798308813
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Alexis Mac Allister fait trembler les filets (45+1') ! Hull City-Liverpool",
+   "t": 1798309024
   }
  ],
  "matchs": {
