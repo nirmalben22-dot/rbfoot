@@ -1148,6 +1148,101 @@ def _nom_court_terrain(nom: str) -> str:
     return n[:14].upper()
 
 
+def _dessiner_portrait_joueur(
+    photo: Image.Image,
+    primaire: tuple[int, int, int],
+    secondaire: tuple[int, int, int],
+    numero: str,
+    taille: int = 112,
+    est_gk: bool = False,
+) -> Image.Image:
+    """Dessine un médaillon portrait visage ultra-net aux couleurs du club + pastille numéro."""
+    s = 2
+    marge = 12 * s
+    diam = taille * s
+    w = diam + marge * 2
+    h = diam + marge * 2
+    canvas = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+
+    # Anneau lumineux propre (or royal sur blanc, jaune doré pour le gardien, blanc net sur fonds colorés)
+    if est_gk:
+        anneau = primaire
+    elif _luminance(primaire) > 185 and _luminance(secondaire) > 70:
+        anneau = secondaire
+    else:
+        anneau = (248, 250, 255)
+
+    # Ombre portée douce sous le médaillon
+    ombre = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(ombre).ellipse(
+        [marge, marge + 5 * s, marge + diam, marge + diam + 5 * s],
+        fill=(0, 0, 0, 165),
+    )
+    ombre = ombre.filter(ImageFilter.GaussianBlur(radius=5 * s))
+    canvas = Image.alpha_composite(canvas, ombre)
+
+    # Fond circulaire dégradé aux couleurs du club (utile surtout pour les détourages PNG transparents)
+    inter = diam - 10 * s
+    disque = Image.new("RGBA", (inter, inter), (0, 0, 0, 0))
+    dd = ImageDraw.Draw(disque)
+    c_bg_haut = _ajuster_rgb(primaire, 0.72) if _luminance(primaire) <= 180 else (30, 42, 68)
+    c_bg_bas = _ajuster_rgb(c_bg_haut, 0.42)
+    for y in range(inter):
+        k = y / max(1, inter - 1)
+        c = tuple(int(c_bg_haut[i] * (1 - k) + c_bg_bas[i] * k) for i in range(3))
+        dd.line([(0, y), (inter, y)], fill=c + (255,))
+
+    # Recadrage intelligent centré sur le visage (gère détourages transparents ET portraits photo)
+    rgba = photo.convert("RGBA")
+    a_min, _ = rgba.split()[3].getextrema()
+    if a_min < 30:
+        # Détourage transparent PNG (TheSportsDB) : recadre proprement sur le sujet
+        bbox = rgba.getbbox()
+        if bbox:
+            rgba = rgba.crop(bbox)
+        # Zoom léger sur tête + haut des épaules
+        crop_h = int(min(rgba.height, rgba.width * 1.05))
+        rgba = rgba.crop((0, 0, rgba.width, max(1, crop_h)))
+        fit = ImageOps.contain(rgba, (int(inter * 0.96), int(inter * 0.96)), method=Image.Resampling.LANCZOS)
+        disque.paste(fit, ((inter - fit.width) // 2, max(2 * s, inter - fit.height)), fit)
+    else:
+        # Portrait photo classique (Wikipédia / presse) : zoom propre sur le visage
+        fit = ImageOps.fit(rgba, (inter, inter), method=Image.Resampling.LANCZOS, centering=(0.5, 0.16))
+        disque.paste(fit, (0, 0))
+
+    # Masque circulaire net + anneau extérieur aux couleurs du club
+    masque = Image.new("L", (inter, inter), 0)
+    ImageDraw.Draw(masque).ellipse([0, 0, inter - 1, inter - 1], fill=255)
+    cercle = Image.new("RGBA", (diam, diam), (0, 0, 0, 0))
+    dc = ImageDraw.Draw(cercle)
+    dc.ellipse([0, 0, diam - 1, diam - 1], fill=anneau + (255,))
+    cercle.paste(disque, (5 * s, 5 * s), masque)
+    dc.ellipse([1, 1, diam - 2, diam - 2], outline=(255, 255, 255, 175), width=2 * s)
+    canvas.paste(cercle, (marge, marge), cercle)
+
+    # Pastille numéro de maillot en bas à droite du médaillon
+    num = _sans_emoji(str(numero or "")).strip()[:2]
+    if num:
+        d_num = int(taille * 0.34) * s
+        nx = marge + diam - int(d_num * 0.86)
+        ny = marge + diam - int(d_num * 0.86)
+        d = ImageDraw.Draw(canvas)
+        badge_bg = primaire
+        badge_fg = _texte_contraste(badge_bg)
+        d.ellipse([nx, ny, nx + d_num, ny + d_num], fill=badge_bg + (255,), outline=(255, 255, 255, 240), width=3 * s)
+        f_num = _titre(int(taille * 0.21) * s)
+        wn = d.textlength(num, font=f_num)
+        bb = d.textbbox((0, 0), num, font=f_num)
+        d.text(
+            (nx + (d_num - wn) / 2, ny + (d_num - (bb[3] - bb[1])) / 2 - bb[1]),
+            num,
+            font=f_num,
+            fill=badge_fg,
+        )
+
+    return canvas.resize((taille + 24, taille + 24), Image.Resampling.LANCZOS)
+
+
 def _coller_avec_ombre(fond: Image.Image, icone: Image.Image, x: int, y: int) -> None:
     """Colle un blason avec une douce ombre portée pour un rendu naturel (zéro pastille artificielle)."""
     rgba = icone.convert("RGBA")
@@ -1308,26 +1403,42 @@ def carte_compo_terrain(
 
     def placer_joueur(joueur: dict, u: float, v: float, est_gk: bool = False) -> None:
         px, py = proj(u, v)
-        echelle = 0.88 + 0.16 * v
-        t_m = int(116 * echelle)
-        maillot = _dessiner_maillot(
-            gk_prim if est_gk else prim,
-            gk_sec if est_gk else sec,
-            str(joueur.get("num", "")),
-            taille=t_m,
-            rayures=(False if est_gk else a_rayures),
-            logo_club=vrai_logo_eq,
-        )
-        mx = int(px - maillot.width / 2)
-        my = int(py - maillot.height * 0.62)
-        img.paste(maillot, (mx, my), maillot)
+        echelle = 0.90 + 0.14 * v
+        photo_j = _charger_photo(joueur.get("photo"))
+        if photo_j is not None:
+            t_p = int(104 * echelle)
+            badge = _dessiner_portrait_joueur(
+                photo_j,
+                gk_prim if est_gk else prim,
+                gk_sec if est_gk else sec,
+                str(joueur.get("num", "")),
+                taille=t_p,
+                est_gk=est_gk,
+            )
+            mx = int(px - badge.width / 2)
+            my = int(py - badge.height * 0.58)
+            img.paste(badge, (mx, my), badge)
+            ny = my + badge.height - 10
+        else:
+            t_m = int(116 * echelle)
+            maillot = _dessiner_maillot(
+                gk_prim if est_gk else prim,
+                gk_sec if est_gk else sec,
+                str(joueur.get("num", "")),
+                taille=t_m,
+                rayures=(False if est_gk else a_rayures),
+                logo_club=vrai_logo_eq,
+            )
+            mx = int(px - maillot.width / 2)
+            my = int(py - maillot.height * 0.62)
+            img.paste(maillot, (mx, my), maillot)
+            ny = my + maillot.height - 6
 
         jnom = _nom_court_terrain(str(joueur.get("nom", "")))
         fn = _titre(int(34 * (0.90 + 0.12 * v)))
         while d.textlength(jnom, font=fn) > 225 and fn.size > 20:
             fn = _titre(fn.size - 2)
         wn = d.textlength(jnom, font=fn)
-        ny = my + maillot.height - 6
         nx = max(14.0, min(L - 14.0 - wn, px - wn / 2))
         for ox, oy in ((-2, 0), (2, 0), (0, -2), (0, 2), (2, 3)):
             d.text((nx + ox, ny + oy), jnom, font=fn, fill=(4, 8, 16))

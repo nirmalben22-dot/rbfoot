@@ -298,6 +298,186 @@ def chercher_photo_sujet(
     return resultat
 
 
+_CACHE_PORTRAITS: dict[str, str | None] = {}
+
+
+def _sans_accents(s: str) -> str:
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", s or "") if not unicodedata.combining(c))
+
+
+def _chercher_cutouts_tsdb(club: str) -> dict[str, str]:
+    """Tente de récupérer les détourages officiels PNG (strCutout) de l'effectif en 2 appels max."""
+    if not club or len(club) < 3:
+        return {}
+    h = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"}
+    try:
+        r1 = requests.get(
+            "https://www.thesportsdb.com/api/v1/json/123/searchteams.php",
+            params={"t": club},
+            headers=h,
+            timeout=6,
+        )
+        if r1.status_code != 200:
+            return {}
+        teams = (r1.json().get("teams") or [])
+        team = next((t for t in teams if (t.get("strSport") or "").lower() == "soccer"), teams[0] if teams else None)
+        tid = (team or {}).get("idTeam")
+        if not tid:
+            return {}
+        r2 = requests.get(
+            "https://www.thesportsdb.com/api/v1/json/123/lookup_all_players.php",
+            params={"id": tid},
+            headers=h,
+            timeout=6,
+        )
+        if r2.status_code != 200:
+            return {}
+        out: dict[str, str] = {}
+        for pl in r2.json().get("player") or []:
+            nm = _normaliser_recherche(_sans_accents(pl.get("strPlayer") or ""))
+            url = pl.get("strCutout") or pl.get("strThumb")
+            if nm and url and str(url).startswith("http"):
+                out[nm] = str(url)
+        return out
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _batch_portraits_wiki(noms: list[str], lang: str = "en") -> dict[str, str]:
+    """Récupère les portraits de jusqu'à 11 joueurs en 1 seule requête Wikipédia (exact + redirections)."""
+    if not noms:
+        return {}
+    try:
+        r = requests.get(
+            f"https://{lang}.wikipedia.org/w/api.php",
+            headers=UA_WIKI,
+            params={
+                "action": "query",
+                "titles": "|".join(noms[:20]),
+                "redirects": 1,
+                "prop": "pageimages",
+                "pithumbsize": 400,
+                "format": "json",
+            },
+            timeout=10,
+        )
+        if r.status_code != 200:
+            return {}
+        q = r.json().get("query") or {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+    norm_map = {x["from"]: x["to"] for x in (q.get("normalized") or [])}
+    redir_map = {x["from"]: x["to"] for x in (q.get("redirects") or [])}
+    thumbs: dict[str, str] = {}
+    for pg in (q.get("pages") or {}).values():
+        t = pg.get("title") or ""
+        src = (pg.get("thumbnail") or {}).get("source")
+        if t and src and not src.lower().split("?")[0].endswith(".svg"):
+            thumbs[t] = src
+
+    res: dict[str, str] = {}
+    for nom in noms:
+        cur = norm_map.get(nom, nom)
+        cur = redir_map.get(cur, cur)
+        if cur in thumbs:
+            res[nom] = thumbs[cur]
+    return res
+
+
+def chercher_portraits_equipe(joueurs: list[dict], club: str = "") -> dict[str, str]:
+    """Trouve le portrait visage HD de chaque titulaire (TheSportsDB cutout -> Wikipédia en/fr)."""
+    noms = []
+    for j in joueurs:
+        n = (j.get("nom_complet") or j.get("nom") or "").strip()
+        if n and n != "?" and n not in noms:
+            noms.append(n)
+    if not noms:
+        return {}
+
+    resultats: dict[str, str] = {}
+    manquants: list[str] = []
+    for n in noms:
+        cle = f"{n.lower()}|{club.lower()}"
+        if cle in _CACHE_PORTRAITS:
+            if _CACHE_PORTRAITS[cle]:
+                resultats[n] = _CACHE_PORTRAITS[cle]
+        else:
+            manquants.append(n)
+
+    if not manquants:
+        return resultats
+
+    # 1. Tente les détourages officiels PNG de l'effectif (TheSportsDB, 2 requêtes max)
+    cutouts = _chercher_cutouts_tsdb(club)
+    if cutouts:
+        encore = []
+        for n in manquants:
+            n_norm = _normaliser_recherche(_sans_accents(n))
+            mots = n_norm.split()
+            trouve = cutouts.get(n_norm)
+            if not trouve and mots:
+                famille = mots[-1]
+                if len(famille) >= 4:
+                    cands = [u for k, u in cutouts.items() if famille in k.split()]
+                    if len(cands) == 1:
+                        trouve = cands[0]
+            if trouve:
+                resultats[n] = trouve
+                _CACHE_PORTRAITS[f"{n.lower()}|{club.lower()}"] = trouve
+            else:
+                encore.append(n)
+        manquants = encore
+
+    # 2. Requête Wikipédia groupée (en puis fr) : ultra-rapide, 1 appel par langue
+    for lang in ("en", "fr"):
+        if not manquants:
+            break
+        trouves = _batch_portraits_wiki(manquants, lang=lang)
+        for n, url in trouves.items():
+            resultats[n] = url
+            _CACHE_PORTRAITS[f"{n.lower()}|{club.lower()}"] = url
+        manquants = [n for n in manquants if n not in trouves]
+
+    # 3. Recherche ciblée Wikipédia pour les derniers manquants (ex. orthographe ESPN légèrement différente)
+    for n in list(manquants):
+        trouve = None
+        for lang, mot in (("en", "footballer"), ("fr", "football")):
+            try:
+                r = requests.get(
+                    f"https://{lang}.wikipedia.org/w/api.php",
+                    headers=UA_WIKI,
+                    params={
+                        "action": "query",
+                        "generator": "search",
+                        "gsrsearch": f"{n} {mot}",
+                        "gsrlimit": 2,
+                        "prop": "pageimages",
+                        "pithumbsize": 400,
+                        "format": "json",
+                    },
+                    timeout=8,
+                )
+                if r.status_code != 200:
+                    continue
+                for pg in ((r.json().get("query") or {}).get("pages") or {}).values():
+                    titre = pg.get("title") or ""
+                    src = (pg.get("thumbnail") or {}).get("source")
+                    if src and not src.lower().split("?")[0].endswith(".svg") and _titre_correspond(n, titre):
+                        trouve = src
+                        break
+            except Exception:  # noqa: BLE001
+                continue
+            if trouve:
+                break
+        _CACHE_PORTRAITS[f"{n.lower()}|{club.lower()}"] = trouve
+        if trouve:
+            resultats[n] = trouve
+
+    return resultats
+
+
 class ErreurService(Exception):
     """Erreur passagère (panne réseau, surcharge, 5xx) : avertissement uniquement."""
 
@@ -720,6 +900,8 @@ class EspnFootball:
                             place,
                             str(entry.get("jersey") or ""),
                             ath.get("shortName") or ath.get("displayName") or "?",
+                            ath.get("displayName") or ath.get("shortName") or "?",
+                            _photo_headshot_espn(aid, headshots),
                         ))
                     st_map = {s.get("name"): s.get("displayValue") for s in (entry.get("stats") or []) if s.get("name")}
                     if st_map and (_stat_int(st_map, "appearances") > 0 or entry.get("starter") or entry.get("subbedIn")):
@@ -743,7 +925,10 @@ class EspnFootball:
                     cote = cote_r or ("home" if "home" not in compos else "away")
                     compos[cote] = {
                         "formation": str(r.get("formation") or ""),
-                        "titulaires": [{"num": num, "nom": nom} for _, num, nom in titulaires[:11]],
+                        "titulaires": [
+                            {"num": num, "nom": nom, "nom_complet": nom_c, "photo": ph}
+                            for _, num, nom, nom_c, ph in titulaires[:11]
+                        ],
                     }
 
             teams_by_id = {}

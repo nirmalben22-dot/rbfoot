@@ -8,7 +8,14 @@ from zoneinfo import ZoneInfo
 
 from . import visuels
 from .base import DOSSIER_SORTIE, jour_utc, maintenant
-from .services import ApiFootball, ErreurCritique, EspnFootball, Publieur, chercher_photo_sujet
+from .services import (
+    ApiFootball,
+    ErreurCritique,
+    EspnFootball,
+    Publieur,
+    chercher_photo_sujet,
+    chercher_portraits_equipe,
+)
 
 log = logging.getLogger("robot")
 
@@ -326,6 +333,17 @@ class Direct:
                 f"🏆 {comp}\n\n{tags}"
             ).strip()
             try:
+                if self.c.get("photos_direct", True):
+                    p_dom = chercher_portraits_equipe(cd.get("titulaires") or [], club=dom["nom"])
+                    for j in cd.get("titulaires") or []:
+                        cle_j = (j.get("nom_complet") or j.get("nom") or "").strip()
+                        if p_dom.get(cle_j):
+                            j["photo"] = p_dom[cle_j]
+                    p_ext = chercher_portraits_equipe(ce.get("titulaires") or [], club=ext["nom"])
+                    for j in ce.get("titulaires") or []:
+                        cle_j = (j.get("nom_complet") or j.get("nom") or "").strip()
+                        if p_ext.get(cle_j):
+                            j["photo"] = p_ext[cle_j]
                 img_dom = visuels.carte_compo_terrain(
                     DOSSIER_SORTIE, self.page, comp, dom, ext, cd,
                     logos=self.c.get("logos_des_clubs", True),
