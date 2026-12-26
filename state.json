@@ -823,20 +823,29 @@
   "63164cd5e23860e1",
   "3be212c0f410fc76",
   "8cfb584c652228ce",
-  "d09073933b1d1807"
+  "d09073933b1d1807",
+  "c204016205635c44",
+  "d4859e65b40ae9bd",
+  "465a5d7e4791effd",
+  "e205a99fd3868874",
+  "d6f91f940fd5bc63"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 9
+   "n": 11
   },
   "appels_api_football": {
    "jour": "2026-12-25",
    "n": 4
+  },
+  "stories_publiees": {
+   "jour": "2026-12-26",
+   "n": 2
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798258568.3065422,
+ "dernier_passage_actus": 1798259174.978183,
  "evenements_vus": {},
  "historique": [
   {
@@ -1138,6 +1147,16 @@
    "genre": "actu",
    "resume": "Ilaix Moriba poussé vers la sortie par le Celta Vigo (Guineefoot)",
    "t": 1798249691
+  },
+  {
+   "genre": "actu",
+   "resume": "Ludovic Blas accepte l'offre de l'Olympique de Marseille (Sport.fr)",
+   "t": 1798259189
+  },
+  {
+   "genre": "actu",
+   "resume": "Fikayo Tomori reste au Milan jusqu'à la fin de la saison (Tu Futbolero)",
+   "t": 1798259203
   }
  ],
  "matchs": {
@@ -1491,6 +1510,16 @@
    "resume": "Ilaix Moriba poussé vers la sortie par le Celta Vigo (Guineefoot)",
    "sujet": "",
    "t": 1798249691
+  },
+  {
+   "resume": "Ludovic Blas accepte l'offre de l'Olympique de Marseille (Sport.fr)",
+   "sujet": "Ludovic Blas",
+   "t": 1798259189
+  },
+  {
+   "resume": "Fikayo Tomori reste au Milan jusqu'à la fin de la saison (Tu Futbolero)",
+   "sujet": "Fikayo Tomori",
+   "t": 1798259203
   }
  ],
  "programme_jour": "2026-12-26",
