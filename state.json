@@ -1014,12 +1014,42 @@
   "f9b7b8c7ae75ac8a",
   "682b33dc9b48fdc2",
   "7120a07970b55822",
-  "cb302d17e256d6b6"
+  "cb302d17e256d6b6",
+  "5d3c96c7319946f0",
+  "1718ba64e24fc55d",
+  "591849897ceda675",
+  "8f1ba678f48860a7",
+  "cb3ebc407bdf3a4a",
+  "e6f0151d2b9112c0",
+  "10809ad054545a5d",
+  "244f65a12c8b0a84",
+  "26be5e1a732aaac0",
+  "b3e83959bfaa2cb3",
+  "f36c228d9148362e",
+  "53986fb6f15f5c1e",
+  "2ccdf9405dccaa21",
+  "48e241a72763cdb9",
+  "4b0303bcdac57b41",
+  "05cdc1fd19fbd076",
+  "cad82168472577cb",
+  "9e0b75cd8211d9bc",
+  "e0089eed291d3e7d",
+  "aaa7de285b84be87",
+  "2770ff8e81346126",
+  "ee650a0d8f0f0f66",
+  "8c813e5ff850d1ae",
+  "a71fbc888f1fecbf",
+  "2b4971cd7a6f1d98",
+  "9871295fc24b57c4",
+  "fd4ca7bf4253e000",
+  "25177f32fea587d5",
+  "adcae88c8167fec0",
+  "905e5725f36908ff"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 21
+   "n": 22
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1027,11 +1057,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-26",
-   "n": 13
+   "n": 14
   }
  },
- "dernier_appel_direct": 1798288451.0689676,
- "dernier_passage_actus": 1798288560.5730703,
+ "dernier_appel_direct": 1798289188.5814235,
+ "dernier_passage_actus": 1798289262.5006955,
  "evenements_vus": {
   "401878737": []
  },
@@ -1400,6 +1430,11 @@
    "genre": "actu",
    "resume": "Thierno Barry utilise ChatGPT pour fixer ses objectifs et viser Lukaku (RMC Sport)",
    "t": 1798288586
+  },
+  {
+   "genre": "actu",
+   "resume": "Alejandro Balde veut rejoindre Liverpool cet hiver (Foot Mercato)",
+   "t": 1798289278
   }
  ],
  "matchs": {
@@ -1815,6 +1850,11 @@
    "resume": "Thierno Barry utilise ChatGPT pour fixer ses objectifs et viser Lukaku (RMC Sport)",
    "sujet": "Thierno Barry",
    "t": 1798288586
+  },
+  {
+   "resume": "Alejandro Balde veut rejoindre Liverpool cet hiver (Foot Mercato)",
+   "sujet": "Alejandro Balde",
+   "t": 1798289278
   }
  ],
  "programme_jour": "2026-12-26",
