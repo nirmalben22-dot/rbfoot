@@ -59,12 +59,13 @@ Style rédactionnel EXACT façon « Football Autopsie » :
 - Scandales et polémiques : ton neutre et factuel, présomption d'innocence (« accusé de », « visé par une enquête »), aucune insulte.
 - titre_visuel : 5 à 14 mots percutants sans émoji en français (utile si aucune photo n'est trouvée).
 - mots_cles : 1 à 3 mots exacts tirés de titre_visuel.
-- sujet_photo : nom complet du joueur ou de l'entraîneur principal (ex. "Mason Greenwood", "Kylian Mbappé") pour afficher sa vraie photo HD.
+- sujet_photo : nom complet du joueur ou de l'entraîneur principal (ex. "Amine Gouiri", "Kylian Mbappé") pour afficher sa vraie photo HD.
+- club_photo : club ou sélection ACTUEL de ce joueur mentionné dans l'article (ex. "Marseille", "Real Madrid", "Algérie") afin d'éviter toute vieille photo avec un ancien maillot. Laisse "" si non précisé.
 - sujet_photo_2 : nom complet d'un 2e joueur ou entraîneur UNIQUEMENT s'il s'agit d'un duel, d'une comparaison ou d'un clash entre 2 personnes (visuel split-screen 50/50). Sinon laisse "".
 - sujets_grille : liste de 4 noms complets de joueurs UNIQUEMENT si l'article est un classement / Top / Ballon d'Or / liste de plusieurs stars (visuel grille 2x2 de 4 photos). Sinon laisse [].
 
 Réponds UNIQUEMENT avec ce JSON :
-{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "titre_visuel": "...", "mots_cles": ["..."], "auteur_citation": "", "sujet_photo": "", "sujet_photo_2": "", "sujets_grille": [], "texte": "..."}}]}}"""
+{{"publications": [{{"index": 0, "etiquette": "TRANSFERT", "titre_visuel": "...", "mots_cles": ["..."], "auteur_citation": "", "sujet_photo": "", "club_photo": "", "sujet_photo_2": "", "sujets_grille": [], "texte": "..."}}]}}"""
 
 
 GOOGLE_NEWS = {
@@ -322,6 +323,7 @@ class Actualites:
         mots_cles = p.get("mots_cles") if isinstance(p.get("mots_cles"), list) else []
         auteur_citation = str(p.get("auteur_citation") or "").strip()
         sujet_photo = str(p.get("sujet_photo") or "").strip() or auteur_citation
+        club_photo = str(p.get("club_photo") or "").strip()
         sujet_photo_2 = str(p.get("sujet_photo_2") or "").strip()
         sujets_grille = [str(x).strip() for x in (p.get("sujets_grille") or []) if str(x).strip()] if isinstance(p.get("sujets_grille"), list) else []
         commentaire_debat = str(p.get("commentaire_debat") or "").strip()
@@ -335,7 +337,11 @@ class Actualites:
                         urls_grille.append(u)
             img_rss = a.get("image")
             est_generique = bool(img_rss and any(m in img_rss.lower() for m in ("paper-talk", "default", "placeholder")))
-            photo_sujet = chercher_photo_sujet(sujet_photo) if sujet_photo else None
+            photo_sujet = (
+                chercher_photo_sujet(sujet_photo, club=club_photo, url_article=a.get("lien", ""))
+                if sujet_photo
+                else None
+            )
             if sujet_photo_2 and sujet_photo_2.lower() != sujet_photo.lower():
                 photo_2 = chercher_photo_sujet(sujet_photo_2)
             # Pour un duel 50/50 (2 joueurs), privilégie les deux portraits propres ; sinon la photo RSS de l'article d'abord

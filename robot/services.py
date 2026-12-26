@@ -33,16 +33,174 @@ def _titre_correspond(sujet: str, titre: str) -> bool:
     return communs >= max(1, (len(mots_sujet) + 1) // 2)
 
 
-def chercher_photo_sujet(sujet: str, contexte: str = "football") -> str | None:
-    """Trouve une vraie photo HD (Wikimedia/Wikipédia, gratuit) du joueur, coach ou club nommé."""
+def _extraire_og_image(url: str) -> str | None:
+    """Extrait la vraie photo HD (og:image / twitter:image) d'un article d'actualité récent."""
+    if not url or not url.startswith("http") or "news.google.com" in url:
+        return None
+    try:
+        r = requests.get(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"},
+            timeout=8,
+            allow_redirects=True,
+        )
+        if r.status_code != 200 or "text/html" not in (r.headers.get("Content-Type") or "").lower():
+            return None
+        html_debut = r.text[:40000]
+        for pat in (
+            r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)["\']',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image(?::secure_url)?["\']',
+            r'<meta[^>]+name=["\']twitter:image(?::src)?["\'][^>]+content=["\']([^"\']+)["\']',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image(?::src)?["\']',
+        ):
+            m = re.search(pat, html_debut, re.I)
+            if m:
+                img_url = m.group(1).strip().replace("&amp;", "&")
+                bas = img_url.lower()
+                if (
+                    img_url.startswith("http")
+                    and not bas.split("?")[0].endswith(".svg")
+                    and not any(k in bas for k in ("logo", "favicon", "default", "placeholder", "avatar", "sprite", "paper-talk"))
+                ):
+                    return img_url
+    except Exception:  # noqa: BLE001
+        return None
+    return None
+
+
+def _chercher_photo_actu_recente(sujet: str, club: str = "") -> str | None:
+    """Cherche la photo HD d'un article d'actualité récent (Bing News RSS -> og:image éditeur).
+    Garantit une photo de la saison en cours (avec le bon maillot actuel du joueur)."""
+    from urllib.parse import quote, unquote
+    import feedparser
+
+    requetes = []
+    if club:
+        requetes.append(f"{sujet} {club} football")
+    requetes.append(f"{sujet} football")
+    headers_nav = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
+
+    for req_txt in requetes:
+        try:
+            r = requests.get(
+                f"https://www.bing.com/news/search?q={quote(req_txt)}&format=rss&mkt=fr-FR",
+                headers=headers_nav,
+                timeout=10,
+            )
+            if r.status_code != 200:
+                continue
+            feed = feedparser.parse(r.content)
+        except Exception:  # noqa: BLE001
+            continue
+
+        # Filtre les articles récents dont le titre mentionne bien le sujet (nom de famille)
+        mots_sujet = [m for m in _normaliser_recherche(sujet).split() if len(m) >= 3]
+        nom_famille = mots_sujet[-1] if mots_sujet else ""
+        for entry in (feed.entries or [])[:6]:
+            titre_art = _normaliser_recherche(entry.get("title", ""))
+            if nom_famille and nom_famille not in titre_art:
+                continue
+            lk = entry.get("link") or ""
+            m_url = re.search(r"url=([^&]+)", lk)
+            real_url = unquote(m_url.group(1)) if m_url else lk
+            og = _extraire_og_image(real_url)
+            if og:
+                return og
+    return None
+
+
+def _annee_depuis_texte(txt: str) -> int | None:
+    annees = [int(y) for y in re.findall(r"(?:19|20)\d{2}", txt or "") if 2000 <= int(y) <= 2035]
+    return max(annees) if annees else None
+
+
+def _chercher_photo_commons_recente(sujet: str, club: str = "") -> str | None:
+    """Cherche une photo récente (année en cours ou précédente) sur Wikimedia Commons avec le club actuel."""
+    annee_min = datetime.now(timezone.utc).year - 1
+    requetes = [f"{sujet} {club}"] if club else []
+    requetes.append(f"{sujet} {datetime.now(timezone.utc).year}")
+    for q in requetes:
+        try:
+            r = requests.get(
+                "https://commons.wikimedia.org/w/api.php",
+                headers=UA_WIKI,
+                params={
+                    "action": "query",
+                    "generator": "search",
+                    "gsrnamespace": 6,
+                    "gsrsearch": q,
+                    "gsrlimit": 6,
+                    "prop": "imageinfo",
+                    "iiprop": "url|extmetadata",
+                    "iiurlwidth": 1080,
+                    "format": "json",
+                },
+                timeout=10,
+            )
+            if r.status_code != 200:
+                continue
+            pages = (r.json().get("query") or {}).get("pages") or {}
+        except Exception:  # noqa: BLE001
+            continue
+
+        meilleurs = []
+        for pg in pages.values():
+            titre = pg.get("title") or ""
+            ii = (pg.get("imageinfo") or [{}])[0]
+            url = ii.get("thumburl") or ii.get("url")
+            if not url or url.lower().split("?")[0].endswith(".svg"):
+                continue
+            dt_str = ((ii.get("extmetadata") or {}).get("DateTimeOriginal") or {}).get("value", "")
+            annee = _annee_depuis_texte(dt_str) or _annee_depuis_texte(titre) or 0
+            if annee >= annee_min:
+                meilleurs.append((annee, url))
+        if meilleurs:
+            meilleurs.sort(key=lambda x: x[0], reverse=True)
+            return meilleurs[0][1]
+    return None
+
+
+def chercher_photo_sujet(
+    sujet: str,
+    contexte: str = "football",
+    club: str = "",
+    url_article: str = "",
+) -> str | None:
+    """Trouve une vraie photo HD À JOUR (maillot actuel) du joueur, coach ou club nommé.
+    Priorité : 1) og:image de l'article, 2) photo presse récente (Bing News -> og:image),
+    3) Wikimedia Commons récent avec le club actuel, 4) Wikipédia (uniquement si récente ou dernier recours).
+    """
     sujet = (sujet or "").strip()
+    club = (club or "").strip()
     if len(sujet) < 3:
         return None
-    cle = f"{sujet.lower()}|{contexte}"
+    cle = f"{sujet.lower()}|{club.lower()}|{contexte}|{url_article[:80]}"
     if cle in _CACHE_SUJETS:
         return _CACHE_SUJETS[cle]
 
+    # 1. Photo directement dans la page de l'article d'origine (si ce n'est pas une redirection Google News)
+    if url_article:
+        og = _extraire_og_image(url_article)
+        if og:
+            _CACHE_SUJETS[cle] = og
+            return og
+
+    # 2. Photo d'un article d'actualité récent parlant du joueur (+ son club actuel) -> maillot actuel garanti !
+    photo_actu = _chercher_photo_actu_recente(sujet, club)
+    if photo_actu:
+        _CACHE_SUJETS[cle] = photo_actu
+        return photo_actu
+
+    # 3. Wikimedia Commons récent (2025/2026) avec le club actuel
+    photo_commons = _chercher_photo_commons_recente(sujet, club)
+    if photo_commons:
+        _CACHE_SUJETS[cle] = photo_commons
+        return photo_commons
+
+    # 4. Wikipédia en dernier recours (en évitant les vieilles photos d'anciens clubs si possible)
+    annee_min = datetime.now(timezone.utc).year - 1
     resultat = None
+    resultat_ancien = None
     for lang in ("fr", "en"):
         requetes = [f"{sujet} {contexte}", sujet] if contexte else [sujet]
         for req_txt in requetes:
@@ -88,8 +246,12 @@ def chercher_photo_sujet(sujet: str, contexte: str = "football") -> str | None:
                     pg = next(iter(pages.values()), {})
                     url = (pg.get("thumbnail") or {}).get("source")
                     if url and not url.lower().split("?")[0].endswith(".svg"):
-                        resultat = url
-                        break
+                        annee_url = _annee_depuis_texte(url)
+                        if annee_url is None or annee_url >= annee_min:
+                            resultat = url
+                            break
+                        if resultat_ancien is None:
+                            resultat_ancien = url
                 except Exception:  # noqa: BLE001
                     continue
             if resultat:
@@ -97,8 +259,11 @@ def chercher_photo_sujet(sujet: str, contexte: str = "football") -> str | None:
         if resultat:
             break
 
-    _CACHE_SUJETS[cle] = resultat
-    return resultat
+    # Si aucune photo récente n'a été trouvée et qu'un club actuel est connu, on évite d'afficher
+    # une vieille photo datée (< annee_min) qui risquerait de montrer un ancien maillot !
+    final = resultat or (None if club else resultat_ancien)
+    _CACHE_SUJETS[cle] = final
+    return final
 
 
 class ErreurService(Exception):

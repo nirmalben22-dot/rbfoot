@@ -388,13 +388,13 @@ class Direct:
     # ---------------------------------------------------------------------
     def _evenement(self, cat, ev, m, comp, dom, ext, publier, info, photo_match=None) -> None:
         joueur = (ev.get("player") or {}).get("name") or "?"
+        equipe = (ev.get("team") or {}).get("name") or ""
         photos_actives = self.c.get("photos_direct", True)
         photo_joueur = (ev.get("player") or {}).get("photo") if photos_actives else None
-        photo_joueur_secours = chercher_photo_sujet(joueur) if (photos_actives and joueur != "?") else None
+        photo_joueur_secours = chercher_photo_sujet(joueur, club=equipe) if (photos_actives and joueur != "?") else None
         # Si aucune photo du match n'est encore disponible en direct, on utilise la vraie photo du joueur en fond
         fond_utilise = photo_match or photo_joueur_secours
         passeur = (ev.get("assist") or {}).get("name")
-        equipe = (ev.get("team") or {}).get("name") or ""
         mn = _minute(ev)
         sc = _score(m).replace(" ", "")
         ligne_score = f"{dom['nom']} {sc} {ext['nom']}"
@@ -490,7 +490,7 @@ class Direct:
         texte += f"\n\n🏆 {comp}\n\n{self.page.get('hashtags', '')}"
         fond = photo_match
         if not fond and self.c.get("photos_direct", True) and premier_buteur:
-            fond = chercher_photo_sujet(premier_buteur)
+            fond = chercher_photo_sujet(premier_buteur, club=dom["nom"])
         self._poster(
             "SCORE FINAL", comp, dom, ext, m, texte.strip(), ligne_tab, ", ".join(buteurs[:4]),
             couleur=(255, 255, 255), photo_fond=fond, commentaire="Votre homme du match ? 👇",
