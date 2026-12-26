@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "afb6f28c6286e837",
-  "26ae65e4ec463af9",
-  "e09f5381909065e5",
-  "20bc7273723ea560",
-  "21ae6b823b0fac11",
-  "490685301914955f",
-  "6547cd03afc3e8f2",
-  "22a809f379efd46b",
-  "72aa6eeb2d4f5e1c",
-  "6ba47805d6f22082",
-  "bc11cd79e74e5652",
   "4f076170ffd3b090",
   "1b366ed5c9c85f26",
   "a9c41ced87ea1113",
@@ -800,12 +789,23 @@
   "45c710ab029d843a",
   "b8d0b0e5b580898c",
   "73b9a0238c78d44a",
-  "8e1d5d683e526523"
+  "8e1d5d683e526523",
+  "3dd44d24bab6b005",
+  "d525d18e5028977b",
+  "e943489cbe87298e",
+  "0d241d1a5b82e9fa",
+  "382b1ad781c8d643",
+  "4476d0bb30f31dff",
+  "1ae169a89bb38b7e",
+  "1cc4529ee02e1f8d",
+  "3f6bc1a9f743e773",
+  "7c7e20382758057a",
+  "5c4d74abd63e71c3"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 4
+   "n": 5
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -813,14 +813,9 @@
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798244821.6270678,
+ "dernier_passage_actus": 1798245400.0686476,
  "evenements_vus": {},
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Coup dur au Real Madrid avec la blessure de Raul Asencio (L'Équipe)",
-   "t": 1797523038
-  },
   {
    "genre": "actu",
    "resume": "Le domicile de Jules Koundé cambriolé pour la troisième fois (L'Équipe)",
@@ -1115,6 +1110,11 @@
    "genre": "actu",
    "resume": "Leonardo Bonucci refuse le poste d entraîneur de Lecce (L'Équipe)",
    "t": 1798244835
+  },
+  {
+   "genre": "actu",
+   "resume": "Kerem Aktürkoğlu en Égypte au chevet des enfants palestiniens (Record)",
+   "t": 1798245406
   }
  ],
  "matchs": {
