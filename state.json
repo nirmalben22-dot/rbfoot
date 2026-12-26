@@ -934,12 +934,52 @@
   "d460529584217d52",
   "74d35f62b42a5d23",
   "e8d4c39be06c0a81",
-  "2e520549bf92ba0f"
+  "2e520549bf92ba0f",
+  "04766e4be3fb77ea",
+  "3d321fb44f14231b",
+  "5de7105897213f50",
+  "b6f49e9f14fa1a08",
+  "4749f2b2db6920b6",
+  "f962c216db93d35f",
+  "1c6716b413b3072b",
+  "053fef72ba436ac5",
+  "26ac42a8c605b891",
+  "3dd78a237de0f9bd",
+  "9f065c9e4fb44ebd",
+  "5e137106174d708b",
+  "393416a9ab5e62e8",
+  "efb858dab5365e27",
+  "d84c5e929230ec1c",
+  "872bd539502c7b8c",
+  "0ce6ae450a8de102",
+  "652e49e993b34154",
+  "c0272a3ee855b6e2",
+  "7df0440882b31ff5",
+  "6da573d79f238ca1",
+  "5c5962a740c06d66",
+  "e99249928ee9ea67",
+  "d5771a078933b777",
+  "17e6a9d2e4be8b23",
+  "5fa100835728dc29",
+  "dd759b907b350d45",
+  "cacff3438ec35693",
+  "3895ee8eefb55e50",
+  "c6837fea339ba190",
+  "0dbbaba86dcedb52",
+  "00e9fbcdcc905c3b",
+  "5bbfaecc556258a9",
+  "ef2a8baecb3f88f6",
+  "7e7a6720c8033ea8",
+  "ad7994c2e3b80b2d",
+  "7f7ba2199b734fda",
+  "7c328bb88e7e035e",
+  "b3e75d431d66ec01",
+  "7c2f5eb1c77b6121"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 17
+   "n": 19
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -947,11 +987,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-26",
-   "n": 9
+   "n": 11
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798287092.827479,
+ "dernier_passage_actus": 1798287778.4610522,
  "evenements_vus": {},
  "historique": [
   {
@@ -1298,6 +1338,16 @@
    "genre": "actu",
    "resume": "AC Milan prépare de nouvelles discussions pour transférer Endrick du Real Madrid (Tribuna.com)",
    "t": 1798287121
+  },
+  {
+   "genre": "actu",
+   "resume": "Vinícius Júnior — Vinicius Jr ouvert a un depart du Real Madrid des cet hiver (Foot Mercato)",
+   "t": 1798287790
+  },
+  {
+   "genre": "actu",
+   "resume": "Romelu Lukaku courtise par le Celta et la Bundesliga cet hiver (Tribuna.com)",
+   "t": 1798287803
   }
  ],
  "matchs": {
@@ -1691,10 +1741,20 @@
    "resume": "AC Milan prépare de nouvelles discussions pour transférer Endrick du Real Madrid (Tribuna.com)",
    "sujet": "Endrick",
    "t": 1798287121
+  },
+  {
+   "resume": "Vinícius Júnior — Vinicius Jr ouvert a un depart du Real Madrid des cet hiver (Foot Mercato)",
+   "sujet": "Vinícius Júnior",
+   "t": 1798287790
+  },
+  {
+   "resume": "Romelu Lukaku courtise par le Celta et la Bundesliga cet hiver (Tribuna.com)",
+   "sujet": "Romelu Lukaku",
+   "t": 1798287803
   }
  ],
  "programme_jour": "2026-12-26",
- "programme_maj": 1798265723.6467946,
+ "programme_maj": 1798287623.414374,
  "programme_publie_jour": "2026-12-26",
  "programme_source": "espn"
 }
