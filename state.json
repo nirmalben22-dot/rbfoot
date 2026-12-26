@@ -1058,12 +1058,22 @@
   "1e6ff053d638d58d",
   "591a7c152609004f",
   "6ce42bbddb75ca3b",
-  "6b15936d7377a12a"
+  "6b15936d7377a12a",
+  "9c8f086a0b463fbc",
+  "e3781d800c957303",
+  "8dc8216a58407429",
+  "3cf905972655a0a6",
+  "19ed455318ef7ea0",
+  "d432c77e363ff092",
+  "0f7c9250ff405c14",
+  "403fdaadf652d11d",
+  "073fcd973be148af",
+  "4921768be90aaaaa"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 23
+   "n": 24
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1074,8 +1084,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798290657.9489858,
- "dernier_passage_actus": 1798290791.565001,
+ "dernier_appel_direct": 1798291437.3535414,
+ "dernier_passage_actus": 1798291492.433259,
  "evenements_vus": {
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1467,6 +1477,11 @@
    "genre": "actu",
    "resume": "Un cador de Ligue 1 a tenté le coup Raul Asencio (Foot Mercato)",
    "t": 1798290799
+  },
+  {
+   "genre": "actu",
+   "resume": "Benjamin Šeško absent jusqu'à la fin du mois de janvier (Tu Futbolero)",
+   "t": 1798291501
   }
  ],
  "matchs": {
@@ -1892,6 +1907,11 @@
    "resume": "Un cador de Ligue 1 a tenté le coup Raul Asencio (Foot Mercato)",
    "sujet": "Raul Asencio",
    "t": 1798290799
+  },
+  {
+   "resume": "Benjamin Šeško absent jusqu'à la fin du mois de janvier (Tu Futbolero)",
+   "sujet": "Benjamin Šeško",
+   "t": 1798291501
   }
  ],
  "programme_jour": "2026-12-26",
