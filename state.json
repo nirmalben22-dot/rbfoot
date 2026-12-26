@@ -1188,7 +1188,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798301860.6204987,
+ "dernier_appel_direct": 1798302168.7567322,
  "dernier_passage_actus": 1798301911.300299,
  "evenements_vus": {
   "401878731": [
@@ -1210,15 +1210,11 @@
    "Chance|Big Miss|18|None|256607|"
   ],
   "401879197": [
-   "Goal|Normal Goal|41|None|318090|366"
+   "Goal|Normal Goal|41|None|318090|366",
+   "Chance|Big Miss|53|None|286965|"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Gary O'Neil prend la porte à Ipswich Town (BBC Sport)",
-   "t": 1797799427
-  },
   {
    "genre": "actu",
    "resume": "Mauricio Pochettino qualifie la situation de Manchester United de désastre (Sky Sports)",
@@ -1613,6 +1609,11 @@
    "genre": "actu",
    "resume": "Anis Hadj Moussa donne son accord pour rejoindre Besiktas (Foot-Africa.com)",
    "t": 1798301920
+  },
+  {
+   "genre": "direct",
+   "resume": "😱🔥 QUEL RATÉ ! Jarrad Branthwaite (Everton) manque une ÉNORME occasion à bout portant (53') ! Everton-Sunderland",
+   "t": 1798302123
   }
  ],
  "matchs": {
@@ -1677,6 +1678,7 @@
    "envoi_publie": true,
    "espn_slug": "eng.1",
    "league_id": 39,
+   "occasions_publiees": 1,
    "suivi": true
   }
  },
