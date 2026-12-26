@@ -414,108 +414,22 @@ def _photo_headshot_espn(athlete_id: str | None, headshots: dict[str, str]) -> s
     return None
 
 
-def _extraire_photos_match(summary: dict) -> list[str]:
-    """Récupère toutes les photos réelles du match ESPN (articles + miniatures d'actions vidéo + stade)."""
-    urls: list[str] = []
-    vus: set[str] = set()
-
-    def _ajouter(u: str | None) -> None:
-        if u and str(u).startswith("http") and u not in vus:
-            vus.add(u)
-            urls.append(str(u))
-
-    for vid in summary.get("videos") or []:
-        _ajouter(vid.get("thumbnail"))
+def _extraire_photo_match(summary: dict) -> str | None:
     article = summary.get("article") or {}
     for img in article.get("images") or []:
-        _ajouter(img.get("url"))
+        url = img.get("url")
+        if url:
+            return url
+    for vid in summary.get("videos") or []:
+        url = vid.get("thumbnail")
+        if url:
+            return url
     venue = (summary.get("gameInfo") or {}).get("venue") or {}
     for img in venue.get("images") or []:
-        _ajouter(img.get("href") or img.get("url"))
-    return urls
-
-
-def chercher_photo_match_du_jour(
-    dom: str,
-    ext: str,
-    joueur: str = "",
-    fenetre_heures: int = 4,
-) -> str | None:
-    """Cherche une vraie photo de presse prise pendant CE match du jour (articles publiés
-    dans les dernières `fenetre_heures` heures uniquement, pour ne jamais reprendre un ancien match)."""
-    import calendar
-    from urllib.parse import quote, unquote
-    import feedparser
-
-    dom = (dom or "").strip()
-    ext = (ext or "").strip()
-    joueur = (joueur or "").strip()
-    if not (dom and ext):
-        return None
-
-    tranche = int(time.time() // 900)  # rafraîchit toutes les 15 min pendant le match
-    cle = f"match|{dom.lower()}|{ext.lower()}|{joueur.lower()}|{tranche}"
-    if cle in _CACHE_SUJETS:
-        return _CACHE_SUJETS[cle]
-
-    headers_nav = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-    limite_ts = time.time() - fenetre_heures * 3600
-
-    # Mots clés pour vérifier que l'article concerne bien CE match (au moins 1 mot significatif par équipe ou joueur)
-    def _mot_cle_equipe(nom: str) -> str:
-        mots = [m for m in _normaliser_recherche(nom).split() if len(m) >= 4 and m not in ("united", "city", "real", "club", "sporting", "saint", "olympique", "inter", "athletic")]
-        return mots[0] if mots else _normaliser_recherche(nom).split()[0]
-
-    mc_dom = _mot_cle_equipe(dom)
-    mc_ext = _mot_cle_equipe(ext)
-    mc_joueur = _normaliser_recherche(joueur).split()[-1] if joueur else ""
-
-    requetes = []
-    if joueur:
-        requetes.append((f"{dom} {ext} {joueur}", "fr-FR"))
-        requetes.append((f"{dom} {ext} {joueur}", "en-GB"))
-    requetes.append((f"{dom} {ext}", "fr-FR"))
-    requetes.append((f"{dom} {ext}", "en-GB"))
-
-    resultat = None
-    for q, mkt in requetes:
-        try:
-            r = requests.get(
-                f"https://www.bing.com/news/search?q={quote(q)}&format=rss&mkt={mkt}",
-                headers=headers_nav,
-                timeout=8,
-            )
-            if r.status_code != 200:
-                continue
-            feed = feedparser.parse(r.content)
-        except Exception:  # noqa: BLE001
-            continue
-
-        for entry in (feed.entries or [])[:6]:
-            t = entry.get("published_parsed") or entry.get("updated_parsed")
-            if not t:
-                continue
-            ts = calendar.timegm(t)
-            if ts < limite_ts:
-                continue  # Trop vieux : on veut uniquement une photo prise pendant CE match du jour !
-            titre_norm = _normaliser_recherche(entry.get("title", ""))
-            # Vérifie que le titre mentionne les 2 équipes, ou 1 équipe + le joueur
-            match_equipes = (mc_dom in titre_norm and mc_ext in titre_norm)
-            match_joueur = bool(mc_joueur and mc_joueur in titre_norm and (mc_dom in titre_norm or mc_ext in titre_norm))
-            if not (match_equipes or match_joueur):
-                continue
-            lk = entry.get("link") or ""
-            m_url = re.search(r"url=([^&]+)", lk)
-            real_url = unquote(m_url.group(1)) if m_url else lk
-            og = _extraire_og_image(real_url, autoriser_archive=False)
-            if og:
-                resultat = og
-                break
-        if resultat:
-            break
-
-    _CACHE_SUJETS[cle] = resultat
-    return resultat
+        url = img.get("href") or img.get("url")
+        if url:
+            return url
+    return None
 
 
 def _extraire_evenements_espn(summary: dict, headshots: dict[str, str], teams_by_id: dict[str, str]) -> list[dict]:
@@ -675,7 +589,6 @@ class EspnFootball:
         slug: str,
         events: list[dict] | None = None,
         photo_match: str | None = None,
-        photos_match: list[str] | None = None,
         compos: dict | None = None,
     ) -> dict:
         competitors = comp.get("competitors") or []
@@ -717,8 +630,7 @@ class EspnFootball:
             "score": {"penalty": {"home": pen_h, "away": pen_a}},
             "events": events or [],
             "espn_slug": slug,
-            "photo_match": photo_match or (photos_match[0] if photos_match else None),
-            "photos_match": photos_match or ([photo_match] if photo_match else []),
+            "photo_match": photo_match,
             "compos": compos or {},
         }
 
@@ -810,14 +722,11 @@ class EspnFootball:
                     teams_by_id[str(t["id"])] = t.get("displayName") or t.get("name") or ""
 
             events = _extraire_evenements_espn(summary, headshots, teams_by_id)
-            photos_match = _extraire_photos_match(summary)
+            photo_match = _extraire_photo_match(summary)
             resultats.append(
                 self._normaliser_depuis_competition(
                     sid, comp.get("date", ""), comp, cid, slug,
-                    events=events,
-                    photo_match=photos_match[0] if photos_match else None,
-                    photos_match=photos_match,
-                    compos=compos,
+                    events=events, photo_match=photo_match, compos=compos,
                 )
             )
         if ids and echecs == len(ids):
