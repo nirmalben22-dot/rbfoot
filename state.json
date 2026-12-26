@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "73184c31a23f0b24",
-  "c8902401c797301a",
-  "c196e25baf2de1e2",
-  "af630786f371b79b",
-  "e2a2ca8c833b8914",
-  "663a09dc3f37e04e",
-  "a35fda88dd32a63c",
-  "7c2a0ffcc9100262",
-  "4a312701e32518f4",
-  "a291dabfb955f90a",
-  "5073de9f49f159b9",
   "960ac561fc6ff864",
   "db519e21ab814ca9",
   "3352e58b865f56b9",
@@ -800,12 +789,23 @@
   "93e638dcdc4e521b",
   "2e9617fad0770c37",
   "aada89fba34988fd",
-  "4c135c9251fb42c9"
+  "4c135c9251fb42c9",
+  "a40106592c6f9685",
+  "3addd27ff1272621",
+  "2a6f3c95be3ed6bc",
+  "66f290ded79f2077",
+  "82b93169d6a3e3e1",
+  "fd9f1dc2c15ce27f",
+  "6767d7fc1bf7139b",
+  "84b3133552de7d19",
+  "b65481f098deafcf",
+  "4a8ab5d9fcd02660",
+  "bcf0ee20c8af8427"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 5
+   "n": 6
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -813,14 +813,9 @@
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798246057.4810534,
+ "dernier_passage_actus": 1798246651.9865048,
  "evenements_vus": {},
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le domicile de Jules Koundé cambriolé pour la troisième fois (L'Équipe)",
-   "t": 1797523043
-  },
   {
    "genre": "actu",
    "resume": "Coup de tonnerre avec un retrait de point pour l'OM (L'Équipe)",
@@ -1115,6 +1110,11 @@
    "genre": "actu",
    "resume": "Kerem Aktürkoğlu en Égypte au chevet des enfants palestiniens (Record)",
    "t": 1798245406
+  },
+  {
+   "genre": "actu",
+   "resume": "Eden Hazard estime avoir autant de talent que Cristiano Ronaldo (Elbotola)",
+   "t": 1798246660
   }
  ],
  "matchs": {
