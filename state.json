@@ -1,33 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "9a2dafbe031e8f31",
-  "1d505b8a1af7357b",
-  "1e1c482e39738d21",
-  "4971802e1e73b573",
-  "b81184340478980a",
-  "85cb079c150940f6",
-  "f891e314db066d6c",
-  "d285552e3b8305b5",
-  "1e1cbfe0299b1761",
-  "3047c18906bfe3b1",
-  "4cd7e575d33de420",
-  "3c191aefeeefe419",
-  "8465ac5186e9f97b",
-  "dce8fbe652fab168",
-  "576fa477f5c27a13",
-  "9bd60a98aeca7256",
-  "9ecc03a000d65bac",
-  "f48690d766761c00",
-  "1e29733e6999f3c5",
-  "f60b0e6eaaff14b4",
-  "9870928f1851323e",
-  "10790c92d3221f5e",
-  "15d3a41e5d0f4d43",
-  "720209135e0ee107",
-  "2ed2a1e7b5afad09",
-  "0088aea202b8a5b2",
-  "2350faea7e033e4b",
   "afb6f28c6286e837",
   "26ae65e4ec463af9",
   "e09f5381909065e5",
@@ -800,12 +773,39 @@
   "ea3be1b826889669",
   "3d5408787332300d",
   "b8f061eced8cfada",
-  "12baa0d4b321c0f1"
+  "12baa0d4b321c0f1",
+  "86843a8229d17a29",
+  "98b508e1adac1e73",
+  "9abe5f103e785086",
+  "e21c3fd003aab940",
+  "cd35a87c8b6892ef",
+  "ceca3534eee72769",
+  "bc3578c7f9f56884",
+  "f165027094a9139c",
+  "10813e3506492c09",
+  "43542ea86782d26e",
+  "995026366733623a",
+  "c0f96fadf6fe54cc",
+  "61490bc3d17273a4",
+  "e1347a2bc0c87a7c",
+  "5ea3a2ed4caaed09",
+  "ea1885a7c5d2949b",
+  "d10a697c8b3c324d",
+  "c83b6cfc780320f5",
+  "74594f9442ad3fd7",
+  "009e53a2b60c54ce",
+  "96b8c4f319045146",
+  "58ebaed766b82683",
+  "7b37140882ee3a22",
+  "45c710ab029d843a",
+  "b8d0b0e5b580898c",
+  "73b9a0238c78d44a",
+  "8e1d5d683e526523"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 2
+   "n": 4
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -813,19 +813,9 @@
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
- "dernier_passage_actus": 1798244237.293624,
+ "dernier_passage_actus": 1798244821.6270678,
  "evenements_vus": {},
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Joao Neves prend la défense d Ousmane Dembele au PSG (Foot Mercato)",
-   "t": 1797476014
-  },
-  {
-   "genre": "actu",
-   "resume": "Les adieux très énigmatiques d Abdoulaye Toure au Havre (Foot Mercato)",
-   "t": 1797476020
-  },
   {
    "genre": "actu",
    "resume": "Coup dur au Real Madrid avec la blessure de Raul Asencio (L'Équipe)",
@@ -1115,6 +1105,16 @@
    "genre": "actu",
    "resume": "Dejan Lovren prend la défense de Mohamed Salah après la polémique (RMC Sport)",
    "t": 1798244253
+  },
+  {
+   "genre": "actu",
+   "resume": "Amine Gouiri convoité par un cador anglais après le Bayer Munich (Foot-Africa.com)",
+   "t": 1798244829
+  },
+  {
+   "genre": "actu",
+   "resume": "Leonardo Bonucci refuse le poste d entraîneur de Lecce (L'Équipe)",
+   "t": 1798244835
   }
  ],
  "matchs": {
