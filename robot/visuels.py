@@ -472,7 +472,7 @@ def _ajuster_photo_propre(photo: Image.Image) -> Image.Image:
     ratio = w / h
 
     if ratio < 0.78:
-        # Photo très verticale : cadre 4:5 avec fond sombre/assorti (zéro visage coupé)
+        # Photo très verticale : centrée en entier dans un cadre 4:5 sans rien couper
         tw, th = 1080, 1350
         fond = ImageOps.fit(rgb, (tw, th), centering=(0.5, 0.25))
         voile = Image.new("RGBA", (tw, th), (8, 12, 20, 215))
@@ -481,12 +481,9 @@ def _ajuster_photo_propre(photo: Image.Image) -> Image.Image:
         base.paste(avant, ((tw - avant.width) // 2, (th - avant.height) // 2))
         return base
 
-    if ratio > 1.95:
-        return ImageOps.fit(rgb, (1280, 720), centering=(0.5, 0.3))
-
-    # Ratio normal (4:5, 1:1, 4:3, 3:2, 16:9) : AUCUN recadrage sur les côtés !
+    # AUCUN recadrage : on garde 100 % de l'image d'origine intacte en HD
     cible_largeur = 1080 if ratio <= 1.2 else 1200
-    if w != cible_largeur:
+    if w > cible_largeur or w < 900:
         nouv_h = max(1, int(round(h * (cible_largeur / w))))
         return rgb.resize((cible_largeur, nouv_h), Image.Resampling.LANCZOS)
     return rgb
