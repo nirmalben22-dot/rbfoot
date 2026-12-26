@@ -60,7 +60,7 @@ direct:
 actualites:
   actif: true
   style_visuel: "autopsie"        # "autopsie" = photo 1:1 propre sans texte + split 50/50 (portée max) ; "carte" = texte sur image
-  premier_commentaire_debat: true # la page poste un 1er commentaire court pour déclencher les débats
+  premier_commentaire_debat: false # désactivé (évite les appels commentaires inutiles)
   photos_articles: true           # utilise la photo de l'article ou la vraie photo HD du joueur
   intervalle_minutes: 5           # le robot vérifie les actus toutes les 5 minutes (réactivité maximale)
   max_par_passage: 2              # publications maximum à chaque vérification
