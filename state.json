@@ -1153,12 +1153,13 @@
   "913a08946fa2f1d7",
   "e38152bac5737c40",
   "0bd1b945afdbbc98",
-  "12e09633e6e9d1ab"
+  "12e09633e6e9d1ab",
+  "da1b463352620ced"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 35
+   "n": 36
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1173,8 +1174,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798299113.3516283,
- "dernier_passage_actus": 1798299156.1612046,
+ "dernier_appel_direct": 1798299781.6690989,
+ "dernier_passage_actus": 1798300006.678406,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367"
@@ -1189,19 +1190,11 @@
    "Chance|Post|66|None|281125|"
   ],
   "401879196": [],
-  "401879197": []
+  "401879197": [
+   "Goal|Normal Goal|41|None|318090|366"
+  ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Ollie Watkins attirerait l'attention de clubs de Premier League (BBC Sport)",
-   "t": 1797718437
-  },
-  {
-   "genre": "actu",
-   "resume": "Coup dur pour Joan Garcia au FC Barcelone (Foot Mercato)",
-   "t": 1797728928
-  },
   {
    "genre": "actu",
    "resume": "Lucas Hernandez désigne le PSG comme son meilleur club (Foot Mercato)",
@@ -1591,6 +1584,16 @@
    "genre": "actu",
    "resume": "Manuel Neuer — Le Bayern Munich s active pour trouver un nouveau gardien titulaire (FootNews.BE)",
    "t": 1798299164
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Nilson Angulo fait trembler les filets (41') ! Everton-Sunderland",
+   "t": 1798299736
+  },
+  {
+   "genre": "actu",
+   "resume": "Diogo Costa ouvre la porte au retour de Cristiano Ronaldo (Record)",
+   "t": 1798300014
   }
  ],
  "matchs": {
@@ -2088,6 +2091,11 @@
    "resume": "Manuel Neuer — Le Bayern Munich s active pour trouver un nouveau gardien titulaire (FootNews.BE)",
    "sujet": "Manuel Neuer",
    "t": 1798299164
+  },
+  {
+   "resume": "Diogo Costa ouvre la porte au retour de Cristiano Ronaldo (Record)",
+   "sujet": "Diogo Costa",
+   "t": 1798300014
   }
  ],
  "programme_jour": "2026-12-26",
