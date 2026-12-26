@@ -1095,12 +1095,17 @@
   "45b1484dc31edc4e",
   "e0f81931f6199ff2",
   "5734f36c27aae2f1",
-  "8b41d9f8b826ae0d"
+  "8b41d9f8b826ae0d",
+  "943af7387d89293d",
+  "5daf1748a5591ac6",
+  "7426fae424e07e87",
+  "da51253a3cf5b21c",
+  "dfc4f70f7b9c1210"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 29
+   "n": 31
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1115,8 +1120,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798294266.3568885,
- "dernier_passage_actus": 1798294319.7623177,
+ "dernier_appel_direct": 1798294930.2488616,
+ "dernier_passage_actus": 1798294983.8918238,
  "evenements_vus": {
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1125,21 +1130,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Kai Havertz ouvert à une signature au Bayern Munich (Foot Mercato)",
-   "t": 1797625742
-  },
-  {
-   "genre": "actu",
-   "resume": "Deux matchs de suspension infligés à Joao Cancelo (Foot Mercato)",
-   "t": 1797625747
-  },
-  {
-   "genre": "actu",
-   "resume": "Le Real Madrid et Manchester United bouclent le dossier JJ Gabriel (Foot Mercato)",
-   "t": 1797637959
-  },
   {
    "genre": "actu",
    "resume": "L'AC Milan fonce sur Folarin Balogun pour le prochain mercato (Foot Mercato)",
@@ -1524,6 +1514,21 @@
    "genre": "direct",
    "resume": "Compo officielle Tottenham Hotspur-AFC Bournemouth",
    "t": 1798294040
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Aston Villa-Leeds United",
+   "t": 1798294938
+  },
+  {
+   "genre": "actu",
+   "resume": "Le défenseur ghanéen Hafiz Gariba tout proche de Barcelone (Foot-Africa.com)",
+   "t": 1798294991
+  },
+  {
+   "genre": "actu",
+   "resume": "Lyon fonce sur un buteur suivi par l Olympique de Marseille (Le Phocéen)",
+   "t": 1798294997
   }
  ],
  "matchs": {
@@ -1562,6 +1567,7 @@
    "coup_envoi": 1798288200,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "occasions_publiees": 1,
    "suivi": true
@@ -1981,6 +1987,16 @@
    "resume": "Le CSC record d'Ilia Gruev plus lointain que 99 pourcent des buts de Premier League (懂球帝)",
    "sujet": "",
    "t": 1798293661
+  },
+  {
+   "resume": "Le défenseur ghanéen Hafiz Gariba tout proche de Barcelone (Foot-Africa.com)",
+   "sujet": "Hafiz Gariba",
+   "t": 1798294991
+  },
+  {
+   "resume": "Lyon fonce sur un buteur suivi par l Olympique de Marseille (Le Phocéen)",
+   "sujet": "",
+   "t": 1798294997
   }
  ],
  "programme_jour": "2026-12-26",
