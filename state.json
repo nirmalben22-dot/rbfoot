@@ -867,7 +867,7 @@
   },
   "stories_publiees": {
    "jour": "2026-12-26",
-   "n": 4
+   "n": 5
   }
  },
  "dernier_appel_direct": 1793487968.7972927,
@@ -1193,6 +1193,11 @@
    "genre": "actu",
    "resume": "LE CLASSEMENT DES 20 FOOTBALLEURS LES PLUS CHERS DU MONDE DEVOILE (Zamin.uz)",
    "t": 1798263486
+  },
+  {
+   "genre": "direct",
+   "resume": "Programme du jour (7 affiches)",
+   "t": 1798275637
   }
  ],
  "matchs": {
@@ -1570,5 +1575,6 @@
  ],
  "programme_jour": "2026-12-26",
  "programme_maj": 1798265723.6467946,
+ "programme_publie_jour": "2026-12-26",
  "programme_source": "espn"
 }
