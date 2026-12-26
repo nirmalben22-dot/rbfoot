@@ -1303,7 +1303,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798310860.2037046,
+ "dernier_appel_direct": 1798311168.0622723,
  "dernier_passage_actus": 1798310006.4019294,
  "evenements_vus": {
   "401878731": [
@@ -1316,7 +1316,9 @@
    "Chance|Post|24|None|303338|",
    "Chance|Post|39|None|235662|",
    "Chance|Crossbar|39|None|235662|",
-   "Goal|Normal Goal|45|1|249299|364"
+   "Goal|Normal Goal|45|1|249299|364",
+   "Goal|Normal Goal|60|None|168424|306",
+   "Chance|Big Miss|63|None|168424|"
   ],
   "401878734": [
    "Goal|Normal Goal|6|None|328011|331",
@@ -1343,11 +1345,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Gros doute sur le retour de Jamal Musiala avec le Bayern (L'Équipe)",
-   "t": 1798127899
-  },
   {
    "genre": "actu",
    "resume": "L'Espagne sous pression face au Maroc pour la finale du Mondial 2030 (Foot Mercato)",
@@ -1742,6 +1739,11 @@
    "genre": "actu",
    "resume": "Le Barça et Seville se disputent le jeune talent Ilyas Hidaoui (Foot-Africa.com)",
    "t": 1798310013
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! John Egan fait trembler les filets (60') ! Hull City-Liverpool",
+   "t": 1798311032
   }
  ],
  "matchs": {
