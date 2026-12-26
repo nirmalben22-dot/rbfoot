@@ -1296,14 +1296,14 @@
   },
   "compos_publiees": {
    "jour": "2026-12-26",
-   "n": 2
+   "n": 3
   },
   "stories_publiees": {
    "jour": "2026-12-26",
    "n": 15
   }
  },
- "dernier_appel_direct": 1798311768.6043785,
+ "dernier_appel_direct": 1798312075.5231795,
  "dernier_passage_actus": 1798310006.4019294,
  "evenements_vus": {
   "401878731": [
@@ -1345,11 +1345,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "L'Espagne sous pression face au Maroc pour la finale du Mondial 2030 (Foot Mercato)",
-   "t": 1798127904
-  },
   {
    "genre": "actu",
    "resume": "Fronde de plusieurs clubs de Ligue 1 contre l'influence du PSG (L'Équipe)",
@@ -1744,6 +1739,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! John Egan fait trembler les filets (60') ! Hull City-Liverpool",
    "t": 1798311032
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Newcastle United-Manchester City",
+   "t": 1798311940
   }
  ],
  "matchs": {
@@ -1762,6 +1762,7 @@
   "401878732": {
    "affiche": "Newcastle United - Manchester City",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798315200,
    "espn_slug": "eng.1",
    "league_id": 39
