@@ -497,3 +497,117 @@ def photo_autopsie(
 
     img.save(chemin, "PNG", optimize=True)
     return chemin
+
+
+def carte_programme(
+    dossier: Path,
+    page: dict,
+    date_libelle: str,
+    matchs: list[dict],
+) -> Path:
+    """Visuel 1080x1350 du programme des matchs du jour (AU PROGRAMME AUJOURD'HUI)."""
+    fond = _hex(page.get("couleur_fond"))
+    accent = _hex(page.get("couleur_accent"), (0, 230, 118))
+    img = _fond(fond, accent)
+    d = ImageDraw.Draw(img)
+
+    _centrer(d, 48, date_libelle.upper(), _texte(30, 700), (195, 208, 226))
+    _centrer(d, 90, "AU PROGRAMME", _titre(112), accent)
+
+    affiches = matchs[:9]
+    y = 240
+    h_ligne = min(106, max(82, int((H - 360) / max(1, len(affiches)))))
+
+    for m in affiches:
+        # Carte translucide par match
+        d.rounded_rectangle([46, y, L - 46, y + h_ligne - 12], radius=18, fill=(20, 30, 50))
+        # Badge horaire à gauche
+        heure = _sans_emoji(m.get("heure", ""))
+        d.rounded_rectangle([62, y + 14, 198, y + h_ligne - 26], radius=12, fill=accent)
+        fh = _texte(28, 800)
+        wh = d.textlength(heure, font=fh)
+        bh = d.textbbox((0, 0), heure, font=fh)
+        d.text((62 + (136 - wh) / 2, y + 14 + ((h_ligne - 40) - (bh[3] - bh[1])) / 2 - bh[1]), heure, font=fh, fill=fond)
+
+        # Compétition (petit label au-dessus) + affiche
+        comp = _sans_emoji(m.get("competition", "")).upper()
+        aff = _sans_emoji(m.get("affiche", ""))
+        d.text((222, y + 12), comp, font=_texte(20, 700), fill=(150, 175, 205))
+        fa = _texte(32, 800)
+        while d.textlength(aff, font=fa) > L - 290 and fa.size > 20:
+            fa = _texte(fa.size - 2, 800)
+        d.text((222, y + 38), aff, font=fa, fill=(255, 255, 255))
+        y += h_ligne
+
+    _centrer(d, H - 142, "HEURE DE PARIS (CET)", _texte(24, 600), (165, 180, 200))
+    _pied(d, page.get("nom", ""), accent)
+
+    chemin = _nom_fichier(dossier, "programme", date_libelle, len(affiches))
+    img.save(chemin, "PNG", optimize=True)
+    return chemin
+
+
+def carte_compo(
+    dossier: Path,
+    page: dict,
+    competition: str,
+    dom: dict,
+    ext: dict,
+    compo_dom: dict,
+    compo_ext: dict,
+    logos: bool = True,
+) -> Path:
+    """Visuel 1080x1350 des compositions officielles (XI de départ des 2 équipes)."""
+    fond = _hex(page.get("couleur_fond"))
+    accent = _hex(page.get("couleur_accent"), (0, 230, 118))
+    img = _fond(fond, accent)
+    d = ImageDraw.Draw(img)
+
+    _centrer(d, 40, competition.upper(), _texte(30, 700), (195, 208, 226))
+    _centrer(d, 78, "COMPO OFFICIELLE", _titre(102), accent)
+
+    # En-têtes des 2 équipes + logos + formations
+    y_entete = 215
+    t_logo = 110
+    colonnes = (
+        (dom, compo_dom, 44, L // 2 - 12),
+        (ext, compo_ext, L // 2 + 12, L - 44),
+    )
+    for equipe, compo, x1, x2 in colonnes:
+        cx = (x1 + x2) / 2
+        d.rounded_rectangle([x1, y_entete, x2, H - 122], radius=22, fill=(18, 28, 46))
+        lg = _logo(equipe.get("logo") if logos else None, equipe.get("nom", ""), t_logo, accent)
+        img.paste(lg, (int(cx - lg.width / 2), y_entete + 18), lg)
+
+        nom = _sans_emoji(equipe.get("nom", ""))
+        fn = _texte(30, 800)
+        while d.textlength(nom, font=fn) > (x2 - x1 - 36) and fn.size > 18:
+            fn = _texte(fn.size - 2, 800)
+        wn = d.textlength(nom, font=fn)
+        d.text((cx - wn / 2, y_entete + 140), nom, font=fn, fill=(255, 255, 255))
+
+        form = _sans_emoji(compo.get("formation", ""))
+        if form:
+            ff = _texte(24, 800)
+            wf = d.textlength(form, font=ff)
+            d.text((cx - wf / 2, y_entete + 178), form, font=ff, fill=accent)
+
+        d.line([(x1 + 24, y_entete + 216), (x2 - 24, y_entete + 216)], fill=(45, 62, 92), width=2)
+
+        # Liste des 11 titulaires
+        y_j = y_entete + 234
+        for j in (compo.get("titulaires") or [])[:11]:
+            num = _sans_emoji(str(j.get("num", ""))).rjust(2)
+            jnom = _sans_emoji(str(j.get("nom", "")))
+            d.text((x1 + 26, y_j), num, font=_texte(26, 800), fill=accent)
+            fj = _texte(27, 700)
+            while d.textlength(jnom, font=fj) > (x2 - x1 - 96) and fj.size > 18:
+                fj = _texte(fj.size - 2, 700)
+            d.text((x1 + 78, y_j), jnom, font=fj, fill=(242, 246, 252))
+            y_j += 68
+
+    _pied(d, page.get("nom", ""), accent)
+
+    chemin = _nom_fichier(dossier, "compo", competition, dom.get("nom"), ext.get("nom"))
+    img.save(chemin, "PNG", optimize=True)
+    return chemin

@@ -29,6 +29,8 @@ direct:
   forfait_api_football: "free"
   intervalle_minutes_gratuit: 10
   publier:
+    programme_du_jour: true         # 1 post récapitulatif chaque matin avec les affiches du jour
+    compos_officielles: true        # XI de départ ~30-45 min avant les grandes affiches
     coups_envoi: false
     buts: true
     penaltys_rates: true
@@ -36,23 +38,77 @@ direct:
     cartons_rouges: true
     occasions_manquees: true        # poteaux, barres transversales et grosses occasions à bout portant
     scores_finaux: true
+  heure_programme_paris: 10         # heure minimale (Paris) pour publier le programme du jour
+  max_compos_par_jour: 6            # évite le spam : uniquement les grandes affiches
   max_occasions_par_match: 3        # évite le spam Facebook lors des matchs très ouverts
   logos_des_clubs: true
   # Un événement plus vieux que ce nombre de minutes n'est plus publié
   # (évite de publier des buts « en retard » si le robot a raté un passage).
   delai_max_minutes: 20
+  # Clubs phares prioritaires pour les compos officielles et le programme du jour :
+  clubs_compos:
+    - "Real Madrid"
+    - "Barcelona"
+    - "Atletico Madrid"
+    - "Paris Saint-Germain"
+    - "Marseille"
+    - "Lyon"
+    - "Monaco"
+    - "Arsenal"
+    - "Liverpool"
+    - "Manchester City"
+    - "Manchester United"
+    - "Chelsea"
+    - "Tottenham"
+    - "Bayern Munich"
+    - "Borussia Dortmund"
+    - "Inter"
+    - "AC Milan"
+    - "Juventus"
+    - "Napoli"
+    - "Al Nassr"
+    - "Al-Nassr"
+    - "Al Hilal"
+    - "Al-Hilal"
+    - "Al Ittihad"
+    - "Al-Ittihad"
+    - "Inter Miami"
   competitions:
-    - { id: 2,   nom: "Ligue des champions", espn_slug: "uefa.champions" }
-    - { id: 3,   nom: "Ligue Europa",        espn_slug: "uefa.europa" }
-    - { id: 848, nom: "Ligue Conférence",    espn_slug: "uefa.europa.conf" }
-    - { id: 39,  nom: "Premier League",      espn_slug: "eng.1" }
-    - { id: 140, nom: "Liga",                espn_slug: "esp.1" }
-    - { id: 61,  nom: "Ligue 1",             espn_slug: "fra.1" }
-    - { id: 135, nom: "Serie A",             espn_slug: "ita.1" }
-    - { id: 78,  nom: "Bundesliga",          espn_slug: "ger.1" }
-    - { id: 88,  nom: "Eredivisie",          espn_slug: "ned.1" }
-    - { id: 94,  nom: "Liga Portugal",       espn_slug: "por.1" }
-    - { id: 203, nom: "Süper Lig",           espn_slug: "tur.1" }
+    # --- Coupes d'Europe ---
+    - { id: 2,   nom: "Ligue des champions",           espn_slug: "uefa.champions" }
+    - { id: 3,   nom: "Ligue Europa",                  espn_slug: "uefa.europa" }
+    - { id: 848, nom: "Ligue Conférence",              espn_slug: "uefa.europa.conf" }
+    # --- Championnats européens ---
+    - { id: 39,  nom: "Premier League",                espn_slug: "eng.1" }
+    - { id: 140, nom: "Liga",                          espn_slug: "esp.1" }
+    - { id: 61,  nom: "Ligue 1",                       espn_slug: "fra.1" }
+    - { id: 135, nom: "Serie A",                       espn_slug: "ita.1" }
+    - { id: 78,  nom: "Bundesliga",                    espn_slug: "ger.1" }
+    - { id: 88,  nom: "Eredivisie",                    espn_slug: "ned.1" }
+    - { id: 94,  nom: "Liga Portugal",                 espn_slug: "por.1" }
+    - { id: 203, nom: "Süper Lig",                     espn_slug: "tur.1" }
+    # --- Stars internationales (Ronaldo, Benzema, Mané, Mahrez, Messi) ---
+    - id: 307
+      nom: "Saudi Pro League"
+      espn_slug: "ksa.1"
+      clubs_uniquement: ["Al Nassr", "Al-Nassr", "Al Hilal", "Al-Hilal", "Al Ittihad", "Al-Ittihad", "Al Ahli", "Al-Ahli"]
+    - id: 253
+      nom: "MLS"
+      espn_slug: "usa.1"
+      clubs_uniquement: ["Inter Miami"]
+    # --- Coupes nationales ---
+    - { id: 66,  nom: "Coupe de France",               espn_slug: "fra.coupe_de_france" }
+    - { id: 45,  nom: "FA Cup",                        espn_slug: "eng.fa" }
+    - { id: 143, nom: "Copa del Rey",                  espn_slug: "esp.copa_del_rey" }
+    - { id: 137, nom: "Coppa Italia",                  espn_slug: "ita.coppa_italia" }
+    - { id: 81,  nom: "DFB-Pokal",                     espn_slug: "ger.dfb_pokal" }
+    # --- Afrique & Sélections nationales ---
+    - { id: 6,   nom: "CAN",                           espn_slug: "caf.nations" }
+    - { id: 12,  nom: "Ligue des champions CAF",       espn_slug: "caf.champions" }
+    - { id: 1,   nom: "Coupe du Monde",                espn_slug: "fifa.world" }
+    - { id: 29,  nom: "Éliminatoires Mondial Afrique", espn_slug: "fifa.worldq.caf" }
+    - { id: 32,  nom: "Éliminatoires Mondial Europe",  espn_slug: "fifa.worldq.uefa" }
+    - { id: 5,   nom: "Ligue des Nations",             espn_slug: "uefa.nations" }
 
 # ---------------------------------------------------------------------
 #  ACTUALITÉS : transferts, blessures, déclarations, scandales
@@ -69,11 +125,14 @@ actualites:
   heures_silence: [1, 7]          # aucune actu entre 1 h et 7 h (fuseau ci-dessus)
   ajouter_lien_source: false
   sujets: >-
-    transferts (officiels, rumeurs sérieuses et fins de contrat),
+    transferts (officiels, rumeurs sérieuses, fins de contrat, clauses libératoires, valeurs marchandes et salaires),
     déclarations chocs et provocations d'entraîneurs ou de joueurs,
+    actualité de Lionel Messi et Cristiano Ronaldo,
+    sélections nationales et listes des convoqués (France, Maroc, Sénégal, Côte d'Ivoire, Algérie, Cameroun, RD Congo, Mali, Brésil, Argentine, Espagne),
     actualité des stars africaines et du football africain francophone,
-    classements, Tops, Ballon d'Or et récompenses individuelles,
-    blessures importantes, sanctions, polémiques, records, limogeages d'entraîneurs
+    classements, Tops, Ballon d'Or, Soulier d'Or / meilleurs buteurs et récompenses individuelles,
+    fuites de nouveaux maillots / kits des grands clubs et sélections,
+    polémiques d'arbitrage et décisions VAR, blessures importantes, sanctions, records, limogeages d'entraîneurs
   flux_rss:
     - { nom: "L'Équipe",    url: "https://dwh.lequipe.fr/api/edito/rss?path=/Football/" }
     - { nom: "RMC Sport",   url: "https://rmcsport.bfmtv.com/rss/football/" }
@@ -110,6 +169,10 @@ actualites:
     - { nom: "CAF",                 recherche: "site:cafonline.com",   langue: en }
     - { nom: "Afrik-Foot",          recherche: "site:afrik-foot.com",  langue: fr }
     - { nom: "Foot Africa",         recherche: "site:foot-africa.com", langue: fr }
+    # --- Stars, maillots & valeurs marchandes ---
+    - { nom: "Messi & Cristiano Ronaldo", recherche: '"Lionel Messi" OR "Cristiano Ronaldo"', langue: fr }
+    - { nom: "Footy Headlines (Maillots)", recherche: "site:footyheadlines.com", langue: en }
+    - { nom: "Transfermarkt",       recherche: '"Transfermarkt" valeur OR clause OR transfert', langue: fr }
     # --- Comptes officiels ---
     - { nom: "UEFA",                recherche: "site:uefa.com",        langue: en }
     - { nom: "Premier League",      recherche: "site:premierleague.com", langue: en }

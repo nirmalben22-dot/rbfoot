@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import logging
 import time
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 from . import visuels
 from .base import DOSSIER_SORTIE, jour_utc, maintenant
@@ -80,6 +82,12 @@ class Direct:
         self.api = api
         self.pub = pub
         self.noms = {int(x["id"]): x["nom"] for x in self.c.get("competitions", [])}
+        self.filtres_clubs = {
+            int(x["id"]): [c.lower() for c in x.get("clubs_uniquement", [])]
+            for x in self.c.get("competitions", [])
+            if x.get("clubs_uniquement")
+        }
+        self.clubs_compos = [c.lower() for c in self.c.get("clubs_compos", [])]
         self.sans_quota = isinstance(api, EspnFootball)
         self.pro = str(self.c.get("forfait_api_football", "free")).lower() != "free"
         self.source_nom = "espn" if self.sans_quota else "api_football"
@@ -87,6 +95,8 @@ class Direct:
     # ---------------------------------------------------------------------
     def lancer(self) -> None:
         self._programme_du_jour()
+        self._publier_programme_matin()
+        self._verifier_compos()
         actifs = self._matchs_actifs()
         if not actifs:
             log.info("Direct (%s) : aucun match en cours dans vos compétitions.", self.source_nom)
@@ -130,24 +140,188 @@ class Direct:
         ):
             return
         matchs = self.api.matchs_du_jour(jour, set(self.noms))
+        retenus = 0
         for m in matchs:
+            lid = int(m["league"]["id"])
+            dom, ext = _equipes(m)
+            # Filtre optionnel clubs_uniquement (ex. Al-Nassr / Inter Miami sur Saudi/MLS)
+            filtre = self.filtres_clubs.get(lid)
+            if filtre:
+                affiche_bas = f"{dom['nom']} {ext['nom']}".lower()
+                if not any(cl in affiche_bas for cl in filtre):
+                    continue
             fid = str(m["fixture"]["id"])
             info = d["matchs"].setdefault(fid, {})
-            dom, ext = _equipes(m)
             info.update(
                 coup_envoi=m["fixture"]["timestamp"],
-                competition=self.noms.get(m["league"]["id"], m["league"]["name"]),
-                league_id=m["league"]["id"],
+                competition=self.noms.get(lid, m["league"]["name"]),
+                league_id=lid,
                 affiche=f"{dom['nom']} - {ext['nom']}",
             )
             if m.get("espn_slug"):
                 info["espn_slug"] = m["espn_slug"]
             if m["fixture"]["status"]["short"] in ANNULES:
                 info["fini"] = True
+            retenus += 1
         d["programme_jour"] = jour
         d["programme_source"] = self.source_nom
         d["programme_maj"] = maintenant()
-        log.info("Programme du jour (%s) : %d match(s) dans vos compétitions.", self.source_nom, len(matchs))
+        log.info("Programme du jour (%s) : %d match(s) retenus dans vos compétitions.", self.source_nom, retenus)
+
+    # ---------------------------------------------------------------------
+    def _publier_programme_matin(self) -> None:
+        """Publie 1 fois par jour le programme des affiches du jour (AU PROGRAMME AUJOURD'HUI)."""
+        if not self.c.get("publier", {}).get("programme_du_jour", True):
+            return
+        try:
+            tz_paris = ZoneInfo("Europe/Paris")
+        except Exception:  # noqa: BLE001
+            tz_paris = timezone(timedelta(hours=1))
+        now_paris = datetime.now(tz_paris)
+        jour_paris = now_paris.strftime("%Y-%m-%d")
+        if self.etat.d.get("programme_publie_jour") == jour_paris:
+            return
+        heure_min = int(self.c.get("heure_programme_paris", 10))
+        if now_paris.hour < heure_min:
+            return
+
+        now_ts = maintenant()
+        candidats = []
+        for fid, m in self.etat.d["matchs"].items():
+            ts = m.get("coup_envoi", 0)
+            if m.get("fini") or ts < now_ts - 600:
+                continue
+            dt_m = datetime.fromtimestamp(ts, tz=tz_paris)
+            if dt_m.strftime("%Y-%m-%d") != jour_paris:
+                continue
+            lid = int(m.get("league_id") or 0)
+            aff_bas = (m.get("affiche") or "").lower()
+            priorite = 0
+            if lid in (1, 2, 6, 5):  # Mondial, LDC, CAN, Ligue des Nations
+                priorite = 3
+            elif any(cl in aff_bas for cl in self.clubs_compos):
+                priorite = 2
+            elif lid in (39, 140, 61, 135, 78, 3):
+                priorite = 1
+            candidats.append({
+                "ts": ts,
+                "priorite": priorite,
+                "heure": dt_m.strftime("%Hh%M"),
+                "competition": m.get("competition", ""),
+                "affiche": m.get("affiche", ""),
+            })
+        if not candidats:
+            return
+
+        # Trie par importance puis horaire, puis réordonne chronologiquement les 9 meilleures affiches
+        top = sorted(candidats, key=lambda x: (-x["priorite"], x["ts"]))[:9]
+        top.sort(key=lambda x: x["ts"])
+
+        mois_fr = [
+            "", "janvier", "février", "mars", "avril", "mai", "juin",
+            "juillet", "août", "septembre", "octobre", "novembre", "décembre",
+        ]
+        date_fr = f"{now_paris.day} {mois_fr[now_paris.month]} {now_paris.year}"
+        lignes = [f"🗓️ AU PROGRAMME AUJOURD'HUI ({date_fr}) !", ""]
+        for x in top:
+            lignes.append(f"⏰ {x['heure']} · {x['affiche']} ({x['competition']})")
+        lignes.append("\n📍 Horaires : heure de Paris (GMT+1)")
+        tags = self.page.get("hashtags", "")
+        if tags:
+            lignes.append(f"\n{tags}")
+        texte = "\n".join(lignes)
+
+        try:
+            image = visuels.carte_programme(DOSSIER_SORTIE, self.page, date_fr, top)
+            self.pub.publier(image, texte)
+        except ErreurCritique as e:
+            log.error("Programme du jour refusé : %s", e)
+            self.pub.erreurs_critiques.append(str(e))
+            return
+        except Exception as e:  # noqa: BLE001
+            log.warning("Programme du jour temporairement impossible : %s", e)
+            return
+
+        self.etat.d["programme_publie_jour"] = jour_paris
+        self.etat.ajouter_historique("direct", f"Programme du jour ({len(top)} affiches)")
+        self.etat.sauver()
+
+    # ---------------------------------------------------------------------
+    def _est_affiche_compo(self, m_info: dict) -> bool:
+        lid = int(m_info.get("league_id") or 0)
+        if lid in (1, 2, 6, 5):  # Mondial, LDC, CAN, Ligue des Nations : toutes les affiches
+            return True
+        aff_bas = (m_info.get("affiche") or "").lower()
+        return any(cl in aff_bas for cl in self.clubs_compos)
+
+    def _verifier_compos(self) -> None:
+        """Publie les compos officielles 5 à 55 min avant le coup d'envoi des grandes affiches."""
+        if not self.c.get("publier", {}).get("compos_officielles", True):
+            return
+        max_jour = int(self.c.get("max_compos_par_jour", 6))
+        if self.etat.compteur("compos_publiees") >= max_jour:
+            return
+        now = maintenant()
+        a_verifier = []
+        for fid, info in self.etat.d["matchs"].items():
+            if info.get("fini") or info.get("compo_publiee"):
+                continue
+            if self.sans_quota and not info.get("espn_slug"):
+                continue
+            ts = info.get("coup_envoi", 0)
+            if ts - 55 * 60 <= now <= ts - 5 * 60 and self._est_affiche_compo(info):
+                if str(fid).isdigit():
+                    a_verifier.append(int(fid))
+        if not a_verifier:
+            return
+
+        try:
+            matchs = self.api.matchs_par_ids(a_verifier, self.etat.d.get("matchs"))
+        except Exception as e:  # noqa: BLE001
+            log.warning("Compos officielles temporairement indisponibles : %s", e)
+            return
+
+        for m in matchs:
+            if self.etat.compteur("compos_publiees") >= max_jour:
+                break
+            fid = str(m["fixture"]["id"])
+            info = self.etat.d["matchs"].setdefault(fid, {})
+            if info.get("compo_publiee"):
+                continue
+            compos = m.get("compos") or {}
+            cd, ce = compos.get("home"), compos.get("away")
+            if not (cd and ce and len(cd.get("titulaires") or []) >= 11 and len(ce.get("titulaires") or []) >= 11):
+                continue
+            dom, ext = _equipes(m)
+            comp = self.noms.get(int(m["league"]["id"]), m["league"]["name"])
+            xi_dom = ", ".join(j["nom"] for j in cd["titulaires"])
+            xi_ext = ", ".join(j["nom"] for j in ce["titulaires"])
+            f_dom = f" ({cd['formation']})" if cd.get("formation") else ""
+            f_ext = f" ({ce['formation']})" if ce.get("formation") else ""
+            tags = self.page.get("hashtags", "")
+            texte = (
+                f"📋 COMPOSITIONS OFFICIELLES !\n\n"
+                f"🔹 {dom['nom']}{f_dom} : {xi_dom}\n\n"
+                f"🔸 {ext['nom']}{f_ext} : {xi_ext}\n\n"
+                f"🏆 {comp}\n\n{tags}"
+            ).strip()
+            try:
+                image = visuels.carte_compo(
+                    DOSSIER_SORTIE, self.page, comp, dom, ext, cd, ce,
+                    logos=self.c.get("logos_des_clubs", True),
+                )
+                self.pub.publier(image, texte)
+            except ErreurCritique as e:
+                log.error("Compo officielle refusée : %s", e)
+                self.pub.erreurs_critiques.append(str(e))
+                return
+            except Exception as e:  # noqa: BLE001
+                log.warning("Compo officielle temporairement impossible : %s", e)
+                continue
+            info["compo_publiee"] = True
+            self.etat.incrementer("compos_publiees")
+            self.etat.ajouter_historique("direct", f"Compo officielle {dom['nom']}-{ext['nom']}")
+            self.etat.sauver()
 
     def _matchs_actifs(self) -> list[int]:
         now = maintenant()

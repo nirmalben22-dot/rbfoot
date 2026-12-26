@@ -122,6 +122,19 @@ SLUGS_ESPN: dict[int, str] = {
     88: "ned.1",
     94: "por.1",
     203: "tur.1",
+    307: "ksa.1",
+    253: "usa.1",
+    66: "fra.coupe_de_france",
+    45: "eng.fa",
+    143: "esp.copa_del_rey",
+    137: "ita.coppa_italia",
+    81: "ger.dfb_pokal",
+    6: "caf.nations",
+    12: "caf.champions",
+    1: "fifa.world",
+    29: "fifa.worldq.caf",
+    32: "fifa.worldq.uefa",
+    5: "uefa.nations",
 }
 
 
@@ -379,6 +392,7 @@ class EspnFootball:
         slug: str,
         events: list[dict] | None = None,
         photo_match: str | None = None,
+        compos: dict | None = None,
     ) -> dict:
         competitors = comp.get("competitors") or []
         home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0] if competitors else {})
@@ -420,6 +434,7 @@ class EspnFootball:
             "events": events or [],
             "espn_slug": slug,
             "photo_match": photo_match,
+            "compos": compos or {},
         }
 
     def matchs_du_jour(self, jour: str, ids_competitions: set[int]) -> list[dict]:
@@ -469,9 +484,15 @@ class EspnFootball:
                 continue
             comp = comps[0]
 
-            # Photos des joueurs depuis les feuilles de match
+            # Photos des joueurs + compositions officielles depuis les feuilles de match
             headshots: dict[str, str] = {}
+            compos: dict[str, dict] = {}
+            home_id = next((str((c.get("team") or {}).get("id") or "") for c in comp.get("competitors") or [] if c.get("homeAway") == "home"), "")
+            away_id = next((str((c.get("team") or {}).get("id") or "") for c in comp.get("competitors") or [] if c.get("homeAway") == "away"), "")
+
             for r in summary.get("rosters") or []:
+                tid_r = str((r.get("team") or {}).get("id") or "")
+                titulaires = []
                 for entry in r.get("roster") or []:
                     ath = entry.get("athlete") or {}
                     aid = str(ath.get("id") or "")
@@ -479,6 +500,23 @@ class EspnFootball:
                     url = hs.get("href") if isinstance(hs, dict) else (hs if isinstance(hs, str) else None)
                     if aid and url:
                         headshots[aid] = url
+                    if entry.get("starter"):
+                        try:
+                            place = int(entry.get("formationPlace") or 99)
+                        except (TypeError, ValueError):
+                            place = 99
+                        titulaires.append((
+                            place,
+                            str(entry.get("jersey") or ""),
+                            ath.get("shortName") or ath.get("displayName") or "?",
+                        ))
+                if len(titulaires) >= 11:
+                    titulaires.sort(key=lambda x: x[0])
+                    cote = "home" if (tid_r and tid_r == home_id) else ("away" if (tid_r and tid_r == away_id) else ("home" if "home" not in compos else "away"))
+                    compos[cote] = {
+                        "formation": str(r.get("formation") or ""),
+                        "titulaires": [{"num": num, "nom": nom} for _, num, nom in titulaires[:11]],
+                    }
 
             teams_by_id = {}
             for c in comp.get("competitors") or []:
@@ -490,7 +528,8 @@ class EspnFootball:
             photo_match = _extraire_photo_match(summary)
             resultats.append(
                 self._normaliser_depuis_competition(
-                    sid, comp.get("date", ""), comp, cid, slug, events=events, photo_match=photo_match
+                    sid, comp.get("date", ""), comp, cid, slug,
+                    events=events, photo_match=photo_match, compos=compos,
                 )
             )
         if ids and echecs == len(ids):
