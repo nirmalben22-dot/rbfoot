@@ -1142,12 +1142,21 @@
   "7ee844047fd5581d",
   "bcea46734e8537f6",
   "5256eb67d1b9a241",
-  "c2778cfe9e623042"
+  "c2778cfe9e623042",
+  "6313211abb037a4e",
+  "88e2f6fa6b6dc92f",
+  "b050d3dbeb70f04f",
+  "d492d74b2f5b48d4",
+  "794b3dba9de28fdb",
+  "a4680e01e37858b0",
+  "ad5c0e00d6ce1915",
+  "913a08946fa2f1d7",
+  "e38152bac5737c40"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 33
+   "n": 34
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1162,12 +1171,15 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798297754.0228417,
- "dernier_passage_actus": 1798297871.3093085,
+ "dernier_appel_direct": 1798298543.1355603,
+ "dernier_passage_actus": 1798298589.9064467,
  "evenements_vus": {
-  "401878731": [],
+  "401878731": [
+   "Goal|Normal Goal|12|None|194450|367"
+  ],
   "401878734": [
-   "Goal|Normal Goal|6|None|328011|331"
+   "Goal|Normal Goal|6|None|328011|331",
+   "Chance|Big Miss|19|None|387655|"
   ],
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1178,21 +1190,6 @@
   "401879197": []
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Manu Koné sur le marché pour 50 millions d'euros (Sport.fr)",
-   "t": 1797693408
-  },
-  {
-   "genre": "actu",
-   "resume": "Inquiétude pour Mario Gila sorti sur civière face à Côme (L'Équipe)",
-   "t": 1797707491
-  },
-  {
-   "genre": "actu",
-   "resume": "Enzo Maresca sous le choc après la boulette de Donnarumma (Sky Sports)",
-   "t": 1797707497
-  },
   {
    "genre": "actu",
    "resume": "Gonçalo Ramos siffle et conspué par les supporters de l'AC Milan (Foot Mercato)",
@@ -1577,6 +1574,21 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jack Hinshelwood fait trembler les filets (6') ! Fulham-Brighton & Hove Albion",
    "t": 1798297618
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! James Maddison fait trembler les filets (12') ! Tottenham Hotspur-AFC Bournemouth",
+   "t": 1798298350
+  },
+  {
+   "genre": "direct",
+   "resume": "😱🔥 QUEL RATÉ ! Charalambos Kostoulas (Brighton & Hove Albion) manque une ÉNORME occasion à bout portant (19') ! Fulham-Brighton & Hove Albion",
+   "t": 1798298452
+  },
+  {
+   "genre": "actu",
+   "resume": "Lamine Yamal se rapproche d'un record historique détenu par Lionel Messi (Lente Desportiva)",
+   "t": 1798298600
   }
  ],
  "matchs": {
@@ -1611,6 +1623,7 @@
    "envoi_publie": true,
    "espn_slug": "eng.1",
    "league_id": 39,
+   "occasions_publiees": 1,
    "suivi": true
   },
   "401878737": {
@@ -2063,6 +2076,11 @@
    "resume": "Federico Chiesa pourrait quitter Liverpool des cet hiver (Tribuna.com)",
    "sujet": "Federico Chiesa",
    "t": 1798296721
+  },
+  {
+   "resume": "Lamine Yamal se rapproche d'un record historique détenu par Lionel Messi (Lente Desportiva)",
+   "sujet": "Lamine Yamal",
+   "t": 1798298600
   }
  ],
  "programme_jour": "2026-12-26",
