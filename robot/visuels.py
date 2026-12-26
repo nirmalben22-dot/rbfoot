@@ -1003,38 +1003,66 @@ def _parse_formation(formation: str) -> list[int]:
     return [4, 3, 3]
 
 
+def _courbe_quad(p0: tuple[float, float], p1: tuple[float, float], p2: tuple[float, float], n: int = 12) -> list[tuple[float, float]]:
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        x = (1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t ** 2 * p2[0]
+        y = (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t ** 2 * p2[1]
+        pts.append((x, y))
+    return pts
+
+
 def _dessiner_maillot(
     primaire: tuple[int, int, int],
     secondaire: tuple[int, int, int],
     numero: str,
-    taille: int = 112,
+    taille: int = 114,
     rayures: bool = False,
+    logo_club: Image.Image | None = None,
 ) -> Image.Image:
-    """Dessine un maillot de foot réaliste anti-aliasé (rendu 2x) avec col, manches, ombre 3D et numéro."""
-    s = 2
-    w, h = taille * s, int(taille * 1.06) * s
+    """Dessine un maillot de foot naturel et réaliste (courbes organiques 3x, plis tissu, col creusé, mini blason, ombre)."""
+    s = 3
+    w, h = taille * s, int(taille * 1.10) * s
     canvas = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(canvas)
 
-    # Silhouette anatomique du maillot (coordonnées normalisées 0..1)
-    pts_norm = [
-        (0.35, 0.06), (0.50, 0.14), (0.65, 0.06),  # col V / rond
-        (0.79, 0.11), (0.98, 0.34), (0.87, 0.49),  # manche droite
-        (0.75, 0.39), (0.76, 0.94), (0.24, 0.94),  # torse droit -> bas -> torse gauche
-        (0.25, 0.39), (0.13, 0.49), (0.02, 0.34),  # manche gauche
-        (0.21, 0.11),
-    ]
-    pts = [(int(px * w), int(py * h)) for px, py in pts_norm]
+    # Contour organique du maillot (épaules arrondies, manches naturelles, légère taille cintrée, ourlet courbé)
+    contour_n: list[tuple[float, float]] = []
+    contour_n += _courbe_quad((0.36, 0.08), (0.50, 0.165), (0.64, 0.08), 14)       # encolure avant
+    contour_n += _courbe_quad((0.64, 0.08), (0.76, 0.10), (0.84, 0.17), 10)        # épaule droite
+    contour_n += _courbe_quad((0.84, 0.17), (0.93, 0.27), (0.96, 0.38), 10)        # manche droite haut
+    contour_n += [(0.84, 0.48), (0.76, 0.40)]                                       # bas manche droite + aisselle
+    contour_n += _courbe_quad((0.76, 0.40), (0.74, 0.66), (0.76, 0.90), 12)        # flanc droit
+    contour_n += _courbe_quad((0.76, 0.90), (0.50, 0.94), (0.24, 0.90), 14)        # ourlet bas courbé
+    contour_n += _courbe_quad((0.24, 0.90), (0.26, 0.66), (0.24, 0.40), 12)        # flanc gauche
+    contour_n += [(0.16, 0.48), (0.04, 0.38)]                                       # aisselle + bas manche gauche
+    contour_n += _courbe_quad((0.04, 0.38), (0.07, 0.27), (0.16, 0.17), 10)        # manche gauche haut
+    contour_n += _courbe_quad((0.16, 0.17), (0.24, 0.10), (0.36, 0.08), 10)        # épaule gauche
+    pts = [(int(px * w), int(py * h)) for px, py in contour_n]
 
-    # Masque du maillot
+    # Intérieur arrière du col (donne immédiatement du volume réaliste)
+    col_arriere = _courbe_quad((0.36, 0.08), (0.50, 0.045), (0.64, 0.08), 12) + _courbe_quad((0.64, 0.08), (0.50, 0.165), (0.36, 0.08), 12)
+    pts_col_arr = [(int(px * w), int(py * h)) for px, py in col_arriere]
+
+    # Ombre portée douce derrière tout le maillot
+    ombre_fond = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(ombre_fond).polygon([(x, y + 6 * s) for x, y in pts], fill=(0, 0, 0, 140))
+    ombre_fond = ombre_fond.filter(ImageFilter.GaussianBlur(radius=5 * s))
+    canvas = Image.alpha_composite(canvas, ombre_fond)
+
+    # Dessine l'intérieur sombre du col
+    col_layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(col_layer).polygon(pts_col_arr, fill=_ajuster_rgb(primaire, 0.42) + (255,))
+    canvas = Image.alpha_composite(canvas, col_layer)
+
+    # Masque du tissu principal
     masque = Image.new("L", (w, h), 0)
     ImageDraw.Draw(masque).polygon(pts, fill=255)
 
-    # Texture du maillot (uni ou rayé + ombrage cylindrique 3D)
+    # Texture tissu (uni ou rayé verticalement)
     tex = Image.new("RGBA", (w, h), primaire + (255,))
     dt = ImageDraw.Draw(tex)
     if rayures:
-        # 5 bandes verticales équilibrées sur le torse
         nb_b = 5
         x_deb, x_fin = int(0.22 * w), int(0.78 * w)
         bw = (x_fin - x_deb) / nb_b
@@ -1042,59 +1070,66 @@ def _dessiner_maillot(
             if i % 2 == 1:
                 dt.rectangle([int(x_deb + i * bw), 0, int(x_deb + (i + 1) * bw), h], fill=secondaire + (255,))
 
-    # Ombrage 3D léger (lumière au centre-haut, plis sombres sur les côtés et le bas)
-    ombre = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    do = ImageDraw.Draw(ombre)
+    # Modelé 3D naturel : dégradé cylindrique + ombres d'aisselles + plis tissu subtils + lumière pectorale
+    relief = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(relief)
     for x in range(w):
         dist = abs((x / max(1, w - 1)) - 0.5) * 2.0
-        a = int(58 * (dist ** 1.7))
-        do.line([(x, 0), (x, h)], fill=(0, 0, 0, a))
-    for y in range(int(h * 0.65), h):
-        k = (y - h * 0.65) / max(1, h * 0.35)
-        do.line([(0, y), (w, y)], fill=(0, 0, 0, int(45 * k)))
-    # Reflet doux sur les épaules
-    do.ellipse([int(0.24 * w), int(0.06 * h), int(0.76 * w), int(0.34 * h)], fill=(255, 255, 255, 22))
-    tex = Image.alpha_composite(tex, ombre)
+        dr.line([(x, 0), (x, h)], fill=(0, 0, 0, int(74 * (dist ** 1.65))))
+    for y in range(int(h * 0.58), h):
+        k = (y - h * 0.58) / max(1, h * 0.42)
+        dr.line([(0, y), (w, y)], fill=(0, 0, 0, int(52 * k)))
+    # Reflet doux poitrine + épaules
+    dr.ellipse([int(0.28 * w), int(0.14 * h), int(0.72 * w), int(0.56 * h)], fill=(255, 255, 255, 30))
+    # Plis naturels sous les aisselles et le bas du torse
+    dr.polygon([(int(0.24 * w), int(0.39 * h)), (int(0.37 * w), int(0.54 * h)), (int(0.25 * w), int(0.58 * h))], fill=(0, 0, 0, 38))
+    dr.polygon([(int(0.76 * w), int(0.39 * h)), (int(0.63 * w), int(0.54 * h)), (int(0.75 * w), int(0.58 * h))], fill=(0, 0, 0, 38))
+    dr.line([(int(0.25 * w), int(0.40 * h)), (int(0.22 * w), int(0.16 * h))], fill=(0, 0, 0, 50), width=3 * s)
+    dr.line([(int(0.75 * w), int(0.40 * h)), (int(0.78 * w), int(0.16 * h))], fill=(0, 0, 0, 50), width=3 * s)
+    relief = relief.filter(ImageFilter.GaussianBlur(radius=4 * s))
+    tex = Image.alpha_composite(tex, relief)
 
-    # Bords de manches et col dans la couleur secondaire
+    # Finitions réalistes : bordure col + poignets de manches dans la couleur secondaire
     dt = ImageDraw.Draw(tex)
     c_trim = secondaire if _distance_rgb(primaire, secondaire) >= 50 else (
         (20, 28, 44) if _luminance(primaire) > 158 else (245, 247, 252)
     )
-    dt.line([pts[0], pts[1], pts[2]], fill=c_trim + (255,), width=7 * s)
-    dt.line([pts[4], pts[5]], fill=c_trim + (255,), width=6 * s)
-    dt.line([pts[10], pts[11]], fill=c_trim + (255,), width=6 * s)
+    pts_encolure = [(int(px * w), int(py * h)) for px, py in _courbe_quad((0.35, 0.08), (0.50, 0.175), (0.65, 0.08), 14)]
+    dt.line(pts_encolure, fill=c_trim + (245,), width=4 * s)
+    dt.line([(int(0.96 * w), int(0.37 * h)), (int(0.84 * w), int(0.47 * h))], fill=c_trim + (240,), width=4 * s)
+    dt.line([(int(0.04 * w), int(0.37 * h)), (int(0.16 * w), int(0.47 * h))], fill=c_trim + (240,), width=4 * s)
 
-    # Applique le masque + léger contour propre pour détacher le maillot du fond
+    # Mini blason officiel du club sur le cœur (côté droit à l'écran = poitrine gauche du joueur)
+    if logo_club is not None:
+        t_ecusson = max(14, int(0.145 * w))
+        mini_lg = ImageOps.contain(logo_club.convert("RGBA"), (t_ecusson, t_ecusson))
+        ex = int(0.64 * w - mini_lg.width / 2)
+        ey = int(0.30 * h - mini_lg.height / 2)
+        tex.paste(mini_lg, (ex, ey), mini_lg)
+
     canvas.paste(tex, (0, 0), masque)
-    d = ImageDraw.Draw(canvas)
-    c_outline = (255, 255, 255, 110) if _luminance(primaire) < 70 else (0, 0, 0, 95)
-    d.polygon(pts, outline=c_outline, width=2 * s)
 
-    # Numéro de maillot net sur la poitrine
+    # Numéro de maillot centré naturellement sur le torse
+    d = ImageDraw.Draw(canvas)
     num = _sans_emoji(str(numero or "")).strip()[:2]
     if num:
-        f_num = _titre(int(taille * 0.36) * s)
+        f_num = _titre(int(taille * 0.34) * s)
         wn = d.textlength(num, font=f_num)
         bb = d.textbbox((0, 0), num, font=f_num)
         nh = bb[3] - bb[1]
         cx_n = (w - wn) / 2
-        cy_n = int(0.51 * h) - nh / 2 - bb[1]
+        cy_n = int(0.56 * h) - nh / 2 - bb[1]
         if rayures:
-            # Légère pastille/contour sombre pour garantir 100 % de lisibilité sur maillot rayé
-            c_num = (255, 255, 255)
             for ox, oy in ((-3, 0), (3, 0), (0, -3), (0, 3), (-2, -2), (2, 2), (-2, 2), (2, -2)):
                 d.text((cx_n + ox * s // 2, cy_n + oy * s // 2), num, font=f_num, fill=(8, 12, 20))
-            d.text((cx_n, cy_n), num, font=f_num, fill=c_num)
+            d.text((cx_n, cy_n), num, font=f_num, fill=(255, 255, 255))
         else:
             c_num = _texte_contraste(primaire)
             c_sh = (255, 255, 255) if c_num[0] < 50 else (0, 0, 0)
-            d.text((cx_n + 2, cy_n + 3), num, font=f_num, fill=c_sh + (120,))
+            d.text((cx_n + 2, cy_n + 4), num, font=f_num, fill=c_sh + (95,))
             d.text((cx_n, cy_n), num, font=f_num, fill=c_num)
 
-    # Ombre portée douce sous le maillot
-    final = canvas.resize((taille, int(taille * 1.06)), Image.Resampling.LANCZOS)
-    return final
+    return canvas.resize((taille, int(taille * 1.10)), Image.Resampling.LANCZOS)
 
 
 def _nom_court_terrain(nom: str) -> str:
@@ -1104,7 +1139,6 @@ def _nom_court_terrain(nom: str) -> str:
         return "?"
     if len(n) <= 13:
         return n.upper()
-    # Si 'K. Mbappé' ou 'Kylian Mbappé' est long, garde l'initiale + nom de famille ou juste nom
     morceaux = n.split()
     if len(morceaux) >= 2:
         candidat = f"{morceaux[0][0]}. {' '.join(morceaux[1:])}"
@@ -1112,6 +1146,18 @@ def _nom_court_terrain(nom: str) -> str:
             return candidat.upper()
         return morceaux[-1].upper()
     return n[:14].upper()
+
+
+def _coller_avec_ombre(fond: Image.Image, icone: Image.Image, x: int, y: int) -> None:
+    """Colle un blason avec une douce ombre portée pour un rendu naturel (zéro pastille artificielle)."""
+    rgba = icone.convert("RGBA")
+    alpha = rgba.split()[3]
+    ombre = Image.new("RGBA", (rgba.width + 24, rgba.height + 24), (0, 0, 0, 0))
+    ombre_alpha = alpha.point(lambda v: int(v * 0.55))
+    ombre.paste((0, 0, 0, 255), (12, 16), ombre_alpha)
+    ombre = ombre.filter(ImageFilter.GaussianBlur(radius=7))
+    fond.paste(ombre, (x - 12, y - 12), ombre)
+    fond.paste(rgba, (x, y), rgba)
 
 
 def carte_compo_terrain(
@@ -1123,10 +1169,11 @@ def carte_compo_terrain(
     compo: dict,
     logos: bool = True,
 ) -> Path:
-    """Visuel 1080x1350 sur TERRAIN TACTIQUE 3D avec maillots aux vraies couleurs du club (style TV/Bleus)."""
+    """Visuel 1080x1350 sur TERRAIN TACTIQUE 3D naturel avec vrais blasons en tête et maillots du club."""
     prim, sec = _couleurs_equipe(equipe, None, (16, 62, 168))
-    lg_eq = _logo(equipe.get("logo") if logos else None, equipe.get("nom", ""), 122, sec)
-    lg_adv = _logo(adversaire.get("logo") if logos else None, adversaire.get("nom", ""), 100, (255, 255, 255))
+    lg_eq = _logo(equipe.get("logo") if logos else None, equipe.get("nom", ""), 134, sec)
+    lg_adv = _logo(adversaire.get("logo") if logos else None, adversaire.get("nom", ""), 104, (255, 255, 255))
+    vrai_logo_eq = _CACHE_LOGOS.get(equipe.get("logo") or "") if logos else None
 
     if equipe.get("logo") and not equipe.get("couleur") and not any(k in (equipe.get("nom") or "").lower() for k in _COULEURS_CLUBS):
         prim, sec = _couleurs_equipe(equipe, lg_eq, (16, 62, 168))
@@ -1134,32 +1181,39 @@ def carte_compo_terrain(
     # Couleur d'ambiance lumineuse du stade (si maillot blanc/très clair -> lueur dans la couleur secondaire royale)
     est_maillot_clair = _luminance(prim) > 185
     coul_lueur = sec if (est_maillot_clair and _luminance(sec) > 35) else (
-        (36, 86, 178) if est_maillot_clair else prim
+        (32, 82, 175) if est_maillot_clair else prim
     )
     coul_lueur2 = sec if _distance_rgb(coul_lueur, sec) >= 55 else _ajuster_rgb(coul_lueur, 1.25)
 
-    # 1. Fond studio sombre + rayons diagonaux lumineux floutés aux couleurs du club
+    # 1. Fond studio sombre organique + rayons lumineux doux aux couleurs du club
     base_rgb = (
-        max(4, min(28, int(coul_lueur[0] * 0.13 + 4))),
-        max(6, min(32, int(coul_lueur[1] * 0.13 + 6))),
-        max(12, min(46, int(coul_lueur[2] * 0.16 + 10))),
+        max(4, min(24, int(coul_lueur[0] * 0.12 + 4))),
+        max(6, min(28, int(coul_lueur[1] * 0.12 + 6))),
+        max(12, min(42, int(coul_lueur[2] * 0.15 + 10))),
     )
     img = Image.new("RGB", (L, H), base_rgb)
 
     lueur = Image.new("RGBA", (L, H), (0, 0, 0, 0))
     dl = ImageDraw.Draw(lueur)
-    # Halos lumineux sur les flancs gauche/droit et derrière les blasons (dominante couleur primaire du club)
-    dl.ellipse([-240, 80, 480, 880], fill=coul_lueur + (155,))
-    dl.ellipse([L - 360, 420, L + 260, 1280], fill=coul_lueur + (135,))
-    dl.ellipse([L // 2 - 320, -140, L // 2 + 320, 360], fill=coul_lueur + (105,))
-    # Rayons diagonaux dynamiques (façon affiche officielle)
-    dl.polygon([(-120, 260), (260, 620), (140, 740), (-220, 380)], fill=coul_lueur + (125,))
-    dl.polygon([(-80, 420), (340, 810), (260, 890), (-160, 500)], fill=(255, 255, 255, 36))
-    dl.polygon([(L - 220, 180), (L + 160, 560), (L + 60, 660), (L - 320, 280)], fill=coul_lueur2 + (55,))
-    lueur = lueur.filter(ImageFilter.GaussianBlur(radius=54))
+    dl.ellipse([-260, 40, 500, 920], fill=coul_lueur + (160,))
+    dl.ellipse([L - 380, 380, L + 280, 1300], fill=coul_lueur + (135,))
+    dl.ellipse([L // 2 - 340, -160, L // 2 + 340, 360], fill=coul_lueur + (115,))
+    # Rayons diagonaux diffus (ambiance projecteurs de stade)
+    dl.polygon([(-140, 240), (280, 640), (140, 770), (-260, 370)], fill=coul_lueur + (125,))
+    dl.polygon([(-90, 400), (360, 820), (270, 900), (-180, 480)], fill=(255, 255, 255, 34))
+    dl.polygon([(L - 220, 170), (L + 170, 560), (L + 60, 670), (L - 330, 280)], fill=coul_lueur2 + (50,))
+    lueur = lueur.filter(ImageFilter.GaussianBlur(radius=64))
     img = Image.alpha_composite(img.convert("RGBA"), lueur).convert("RGB")
 
-    # 2. En-tête : match en haut à droite, compétition en haut à gauche, 2 blasons au centre, titre
+    # Filigrane ultra-discret du vrai blason du club dans le fond (non générique, 100 % club)
+    if vrai_logo_eq is not None:
+        wm = ImageOps.contain(vrai_logo_eq.convert("RGBA"), (520, 520))
+        rc, gc, bc, ac = wm.split()
+        ac = ac.point(lambda v: int(v * 0.06))
+        wm = Image.merge("RGBA", (rc, gc, bc, ac))
+        img.paste(wm, (int((L - wm.width) / 2), 450), wm)
+
+    # 2. En-tête : compétition + formation à gauche, affiche à droite, VRAIS blasons au-dessus du titre
     d = ImageDraw.Draw(img)
     comp_txt = _sans_emoji(competition).upper()
     d.text((40, 38), comp_txt, font=_texte(23, 700), fill=(195, 210, 232))
@@ -1171,77 +1225,74 @@ def carte_compo_terrain(
     adv_court = re.sub(r"^(?:AFC|FC|SC|AS|AC|RC|OGC)\s+", "", _sans_emoji(adversaire.get("nom", "")), flags=re.I).strip()
     affiche_txt = f"{eq_court} - {adv_court}".upper()
     fa = _titre(32)
-    while d.textlength(affiche_txt, font=fa) > 350 and fa.size > 20:
+    while d.textlength(affiche_txt, font=fa) > 360 and fa.size > 20:
         fa = _titre(fa.size - 2)
     wa = d.textlength(affiche_txt, font=fa)
     d.text((L - 38 - wa + 2, 34 + 2), affiche_txt, font=fa, fill=(0, 0, 0))
     d.text((L - 38 - wa, 34), affiche_txt, font=fa, fill=(255, 255, 255))
 
-    # Blasons côte à côte centrés
-    y_bl = 58
-    x_eq = L // 2 - 118
-    x_adv = L // 2 + 18
-    img.paste(lg_eq, (int(x_eq + (118 - lg_eq.width) / 2), int(y_bl + (122 - lg_eq.height) / 2)), lg_eq)
-    img.paste(lg_adv, (int(x_adv + (100 - lg_adv.width) / 2), int(y_bl + 11 + (100 - lg_adv.height) / 2)), lg_adv)
+    # Vrais blasons côte à côte centrés au-dessus du titre (avec ombre portée naturelle)
+    y_bl = 52
+    x_eq = int(L // 2 - 122 + (128 - lg_eq.width) / 2)
+    y_eq = int(y_bl + (134 - lg_eq.height) / 2)
+    x_adv = int(L // 2 + 18 + (104 - lg_adv.width) / 2)
+    y_adv = int(y_bl + 15 + (104 - lg_adv.height) / 2)
+    _coller_avec_ombre(img, lg_eq, x_eq, y_eq)
+    _coller_avec_ombre(img, lg_adv, x_adv, y_adv)
 
     # Grand titre « LA COMPO DU ... »
+    d = ImageDraw.Draw(img)
     titre_compo = _titre_compo_equipe(equipe.get("nom", ""))
-    ft = _titre(76)
+    ft = _titre(74)
     while d.textlength(titre_compo, font=ft) > L - 100 and ft.size > 40:
         ft = _titre(ft.size - 4)
     wt = d.textlength(titre_compo, font=ft)
-    d.text(((L - wt) / 2 + 3, 208 + 4), titre_compo, font=ft, fill=(0, 0, 0))
-    d.text(((L - wt) / 2, 208), titre_compo, font=ft, fill=(255, 255, 255))
+    d.text(((L - wt) / 2 + 3, 206 + 4), titre_compo, font=ft, fill=(0, 0, 0))
+    d.text(((L - wt) / 2, 206), titre_compo, font=ft, fill=(255, 255, 255))
 
-    # 3. Terrain tactique en perspective 3D (lignes blanches nettes)
-    y_top, y_bot = 336, 1236
+    # 3. Terrain tactique en perspective 3D (anti-aliasé 2x pour des lignes ultra-fines et naturelles)
+    y_top, y_bot = 334, 1236
     x_tl, x_tr = 232, L - 232
     x_bl_p, x_br_p = 28, L - 28
 
-    def proj(u: float, v: float) -> tuple[float, float]:
+    def proj(u: float, v: float, sc: float = 1.0) -> tuple[float, float]:
         vp = max(0.0, min(1.0, v)) ** 1.07
         y = y_top + (y_bot - y_top) * vp
         xl = x_tl + (x_bl_p - x_tl) * vp
         xr = x_tr + (x_br_p - x_tr) * vp
-        return xl + (xr - xl) * u, y
+        return (xl + (xr - xl) * u) * sc, y * sc
 
-    calque_t = Image.new("RGBA", (L, H), (0, 0, 0, 0))
+    calque_t = Image.new("RGBA", (L * 2, H * 2), (0, 0, 0, 0))
     dt = ImageDraw.Draw(calque_t)
-
-    # Voile pelouse sombre discret + bandes horizontales subtiles
-    dt.polygon([proj(0, 0), proj(1, 0), proj(1, 1), proj(0, 1)], fill=(0, 0, 0, 62))
+    dt.polygon([proj(0, 0, 2), proj(1, 0, 2), proj(1, 1, 2), proj(0, 1, 2)], fill=(0, 0, 0, 56))
     for i in range(0, 10, 2):
         v0, v1 = i / 10.0, (i + 1) / 10.0
-        dt.polygon([proj(0, v0), proj(1, v0), proj(1, v1), proj(0, v1)], fill=(255, 255, 255, 9))
+        dt.polygon([proj(0, v0, 2), proj(1, v0, 2), proj(1, v1, 2), proj(0, v1, 2)], fill=(255, 255, 255, 8))
 
-    lc = (255, 255, 255, 215)
-    lw = 4
-    # Cadre extérieur du terrain
-    dt.line([proj(0, 0), proj(1, 0), proj(1, 1), proj(0, 1), proj(0, 0)], fill=lc, width=lw)
-    # Ligne médiane
-    dt.line([proj(0, 0.49), proj(1, 0.49)], fill=lc, width=lw)
-    # Rond central en perspective
-    cx_m, cy_m = proj(0.5, 0.49)
-    rx_m = (proj(0.65, 0.49)[0] - proj(0.35, 0.49)[0]) / 2
+    lc = (255, 255, 255, 205)
+    lw = 7
+    dt.line([proj(0, 0, 2), proj(1, 0, 2), proj(1, 1, 2), proj(0, 1, 2), proj(0, 0, 2)], fill=lc, width=lw)
+    dt.line([proj(0, 0.49, 2), proj(1, 0.49, 2)], fill=lc, width=lw)
+    cx_m, cy_m = proj(0.5, 0.49, 2)
+    rx_m = (proj(0.65, 0.49, 2)[0] - proj(0.35, 0.49, 2)[0]) / 2
     ry_m = rx_m * 0.62
     dt.ellipse([cx_m - rx_m, cy_m - ry_m, cx_m + rx_m, cy_m + ry_m], outline=lc, width=lw)
-    dt.ellipse([cx_m - 6, cy_m - 6, cx_m + 6, cy_m + 6], fill=lc)
+    dt.ellipse([cx_m - 10, cy_m - 10, cx_m + 10, cy_m + 10], fill=lc)
 
-    # Surface de réparation haute (attaque)
-    dt.line([proj(0.22, 0.0), proj(0.22, 0.16), proj(0.78, 0.16), proj(0.78, 0.0)], fill=lc, width=lw)
-    dt.line([proj(0.36, 0.0), proj(0.36, 0.065), proj(0.64, 0.065), proj(0.64, 0.0)], fill=lc, width=3)
+    dt.line([proj(0.22, 0.0, 2), proj(0.22, 0.16, 2), proj(0.78, 0.16, 2), proj(0.78, 0.0, 2)], fill=lc, width=lw)
+    dt.line([proj(0.36, 0.0, 2), proj(0.36, 0.065, 2), proj(0.64, 0.065, 2), proj(0.64, 0.0, 2)], fill=lc, width=6)
 
-    # Surface de réparation basse (gardien) + arc de cercle
-    dt.line([proj(0.20, 1.0), proj(0.20, 0.80), proj(0.80, 0.80), proj(0.80, 1.0)], fill=lc, width=lw)
-    dt.line([proj(0.35, 1.0), proj(0.35, 0.915), proj(0.65, 0.915), proj(0.65, 1.0)], fill=lc, width=3)
-    cx_b, cy_b = proj(0.5, 0.80)
-    rx_b = (proj(0.63, 0.80)[0] - proj(0.37, 0.80)[0]) / 2
+    dt.line([proj(0.20, 1.0, 2), proj(0.20, 0.80, 2), proj(0.80, 0.80, 2), proj(0.80, 1.0, 2)], fill=lc, width=lw)
+    dt.line([proj(0.35, 1.0, 2), proj(0.35, 0.915, 2), proj(0.65, 0.915, 2), proj(0.65, 1.0, 2)], fill=lc, width=6)
+    cx_b, cy_b = proj(0.5, 0.80, 2)
+    rx_b = (proj(0.63, 0.80, 2)[0] - proj(0.37, 0.80, 2)[0]) / 2
     dt.arc([cx_b - rx_b, cy_b - rx_b * 0.48, cx_b + rx_b, cy_b + rx_b * 0.48], start=195, end=345, fill=lc, width=lw)
 
+    calque_t = calque_t.resize((L, H), Image.Resampling.LANCZOS)
     img = Image.alpha_composite(img.convert("RGBA"), calque_t).convert("RGB")
     d = ImageDraw.Draw(img)
 
-    # 4. Placement tactique des 11 joueurs avec maillots aux couleurs du club
+    # 4. Placement tactique des 11 joueurs avec maillots réalistes + mini blason du club sur le cœur
     titulaires = list((compo.get("titulaires") or [])[:11])
     if not titulaires:
         chemin = _nom_fichier(dossier, "compo_terrain", competition, equipe.get("nom"))
@@ -1251,7 +1302,6 @@ def carte_compo_terrain(
     nom_bas = (equipe.get("nom") or "").lower()
     a_rayures = any(cl in nom_bas for cl in _CLUBS_RAYURES_V)
 
-    # Couleur du gardien (jaune doré par défaut, vert émeraude si les joueurs de champ sont déjà jaunes)
     champ_est_jaune = (prim[0] > 200 and prim[1] > 165 and prim[2] < 90)
     gk_prim = (0, 196, 92) if champ_est_jaune else (246, 196, 12)
     gk_sec = (16, 22, 34)
@@ -1259,13 +1309,14 @@ def carte_compo_terrain(
     def placer_joueur(joueur: dict, u: float, v: float, est_gk: bool = False) -> None:
         px, py = proj(u, v)
         echelle = 0.88 + 0.16 * v
-        t_m = int(112 * echelle)
+        t_m = int(116 * echelle)
         maillot = _dessiner_maillot(
             gk_prim if est_gk else prim,
             gk_sec if est_gk else sec,
             str(joueur.get("num", "")),
             taille=t_m,
             rayures=(False if est_gk else a_rayures),
+            logo_club=vrai_logo_eq,
         )
         mx = int(px - maillot.width / 2)
         my = int(py - maillot.height * 0.62)
@@ -1276,21 +1327,17 @@ def carte_compo_terrain(
         while d.textlength(jnom, font=fn) > 225 and fn.size > 20:
             fn = _titre(fn.size - 2)
         wn = d.textlength(jnom, font=fn)
-        ny = my + maillot.height - 2
+        ny = my + maillot.height - 6
         nx = max(14.0, min(L - 14.0 - wn, px - wn / 2))
-        # Contour sombre discret + texte blanc ultra-net (lisible même sur les lignes blanches)
         for ox, oy in ((-2, 0), (2, 0), (0, -2), (0, 2), (2, 3)):
             d.text((nx + ox, ny + oy), jnom, font=fn, fill=(4, 8, 16))
         d.text((nx, ny), jnom, font=fn, fill=(255, 255, 255))
 
-    # Gardien en bas au centre
     placer_joueur(titulaires[0], 0.50, 0.885, est_gk=True)
 
-    # Joueurs de champ répartis selon la formation (ex. 4-2-3-1 ou 4-3-3)
     champ = titulaires[1:11]
     lignes_form = _parse_formation(compo.get("formation", ""))
     nb_lignes = len(lignes_form)
-    # Coordonnées verticales du bas (défense) vers le haut (attaque)
     if nb_lignes == 3:
         v_lignes = [0.665, 0.405, 0.150]
     elif nb_lignes == 4:
@@ -1326,7 +1373,6 @@ def carte_compo_terrain(
         for j_idx, joueur in enumerate(groupe):
             u = us[j_idx]
             v = v_base
-            # Courbure tactique naturelle (latéraux un peu plus hauts, avant-centre en pointe)
             if est_defense and count >= 4 and (j_idx == 0 or j_idx == count - 1):
                 v -= 0.055
             elif est_attaque and count == 3 and j_idx == 1:
@@ -1335,7 +1381,6 @@ def carte_compo_terrain(
                 v += 0.030
             placer_joueur(joueur, u, v, est_gk=False)
 
-    # Signature discrète VERDICT FOOT en bas
     nom_pg = _sans_emoji(page.get("nom", "")).upper()
     if nom_pg:
         _centrer(d, H - 64, nom_pg, _texte(30, 800), (220, 230, 245))
