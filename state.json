@@ -1264,12 +1264,19 @@
   "4c3aad4009475657",
   "ab8fef45127e6f2e",
   "c234a26d563e852c",
-  "ed5bc94758b60091"
+  "ed5bc94758b60091",
+  "2be86c59b3d091ec",
+  "6de75cb83522b340",
+  "a77131bd07f5bbf4",
+  "ce5e32486971ebf1",
+  "45a7c3c8d83ffff7",
+  "8f5473f8def96ee7",
+  "a52768c805fadbae"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 43
+   "n": 44
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1284,8 +1291,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798308459.4245496,
- "dernier_passage_actus": 1798308229.660213,
+ "dernier_appel_direct": 1798308762.6126754,
+ "dernier_passage_actus": 1798308805.5772772,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1294,7 +1301,9 @@
   ],
   "401878733": [
    "Chance|Post|24|None|?|",
-   "Chance|Post|24|None|303338|"
+   "Chance|Post|24|None|303338|",
+   "Chance|Post|39|None|235662|",
+   "Chance|Crossbar|39|None|235662|"
   ],
   "401878734": [
    "Goal|Normal Goal|6|None|328011|331",
@@ -1321,11 +1330,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Tensions vives entre Gianni Infantino et Philippe Diallo (L'Équipe)",
-   "t": 1798062042
-  },
   {
    "genre": "actu",
    "resume": "Arsenal s'apprête à rappeler Ethan Nwaneri de son prêt (Foot Mercato)",
@@ -1720,6 +1724,11 @@
    "genre": "actu",
    "resume": "LIVERPOOL ENVISAGE DE VENDRE JOE GOMEZ EN JANVIER (Demokratis.co.id)",
    "t": 1798308247
+  },
+  {
+   "genre": "actu",
+   "resume": "Antonio — Lecce officialise l arrivee de son nouvel entraineur (Foot Mercato)",
+   "t": 1798308813
   }
  ],
  "matchs": {
@@ -2267,6 +2276,11 @@
    "resume": "LIVERPOOL ENVISAGE DE VENDRE JOE GOMEZ EN JANVIER (Demokratis.co.id)",
    "sujet": "Joe Gomez",
    "t": 1798308247
+  },
+  {
+   "resume": "Antonio — Lecce officialise l arrivee de son nouvel entraineur (Foot Mercato)",
+   "sujet": "Antonio",
+   "t": 1798308813
   }
  ],
  "programme_jour": "2026-12-26",
