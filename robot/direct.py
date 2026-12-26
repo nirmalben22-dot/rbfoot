@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 from . import visuels
 from .base import DOSSIER_SORTIE, jour_utc, maintenant
-from .services import ApiFootball, ErreurCritique, EspnFootball, Publieur, chercher_photo_sujet
+from .services import ApiFootball, ErreurCritique, EspnFootball, Publieur, chercher_photo_match_du_jour, chercher_photo_sujet
 
 log = logging.getLogger("robot")
 
@@ -223,9 +223,16 @@ class Direct:
         ]
         date_fr = f"{now_paris.day} {mois_fr[now_paris.month]} {now_paris.year}"
         lignes = [f"🗓️ AU PROGRAMME AUJOURD'HUI ({date_fr}) !", ""]
+        # Regroupe proprement par compétition dans le texte (en plus de l'image)
+        par_comp: dict[str, list[dict]] = {}
         for x in top:
-            lignes.append(f"⏰ {x['heure']} · {x['affiche']} ({x['competition']})")
-        lignes.append("\n📍 Horaires : heure de Paris (GMT+1)")
+            par_comp.setdefault(x["competition"], []).append(x)
+        for comp_nom, liste_m in par_comp.items():
+            lignes.append(f"🏆 {comp_nom}")
+            for x in liste_m:
+                lignes.append(f"  ⏰ {x['heure']} · {x['affiche']}")
+            lignes.append("")
+        lignes.append("📍 Horaires : heure de Paris (GMT+1)")
         tags = self.page.get("hashtags", "")
         if tags:
             lignes.append(f"\n{tags}")
@@ -349,7 +356,8 @@ class Direct:
         dom, ext = _equipes(m)
         publier = self.c.get("publier", {})
         delai = int(self.c.get("delai_max_minutes", 20))
-        photo_match = m.get("photo_match") if self.c.get("photos_direct", True) else None
+        photos_match = (m.get("photos_match") or []) if self.c.get("photos_direct", True) else []
+        photo_match = photos_match[0] if photos_match else (m.get("photo_match") if self.c.get("photos_direct", True) else None)
 
         if statut in ANNULES:
             info["fini"] = True
@@ -387,6 +395,25 @@ class Direct:
             if publier.get("scores_finaux", True) and (info.get("suivi") or recent):
                 self._score_final(m, comp, dom, ext, photo_match)
 
+    def _choisir_photo_action(self, m: dict, dom: dict, ext: dict, joueur: str = "", info: dict | None = None) -> str | None:
+        """Priorise une vraie photo prise pendant CE match du jour :
+        1) Photo presse des dernières heures (Bing News < 4h sur ce match + joueur),
+        2) Photos ESPN du match (en alternant s'il y en a plusieurs pour éviter de répéter la même),
+        3) Retourne None (le poste basculera sur la photo récente du joueur dans son club actuel)."""
+        if not self.c.get("photos_direct", True):
+            return None
+        photo_presse = chercher_photo_match_du_jour(dom["nom"], ext["nom"], joueur=joueur)
+        if photo_presse:
+            return photo_presse
+        photos = m.get("photos_match") or ([m["photo_match"]] if m.get("photo_match") else [])
+        if not photos:
+            return None
+        if info is not None and len(photos) > 1:
+            idx = int(info.get("idx_photo_match", 0)) % len(photos)
+            info["idx_photo_match"] = idx + 1
+            return photos[idx]
+        return photos[0]
+
     # ---------------------------------------------------------------------
     def _evenement(self, cat, ev, m, comp, dom, ext, publier, info, photo_match=None) -> None:
         joueur = (ev.get("player") or {}).get("name") or "?"
@@ -394,8 +421,9 @@ class Direct:
         photos_actives = self.c.get("photos_direct", True)
         photo_joueur = (ev.get("player") or {}).get("photo") if photos_actives else None
         photo_joueur_secours = chercher_photo_sujet(joueur, club=equipe) if (photos_actives and joueur != "?") else None
-        # Si aucune photo du match n'est encore disponible en direct, on utilise la vraie photo du joueur en fond
-        fond_utilise = photo_match or photo_joueur_secours
+        # Cherche d'abord une vraie photo du match du jour (presse temps réel ou photos ESPN)
+        photo_action = self._choisir_photo_action(m, dom, ext, joueur="" if joueur == "?" else joueur, info=info) or photo_match
+        fond_utilise = photo_action or photo_joueur_secours
         passeur = (ev.get("assist") or {}).get("name")
         mn = _minute(ev)
         sc = _score(m).replace(" ", "")
@@ -492,7 +520,7 @@ class Direct:
         if buteurs:
             texte += "\n\n  ⚽️ " + "\n  ⚽️ ".join(buteurs)
         texte += f"\n\n🏆 {comp}\n\n{self.page.get('hashtags', '')}"
-        fond = photo_match
+        fond = self._choisir_photo_action(m, dom, ext, joueur=premier_buteur) or photo_match
         if not fond and self.c.get("photos_direct", True) and premier_buteur:
             fond = chercher_photo_sujet(premier_buteur, club=equipe_premier_buteur or dom["nom"])
         self._poster(
