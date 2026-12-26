@@ -1150,14 +1150,18 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798294930.2488616,
+ "dernier_appel_direct": 1798297454.7716098,
  "dernier_passage_actus": 1798296713.3615043,
  "evenements_vus": {
+  "401878731": [],
+  "401878734": [],
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
    "Goal|Own Goal|28|None|30116|362",
    "Chance|Post|66|None|281125|"
-  ]
+  ],
+  "401879196": [],
+  "401879197": []
  },
  "historique": [
   {
@@ -1567,8 +1571,10 @@
    "competition": "Premier League",
    "compo_publiee": true,
    "coup_envoi": 1798297200,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401878732": {
    "affiche": "Newcastle United - Manchester City",
@@ -1588,8 +1594,10 @@
    "affiche": "Fulham - Brighton & Hove Albion",
    "competition": "Premier League",
    "coup_envoi": 1798297200,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401878737": {
    "affiche": "Aston Villa - Leeds United",
@@ -1606,15 +1614,19 @@
    "affiche": "Ipswich Town - Brentford",
    "competition": "Premier League",
    "coup_envoi": 1798297200,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879197": {
    "affiche": "Everton - Sunderland",
    "competition": "Premier League",
    "coup_envoi": 1798297200,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   }
  },
  "memoire_actus": [
