@@ -1210,7 +1210,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798303982.5915494,
+ "dernier_appel_direct": 1798304209.2995102,
  "dernier_passage_actus": 1798304027.0640023,
  "evenements_vus": {
   "401878731": [
@@ -1243,26 +1243,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le FC Barcelone revoit son prix et ouvre la porte pour Alejandro Balde (Foot Mercato)",
-   "t": 1797978472
-  },
-  {
-   "genre": "actu",
-   "resume": "La Lazio frappe fort et s'empare de la Supercoupe d'Italie (RMC Sport)",
-   "t": 1797994055
-  },
-  {
-   "genre": "actu",
-   "resume": "L'OM écrit à Canal+ après les propos de Tony Chapron (L'Équipe)",
-   "t": 1797994060
-  },
-  {
-   "genre": "actu",
-   "resume": "La peine de prison de Quincy Promes alourdie (BBC Sport)",
-   "t": 1798044413
-  },
   {
    "genre": "actu",
    "resume": "Inquiétude autour de la convalescence d'Hugo Ekitiké (RMC Sport)",
@@ -1642,6 +1622,26 @@
    "genre": "actu",
    "resume": "Accueil de star pour Jules Koundé en vacances au Bénin (RMC Sport)",
    "t": 1798304034
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Tottenham Hotspur-AFC Bournemouth",
+   "t": 1798304134
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Fulham-Brighton & Hove Albion",
+   "t": 1798304151
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Everton-Sunderland",
+   "t": 1798304164
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Ipswich Town-Brentford",
+   "t": 1798304214
   }
  ],
  "matchs": {
@@ -1652,6 +1652,7 @@
    "coup_envoi": 1798297200,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "occasions_publiees": 2,
    "suivi": true
@@ -1677,6 +1678,7 @@
    "coup_envoi": 1798297200,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "occasions_publiees": 1,
    "suivi": true
@@ -1698,6 +1700,7 @@
    "coup_envoi": 1798297200,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "occasions_publiees": 1,
    "suivi": true
@@ -1708,6 +1711,7 @@
    "coup_envoi": 1798297200,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "occasions_publiees": 2,
    "suivi": true
