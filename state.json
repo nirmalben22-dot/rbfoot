@@ -1276,12 +1276,19 @@
   "0e10fabb9d34c11e",
   "8171bb6ffb11c28b",
   "2c99b8b629e11b6a",
-  "9ebb52427e06574a"
+  "9ebb52427e06574a",
+  "1e0fd94b40e41023",
+  "bd505055f7e193ab",
+  "85cb71968d8543cf",
+  "949ebff04f54c291",
+  "c769aa49dbc9d824",
+  "f251360f49940d12",
+  "4b2242022329a9bc"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-26",
-   "n": 44
+   "n": 45
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1296,8 +1303,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798309660.7126954,
- "dernier_passage_actus": 1798309407.9976835,
+ "dernier_appel_direct": 1798309962.8447423,
+ "dernier_passage_actus": 1798310006.4019294,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1336,11 +1343,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Coup dur pour Crystal Palace et Jean-Philippe Mateta (L'Équipe)",
-   "t": 1798077549
-  },
   {
    "genre": "actu",
    "resume": "Gros doute sur le retour de Jamal Musiala avec le Bayern (L'Équipe)",
@@ -1735,6 +1737,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Alexis Mac Allister fait trembler les filets (45+1') ! Hull City-Liverpool",
    "t": 1798309024
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Barça et Seville se disputent le jeune talent Ilyas Hidaoui (Foot-Africa.com)",
+   "t": 1798310013
   }
  ],
  "matchs": {
@@ -2287,6 +2294,11 @@
    "resume": "Antonio — Lecce officialise l arrivee de son nouvel entraineur (Foot Mercato)",
    "sujet": "Antonio",
    "t": 1798308813
+  },
+  {
+   "resume": "Le Barça et Seville se disputent le jeune talent Ilyas Hidaoui (Foot-Africa.com)",
+   "sujet": "Ilyas Hidaoui",
+   "t": 1798310013
   }
  ],
  "programme_jour": "2026-12-26",
