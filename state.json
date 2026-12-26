@@ -1044,7 +1044,12 @@
   "fd4ca7bf4253e000",
   "25177f32fea587d5",
   "adcae88c8167fec0",
-  "905e5725f36908ff"
+  "905e5725f36908ff",
+  "d663ea60a94e8125",
+  "d1b379067166c963",
+  "95ad76fc440abc1d",
+  "9e4bfa357a60aca4",
+  "d0ed23f7a371e9a6"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1057,13 +1062,15 @@
   },
   "stories_publiees": {
    "jour": "2026-12-26",
-   "n": 14
+   "n": 15
   }
  },
- "dernier_appel_direct": 1798289188.5814235,
- "dernier_passage_actus": 1798289262.5006955,
+ "dernier_appel_direct": 1798289872.0148568,
+ "dernier_passage_actus": 1798290020.8369553,
  "evenements_vus": {
-  "401878737": []
+  "401878737": [
+   "Goal|Normal Goal|16|None|308524|362"
+  ]
  },
  "historique": [
   {
@@ -1435,6 +1442,11 @@
    "genre": "actu",
    "resume": "Alejandro Balde veut rejoindre Liverpool cet hiver (Foot Mercato)",
    "t": 1798289278
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Nicolas Jackson fait trembler les filets (16') ! Aston Villa-Leeds United",
+   "t": 1798289691
   }
  ],
  "matchs": {
