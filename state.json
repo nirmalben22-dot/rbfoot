@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798393084.9530442,
+ "dernier_appel_direct": 1798393397.7530663,
  "dernier_passage_actus": 1798393220.4557056,
  "evenements_vus": {
   "401878731": [
@@ -1563,7 +1563,8 @@
    "Chance|Post|66|None|281125|"
   ],
   "401879195": [
-   "Goal|Normal Goal|47|None|193297|360"
+   "Goal|Normal Goal|47|None|193297|360",
+   "Goal|Normal Goal|51|None|230945|360"
   ],
   "401879196": [
    "Chance|Big Miss|18|None|283086|",
@@ -1584,11 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Roberto De Zerbi écarte Omar Marmoush de Tottenham (Foot Mercato)",
-   "t": 1798302501
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Noah Sadiki fait trembler les filets (70') ! Everton-Sunderland",
@@ -1983,6 +1979,11 @@
    "genre": "actu",
    "resume": "Leonardo Balerdi — Le point sur les joueurs partis de l'OM l'été dernier (L'Équipe)",
    "t": 1798393226
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Marcus Rashford fait trembler les filets (51') ! Manchester United-Nottingham Forest",
+   "t": 1798393262
   }
  ],
  "matchs": {
