@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1c674379fc121e53",
-  "15435e157448cef6",
-  "2dd3f21fdf981202",
-  "56c64025cb04f0f2",
-  "826b4b91850c7504",
-  "9da2e58681986b13",
-  "044c7da4c11ca9a0",
-  "ead2da5161a2037e",
-  "2e754f709ac866f2",
   "7e64882d4f5dcd89",
   "37455d0fd16d2760",
   "5ee536d27ecefc70",
@@ -1500,7 +1491,16 @@
   "0626553321452add",
   "d3f7b1e9c9c36c55",
   "5fefe2e4a196b8a7",
-  "767e4112ef97c76b"
+  "767e4112ef97c76b",
+  "e430dd0cb6c7a71d",
+  "d79dd760aad10753",
+  "3e111b9b987bbf55",
+  "1f6285e37829acb5",
+  "0f72d1476304384c",
+  "67fad2393d8611bb",
+  "33cb319b9f48c5b6",
+  "a8e24f4f01585a71",
+  "f824b69fe60fc139"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798392181.1121037,
- "dernier_passage_actus": 1798391932.560586,
+ "dernier_appel_direct": 1798392468.8115275,
+ "dernier_passage_actus": 1798392552.9447002,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1582,11 +1582,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Charalambos Kostoulas fait trembler les filets (57') ! Fulham-Brighton & Hove Albion",
-   "t": 1798301869
-  },
   {
    "genre": "actu",
    "resume": "Anis Hadj Moussa donne son accord pour rejoindre Besiktas (Foot-Africa.com)",
@@ -1981,6 +1976,11 @@
    "genre": "actu",
    "resume": "Xabi Alonso exige des excuses à Wesley Fofana (Foot Mercato)",
    "t": 1798391940
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Santa Clara-Estrela",
+   "t": 1798392333
   }
  ],
  "matchs": {
@@ -2098,6 +2098,7 @@
    "coup_envoi": 1798385400,
    "envoi_publie": true,
    "espn_slug": "por.1",
+   "fini": true,
    "league_id": 94,
    "suivi": true
   }
