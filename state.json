@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b6372f30e83ad524",
-  "7cd25fe27088b852",
-  "93181d8b4828db9a",
-  "869ff5ec4f30ebfa",
-  "991408d224d1ac98",
-  "07da4ba2a7611fcf",
-  "4bd5e06bd5577580",
-  "b8024f9a104f9a54",
-  "66158d1a4f446999",
-  "a38d7ae5299bdf9f",
-  "8da80ccfd306f277",
-  "f33eace9a3512ebc",
-  "74a482474ddd18ad",
-  "ccbb536e2a16f184",
-  "f5e67bd0ea24c006",
-  "e1bfb3f40408bfb2",
-  "3033d7f63fa97eb6",
-  "26b994742de21e29",
-  "59cb1abe36e80e8a",
-  "937eef3732bd9614",
-  "0766ef0198ea97eb",
-  "f78affb39bd645dc",
-  "a13899afa82dbcd1",
-  "5fbb651932effc70",
-  "bcb51a2bbab07eb4",
-  "2f2e7e75ae5885d1",
-  "199bef4bd0a0d393",
-  "96f6d2799c85c094",
-  "4debc954ec2774d4",
-  "ee03d2f6d5a22aad",
-  "0fa1b149b25a14b1",
-  "699a56ca7733eb6a",
-  "25a3846ef0fdda16",
-  "5307b2b1320d544d",
-  "01efc88e0a9257a2",
-  "f914b9883e21888f",
-  "1938b12dbef9044e",
-  "8a5c97ee135c1e09",
-  "c7c59d9e7553c2b4",
-  "0b1209df3d52679c",
   "8aa9541d2a64a849",
   "964c759ba0256f60",
   "b3fee9d4d888b76d",
@@ -1500,12 +1460,52 @@
   "da12f2a5368791f9",
   "38cc414e44f007e6",
   "5f1046b188d6d875",
-  "d70938562b1aa3f4"
+  "d70938562b1aa3f4",
+  "537161730a02cde1",
+  "31025fccb4ef5e4a",
+  "cf1b44b7a0b13ceb",
+  "798de3d4432ab55c",
+  "a19d9f55eb29a1e6",
+  "c53c3ac8e7d2a422",
+  "dad412aa66130426",
+  "558db1e5b34ccd62",
+  "cb6d538c87ce8c18",
+  "57182e4db342dbed",
+  "44e4ccd728099f3c",
+  "47ab6f1c799cee24",
+  "d793b051b20bd501",
+  "7b528dc4f3c998c1",
+  "a96731d9f1bd677a",
+  "d39cc3ff124ccf88",
+  "aac8ceb404636bdc",
+  "224b421e9ba38728",
+  "4276b16c1eadf453",
+  "980dbb72ffe6b6a1",
+  "40fbc32938d4f6c3",
+  "8a4eaf78d178740e",
+  "331cf526f7b0f1be",
+  "1a9cb21b4e04b051",
+  "7baf4ca886ad985b",
+  "4fec9496acc560d0",
+  "d902f4a69bff3591",
+  "d6a3b556d59dcf83",
+  "5a6d9855000e02fb",
+  "22f028c2effb0dc8",
+  "a1c37d09bb54da22",
+  "04da07aa8a511f83",
+  "9242d3a26f3a2cda",
+  "31f1c1281aeb51cd",
+  "79d9a404315dcd12",
+  "61ba328c1dc4dd15",
+  "74c00ac6d12fd334",
+  "cc44040ebab732d0",
+  "21faef92ddb3580e",
+  "6a585f697b1478a5"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 15
+   "n": 16
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798374188.7469282,
+ "dernier_passage_actus": 1798374705.2586093,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Real Madrid veut prolonger Kylian Mbappé et Jude Bellingham (RMC Sport)",
-   "t": 1798286616
-  },
   {
    "genre": "actu",
    "resume": "Amine Ghimouz limogé par l Algérie malgré son parcours historique (Afrik-Foot)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "Yan Diomandé — Yan Diomande evacue d urgence d un concert sous la pression des fans (Foot Mercato)",
    "t": 1798374209
+  },
+  {
+   "genre": "actu",
+   "resume": "L AC Milan et l Atletico de Madrid ciblent Gonçalo Oliveira (Foot Mercato)",
+   "t": 1798374711
   }
  ],
  "matchs": {
@@ -2634,6 +2634,11 @@
    "resume": "Yan Diomandé — Yan Diomande evacue d urgence d un concert sous la pression des fans (Foot Mercato)",
    "sujet": "Yan Diomandé",
    "t": 1798374209
+  },
+  {
+   "resume": "L AC Milan et l Atletico de Madrid ciblent Gonçalo Oliveira (Foot Mercato)",
+   "sujet": "Gonçalo Oliveira",
+   "t": 1798374711
   }
  ],
  "programme_jour": "2026-12-27",
