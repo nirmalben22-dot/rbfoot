@@ -1,22 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "957ba44e3fe20a33",
-  "09e07d2195631677",
-  "d3bd62a7f0ea6867",
-  "ef5f44b9c2cc302b",
-  "512f5bc5131cd941",
-  "43adebab08c6db1b",
-  "c9d6106175f65b69",
-  "5848a0c65f4f5106",
-  "f0044da2075138e0",
-  "a64b3e65d4b59796",
-  "dac4d5b4b7296fc6",
-  "8d638e0104e48c92",
-  "17fb723dbb8efa27",
-  "e7303c443c69b352",
-  "aca52233df0f4285",
-  "bb5d0ac9b071efbc",
   "825f77194e547fba",
   "5b1e9ae68ceaaa79",
   "b0cdeccb6b5cd08d",
@@ -1500,12 +1484,28 @@
   "9bb4b53bf0f142a0",
   "202852dad2534c26",
   "4bbe718d0b5c380d",
-  "4a1341ce8e385e1c"
+  "4a1341ce8e385e1c",
+  "eb9982075314cf67",
+  "b8dc06797475e132",
+  "f378be68dba700b3",
+  "98212999727d6039",
+  "edf2eeaba0a51ffb",
+  "100a15c360c40316",
+  "ecc639568626df4e",
+  "42572b622e3bed39",
+  "cee1cf3145acc0db",
+  "af57774278a13640",
+  "57e6588030588cf2",
+  "d4eaea3552743f0b",
+  "e7794365aecf9095",
+  "1874ac79aeded1ba",
+  "ad00c316ec66a2d3",
+  "7f92e707b3b20b10"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 41
+   "n": 42
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798398457.3732724,
- "dernier_passage_actus": 1798398214.2060933,
+ "dernier_appel_direct": 1798398762.3010373,
+ "dernier_passage_actus": 1798398894.2642093,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1586,11 +1586,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Yasin Ayari fait trembler les filets (90') ! Fulham-Brighton & Hove Albion",
-   "t": 1798303829
-  },
   {
    "genre": "direct",
    "resume": "😱🔥 LA BARRE TRANSVERSALE ! Issa Diop (Ipswich Town) était tout proche du but (88') ! Ipswich Town-Brentford",
@@ -1985,6 +1980,11 @@
    "genre": "actu",
    "resume": "Paris Saint-Germain — Les supporters de Concarneau indignés par les tarifs face au PSG (RMC Sport)",
    "t": 1798396579
+  },
+  {
+   "genre": "actu",
+   "resume": "Jonathan Varane veut ecrire sa propre histoire en Championship (Foot Mercato)",
+   "t": 1798398901
   }
  ],
  "matchs": {
@@ -2796,6 +2796,11 @@
    "resume": "Paris Saint-Germain — Les supporters de Concarneau indignés par les tarifs face au PSG (RMC Sport)",
    "sujet": "Paris Saint-Germain",
    "t": 1798396579
+  },
+  {
+   "resume": "Jonathan Varane veut ecrire sa propre histoire en Championship (Foot Mercato)",
+   "sujet": "Jonathan Varane",
+   "t": 1798398901
   }
  ],
  "programme_jour": "2026-12-27",
