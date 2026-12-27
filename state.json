@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "60474ac8d81156cc",
-  "28192c147ba95b2f",
-  "75f26cd9ceab3ee9",
-  "03b6b6c03847d7b3",
-  "b71daef689c51433",
-  "79f5efc4964f07f3",
-  "57eeb7b9a20520df",
-  "c3ef7248093b447b",
-  "1bbfa15ff8ff5c19",
-  "c73ead3102efbd36",
-  "123991f79c69f3a0",
-  "d27c167fc87b83f1",
-  "d226ba318b335cf0",
-  "fac29aea2b15d1eb",
-  "c0de960a52d95b90",
-  "b93d78b9cd6f2ae0",
-  "c83f25c6702a59e2",
-  "0c6574fc0b26e55e",
-  "eb839e2539bff011",
-  "084e063f9b61a3fd",
-  "38ea2a6b6dcbfaec",
-  "02be7fc009b643b1",
-  "28c021636fd91d5e",
-  "09a093b2c81f8240",
-  "e75357c4de40433f",
-  "10d6db981e0d7eff",
-  "70bcaef4af6631d8",
-  "6bdd038024ed0db3",
-  "0db8ea77dd7c39c9",
-  "1818785e56667044",
-  "ecf6dc28cfa1050f",
-  "c75182363275dd4b",
-  "2b051574cace348b",
-  "cdd3e327dfda3ff4",
-  "dd3aec85b9ec2e77",
-  "574c4d797601d1a3",
-  "52bc13f3de17de1a",
-  "63157fcd013c38c7",
-  "e8df1fad737c60c0",
-  "fbcd6277a0bf3ea7",
   "fa5cb125d4384352",
   "75adbb6771cc5dc1",
   "3b968b9f67918a21",
@@ -1500,12 +1460,52 @@
   "57b29f193de6a9cb",
   "d5b66c4b212ff4a5",
   "3e4702cb7c92ccd6",
-  "f13e6c68b331c9fb"
+  "f13e6c68b331c9fb",
+  "c5bc1cc86318203b",
+  "8408571b33bbc04a",
+  "8efad432740ab989",
+  "4ad4a6ee8003072a",
+  "dba9b55232ce6f22",
+  "0f88d669a1faf2f6",
+  "b82013b146ded442",
+  "d30accbd99c9c51b",
+  "f5c93cfcafdf5db1",
+  "d88ade7ea1d854ec",
+  "f7378a348dc49511",
+  "0f03eae9e644c1c8",
+  "658df24bad3c5ef0",
+  "ad150b19a31c2de5",
+  "a29db747d733810e",
+  "ed0d2dca67b27aab",
+  "e3cc84f468adb5af",
+  "08daf1658a7a0425",
+  "932e9345e1e07762",
+  "b65425f05dcaf333",
+  "5f4d07943008a590",
+  "9436a5fa5c7f99e4",
+  "2cc8cd87f562b94d",
+  "7d91184d7ccdc951",
+  "6f6155b98af65c3c",
+  "a24e76de7240f586",
+  "84044702d31766a9",
+  "f842a2db3d485dc3",
+  "24e6c809ae962280",
+  "319c52aa78fc39ce",
+  "5e68ecdbac4d07a6",
+  "fc9d7e5be22ab642",
+  "db72361b7e2cc923",
+  "be4bc7917848d6af",
+  "3f19a2a539117d01",
+  "1379926abb8da48f",
+  "a459e303e85f6f1a",
+  "a9f15f2aa39d3040",
+  "536e9d8e9732c6c3",
+  "28ac7a19bd563053"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 10
+   "n": 12
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 11
+   "n": 13
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798350979.654102,
+ "dernier_passage_actus": 1798372904.8635533,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,16 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Ludovic Blas accepte l'offre de l'Olympique de Marseille (Sport.fr)",
-   "t": 1798259189
-  },
-  {
-   "genre": "actu",
-   "resume": "Fikayo Tomori reste au Milan jusqu'à la fin de la saison (Tu Futbolero)",
-   "t": 1798259203
-  },
   {
    "genre": "actu",
    "resume": "Cristiano Ronaldo vise le cap historique des 1010 buts en carrière (Zamin.uz)",
@@ -1968,6 +1958,16 @@
    "genre": "direct",
    "resume": "Programme du jour (4 affiches)",
    "t": 1798362050
+  },
+  {
+   "genre": "actu",
+   "resume": "Le PSG prêt à débourser 80 millions d'euros pour Kenan Yildiz (Get French Football News)",
+   "t": 1798372922
+  },
+  {
+   "genre": "actu",
+   "resume": "Sone Aluko premier entraîneur africain de l'histoire en Premier League (L'Équipe)",
+   "t": 1798372935
   }
  ],
  "matchs": {
@@ -2609,6 +2609,16 @@
    "resume": "Mikel Arteta — Arsenal choisit de rester à Londres pendant les fêtes de fin d'année (L'Équipe)",
    "sujet": "Mikel Arteta",
    "t": 1798350680
+  },
+  {
+   "resume": "Le PSG prêt à débourser 80 millions d'euros pour Kenan Yildiz (Get French Football News)",
+   "sujet": "Kenan Yildiz",
+   "t": 1798372922
+  },
+  {
+   "resume": "Sone Aluko premier entraîneur africain de l'histoire en Premier League (L'Équipe)",
+   "sujet": "Sone Aluko",
+   "t": 1798372935
   }
  ],
  "programme_jour": "2026-12-27",
