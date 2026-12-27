@@ -1468,12 +1468,20 @@
   "c34de8af0aaf3e07",
   "616ee0e5ee3be43f",
   "ea3a06b28280c327",
-  "2a934b29c7a77780"
+  "2a934b29c7a77780",
+  "8ac977b5abf1c61d",
+  "8f492d2c99bca3b2",
+  "b110d5c4a5851b51",
+  "bbfad27a46297cf2",
+  "d34df62369836bc7",
+  "7539fdae4b06bc85",
+  "41e4de0a7954b4d3",
+  "b0dbb24c69e51850"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 2
+   "n": 4
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1485,11 +1493,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 2
+   "n": 4
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798332669.9669602,
+ "dernier_passage_actus": 1798333285.6219485,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1537,16 +1545,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Raphinha estime que égaler le record de Messi n est pas fou (L'Équipe)",
-   "t": 1798244245
-  },
-  {
-   "genre": "actu",
-   "resume": "Dejan Lovren prend la défense de Mohamed Salah après la polémique (RMC Sport)",
-   "t": 1798244253
-  },
   {
    "genre": "actu",
    "resume": "Amine Gouiri convoité par un cador anglais après le Bayer Munich (Foot-Africa.com)",
@@ -1936,6 +1934,16 @@
    "genre": "actu",
    "resume": "Rayan Ait-Nouri — La Juventus envisage une opération concrète pour Ait-Nouri cet hiver (Sky Sport)",
    "t": 1798332176
+  },
+  {
+   "genre": "actu",
+   "resume": "L Ajax vise un double coup avec Kevin De Bruyne et Noa Lang (Walfoot.be)",
+   "t": 1798333300
+  },
+  {
+   "genre": "actu",
+   "resume": "Jacobo Ramón — Tensions entre le Real Madrid et le jeune defensaire Jacobo Ramon (Fichajes.net)",
+   "t": 1798333313
   }
  ],
  "matchs": {
@@ -2537,6 +2545,16 @@
    "resume": "Rayan Ait-Nouri — La Juventus envisage une opération concrète pour Ait-Nouri cet hiver (Sky Sport)",
    "sujet": "Rayan Ait-Nouri",
    "t": 1798332176
+  },
+  {
+   "resume": "L Ajax vise un double coup avec Kevin De Bruyne et Noa Lang (Walfoot.be)",
+   "sujet": "Kevin De Bruyne",
+   "t": 1798333300
+  },
+  {
+   "resume": "Jacobo Ramón — Tensions entre le Real Madrid et le jeune defensaire Jacobo Ramon (Fichajes.net)",
+   "sujet": "Jacobo Ramón",
+   "t": 1798333313
   }
  ],
  "programme_jour": "2026-12-27",
