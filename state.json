@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "8aa9541d2a64a849",
-  "964c759ba0256f60",
-  "b3fee9d4d888b76d",
-  "8d8d4d525e67a232",
-  "6f32096d3c5e59fd",
-  "f23f556284444aab",
-  "096ebe331e086d00",
-  "5c421447575692c0",
   "ac43498265a6f3e9",
   "a301ba54b3640cc7",
   "475f1b3910566bc6",
@@ -1500,12 +1492,20 @@
   "74c00ac6d12fd334",
   "cc44040ebab732d0",
   "21faef92ddb3580e",
-  "6a585f697b1478a5"
+  "6a585f697b1478a5",
+  "1247dcbe1a4569db",
+  "21b91adbf3ea3c24",
+  "8400a0f24a23c450",
+  "9e5dc29b4cbf7b24",
+  "bed03bd3505edec8",
+  "c1b92ce3459a69fa",
+  "5e436507f4312d07",
+  "72bbf777e4327a90"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 16
+   "n": 17
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798374705.2586093,
+ "dernier_passage_actus": 1798375373.3073454,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Amine Ghimouz limogé par l Algérie malgré son parcours historique (Afrik-Foot)",
-   "t": 1798286629
-  },
   {
    "genre": "actu",
    "resume": "Eliesse Ben Seghir va quitter le Bayer Leverkusen en prêt cet hiver (Foot Mercato)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "L AC Milan et l Atletico de Madrid ciblent Gonçalo Oliveira (Foot Mercato)",
    "t": 1798374711
+  },
+  {
+   "genre": "actu",
+   "resume": "Chelsea a tranché pour la vente de Malo Gusto cet hiver (Football365)",
+   "t": 1798375384
   }
  ],
  "matchs": {
@@ -2639,6 +2639,11 @@
    "resume": "L AC Milan et l Atletico de Madrid ciblent Gonçalo Oliveira (Foot Mercato)",
    "sujet": "Gonçalo Oliveira",
    "t": 1798374711
+  },
+  {
+   "resume": "Chelsea a tranché pour la vente de Malo Gusto cet hiver (Football365)",
+   "sujet": "Malo Gusto",
+   "t": 1798375384
   }
  ],
  "programme_jour": "2026-12-27",
