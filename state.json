@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798404762.5539796,
+ "dernier_appel_direct": 1798404931.495053,
  "dernier_passage_actus": 1798404257.4027193,
  "evenements_vus": {
   "401878731": [
@@ -1590,11 +1590,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Everton-Sunderland",
-   "t": 1798304164
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Ipswich Town-Brentford",
@@ -1989,6 +1984,11 @@
    "genre": "actu",
    "resume": "PAUL POGBA ET LA GENERATION 1993 DE L EQUIPE DE FRANCE (Foot Mercato)",
    "t": 1798404263
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Crystal Palace-Arsenal",
+   "t": 1798404940
   }
  ],
  "matchs": {
@@ -2045,6 +2045,7 @@
    "coup_envoi": 1798398000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
