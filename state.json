@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "0842cc12602a95ea",
-  "34ab3eb465a77b61",
-  "f94365ded032f80f",
-  "ca120c9fe717deb3",
-  "80c1d27eab6f8363",
-  "a76c7f7009197f6f",
-  "f75dfae66ac6988e",
-  "049f4f0a678ae2fe",
   "c28aef65dd14155d",
   "f4fc4ecc76018407",
   "95c457745965d3c4",
@@ -1500,12 +1492,20 @@
   "87aa74e6508ba192",
   "be69239c609c1020",
   "f790eda54065a1d1",
-  "12a88c1168e5d027"
+  "12a88c1168e5d027",
+  "63b1d3b14b38e589",
+  "1f03720de4e49f86",
+  "405db6ba0179af4a",
+  "fc3ddf6bf7171013",
+  "d20a2957b5cf6ee9",
+  "f3c6a115130eb2c2",
+  "0ff2913612a969e6",
+  "5e9a313ba728c91b"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 33
+   "n": 36
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798390981.4973335,
- "dernier_passage_actus": 1798390794.6032894,
+ "dernier_appel_direct": 1798391260.6884077,
+ "dernier_passage_actus": 1798391334.408191,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1581,21 +1581,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Manuel Neuer — Le Bayern Munich s active pour trouver un nouveau gardien titulaire (FootNews.BE)",
-   "t": 1798299164
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Nilson Angulo fait trembler les filets (41') ! Everton-Sunderland",
-   "t": 1798299736
-  },
-  {
-   "genre": "actu",
-   "resume": "Diogo Costa ouvre la porte au retour de Cristiano Ronaldo (Record)",
-   "t": 1798300014
-  },
   {
    "genre": "actu",
    "resume": "Unai Emery confirme les envies de départ d'Alejandro Garnacho (Foot Mercato)",
@@ -1980,6 +1965,21 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Pedro Pacheco fait trembler les filets (68') ! Santa Clara-Estrela",
    "t": 1798390846
+  },
+  {
+   "genre": "actu",
+   "resume": "Monaco et Marseille se disputent l attaquant Jayden Danns (Get French Football News)",
+   "t": 1798391343
+  },
+  {
+   "genre": "actu",
+   "resume": "La Fédération sénégalaise va verser 360 millions pour Sadio Mané (Foot-Africa.com)",
+   "t": 1798391351
+  },
+  {
+   "genre": "actu",
+   "resume": "Manchester United bloque le départ en prêt de Patrick Dorgu (cwibc.co.id)",
+   "t": 1798391359
   }
  ],
  "matchs": {
@@ -2746,6 +2746,21 @@
    "resume": "L ancien joueur Jonathan Valle sera juge pour trafic de drogue en fevrier (L'Équipe)",
    "sujet": "Jonathan Valle",
    "t": 1798390803
+  },
+  {
+   "resume": "Monaco et Marseille se disputent l attaquant Jayden Danns (Get French Football News)",
+   "sujet": "Jayden Danns",
+   "t": 1798391343
+  },
+  {
+   "resume": "La Fédération sénégalaise va verser 360 millions pour Sadio Mané (Foot-Africa.com)",
+   "sujet": "Sadio Mané",
+   "t": 1798391351
+  },
+  {
+   "resume": "Manchester United bloque le départ en prêt de Patrick Dorgu (cwibc.co.id)",
+   "sujet": "Patrick Dorgu",
+   "t": 1798391359
   }
  ],
  "programme_jour": "2026-12-27",
