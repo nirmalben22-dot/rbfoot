@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "fa5cb125d4384352",
-  "75adbb6771cc5dc1",
-  "3b968b9f67918a21",
-  "4906f3e723a19397",
-  "9393391d9b68602b",
-  "e91321bfd29f8f1a",
-  "62317b1e2e077337",
-  "57464f0b9ab6a4b3",
-  "24d422f8d05eaa04",
-  "967db6f08f891500",
-  "04bff5e32dd9fc91",
-  "ee9eb99a0caf0ac5",
-  "fc5de172ec1f9677",
-  "fa4c09c4cce8526f",
-  "2ce781b802c90d89",
-  "b0f6b67dd11c4dcc",
-  "843e61842c0ab91e",
-  "1b07feda1dd9f475",
-  "bcc90f178ec34230",
-  "72ee9aa6882bd29f",
-  "b34f7f34c5940adc",
-  "854556d4a567a115",
-  "a3eada8adae2006d",
-  "17374f346aff0a38",
-  "854c4ed75fc79b13",
-  "b9667316dd2213c2",
-  "846fa29b2f89ec8f",
-  "ed86199003762b40",
-  "4031276945696fe7",
-  "79cee6c46ad35b99",
-  "2509bf6fb09244ce",
-  "b22a8e869689b941",
-  "f2b2fe174fea6532",
-  "e5a72f46c7a6592a",
-  "d758548db5f9ca17",
-  "37f8825bfc70083c",
-  "825d1eb448e6bf33",
-  "b90e63195b89e26c",
-  "89cf70946d257a37",
-  "176debbb4b0a7536",
   "48fe33c13e68082f",
   "9a6f94aa6fe5ebc1",
   "d710eafef6e33855",
@@ -1500,12 +1460,52 @@
   "a459e303e85f6f1a",
   "a9f15f2aa39d3040",
   "536e9d8e9732c6c3",
-  "28ac7a19bd563053"
+  "28ac7a19bd563053",
+  "0fa5e2a9be54fda3",
+  "93645eb1f47e031d",
+  "4fbf36851550f77a",
+  "c39d8855adf70b5c",
+  "699b5784ed9f1823",
+  "e019b41306612c94",
+  "bc9f0d0085cc6563",
+  "ad101385075c5a42",
+  "b0a5a9a8bad7c768",
+  "fe443b8893b03a95",
+  "c06b94912675c70e",
+  "f6693c53e4f28259",
+  "0299f624f0f73099",
+  "b04001b392753421",
+  "d018d0436a7afc5a",
+  "6678517f222ad43d",
+  "0271df14016615ff",
+  "865aad31cdc042b7",
+  "f14d6a4383fdd3ea",
+  "71251b61d97d46bb",
+  "0dd42b51086e53a5",
+  "f42e211d0f26b09f",
+  "e2889f36e4afc219",
+  "1ecf6a3924a618a7",
+  "8dab6159cbd42736",
+  "5d78e3a0d9d9ae20",
+  "e0f4c3dbfac1619d",
+  "7eae4fbc828b8ea7",
+  "ea00254f7dafaf9f",
+  "2f4997423cd244c4",
+  "93e865ca73ecb29a",
+  "3ae6a0d3830cc0e2",
+  "8f4b5c261437643e",
+  "2bcd28d9c017a21a",
+  "c0bfc0259fe79577",
+  "4f7b927506118980",
+  "373105beb5c61e35",
+  "ed2cab27bd311fd8",
+  "6175960dd67e5132",
+  "4e828fdf0048b117"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 12
+   "n": 13
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 13
+   "n": 14
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798372904.8635533,
+ "dernier_passage_actus": 1798373501.1961527,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Cristiano Ronaldo vise le cap historique des 1010 buts en carrière (Zamin.uz)",
-   "t": 1798262284
-  },
   {
    "genre": "actu",
    "resume": "LE CLASSEMENT DES 20 FOOTBALLEURS LES PLUS CHERS DU MONDE DEVOILE (Zamin.uz)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "Sone Aluko premier entraîneur africain de l'histoire en Premier League (L'Équipe)",
    "t": 1798372935
+  },
+  {
+   "genre": "actu",
+   "resume": "Simone Inzaghi opéré d urgence en Arabie Saoudite (Foot Mercato)",
+   "t": 1798373514
   }
  ],
  "matchs": {
@@ -2619,10 +2619,15 @@
    "resume": "Sone Aluko premier entraîneur africain de l'histoire en Premier League (L'Équipe)",
    "sujet": "Sone Aluko",
    "t": 1798372935
+  },
+  {
+   "resume": "Simone Inzaghi opéré d urgence en Arabie Saoudite (Foot Mercato)",
+   "sujet": "Simone Inzaghi",
+   "t": 1798373514
   }
  ],
  "programme_jour": "2026-12-27",
- "programme_maj": 1798351525.9090056,
+ "programme_maj": 1798373427.9826622,
  "programme_publie_jour": "2026-12-27",
  "programme_source": "espn"
 }
