@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798384359.908618,
+ "dernier_appel_direct": 1798384666.626357,
  "dernier_passage_actus": 1798384457.8275468,
  "evenements_vus": {
   "401878731": [
@@ -1552,7 +1552,8 @@
    "Goal|Normal Goal|90|None|304242|331"
   ],
   "401878736": [
-   "Goal|Normal Goal|7|None|284960|363"
+   "Goal|Normal Goal|7|None|284960|363",
+   "Goal|Normal Goal|56|None|284960|363"
   ],
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1572,11 +1573,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Samu Aghehowa affole la Premier League avant le mercato (Foot Mercato)",
-   "t": 1798292904
-  },
   {
    "genre": "direct",
    "resume": "😱🔥 LE POTEAU ! Ian Maatsen (Aston Villa) trouve le montant (66') ! Aston Villa-Leeds United",
@@ -1971,6 +1967,11 @@
    "genre": "actu",
    "resume": "NABIL BENTALEB LE REVENANT QUI ILLUMINE LE LOSC (Get French Football News)",
    "t": 1798384467
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (56') ! Coventry City-Chelsea",
+   "t": 1798384531
   }
  ],
  "matchs": {
