@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f306cfdb27030abb",
-  "82e4c54ab10fac4a",
-  "a1f7fa7d86be3265",
-  "ca76ce791bc9a571",
   "0aed9e688396164a",
   "a83e07135fc9d3e5",
   "a53c537731dfbb9a",
@@ -1500,12 +1496,16 @@
   "e87e45e73ee64f23",
   "30af4086db54dfc1",
   "9ea6f8ea52cae1fb",
-  "9be3d9d7dc23d972"
+  "9be3d9d7dc23d972",
+  "99bc6d9887b7cdbc",
+  "09ef028b911bda9f",
+  "7ddb162627574f94",
+  "6c282aad76b5ec26"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 19
+   "n": 20
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798377774.7598758,
+ "dernier_passage_actus": 1798378372.2214794,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Romelu Lukaku courtise par le Celta et la Bundesliga cet hiver (Tribuna.com)",
-   "t": 1798287803
-  },
   {
    "genre": "actu",
    "resume": "Trent Alexander-Arnold annonce dans le viseur du Bayern Munich (BBC Sport)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "Manchester United s est renseigne sur Mahamadou Nagida de Rennes (Maxifoot)",
    "t": 1798377129
+  },
+  {
+   "genre": "actu",
+   "resume": "Alisson Becker — Alisson monte au créneau pour défendre Alexander Isak (Foot Mercato)",
+   "t": 1798378383
   }
  ],
  "matchs": {
@@ -2655,6 +2655,11 @@
    "resume": "Manchester United s est renseigne sur Mahamadou Nagida de Rennes (Maxifoot)",
    "sujet": "Mahamadou Nagida",
    "t": 1798377129
+  },
+  {
+   "resume": "Alisson Becker — Alisson monte au créneau pour défendre Alexander Isak (Foot Mercato)",
+   "sujet": "Alisson Becker",
+   "t": 1798378383
   }
  ],
  "programme_jour": "2026-12-27",
