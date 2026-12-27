@@ -1283,12 +1283,52 @@
   "949ebff04f54c291",
   "c769aa49dbc9d824",
   "f251360f49940d12",
-  "4b2242022329a9bc"
+  "4b2242022329a9bc",
+  "e3e3bbe87db80989",
+  "a41f11aac4f898c0",
+  "71339d3ead58d8c9",
+  "d7df6a848620b811",
+  "4a0c88d76e32d4c9",
+  "1a91121c55ed0c77",
+  "a77d2d89df39ebcb",
+  "b96c9954895cdee0",
+  "ab02e2a054bc8c33",
+  "16f18887841a4bc9",
+  "a21ec8b0600973de",
+  "ad1958ab8ee6ce37",
+  "751cb796ce815888",
+  "46ea64f306395944",
+  "f9bf2085feadc513",
+  "e95e5e99948ba685",
+  "6717e9d32299e048",
+  "5684754516fb0549",
+  "a96f148464925273",
+  "00f4649cf1b47766",
+  "89c65575209f9d73",
+  "4d88a5ea6a9c3b71",
+  "7efec87e81143b82",
+  "ae46389ff04debe4",
+  "a26c37f08934dbfe",
+  "6fc7748699a17cf7",
+  "ad2aff50c4f85198",
+  "f572e781c89dbba5",
+  "b791284981996de7",
+  "1ea47b8fb0e06910",
+  "1a80d90d7dcf2ffc",
+  "a88d8fa0c08a4140",
+  "70e3cbd37ec9056a",
+  "fdef63f4fdbdb56e",
+  "9d3d0375ea093d0e",
+  "5f0dd83baf9709e9",
+  "e132a610299d3d8f",
+  "73cf1250ab36f3b2",
+  "eefbd85b9854e134",
+  "bbd16c6b820838e9"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2026-12-26",
-   "n": 45
+   "jour": "2026-12-27",
+   "n": 1
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1299,12 +1339,12 @@
    "n": 3
   },
   "stories_publiees": {
-   "jour": "2026-12-26",
-   "n": 15
+   "jour": "2026-12-27",
+   "n": 1
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798310006.4019294,
+ "dernier_passage_actus": 1798329682.4474888,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1352,11 +1392,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Iñigo Martínez prépare déjà son départ d Al-Nassr (Foot Mercato)",
-   "t": 1798232118
-  },
   {
    "genre": "actu",
    "resume": "Thierno Barry rêve ouvertement de l Équipe de France (L'Équipe)",
@@ -1751,6 +1786,11 @@
    "genre": "direct",
    "resume": "Masterclass Erling Haaland (Manchester City-Newcastle United)",
    "t": 1798322445
+  },
+  {
+   "genre": "actu",
+   "resume": "Le terrible bilan de Gianluigi Donnarumma avec Manchester City et sa sélection (L'Équipe)",
+   "t": 1798329693
   }
  ],
  "matchs": {
@@ -1800,6 +1840,20 @@
    "occasions_publiees": 1,
    "suivi": true
   },
+  "401878735": {
+   "affiche": "Crystal Palace - Arsenal",
+   "competition": "Premier League",
+   "coup_envoi": 1798398000,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401878736": {
+   "affiche": "Coventry City - Chelsea",
+   "competition": "Premier League",
+   "coup_envoi": 1798380000,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
   "401878737": {
    "affiche": "Aston Villa - Leeds United",
    "competition": "Premier League",
@@ -1810,6 +1864,13 @@
    "league_id": 39,
    "occasions_publiees": 1,
    "suivi": true
+  },
+  "401879195": {
+   "affiche": "Manchester United - Nottingham Forest",
+   "competition": "Premier League",
+   "coup_envoi": 1798389000,
+   "espn_slug": "eng.1",
+   "league_id": 39
   },
   "401879196": {
    "affiche": "Ipswich Town - Brentford",
@@ -1832,6 +1893,13 @@
    "league_id": 39,
    "occasions_publiees": 2,
    "suivi": true
+  },
+  "401885351": {
+   "affiche": "Santa Clara - Estrela",
+   "competition": "Liga Portugal",
+   "coup_envoi": 1798385400,
+   "espn_slug": "por.1",
+   "league_id": 94
   }
  },
  "memoire_actus": [
@@ -2314,10 +2382,15 @@
    "resume": "Le Barça et Seville se disputent le jeune talent Ilyas Hidaoui (Foot-Africa.com)",
    "sujet": "Ilyas Hidaoui",
    "t": 1798310013
+  },
+  {
+   "resume": "Le terrible bilan de Gianluigi Donnarumma avec Manchester City et sa sélection (L'Équipe)",
+   "sujet": "Gianluigi Donnarumma",
+   "t": 1798329693
   }
  ],
- "programme_jour": "2026-12-26",
- "programme_maj": 1798309228.1021245,
+ "programme_jour": "2026-12-27",
+ "programme_maj": 1798329636.1608815,
  "programme_publie_jour": "2026-12-26",
  "programme_source": "espn"
 }
