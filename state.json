@@ -1495,7 +1495,8 @@
   "25ccf5d520ef623d",
   "59bdfb9a1b7274b3",
   "9186952ba69d3965",
-  "556dccd584008b4f"
+  "556dccd584008b4f",
+  "b9de6ef17d1b1369"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1516,7 +1517,7 @@
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798338669.7477927,
+ "dernier_passage_actus": 1798339273.251042,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
