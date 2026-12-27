@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798380166.7438807,
+ "dernier_appel_direct": 1798380479.729619,
  "dernier_passage_actus": 1798380229.363908,
  "evenements_vus": {
   "401878731": [
@@ -1551,7 +1551,9 @@
    "Goal|Normal Goal|57|None|387655|331",
    "Goal|Normal Goal|90|None|304242|331"
   ],
-  "401878736": [],
+  "401878736": [
+   "Goal|Normal Goal|7|None|284960|363"
+  ],
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
    "Goal|Own Goal|28|None|30116|362",
@@ -1570,11 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Trent Alexander-Arnold annonce dans le viseur du Bayern Munich (BBC Sport)",
-   "t": 1798288573
-  },
   {
    "genre": "actu",
    "resume": "Thierno Barry utilise ChatGPT pour fixer ses objectifs et viser Lukaku (RMC Sport)",
@@ -1969,6 +1966,11 @@
    "genre": "actu",
    "resume": "Alisson Becker — Alisson monte au créneau pour défendre Alexander Isak (Foot Mercato)",
    "t": 1798378383
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (7') ! Coventry City-Chelsea",
+   "t": 1798380489
   }
  ],
  "matchs": {
