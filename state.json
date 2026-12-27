@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "41b23c4a8afb2965",
-  "8f81285669110768",
-  "71ad2639ee9dd592",
-  "00faf7cae3a9f183",
-  "7b28a299de31c43d",
-  "6a73870b36758b74",
-  "654de682aad0a9cb",
-  "c901f50c69a8fe6b",
   "bf5707add9dc0cec",
   "00d6e4def4534275",
   "6ce70128fc428efe",
@@ -1500,12 +1492,20 @@
   "a63556adad304a21",
   "3f97cbc50fba4f35",
   "292003c7bc323ed4",
-  "d6e030eb43505e17"
+  "d6e030eb43505e17",
+  "4f55f687d95eaeb6",
+  "ccf37749b3585ea3",
+  "f2fc698e890060bf",
+  "6985e52a6c16b339",
+  "dfdfd0ac4d496ab9",
+  "9ff543ffe7859b98",
+  "817ad2862e6b3172",
+  "40b2dd3b18d0a9f2"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 38
+   "n": 40
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798393964.518479,
- "dernier_passage_actus": 1798393794.0152411,
+ "dernier_appel_direct": 1798394258.0657654,
+ "dernier_passage_actus": 1798394447.4577832,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1585,16 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Noah Sadiki fait trembler les filets (70') ! Everton-Sunderland",
-   "t": 1798302637
-  },
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Hull City-Liverpool",
-   "t": 1798302943
-  },
   {
    "genre": "direct",
    "resume": "😱🔥 QUEL RATÉ ! Evanilson (AFC Bournemouth) manque une ÉNORME occasion à bout portant (84') ! Tottenham Hotspur-AFC Bournemouth",
@@ -1984,6 +1974,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Marcus Rashford fait trembler les filets (51') ! Manchester United-Nottingham Forest",
    "t": 1798393262
+  },
+  {
+   "genre": "actu",
+   "resume": "Austin Amutu — UN JOUEUR ARRACHE LE BRASSARD DE SON CAPITAINE EN PLEIN MATCH (RMC Sport)",
+   "t": 1798394454
+  },
+  {
+   "genre": "actu",
+   "resume": "YANIS HAMACHE TOUT PROCHE DE S ENGAGER EN ESPAGNE (Afrik-Foot)",
+   "t": 1798394461
   }
  ],
  "matchs": {
@@ -2776,6 +2776,16 @@
    "resume": "Leonardo Balerdi — Le point sur les joueurs partis de l'OM l'été dernier (L'Équipe)",
    "sujet": "Leonardo Balerdi",
    "t": 1798393226
+  },
+  {
+   "resume": "Austin Amutu — UN JOUEUR ARRACHE LE BRASSARD DE SON CAPITAINE EN PLEIN MATCH (RMC Sport)",
+   "sujet": "Austin Amutu",
+   "t": 1798394454
+  },
+  {
+   "resume": "YANIS HAMACHE TOUT PROCHE DE S ENGAGER EN ESPAGNE (Afrik-Foot)",
+   "sujet": "Yanis Hamache",
+   "t": 1798394461
   }
  ],
  "programme_jour": "2026-12-27",
