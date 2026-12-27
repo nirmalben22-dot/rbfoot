@@ -1,22 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b6a7f1cf6d26779a",
-  "db7f6d9ab261f05e",
-  "9ffe1293145f65a6",
-  "61ee0c9522fb20af",
-  "e28c3c4c0a7bde86",
-  "52ab1bc95738709d",
-  "8f52fd9c8b3ecab2",
-  "026ff5b0551d1255",
-  "2a4c5233983d4e58",
-  "eae9647fd82ddcb2",
-  "16221faad5d55380",
-  "a8790c363b20bd61",
-  "281ebea84b077c06",
-  "96019d0df9cd0f17",
-  "092f7d38aac677ae",
-  "9a3455478d7e083d",
   "b979f06eb6559883",
   "65a13fb033b850fd",
   "17bf49912cb28d4c",
@@ -1500,12 +1484,28 @@
   "50c39d6a7c463887",
   "865f0bee3187f3aa",
   "48b39928e30fe5bc",
-  "365d87915b3f5d23"
+  "365d87915b3f5d23",
+  "9a24bfc0ea3d4ac8",
+  "8aca321c1bc58657",
+  "deeac765d404a27d",
+  "3a44a6a3d936f742",
+  "26a720123647c0cb",
+  "242abaca3fff6e7c",
+  "9959f83e9c5dedb5",
+  "c8d4e6a5712c22d6",
+  "488a6ac0ff067a23",
+  "1f31d775bf51d755",
+  "cb023792acf029e4",
+  "b60723ce462550e5",
+  "77a1facb9a81a29e",
+  "53754b4e76593314",
+  "d40d9067ff2369b7",
+  "4fe1ca2f9fddf375"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 40
+   "n": 41
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798395921.6229398,
- "dernier_passage_actus": 1798395975.1342764,
+ "dernier_passage_actus": 1798396569.983914,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1585,11 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "😱🔥 QUEL RATÉ ! Thierno Barry (Everton) manque une ÉNORME occasion à bout portant (86') ! Everton-Sunderland",
-   "t": 1798303580
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Yasin Ayari fait trembler les filets (90') ! Fulham-Brighton & Hove Albion",
@@ -1984,6 +1979,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Manchester United-Nottingham Forest",
    "t": 1798395930
+  },
+  {
+   "genre": "actu",
+   "resume": "Paris Saint-Germain — Les supporters de Concarneau indignés par les tarifs face au PSG (RMC Sport)",
+   "t": 1798396579
   }
  ],
  "matchs": {
@@ -2788,6 +2788,11 @@
    "resume": "YANIS HAMACHE TOUT PROCHE DE S ENGAGER EN ESPAGNE (Afrik-Foot)",
    "sujet": "Yanis Hamache",
    "t": 1798394461
+  },
+  {
+   "resume": "Paris Saint-Germain — Les supporters de Concarneau indignés par les tarifs face au PSG (RMC Sport)",
+   "sujet": "Paris Saint-Germain",
+   "t": 1798396579
   }
  ],
  "programme_jour": "2026-12-27",
