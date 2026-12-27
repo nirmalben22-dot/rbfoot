@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "af8634cb884ee459",
-  "dc0db623d2e4c74c",
-  "4bad6e6071ed1293",
-  "1947d9ca3f398ebe",
-  "67062c5c09168878",
-  "3630c0a55a651129",
-  "ee0746adb258d7f0",
   "53fdd0a6d7afe32b",
   "2b03ea0fffa8efe1",
   "f476ecd0604f6c45",
@@ -1500,12 +1493,19 @@
   "ca8e57b5b6ee0c80",
   "db8203db33501b31",
   "5888df1fb5145cbe",
-  "b50562e5be9ab01f"
+  "b50562e5be9ab01f",
+  "9785cd8c687da33b",
+  "e9f175dd2651f7e7",
+  "9a0d400a1f80d7ca",
+  "b8dad5f151cd863e",
+  "2789b4e4968fda62",
+  "8dd59d8c5fb7dce1",
+  "6c527d6e70dbc0fd"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 28
+   "n": 29
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798386464.0990705,
- "dernier_passage_actus": 1798386221.7780151,
+ "dernier_appel_direct": 1798386761.3795538,
+ "dernier_passage_actus": 1798386825.5129743,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1576,11 +1576,6 @@
   "401885351": []
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Tottenham Hotspur-AFC Bournemouth",
-   "t": 1798294040
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Aston Villa-Leeds United",
@@ -1975,6 +1970,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Ephron Mason-Clark fait trembler les filets (76') ! Coventry City-Chelsea",
    "t": 1798385802
+  },
+  {
+   "genre": "actu",
+   "resume": "Rafael Leão — Cristiano Ronaldo lance un defi cash a Rafael Leao (RMC Sport)",
+   "t": 1798386834
   }
  ],
  "matchs": {
@@ -2712,6 +2712,11 @@
    "resume": "NABIL BENTALEB LE REVENANT QUI ILLUMINE LE LOSC (Get French Football News)",
    "sujet": "Nabil Bentaleb",
    "t": 1798384467
+  },
+  {
+   "resume": "Rafael Leão — Cristiano Ronaldo lance un defi cash a Rafael Leao (RMC Sport)",
+   "sujet": "Rafael Leão",
+   "t": 1798386834
   }
  ],
  "programme_jour": "2026-12-27",
