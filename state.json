@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "02b74a9f08cd1ad1",
-  "5663c21605e36f61",
-  "61957cc4475b3041",
-  "d1db335d2693bd43",
   "389f62fa66997e5a",
   "2e72b76ba2087c87",
   "1034c8ede4354e4c",
@@ -1500,12 +1496,16 @@
   "56acbe164ab38319",
   "195956f271a7c563",
   "82687744f0acd860",
-  "117db5cd3da46251"
+  "117db5cd3da46251",
+  "bd4eb8b238d85bf3",
+  "b97887890e2506fa",
+  "5b0474415c952151",
+  "264c9b42dc001830"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 8
+   "n": 9
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 8
+   "n": 9
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798348870.4546633,
+ "dernier_passage_actus": 1798349477.347323,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Lamine Camara veut quitter Monaco et rejoindre Liverpool dès le mois de janvier (Tribuna.com)",
-   "t": 1798249099
-  },
   {
    "genre": "actu",
    "resume": "Lionel Messi célèbre les fêtes de Noël en famille (Tribuna.com)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Voetbal International)",
    "t": 1798348886
+  },
+  {
+   "genre": "actu",
+   "resume": "Frank Lampard est pret a retrouver Chelsea avec Coventry (L'Équipe)",
+   "t": 1798349490
   }
  ],
  "matchs": {
@@ -2599,6 +2599,11 @@
    "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Voetbal International)",
    "sujet": "Marcus Rashford",
    "t": 1798348886
+  },
+  {
+   "resume": "Frank Lampard est pret a retrouver Chelsea avec Coventry (L'Équipe)",
+   "sujet": "Frank Lampard",
+   "t": 1798349490
   }
  ],
  "programme_jour": "2026-12-27",
