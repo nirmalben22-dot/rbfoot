@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "7f26ae5fd59b378e",
-  "84cdc7fcb3f715e5",
-  "edb1826926d80740",
-  "c47df96fbf4c136f",
-  "765dd65d0f8002a8",
   "49cb41d23a7d4150",
   "a70abbdd0b3a2338",
   "583bf277a135efbc",
@@ -1500,12 +1495,17 @@
   "01f08efb6046bb5b",
   "5816e72520cc62c9",
   "abb008da6f1a1ee8",
-  "477e834d3b7c7921"
+  "477e834d3b7c7921",
+  "071714bbf407bf64",
+  "965cd0ba403f6973",
+  "0c0cf580fca639de",
+  "896127de37ac8914",
+  "810a3bb4b8d4a168"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 29
+   "n": 30
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798387658.6969733,
- "dernier_passage_actus": 1798387409.9967136,
+ "dernier_appel_direct": 1798387967.39167,
+ "dernier_passage_actus": 1798388055.7226205,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1576,11 +1576,6 @@
   "401885351": []
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Lyon fonce sur un buteur suivi par l Olympique de Marseille (Le Phocéen)",
-   "t": 1798294997
-  },
   {
    "genre": "actu",
    "resume": "Michael Olise au PSG avec l aide du Real Madrid (Tribuna.com)",
@@ -1975,6 +1970,11 @@
    "genre": "direct",
    "resume": "Masterclass João Pedro (Chelsea-Coventry City)",
    "t": 1798386992
+  },
+  {
+   "genre": "actu",
+   "resume": "Maxima Goffi affole la Premier League après ses débuts étincelants (Foot Mercato)",
+   "t": 1798388063
   }
  ],
  "matchs": {
@@ -2719,6 +2719,11 @@
    "resume": "Rafael Leão — Cristiano Ronaldo lance un defi cash a Rafael Leao (RMC Sport)",
    "sujet": "Rafael Leão",
    "t": 1798386834
+  },
+  {
+   "resume": "Maxima Goffi affole la Premier League après ses débuts étincelants (Foot Mercato)",
+   "sujet": "Maxima Goffi",
+   "t": 1798388063
   }
  ],
  "programme_jour": "2026-12-27",
