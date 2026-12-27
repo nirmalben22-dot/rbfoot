@@ -1512,8 +1512,8 @@
    "n": 4
   },
   "compos_publiees": {
-   "jour": "2026-12-26",
-   "n": 3
+   "jour": "2026-12-27",
+   "n": 1
   },
   "stories_publiees": {
    "jour": "2026-12-27",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "AC Milan prépare de nouvelles discussions pour transférer Endrick du Real Madrid (Tribuna.com)",
-   "t": 1798287121
-  },
   {
    "genre": "actu",
    "resume": "Vinícius Júnior — Vinicius Jr ouvert a un depart du Real Madrid des cet hiver (Foot Mercato)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "Emerse Faé tout proche de s engager au MC Alger (Foot-Africa.com)",
    "t": 1798376516
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Coventry City-Chelsea",
+   "t": 1798376744
   }
  ],
  "matchs": {
@@ -2027,6 +2027,7 @@
   "401878736": {
    "affiche": "Coventry City - Chelsea",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798380000,
    "espn_slug": "eng.1",
    "league_id": 39
