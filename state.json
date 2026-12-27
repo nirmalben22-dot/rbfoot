@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "fe63eefcda5d71af",
-  "caa0552980a2c6a6",
-  "aa3ceaff5dc5dde9",
-  "9b595bd69f842a8c",
-  "7e86d0337e85213a",
   "76a948265751a36d",
   "562f3fceed3fadea",
   "39fe5f62a4ad4ea6",
@@ -1500,12 +1495,17 @@
   "756d5429baad6a46",
   "00e7ace507ea575e",
   "809aedbb42b0e782",
-  "214b4cf7102afca9"
+  "214b4cf7102afca9",
+  "7abc5276a3c9ec23",
+  "5dcfef24cd6e2940",
+  "12f33af9a2bf5e3d",
+  "b01f2918ff684f79",
+  "700a5b7cb1da6f34"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 27
+   "n": 28
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798384058.1097844,
- "dernier_passage_actus": 1798383860.109025,
+ "dernier_appel_direct": 1798384359.908618,
+ "dernier_passage_actus": 1798384457.8275468,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1572,11 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Mohamed Ali Diadié — L OM sous le charme du jeune international mauritanien Mohamed Ali Diadie (Afrik-Foot)",
-   "t": 1798292242
-  },
   {
    "genre": "actu",
    "resume": "Samu Aghehowa affole la Premier League avant le mercato (Foot Mercato)",
@@ -1971,6 +1966,11 @@
    "genre": "actu",
    "resume": "Edmond Tapsoba — LE BURKINA FASO MENACÉ DE SANCTIONS PAR LA CAF (226foot.com)",
    "t": 1798383877
+  },
+  {
+   "genre": "actu",
+   "resume": "NABIL BENTALEB LE REVENANT QUI ILLUMINE LE LOSC (Get French Football News)",
+   "t": 1798384467
   }
  ],
  "matchs": {
@@ -2700,6 +2700,11 @@
    "resume": "Edmond Tapsoba — LE BURKINA FASO MENACÉ DE SANCTIONS PAR LA CAF (226foot.com)",
    "sujet": "Edmond Tapsoba",
    "t": 1798383877
+  },
+  {
+   "resume": "NABIL BENTALEB LE REVENANT QUI ILLUMINE LE LOSC (Get French Football News)",
+   "sujet": "Nabil Bentaleb",
+   "t": 1798384467
   }
  ],
  "programme_jour": "2026-12-27",
