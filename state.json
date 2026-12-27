@@ -1517,7 +1517,7 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 10
+   "n": 11
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Ilaix Moriba poussé vers la sortie par le Celta Vigo (Guineefoot)",
-   "t": 1798249691
-  },
   {
    "genre": "actu",
    "resume": "Ludovic Blas accepte l'offre de l'Olympique de Marseille (Sport.fr)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "Mikel Arteta — Arsenal choisit de rester à Londres pendant les fêtes de fin d'année (L'Équipe)",
    "t": 1798350680
+  },
+  {
+   "genre": "direct",
+   "resume": "Programme du jour (4 affiches)",
+   "t": 1798362050
   }
  ],
  "matchs": {
@@ -2613,6 +2613,6 @@
  ],
  "programme_jour": "2026-12-27",
  "programme_maj": 1798351525.9090056,
- "programme_publie_jour": "2026-12-26",
+ "programme_publie_jour": "2026-12-27",
  "programme_source": "espn"
 }
