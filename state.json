@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "36199a6d3433e0d1",
-  "719015b23f0bf9de",
-  "b220385e839c4087",
-  "89a2ea3db2ccc450",
-  "81a01182d6197a6b",
-  "a920554c3f7b6581",
-  "5b771c55be1b441f",
-  "198f34e9bd2843ac",
   "fe63eefcda5d71af",
   "caa0552980a2c6a6",
   "aa3ceaff5dc5dde9",
@@ -1500,12 +1492,20 @@
   "1568a711871ec126",
   "da2b984d25e03636",
   "78d450c16f7736a7",
-  "291fd6c3af342dc1"
+  "291fd6c3af342dc1",
+  "7729ba6e51042d58",
+  "9d90f3aceb1f6e15",
+  "c0e79a862a7b93fc",
+  "06d6a6e713ea625a",
+  "756d5429baad6a46",
+  "00e7ace507ea575e",
+  "809aedbb42b0e782",
+  "214b4cf7102afca9"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 25
+   "n": 27
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798383470.9100807,
- "dernier_passage_actus": 1798383310.1903656,
+ "dernier_appel_direct": 1798383769.184018,
+ "dernier_passage_actus": 1798383860.109025,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1572,16 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Benjamin Šeško absent jusqu'à la fin du mois de janvier (Tu Futbolero)",
-   "t": 1798291501
-  },
-  {
-   "genre": "actu",
-   "resume": "Manuel Akanji pousse un coup de gueule contre le calendrier surcharge (Voetbal International)",
-   "t": 1798292233
-  },
   {
    "genre": "actu",
    "resume": "Mohamed Ali Diadié — L OM sous le charme du jeune international mauritanien Mohamed Ali Diadie (Afrik-Foot)",
@@ -1971,6 +1961,16 @@
    "genre": "actu",
    "resume": "Le Real Madrid négocie le prêt de Thiago Pitarch cet hiver (Foot Mercato)",
    "t": 1798383316
+  },
+  {
+   "genre": "actu",
+   "resume": "Álvaro Arbeloa — FULHAM ENVISAGE DE LIMOGER ALVARO ARBELOA (talkSPORT)",
+   "t": 1798383869
+  },
+  {
+   "genre": "actu",
+   "resume": "Edmond Tapsoba — LE BURKINA FASO MENACÉ DE SANCTIONS PAR LA CAF (226foot.com)",
+   "t": 1798383877
   }
  ],
  "matchs": {
@@ -2690,6 +2690,16 @@
    "resume": "Le Real Madrid négocie le prêt de Thiago Pitarch cet hiver (Foot Mercato)",
    "sujet": "Thiago Pitarch",
    "t": 1798383316
+  },
+  {
+   "resume": "Álvaro Arbeloa — FULHAM ENVISAGE DE LIMOGER ALVARO ARBELOA (talkSPORT)",
+   "sujet": "Álvaro Arbeloa",
+   "t": 1798383869
+  },
+  {
+   "resume": "Edmond Tapsoba — LE BURKINA FASO MENACÉ DE SANCTIONS PAR LA CAF (226foot.com)",
+   "sujet": "Edmond Tapsoba",
+   "t": 1798383877
   }
  ],
  "programme_jour": "2026-12-27",
