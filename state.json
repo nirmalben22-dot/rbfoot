@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "cd5bfecb813ee879",
-  "6624d0d59983f981",
-  "c6ed901cd6c9b22a",
-  "fda4fbb3a908d83d",
-  "f4f50a5a1db8f8ef",
-  "640e84ad80924119",
-  "2cc07c7c7d8322da",
-  "4ce8df61aeb93598",
-  "9afd5ba56f2291b8",
   "0842cc12602a95ea",
   "34ab3eb465a77b61",
   "f94365ded032f80f",
@@ -1500,12 +1491,21 @@
   "e29ef56ee7be44fd",
   "836266496e6e9a57",
   "cb010194fdbcb8eb",
-  "1fd91aea6bde8883"
+  "1fd91aea6bde8883",
+  "e196c46e15e7cf0b",
+  "f2e379633c9f1b3b",
+  "bf8be0e8f8d676a7",
+  "4e4539829c449c3f",
+  "b1ed4ff22b647303",
+  "87aa74e6508ba192",
+  "be69239c609c1020",
+  "f790eda54065a1d1",
+  "12a88c1168e5d027"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 32
+   "n": 33
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798390369.465337,
- "dernier_passage_actus": 1798390103.3159368,
+ "dernier_appel_direct": 1798390657.3587837,
+ "dernier_passage_actus": 1798390794.6032894,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1580,11 +1580,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "😱🔥 QUEL RATÉ ! Charalambos Kostoulas (Brighton & Hove Albion) manque une ÉNORME occasion à bout portant (19') ! Fulham-Brighton & Hove Albion",
-   "t": 1798298452
-  },
   {
    "genre": "actu",
    "resume": "Lamine Yamal se rapproche d'un record historique détenu par Lionel Messi (Lente Desportiva)",
@@ -1979,6 +1974,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Fernando fait trembler les filets (58') ! Santa Clara-Estrela",
    "t": 1798390233
+  },
+  {
+   "genre": "actu",
+   "resume": "L ancien joueur Jonathan Valle sera juge pour trafic de drogue en fevrier (L'Équipe)",
+   "t": 1798390803
   }
  ],
  "matchs": {
@@ -2740,6 +2740,11 @@
    "resume": "Rafael Leão — Rafael Leao raconte son echange avec Cristiano Ronaldo (BeFoot)",
    "sujet": "Rafael Leão",
    "t": 1798390112
+  },
+  {
+   "resume": "L ancien joueur Jonathan Valle sera juge pour trafic de drogue en fevrier (L'Équipe)",
+   "sujet": "Jonathan Valle",
+   "t": 1798390803
   }
  ],
  "programme_jour": "2026-12-27",
