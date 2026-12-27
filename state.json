@@ -1496,12 +1496,15 @@
   "59bdfb9a1b7274b3",
   "9186952ba69d3965",
   "556dccd584008b4f",
-  "b9de6ef17d1b1369"
+  "b9de6ef17d1b1369",
+  "5058f066b7d421f5",
+  "86e1fbdcaeb57f50",
+  "ad395b9b67a6e74a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 4
+   "n": 5
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1513,11 +1516,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 4
+   "n": 5
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798340128.9579446,
+ "dernier_passage_actus": 1798340482.5037565,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1565,11 +1568,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Amine Gouiri convoité par un cador anglais après le Bayer Munich (Foot-Africa.com)",
-   "t": 1798244829
-  },
   {
    "genre": "actu",
    "resume": "Leonardo Bonucci refuse le poste d entraîneur de Lecce (L'Équipe)",
@@ -1964,6 +1962,11 @@
    "genre": "actu",
    "resume": "Jacobo Ramón — Tensions entre le Real Madrid et le jeune defensaire Jacobo Ramon (Fichajes.net)",
    "t": 1798333313
+  },
+  {
+   "genre": "actu",
+   "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Maxifoot)",
+   "t": 1798340497
   }
  ],
  "matchs": {
@@ -2575,6 +2578,11 @@
    "resume": "Jacobo Ramón — Tensions entre le Real Madrid et le jeune defensaire Jacobo Ramon (Fichajes.net)",
    "sujet": "Jacobo Ramón",
    "t": 1798333313
+  },
+  {
+   "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Maxifoot)",
+   "sujet": "Marcus Rashford",
+   "t": 1798340497
   }
  ],
  "programme_jour": "2026-12-27",
