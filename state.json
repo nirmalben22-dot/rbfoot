@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "bf5707add9dc0cec",
-  "00d6e4def4534275",
-  "6ce70128fc428efe",
-  "aa07b6e09520a6d3",
-  "8bb97caef4ddb08f",
-  "ad0f2e3de4a1285a",
-  "39a5fc36d25782a7",
-  "e842f1447307fa9c",
-  "ddc42026d4733da4",
-  "1e6fba77d51deb5b",
-  "d094305b19ca01a7",
   "f6b4271c66708114",
   "fe5a568ca5d585df",
   "8919dfaaa7d5f774",
@@ -1500,7 +1489,18 @@
   "dfdfd0ac4d496ab9",
   "9ff543ffe7859b98",
   "817ad2862e6b3172",
-  "40b2dd3b18d0a9f2"
+  "40b2dd3b18d0a9f2",
+  "f355542dafcf2f67",
+  "4c135db4412d236f",
+  "acdefe7e4aa51a4e",
+  "f9c8190a46119237",
+  "f8e26e3367f3bf7e",
+  "22975bf3f984dc5b",
+  "246d5ae6c4fd6e3d",
+  "18c9559f7fb4f3dc",
+  "a5818ef202d0ef5b",
+  "683fb6d9e229ca51",
+  "da4fdcc82af819aa"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1513,15 +1513,15 @@
   },
   "compos_publiees": {
    "jour": "2026-12-27",
-   "n": 2
+   "n": 3
   },
   "stories_publiees": {
    "jour": "2026-12-27",
    "n": 15
   }
  },
- "dernier_appel_direct": 1798394623.7005587,
- "dernier_passage_actus": 1798394447.4577832,
+ "dernier_appel_direct": 1798394877.7359385,
+ "dernier_passage_actus": 1798395010.2194881,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1585,11 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "😱🔥 QUEL RATÉ ! Evanilson (AFC Bournemouth) manque une ÉNORME occasion à bout portant (84') ! Tottenham Hotspur-AFC Bournemouth",
-   "t": 1798303320
-  },
   {
    "genre": "actu",
    "resume": "Que devient Edinson Cavani toujours sans club a 39 ans (RMC Sport)",
@@ -1984,6 +1979,11 @@
    "genre": "actu",
    "resume": "YANIS HAMACHE TOUT PROCHE DE S ENGAGER EN ESPAGNE (Afrik-Foot)",
    "t": 1798394461
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Crystal Palace-Arsenal",
+   "t": 1798394742
   }
  ],
  "matchs": {
@@ -2036,6 +2036,7 @@
   "401878735": {
    "affiche": "Crystal Palace - Arsenal",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798398000,
    "espn_slug": "eng.1",
    "league_id": 39
