@@ -1,44 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "00fb1056221a9aab",
-  "86da6f503ec99cdf",
-  "f8802f38de006d19",
-  "d0c1eb5aad76824b",
-  "6a19d664412eb2f5",
-  "00ca1996c57f56e6",
-  "d68967005a0210d3",
-  "4505eea4aa571cfd",
-  "cb18658ae7213f00",
-  "4b3769c0ca7cffef",
-  "7d8e1e1c4ba63b8a",
-  "ad7674f961eaf9f8",
-  "2648212dade3601c",
-  "146b090f01a70a2e",
-  "ac2c5ab5ebcb3aa0",
-  "e598bf24a71d29de",
-  "5d5d8a01cfc9e692",
-  "ff4840ff649f708a",
-  "778d93ccc2bf87fd",
-  "dc48dd133ff51274",
-  "6b4918ed1cd360ca",
-  "aedc4e57cff82441",
-  "581b16cccc8a8f88",
-  "74db0bbcb3d2226e",
-  "e62a64038c409d9d",
-  "1f24cc88a7c79eda",
-  "d9530f19628900c6",
-  "60c40523963308ae",
-  "388999c9bd4e661d",
-  "43a98065214e069a",
-  "adc9026c196da158",
-  "82f5dc982a312fe0",
-  "7b1c17798750d451",
-  "b7c31dcf40ac234e",
-  "91fe98845c61030e",
-  "e838227bceb5def0",
-  "43fbc1946b33a23a",
-  "a6731ca0140770bd",
   "d59a141d1118eeb4",
   "80c1a31cad80d0ee",
   "3af51af399a76157",
@@ -1500,12 +1462,50 @@
   "c6e94ad5dd46171a",
   "49673afb14ebfdfe",
   "896007869497919a",
-  "9eeebd1c54fb16df"
+  "9eeebd1c54fb16df",
+  "d56af74ddaa6cf59",
+  "f2815ea9690f07e1",
+  "f867d5db30a7b59c",
+  "d21bae7d6e43e3a0",
+  "e5daf5a439a2900b",
+  "b595fd6403b3dde8",
+  "302e3b39f1267858",
+  "2a07189f391e5508",
+  "fb5eef14dafc4606",
+  "04253d5c4329f19d",
+  "dd7f66f5c0e0c9a9",
+  "5bea6ee95fee7982",
+  "80b22223a40b1212",
+  "c738435a49816e4a",
+  "109f93b6cd15beec",
+  "5e881f9b2b048bd3",
+  "0bac1c382e44912e",
+  "226ac5225c3ba1e3",
+  "26e6c97ae3d30628",
+  "4f65d783fa900b53",
+  "7718555281ba2b0a",
+  "7e061edc9e1948b5",
+  "7c81a8417f7ef1a5",
+  "a49dbbaf1535acce",
+  "ffb50c9d88c63c7a",
+  "37a55e118fef3695",
+  "440b463d2261d07e",
+  "8665b546656d6f1c",
+  "bf3844249b3e5835",
+  "b1ebd52ff4c926c6",
+  "862d896d7953f6c6",
+  "31182876fe541169",
+  "b56e22da278d4260",
+  "8587d74e0b92e3a7",
+  "67563d4f4b7b5707",
+  "ace7ee633cc573ff",
+  "281281518fac3603",
+  "3ea7ac87dd4f8202"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 42
+   "n": 43
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798400257.5273874,
- "dernier_passage_actus": 1798400003.436415,
+ "dernier_appel_direct": 1798400563.3448784,
+ "dernier_passage_actus": 1798400607.519,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1586,11 +1586,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "😱🔥 LA BARRE TRANSVERSALE ! Issa Diop (Ipswich Town) était tout proche du but (88') ! Ipswich Town-Brentford",
-   "t": 1798303838
-  },
   {
    "genre": "direct",
    "resume": "😱🔥 LE POTEAU ! Dominic Solanke (Tottenham Hotspur) trouve le montant (90+4') ! Tottenham Hotspur-AFC Bournemouth",
@@ -1985,6 +1980,11 @@
    "genre": "actu",
    "resume": "Jonathan Varane veut ecrire sa propre histoire en Championship (Foot Mercato)",
    "t": 1798398901
+  },
+  {
+   "genre": "actu",
+   "resume": "Morgan Gibbs-White — Manchester United envisage de recruter Morgan Gibbs White (Demokratis.co.id)",
+   "t": 1798400617
   }
  ],
  "matchs": {
@@ -2801,6 +2801,11 @@
    "resume": "Jonathan Varane veut ecrire sa propre histoire en Championship (Foot Mercato)",
    "sujet": "Jonathan Varane",
    "t": 1798398901
+  },
+  {
+   "resume": "Morgan Gibbs-White — Manchester United envisage de recruter Morgan Gibbs White (Demokratis.co.id)",
+   "sujet": "Morgan Gibbs-White",
+   "t": 1798400617
   }
  ],
  "programme_jour": "2026-12-27",
