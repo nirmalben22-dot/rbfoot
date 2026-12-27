@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "191f713d7c932a5e",
-  "0478714117fc11d4",
-  "0e0e58ef5796c169",
-  "e6b4c70c00f890ea",
-  "d8483bd1b37b6d61",
   "7f2f0838945f59cb",
   "76280307bc6b39b9",
   "b08a4ea2646f14e9",
@@ -1500,12 +1495,17 @@
   "23e014c29816d04e",
   "df0e122d8cb23ca8",
   "0496f5fe7edd7000",
-  "3e832fd5c87fac20"
+  "3e832fd5c87fac20",
+  "26b7e1a19a200419",
+  "a332a635441b7585",
+  "d4363f8af4df501e",
+  "3ae0c7b84a785021",
+  "015c21944e56ef20"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 30
+   "n": 31
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798389365.5279078,
- "dernier_passage_actus": 1798389209.2291994,
+ "dernier_appel_direct": 1798389522.0220613,
+ "dernier_passage_actus": 1798389563.6443765,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1579,11 +1579,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Federico Chiesa pourrait quitter Liverpool des cet hiver (Tribuna.com)",
-   "t": 1798296721
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jack Hinshelwood fait trembler les filets (6') ! Fulham-Brighton & Hove Albion",
@@ -1978,6 +1973,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Pedro Ferreira fait trembler les filets (43') ! Santa Clara-Estrela",
    "t": 1798388433
+  },
+  {
+   "genre": "actu",
+   "resume": "Franco Mastantuono — La Fiorentina active des contacts pour l'avenir de Mastantuono (Sky Sport)",
+   "t": 1798389572
   }
  ],
  "matchs": {
@@ -2729,6 +2729,11 @@
    "resume": "Maxima Goffi affole la Premier League après ses débuts étincelants (Foot Mercato)",
    "sujet": "Maxima Goffi",
    "t": 1798388063
+  },
+  {
+   "resume": "Franco Mastantuono — La Fiorentina active des contacts pour l'avenir de Mastantuono (Sky Sport)",
+   "sujet": "Franco Mastantuono",
+   "t": 1798389572
   }
  ],
  "programme_jour": "2026-12-27",
