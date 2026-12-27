@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "5c20c235952e4abb",
-  "65a2988e8f665987",
-  "116f76d1867f8e36",
-  "83762269d650306d",
-  "a06f84bd309d7a6e",
-  "2f6f13f21210c4da",
-  "1b271d5c8c6b512d",
-  "a6e7e7b5af2d88d1",
   "727d2d14ac28bef0",
   "fbccce8f80bce572",
   "a2593aeff529bda9",
@@ -1500,12 +1492,20 @@
   "7971e27708398580",
   "b9d867b1ebb3ee0a",
   "88056869e91e5cbd",
-  "e539f653e51a90a3"
+  "e539f653e51a90a3",
+  "1b26b80b66bcf1e0",
+  "44ba2c60f246150d",
+  "f35d5abfb75449c0",
+  "3499eacb6fac0122",
+  "b41145abff2e6e97",
+  "e989a3019167a875",
+  "d37858720c8fceca",
+  "efa528d317c104c9"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 23
+   "n": 24
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798381662.8263965,
- "dernier_passage_actus": 1798381493.3274512,
+ "dernier_appel_direct": 1798381966.0991917,
+ "dernier_passage_actus": 1798382083.4825048,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1572,11 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "😱 BUT CONTRE SON CAMP de Ilia Gruev (28') ! Aston Villa-Leeds United",
-   "t": 1798290432
-  },
   {
    "genre": "actu",
    "resume": "Un cador de Ligue 1 a tenté le coup Raul Asencio (Foot Mercato)",
@@ -1971,6 +1966,11 @@
    "genre": "actu",
    "resume": "Rennes devra débourser 8 millions d euros pour Boulaye Dia (DailyMercato)",
    "t": 1798381507
+  },
+  {
+   "genre": "actu",
+   "resume": "ILIAS AKHOMACH TOUT PROCHE DE REJOINDRE VALENCE (Foot Mercato)",
+   "t": 1798382090
   }
  ],
  "matchs": {
@@ -2680,6 +2680,11 @@
    "resume": "Rennes devra débourser 8 millions d euros pour Boulaye Dia (DailyMercato)",
    "sujet": "Boulaye Dia",
    "t": 1798381507
+  },
+  {
+   "resume": "ILIAS AKHOMACH TOUT PROCHE DE REJOINDRE VALENCE (Foot Mercato)",
+   "sujet": "Ilias Akhomach",
+   "t": 1798382090
   }
  ],
  "programme_jour": "2026-12-27",
