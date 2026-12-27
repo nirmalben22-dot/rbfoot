@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "bc0b32796e4efe77",
-  "00dec0b48b567a28",
-  "e8550bbdbb4608f3",
-  "34fd212be090024d",
-  "28c76b2d465c3225",
   "b34d1d2402903c42",
   "6403c578e0ca4113",
   "e5c389ef657792d0",
@@ -1500,12 +1495,17 @@
   "57b7a47b091c470c",
   "32fa1755244f39d2",
   "709463ea57aac1e6",
-  "6119ff4bdac100d3"
+  "6119ff4bdac100d3",
+  "c6b501fd22341457",
+  "00eb0df2b1ffab40",
+  "5b35f35861574440",
+  "048710b352bf7de8",
+  "c39872e01343aee9"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 17
+   "n": 18
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798375956.3497074,
+ "dernier_passage_actus": 1798376503.1527758,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Eliesse Ben Seghir va quitter le Bayer Leverkusen en prêt cet hiver (Foot Mercato)",
-   "t": 1798287107
-  },
   {
    "genre": "actu",
    "resume": "AC Milan prépare de nouvelles discussions pour transférer Endrick du Real Madrid (Tribuna.com)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "Chelsea a tranché pour la vente de Malo Gusto cet hiver (Football365)",
    "t": 1798375384
+  },
+  {
+   "genre": "actu",
+   "resume": "Emerse Faé tout proche de s engager au MC Alger (Foot-Africa.com)",
+   "t": 1798376516
   }
  ],
  "matchs": {
@@ -2644,6 +2644,11 @@
    "resume": "Chelsea a tranché pour la vente de Malo Gusto cet hiver (Football365)",
    "sujet": "Malo Gusto",
    "t": 1798375384
+  },
+  {
+   "resume": "Emerse Faé tout proche de s engager au MC Alger (Foot-Africa.com)",
+   "sujet": "Emerse Faé",
+   "t": 1798376516
   }
  ],
  "programme_jour": "2026-12-27",
