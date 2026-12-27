@@ -1,7 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1034c8ede4354e4c",
   "0a8220ae4a57a165",
   "60474ac8d81156cc",
   "28192c147ba95b2f",
@@ -1500,12 +1499,13 @@
   "5b0474415c952151",
   "264c9b42dc001830",
   "57b29f193de6a9cb",
-  "d5b66c4b212ff4a5"
+  "d5b66c4b212ff4a5",
+  "3e4702cb7c92ccd6"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 9
+   "n": 10
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 9
+   "n": 10
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798350073.2533877,
+ "dernier_passage_actus": 1798350666.2918267,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Lionel Messi célèbre les fêtes de Noël en famille (Tribuna.com)",
-   "t": 1798249681
-  },
   {
    "genre": "actu",
    "resume": "Ilaix Moriba poussé vers la sortie par le Celta Vigo (Guineefoot)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "Frank Lampard est pret a retrouver Chelsea avec Coventry (L'Équipe)",
    "t": 1798349490
+  },
+  {
+   "genre": "actu",
+   "resume": "Mikel Arteta — Arsenal choisit de rester à Londres pendant les fêtes de fin d'année (L'Équipe)",
+   "t": 1798350680
   }
  ],
  "matchs": {
@@ -2604,6 +2604,11 @@
    "resume": "Frank Lampard est pret a retrouver Chelsea avec Coventry (L'Équipe)",
    "sujet": "Frank Lampard",
    "t": 1798349490
+  },
+  {
+   "resume": "Mikel Arteta — Arsenal choisit de rester à Londres pendant les fêtes de fin d'année (L'Équipe)",
+   "sujet": "Mikel Arteta",
+   "t": 1798350680
   }
  ],
  "programme_jour": "2026-12-27",
