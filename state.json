@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "c28aef65dd14155d",
-  "f4fc4ecc76018407",
-  "95c457745965d3c4",
-  "d9800f73c6cdf674",
   "1c674379fc121e53",
   "15435e157448cef6",
   "2dd3f21fdf981202",
@@ -1500,12 +1496,16 @@
   "d20a2957b5cf6ee9",
   "f3c6a115130eb2c2",
   "0ff2913612a969e6",
-  "5e9a313ba728c91b"
+  "5e9a313ba728c91b",
+  "0626553321452add",
+  "d3f7b1e9c9c36c55",
+  "5fefe2e4a196b8a7",
+  "767e4112ef97c76b"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 36
+   "n": 37
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798391562.1855526,
- "dernier_passage_actus": 1798391334.408191,
+ "dernier_appel_direct": 1798391869.58951,
+ "dernier_passage_actus": 1798391932.560586,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1577,20 +1577,11 @@
   "401885351": [
    "Goal|Normal Goal|43|None|306663|12215",
    "Goal|Normal Goal|58|None|374766|12215",
-   "Goal|Normal Goal|68|None|141692|12215"
+   "Goal|Normal Goal|68|None|141692|12215",
+   "Goal|Own Goal|85|None|297764|12215"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Unai Emery confirme les envies de départ d'Alejandro Garnacho (Foot Mercato)",
-   "t": 1798300839
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Jack Hinshelwood fait trembler les filets (50') ! Fulham-Brighton & Hove Albion",
-   "t": 1798301433
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Charalambos Kostoulas fait trembler les filets (57') ! Fulham-Brighton & Hove Albion",
@@ -1980,6 +1971,16 @@
    "genre": "actu",
    "resume": "Manchester United bloque le départ en prêt de Patrick Dorgu (cwibc.co.id)",
    "t": 1798391359
+  },
+  {
+   "genre": "direct",
+   "resume": "😱 BUT CONTRE SON CAMP de Luan Patrick (85') ! Santa Clara-Estrela",
+   "t": 1798391824
+  },
+  {
+   "genre": "actu",
+   "resume": "Xabi Alonso exige des excuses à Wesley Fofana (Foot Mercato)",
+   "t": 1798391940
   }
  ],
  "matchs": {
@@ -2761,6 +2762,11 @@
    "resume": "Manchester United bloque le départ en prêt de Patrick Dorgu (cwibc.co.id)",
    "sujet": "Patrick Dorgu",
    "t": 1798391359
+  },
+  {
+   "resume": "Xabi Alonso exige des excuses à Wesley Fofana (Foot Mercato)",
+   "sujet": "Wesley Fofana",
+   "t": 1798391940
   }
  ],
  "programme_jour": "2026-12-27",
