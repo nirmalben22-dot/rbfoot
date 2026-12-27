@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "93a570e21e8e5f91",
-  "b3abd929647738d5",
-  "214b4cf7102afca9",
-  "121e6836db73c0d5",
   "36199a6d3433e0d1",
   "719015b23f0bf9de",
   "b220385e839c4087",
@@ -1500,12 +1496,16 @@
   "d27cd69fac402a4c",
   "1acf771a8d47980b",
   "efee0b9f1ffe8beb",
-  "eb6194ef02ca8da7"
+  "eb6194ef02ca8da7",
+  "1568a711871ec126",
+  "da2b984d25e03636",
+  "78d450c16f7736a7",
+  "291fd6c3af342dc1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 24
+   "n": 25
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798382859.500427,
- "dernier_passage_actus": 1798382691.765166,
+ "dernier_appel_direct": 1798383162.161346,
+ "dernier_passage_actus": 1798383310.1903656,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1572,11 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Un cador de Ligue 1 a tenté le coup Raul Asencio (Foot Mercato)",
-   "t": 1798290799
-  },
   {
    "genre": "actu",
    "resume": "Benjamin Šeško absent jusqu'à la fin du mois de janvier (Tu Futbolero)",
@@ -1971,6 +1966,11 @@
    "genre": "actu",
    "resume": "ILIAS AKHOMACH TOUT PROCHE DE REJOINDRE VALENCE (Foot Mercato)",
    "t": 1798382090
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Real Madrid négocie le prêt de Thiago Pitarch cet hiver (Foot Mercato)",
+   "t": 1798383316
   }
  ],
  "matchs": {
@@ -2685,6 +2685,11 @@
    "resume": "ILIAS AKHOMACH TOUT PROCHE DE REJOINDRE VALENCE (Foot Mercato)",
    "sujet": "Ilias Akhomach",
    "t": 1798382090
+  },
+  {
+   "resume": "Le Real Madrid négocie le prêt de Thiago Pitarch cet hiver (Foot Mercato)",
+   "sujet": "Thiago Pitarch",
+   "t": 1798383316
   }
  ],
  "programme_jour": "2026-12-27",
