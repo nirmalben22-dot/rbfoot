@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1c5ee7d37f069b12",
-  "769b557acc9aa55f",
-  "6204dc9917045e5e",
-  "c25f8fa749ae8a00",
-  "80b53abb873eadbb",
-  "88cd867a566983d1",
-  "a205c2c32a182a06",
   "b926b8c7d171c7fe",
   "aee9131cba320dc7",
   "085730a24e6ad266",
@@ -1500,12 +1493,19 @@
   "1438ed315173a734",
   "8d6477bee5c53f62",
   "5c00beee163fe8a2",
-  "152232c95f9b1efe"
+  "152232c95f9b1efe",
+  "4f1051abb5621d48",
+  "e233bf1941ef9a99",
+  "29f9663c61ffc420",
+  "de0d37ec45dfd128",
+  "630584a009c007be",
+  "e6d7afe27cf3a9bd",
+  "812aefa10cf1229d"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 20
+   "n": 21
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798380479.729619,
- "dernier_passage_actus": 1798380229.363908,
+ "dernier_appel_direct": 1798380759.7535288,
+ "dernier_passage_actus": 1798380882.4214764,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1572,11 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Thierno Barry utilise ChatGPT pour fixer ses objectifs et viser Lukaku (RMC Sport)",
-   "t": 1798288586
-  },
   {
    "genre": "actu",
    "resume": "Alejandro Balde veut rejoindre Liverpool cet hiver (Foot Mercato)",
@@ -1971,6 +1966,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (7') ! Coventry City-Chelsea",
    "t": 1798380489
+  },
+  {
+   "genre": "actu",
+   "resume": "Pochettino fait une mise au point cash sur Marcus Rashford (Foot Mercato)",
+   "t": 1798380889
   }
  ],
  "matchs": {
@@ -2665,6 +2665,11 @@
    "resume": "Alisson Becker — Alisson monte au créneau pour défendre Alexander Isak (Foot Mercato)",
    "sujet": "Alisson Becker",
    "t": 1798378383
+  },
+  {
+   "resume": "Pochettino fait une mise au point cash sur Marcus Rashford (Foot Mercato)",
+   "sujet": "Marcus Rashford",
+   "t": 1798380889
   }
  ],
  "programme_jour": "2026-12-27",
