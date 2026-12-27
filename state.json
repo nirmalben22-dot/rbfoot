@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798390060.5015461,
+ "dernier_appel_direct": 1798390369.465337,
  "dernier_passage_actus": 1798390103.3159368,
  "evenements_vus": {
   "401878731": [
@@ -1575,15 +1575,11 @@
    "Chance|Big Miss|86|None|301166|"
   ],
   "401885351": [
-   "Goal|Normal Goal|43|None|306663|12215"
+   "Goal|Normal Goal|43|None|306663|12215",
+   "Goal|Normal Goal|58|None|374766|12215"
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! James Maddison fait trembler les filets (12') ! Tottenham Hotspur-AFC Bournemouth",
-   "t": 1798298350
-  },
   {
    "genre": "direct",
    "resume": "😱🔥 QUEL RATÉ ! Charalambos Kostoulas (Brighton & Hove Albion) manque une ÉNORME occasion à bout portant (19') ! Fulham-Brighton & Hove Albion",
@@ -1978,6 +1974,11 @@
    "genre": "actu",
    "resume": "Rafael Leão — Rafael Leao raconte son echange avec Cristiano Ronaldo (BeFoot)",
    "t": 1798390112
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Fernando fait trembler les filets (58') ! Santa Clara-Estrela",
+   "t": 1798390233
   }
  ],
  "matchs": {
