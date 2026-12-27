@@ -1513,14 +1513,14 @@
   },
   "compos_publiees": {
    "jour": "2026-12-27",
-   "n": 1
+   "n": 2
   },
   "stories_publiees": {
    "jour": "2026-12-27",
    "n": 15
   }
  },
- "dernier_appel_direct": 1798385577.624997,
+ "dernier_appel_direct": 1798385892.318708,
  "dernier_passage_actus": 1798385629.087535,
  "evenements_vus": {
   "401878731": [
@@ -1554,7 +1554,8 @@
   "401878736": [
    "Goal|Normal Goal|7|None|284960|363",
    "Goal|Normal Goal|56|None|284960|363",
-   "Goal|Normal Goal|62|None|284960|363"
+   "Goal|Normal Goal|62|None|284960|363",
+   "Goal|Normal Goal|76|None|246954|388"
   ],
   "401878737": [
    "Goal|Normal Goal|16|None|308524|362",
@@ -1575,16 +1576,6 @@
   "401885351": []
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le but gag incroyable d'Ilia Gruev avec Leeds contre Aston Villa (L'Équipe)",
-   "t": 1798293656
-  },
-  {
-   "genre": "actu",
-   "resume": "Le CSC record d'Ilia Gruev plus lointain que 99 pourcent des buts de Premier League (懂球帝)",
-   "t": 1798293661
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Tottenham Hotspur-AFC Bournemouth",
@@ -1974,6 +1965,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (62') ! Coventry City-Chelsea",
    "t": 1798384837
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Manchester United-Nottingham Forest",
+   "t": 1798385745
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Ephron Mason-Clark fait trembler les filets (76') ! Coventry City-Chelsea",
+   "t": 1798385802
   }
  ],
  "matchs": {
@@ -2054,6 +2055,7 @@
   "401879195": {
    "affiche": "Manchester United - Nottingham Forest",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798389000,
    "espn_slug": "eng.1",
    "league_id": 39
@@ -2084,8 +2086,10 @@
    "affiche": "Santa Clara - Estrela",
    "competition": "Liga Portugal",
    "coup_envoi": 1798385400,
+   "envoi_publie": true,
    "espn_slug": "por.1",
-   "league_id": 94
+   "league_id": 94,
+   "suivi": true
   }
  },
  "memoire_actus": [
