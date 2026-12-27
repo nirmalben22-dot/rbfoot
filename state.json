@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b926b8c7d171c7fe",
-  "aee9131cba320dc7",
-  "085730a24e6ad266",
-  "4945fff0dd366c31",
-  "4a157d8ebd8ce08d",
-  "3dcebd51c8a0bb4e",
-  "d19f3aa81ffd6ab7",
-  "25118f456cbbcec1",
   "5c20c235952e4abb",
   "65a2988e8f665987",
   "116f76d1867f8e36",
@@ -1500,12 +1492,20 @@
   "de0d37ec45dfd128",
   "630584a009c007be",
   "e6d7afe27cf3a9bd",
-  "812aefa10cf1229d"
+  "812aefa10cf1229d",
+  "b54258d4359b5f44",
+  "16d8ef107dc2bf37",
+  "8b4665aa33bf2575",
+  "d0a0e03e22fa9375",
+  "7971e27708398580",
+  "b9d867b1ebb3ee0a",
+  "88056869e91e5cbd",
+  "e539f653e51a90a3"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 21
+   "n": 23
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798381063.2185984,
- "dernier_passage_actus": 1798380882.4214764,
+ "dernier_appel_direct": 1798381362.1577787,
+ "dernier_passage_actus": 1798381493.3274512,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1572,16 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Alejandro Balde veut rejoindre Liverpool cet hiver (Foot Mercato)",
-   "t": 1798289278
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Nicolas Jackson fait trembler les filets (16') ! Aston Villa-Leeds United",
-   "t": 1798289691
-  },
   {
    "genre": "direct",
    "resume": "😱 BUT CONTRE SON CAMP de Ilia Gruev (28') ! Aston Villa-Leeds United",
@@ -1971,6 +1961,16 @@
    "genre": "actu",
    "resume": "Pochettino fait une mise au point cash sur Marcus Rashford (Foot Mercato)",
    "t": 1798380889
+  },
+  {
+   "genre": "actu",
+   "resume": "Lula tacle la sélection du Brésil et cite Mbappé (RMC Sport)",
+   "t": 1798381499
+  },
+  {
+   "genre": "actu",
+   "resume": "Rennes devra débourser 8 millions d euros pour Boulaye Dia (DailyMercato)",
+   "t": 1798381507
   }
  ],
  "matchs": {
@@ -2670,6 +2670,16 @@
    "resume": "Pochettino fait une mise au point cash sur Marcus Rashford (Foot Mercato)",
    "sujet": "Marcus Rashford",
    "t": 1798380889
+  },
+  {
+   "resume": "Lula tacle la sélection du Brésil et cite Mbappé (RMC Sport)",
+   "sujet": "Lula",
+   "t": 1798381499
+  },
+  {
+   "resume": "Rennes devra débourser 8 millions d euros pour Boulaye Dia (DailyMercato)",
+   "sujet": "Boulaye Dia",
+   "t": 1798381507
   }
  ],
  "programme_jour": "2026-12-27",
