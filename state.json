@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "7f2f0838945f59cb",
-  "76280307bc6b39b9",
-  "b08a4ea2646f14e9",
-  "28405679645d241a",
   "cd5bfecb813ee879",
   "6624d0d59983f981",
   "c6ed901cd6c9b22a",
@@ -1500,12 +1496,16 @@
   "a332a635441b7585",
   "d4363f8af4df501e",
   "3ae0c7b84a785021",
-  "015c21944e56ef20"
+  "015c21944e56ef20",
+  "e29ef56ee7be44fd",
+  "836266496e6e9a57",
+  "cb010194fdbcb8eb",
+  "1fd91aea6bde8883"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 31
+   "n": 32
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798389760.3415062,
- "dernier_passage_actus": 1798389563.6443765,
+ "dernier_appel_direct": 1798390060.5015461,
+ "dernier_passage_actus": 1798390103.3159368,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1579,11 +1579,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Jack Hinshelwood fait trembler les filets (6') ! Fulham-Brighton & Hove Albion",
-   "t": 1798297618
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! James Maddison fait trembler les filets (12') ! Tottenham Hotspur-AFC Bournemouth",
@@ -1978,6 +1973,11 @@
    "genre": "actu",
    "resume": "Franco Mastantuono — La Fiorentina active des contacts pour l'avenir de Mastantuono (Sky Sport)",
    "t": 1798389572
+  },
+  {
+   "genre": "actu",
+   "resume": "Rafael Leão — Rafael Leao raconte son echange avec Cristiano Ronaldo (BeFoot)",
+   "t": 1798390112
   }
  ],
  "matchs": {
@@ -2734,6 +2734,11 @@
    "resume": "Franco Mastantuono — La Fiorentina active des contacts pour l'avenir de Mastantuono (Sky Sport)",
    "sujet": "Franco Mastantuono",
    "t": 1798389572
+  },
+  {
+   "resume": "Rafael Leão — Rafael Leao raconte son echange avec Cristiano Ronaldo (BeFoot)",
+   "sujet": "Rafael Leão",
+   "t": 1798390112
   }
  ],
  "programme_jour": "2026-12-27",
