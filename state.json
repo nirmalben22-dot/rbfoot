@@ -1,9 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b34d1d2402903c42",
-  "6403c578e0ca4113",
-  "e5c389ef657792d0",
   "af00684a7c93c351",
   "58f30f0418789ac9",
   "823daae00ba0847a",
@@ -1500,12 +1497,15 @@
   "00eb0df2b1ffab40",
   "5b35f35861574440",
   "048710b352bf7de8",
-  "c39872e01343aee9"
+  "c39872e01343aee9",
+  "52a0441f4fd12ff7",
+  "9866724a35b73b43",
+  "54f9992ab229c30f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 18
+   "n": 19
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798376503.1527758,
+ "dernier_passage_actus": 1798377119.505772,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Vinícius Júnior — Vinicius Jr ouvert a un depart du Real Madrid des cet hiver (Foot Mercato)",
-   "t": 1798287790
-  },
   {
    "genre": "actu",
    "resume": "Romelu Lukaku courtise par le Celta et la Bundesliga cet hiver (Tribuna.com)",
@@ -1968,6 +1963,11 @@
    "genre": "direct",
    "resume": "Compo officielle Coventry City-Chelsea",
    "t": 1798376744
+  },
+  {
+   "genre": "actu",
+   "resume": "Manchester United s est renseigne sur Mahamadou Nagida de Rennes (Maxifoot)",
+   "t": 1798377129
   }
  ],
  "matchs": {
@@ -2650,6 +2650,11 @@
    "resume": "Emerse Faé tout proche de s engager au MC Alger (Foot-Africa.com)",
    "sujet": "Emerse Faé",
    "t": 1798376516
+  },
+  {
+   "resume": "Manchester United s est renseigne sur Mahamadou Nagida de Rennes (Maxifoot)",
+   "sujet": "Mahamadou Nagida",
+   "t": 1798377129
   }
  ],
  "programme_jour": "2026-12-27",
