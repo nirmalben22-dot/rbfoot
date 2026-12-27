@@ -1,37 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "538352502ed6a8f8",
-  "b43e2f20623bade6",
-  "b3cd046e23dedfee",
-  "db6a7aa25aa46b62",
-  "0b7fdfa69997ff29",
-  "9afb8e029470af28",
-  "ff1e3159ef258af0",
-  "f32ac04653d11fd6",
-  "3ab6b9e423305018",
-  "d11a9e0004b0ee02",
-  "01eb74890a90fec5",
-  "c7bb0e9d97e983d3",
-  "b3a889575ec3cb34",
-  "d2482889ae2946df",
-  "42508ee8a9625efe",
-  "6ce2a5d73a17f1b3",
-  "94fa9a42fe88bc3b",
-  "2594353c25801a8f",
-  "964c2332eaa15fd4",
-  "7fe34fcaa3f1a3ff",
-  "ef5ff610e3e10dc9",
-  "333535ac51301c66",
-  "761ea1f96565d722",
-  "c850140a9531afea",
-  "63978bbb1cb5b475",
-  "d67f1cc5f34ef59a",
-  "e50f98b5408d1151",
-  "89265cda0193697f",
-  "9e967f794d0c5cf3",
-  "a040cc7d4c832fc5",
-  "e230904bbf8a9621",
   "a2a1b7144df7e92e",
   "acb59c595eb45414",
   "964264dd0405a5c2",
@@ -1500,12 +1469,43 @@
   "7c10e24a3741a755",
   "d4e058fef3414860",
   "ae3d1c336e55eec9",
-  "59ec323b3cf63848"
+  "59ec323b3cf63848",
+  "13e068029c3b9692",
+  "4848adc679ed24b6",
+  "e5c13bb77a219a68",
+  "6ac74f20325d702f",
+  "56492dbd83ad4080",
+  "6db1c8c593c654b6",
+  "4e682a66a33f5f87",
+  "6388c2eed74b6126",
+  "056ac9d2fafddd99",
+  "89726e90efa2ff21",
+  "0f8d417d63f9413b",
+  "27b8349ce47e4d37",
+  "2747667f74ea849d",
+  "8a1548712a41da14",
+  "00b4cd2744de6099",
+  "1c6e6d7e8766b239",
+  "48012dcd491632a1",
+  "025e2d5cc209e196",
+  "52be07f0691d6d36",
+  "0a84a73a8f907228",
+  "557108a4f23bd2ca",
+  "d188225d5fef7c4d",
+  "c7b7d510363d276f",
+  "fe0e72cd1e8e2536",
+  "d418698aacea2c8f",
+  "89e2a7a227929b04",
+  "ff9682e1ae418b08",
+  "58808660fc1c618c",
+  "3abbc4f853a94699",
+  "9335cb8632cfa6bf",
+  "02b6b58e1f15e9d4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 43
+   "n": 44
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798402077.6871178,
- "dernier_passage_actus": 1798401897.7235122,
+ "dernier_appel_direct": 1798402360.0408642,
+ "dernier_passage_actus": 1798402477.9802551,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1586,11 +1586,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "😱🔥 LE POTEAU ! Dominic Solanke (Tottenham Hotspur) trouve le montant (90+4') ! Tottenham Hotspur-AFC Bournemouth",
-   "t": 1798303937
-  },
   {
    "genre": "actu",
    "resume": "Accueil de star pour Jules Koundé en vacances au Bénin (RMC Sport)",
@@ -1985,6 +1980,11 @@
    "genre": "actu",
    "resume": "Morgan Gibbs-White — Manchester United envisage de recruter Morgan Gibbs White (Demokratis.co.id)",
    "t": 1798400617
+  },
+  {
+   "genre": "actu",
+   "resume": "Besiktas insiste pour Amir Rrahmani mais Naples reste ferme (Sky Sport)",
+   "t": 1798402485
   }
  ],
  "matchs": {
@@ -2806,6 +2806,11 @@
    "resume": "Morgan Gibbs-White — Manchester United envisage de recruter Morgan Gibbs White (Demokratis.co.id)",
    "sujet": "Morgan Gibbs-White",
    "t": 1798400617
+  },
+  {
+   "resume": "Besiktas insiste pour Amir Rrahmani mais Naples reste ferme (Sky Sport)",
+   "sujet": "Amir Rrahmani",
+   "t": 1798402485
   }
  ],
  "programme_jour": "2026-12-27",
