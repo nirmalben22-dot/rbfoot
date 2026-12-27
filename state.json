@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "76ee237aae05ddc3",
-  "5b63400fdbbd8842",
-  "32794c5e02925d82",
-  "abcec55ae71c262d",
   "f28aee2dcf4996c6",
   "e6faf14c0c6963e7",
   "6e972c53475a3749",
@@ -1500,12 +1496,16 @@
   "22cdd1f08a5aeecc",
   "e5edad5751407756",
   "aa83e436909bf4b7",
-  "bf01a0b45ddd95db"
+  "bf01a0b45ddd95db",
+  "adc5590f9e63b733",
+  "1680a3ece5d9d76f",
+  "a88b3d69cb8ef5e2",
+  "8938bbd451e2fd84"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 6
+   "n": 7
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 6
+   "n": 7
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798345361.1625075,
+ "dernier_passage_actus": 1798345871.3931801,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Kerem Aktürkoğlu en Égypte au chevet des enfants palestiniens (Record)",
-   "t": 1798245406
-  },
   {
    "genre": "actu",
    "resume": "Eden Hazard estime avoir autant de talent que Cristiano Ronaldo (Elbotola)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "Denzel Dumfries s'exprime sur sa situation au Real (Voetbal International)",
    "t": 1798341100
+  },
+  {
+   "genre": "actu",
+   "resume": "La valeur marchande de Luka Modric chute à trois millions d'euros (KarloBag.eu)",
+   "t": 1798345884
   }
  ],
  "matchs": {
@@ -2589,6 +2589,11 @@
    "resume": "Denzel Dumfries s'exprime sur sa situation au Real (Voetbal International)",
    "sujet": "Denzel Dumfries",
    "t": 1798341100
+  },
+  {
+   "resume": "La valeur marchande de Luka Modric chute à trois millions d'euros (KarloBag.eu)",
+   "sujet": "Luka Modric",
+   "t": 1798345884
   }
  ],
  "programme_jour": "2026-12-27",
