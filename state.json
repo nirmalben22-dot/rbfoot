@@ -1,19 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "83e80a63e0ad662a",
-  "18ea8730d32bc88e",
-  "f63ce1f0a9179921",
-  "7d4164b03ae5dddd",
-  "ddcb7686a0268e61",
-  "b8cdc300a072ae75",
-  "87711547b5978fec",
-  "6dbffbe971e8a63e",
-  "b588073a700e7e44",
-  "fca7e20c36a91772",
-  "b9373f16834ee247",
-  "4a83ef4902a28e22",
-  "180e9d3c85fdc8b7",
   "9797a8ba8f62e354",
   "654454e2e5f6d1f1",
   "b4a4b002b1d8e99c",
@@ -1500,7 +1487,20 @@
   "e810486f8ab0dc2e",
   "87fb3a8a4be67b11",
   "2de5eadce47f2f57",
-  "52abd8ab62e7ee70"
+  "52abd8ab62e7ee70",
+  "d4c147aae9623e3c",
+  "d4ac869ed02032cd",
+  "a7b05cdf0a9905b6",
+  "948d70415299461b",
+  "bc22209b385e6606",
+  "b00187182a92e72d",
+  "5a776bc201ca2075",
+  "da354effa694bd0c",
+  "5d9146a09a7ba2a7",
+  "f27af78d7f07a2b5",
+  "93ae5cb7d0c0a023",
+  "da02a89fb33ceabe",
+  "2bf5365dfa5060fe"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798403259.902385,
- "dernier_passage_actus": 1798403006.5193236,
+ "dernier_appel_direct": 1798403571.5917714,
+ "dernier_passage_actus": 1798403629.6274369,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1551,7 +1551,10 @@
    "Goal|Normal Goal|57|None|387655|331",
    "Goal|Normal Goal|90|None|304242|331"
   ],
-  "401878735": [],
+  "401878735": [
+   "Goal|Normal Goal|71|None|231182|359",
+   "Chance|Big Miss|74|None|293236|"
+  ],
   "401878736": [
    "Goal|Normal Goal|7|None|284960|363",
    "Goal|Normal Goal|56|None|284960|363",
@@ -1586,11 +1589,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Accueil de star pour Jules Koundé en vacances au Bénin (RMC Sport)",
-   "t": 1798304034
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Tottenham Hotspur-AFC Bournemouth",
@@ -1985,6 +1983,11 @@
    "genre": "actu",
    "resume": "Besiktas insiste pour Amir Rrahmani mais Naples reste ferme (Sky Sport)",
    "t": 1798402485
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Kai Havertz fait trembler les filets (71') ! Crystal Palace-Arsenal",
+   "t": 1798403436
   }
  ],
  "matchs": {
