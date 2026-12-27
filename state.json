@@ -1,7 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "8310917b616ec8bd",
   "02b74a9f08cd1ad1",
   "5663c21605e36f61",
   "61957cc4475b3041",
@@ -1500,12 +1499,13 @@
   "0fb27d9874654039",
   "56acbe164ab38319",
   "195956f271a7c563",
-  "82687744f0acd860"
+  "82687744f0acd860",
+  "117db5cd3da46251"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 7
+   "n": 8
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 7
+   "n": 8
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798348288.1574147,
+ "dernier_passage_actus": 1798348870.4546633,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1569,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Eden Hazard estime avoir autant de talent que Cristiano Ronaldo (Elbotola)",
-   "t": 1798246660
-  },
   {
    "genre": "actu",
    "resume": "Lamine Camara veut quitter Monaco et rejoindre Liverpool dès le mois de janvier (Tribuna.com)",
@@ -1968,6 +1963,11 @@
    "genre": "actu",
    "resume": "La valeur marchande de Luka Modric chute à trois millions d'euros (KarloBag.eu)",
    "t": 1798345884
+  },
+  {
+   "genre": "actu",
+   "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Voetbal International)",
+   "t": 1798348886
   }
  ],
  "matchs": {
@@ -2594,6 +2594,11 @@
    "resume": "La valeur marchande de Luka Modric chute à trois millions d'euros (KarloBag.eu)",
    "sujet": "Luka Modric",
    "t": 1798345884
+  },
+  {
+   "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Voetbal International)",
+   "sujet": "Marcus Rashford",
+   "t": 1798348886
   }
  ],
  "programme_jour": "2026-12-27",
