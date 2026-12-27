@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798386761.3795538,
+ "dernier_appel_direct": 1798387082.0955546,
  "dernier_passage_actus": 1798386825.5129743,
  "evenements_vus": {
   "401878731": [
@@ -1576,16 +1576,6 @@
   "401885351": []
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Aston Villa-Leeds United",
-   "t": 1798294938
-  },
-  {
-   "genre": "actu",
-   "resume": "Le défenseur ghanéen Hafiz Gariba tout proche de Barcelone (Foot-Africa.com)",
-   "t": 1798294991
-  },
   {
    "genre": "actu",
    "resume": "Lyon fonce sur un buteur suivi par l Olympique de Marseille (Le Phocéen)",
@@ -1975,6 +1965,16 @@
    "genre": "actu",
    "resume": "Rafael Leão — Cristiano Ronaldo lance un defi cash a Rafael Leao (RMC Sport)",
    "t": 1798386834
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Coventry City-Chelsea",
+   "t": 1798386985
+  },
+  {
+   "genre": "direct",
+   "resume": "Masterclass João Pedro (Chelsea-Coventry City)",
+   "t": 1798386992
   }
  ],
  "matchs": {
@@ -2038,7 +2038,9 @@
    "coup_envoi": 1798380000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
+   "masterclass_publiee": true,
    "suivi": true
   },
   "401878737": {
