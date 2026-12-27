@@ -1443,12 +1443,35 @@
   "137e2de064eb60dc",
   "01597a4f5de81c77",
   "4a125bd84bc61762",
-  "3915cd1d12301e2c"
+  "3915cd1d12301e2c",
+  "89c4872b5f59d7ea",
+  "5b152c8348393342",
+  "c1b0b60175f958aa",
+  "7a8e9a3b15a21caf",
+  "6d5dec06d526d5c0",
+  "c634115b3377228a",
+  "fc7bf7bd60c557e6",
+  "48cbd8ea666a6239",
+  "bef705cb0643d49e",
+  "de921f38350766e4",
+  "6985dfa289b56ac5",
+  "979a3f9ddf99124a",
+  "61a9469863168c07",
+  "daa74b8171efb6a4",
+  "a3e0a8062176a956",
+  "6141404aa41a8b8e",
+  "f302a5f8bacf3741",
+  "65cc7b6db8ae9197",
+  "2d664cfd532787a6",
+  "d54a3234b7db9b07",
+  "a63ab676e85e5f0c",
+  "c34de8af0aaf3e07",
+  "616ee0e5ee3be43f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 1
+   "n": 2
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1460,11 +1483,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 1
+   "n": 2
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798331518.4677098,
+ "dernier_passage_actus": 1798332163.0096052,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1512,11 +1535,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Thierno Barry rêve ouvertement de l Équipe de France (L'Équipe)",
-   "t": 1798232123
-  },
   {
    "genre": "actu",
    "resume": "Raphinha estime que égaler le record de Messi n est pas fou (L'Équipe)",
@@ -1911,6 +1929,11 @@
    "genre": "actu",
    "resume": "Le terrible bilan de Gianluigi Donnarumma avec Manchester City et sa sélection (L'Équipe)",
    "t": 1798329693
+  },
+  {
+   "genre": "actu",
+   "resume": "Rayan Ait-Nouri — La Juventus envisage une opération concrète pour Ait-Nouri cet hiver (Sky Sport)",
+   "t": 1798332176
   }
  ],
  "matchs": {
@@ -2507,6 +2530,11 @@
    "resume": "Le terrible bilan de Gianluigi Donnarumma avec Manchester City et sa sélection (L'Équipe)",
    "sujet": "Gianluigi Donnarumma",
    "t": 1798329693
+  },
+  {
+   "resume": "Rayan Ait-Nouri — La Juventus envisage une opération concrète pour Ait-Nouri cet hiver (Sky Sport)",
+   "sujet": "Rayan Ait-Nouri",
+   "t": 1798332176
   }
  ],
  "programme_jour": "2026-12-27",
