@@ -1,27 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "a4eba773d67f20c4",
-  "9e5bf6465d41f477",
-  "a09f4b40ec319905",
-  "1ad90ee64443838f",
-  "5d18a9b3a6dc82a9",
-  "b86a422d41977136",
-  "8058da77c25054bc",
-  "d088ad67a1a075aa",
-  "3d0d30b400b956fc",
-  "d5769750cba81d89",
-  "25adf0dafbb8a453",
-  "4c244196e393e6d6",
-  "33741f21b489bdc6",
-  "511049e7a29d467b",
-  "50cf83ed371dd005",
-  "9849a39e8ac387ea",
-  "b7366859f8f6b728",
-  "08c453be68abb05b",
-  "e46895a6098e7e36",
-  "9c2b3646851d5268",
-  "7d9a350dff74a933",
   "b6a7f1cf6d26779a",
   "db7f6d9ab261f05e",
   "9ffe1293145f65a6",
@@ -1500,7 +1479,28 @@
   "3c899221efea3fbf",
   "d725c44789f67eab",
   "8a347bb43f054c72",
-  "7c72554ec111707d"
+  "7c72554ec111707d",
+  "25b31a6172576a32",
+  "80ef55d35ee2f669",
+  "7bedc7c6b86958a4",
+  "47a079fc6ed26b84",
+  "24bdde92bf92c72f",
+  "fea3cde98e6274da",
+  "59aa269bcf2220ab",
+  "d70dc5ee1801ca79",
+  "05e238e46c7a6ba9",
+  "d20f327adfc3cc6f",
+  "d4a6bcff77cd12c2",
+  "47c82c0fa096e7ff",
+  "8690b55fd8500b8d",
+  "ff1fe3facccba209",
+  "c83f3eb11e49e2b2",
+  "ebfe84e92ced9929",
+  "719f50291ba4d155",
+  "50c39d6a7c463887",
+  "865f0bee3187f3aa",
+  "48b39928e30fe5bc",
+  "365d87915b3f5d23"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798395765.0470955,
- "dernier_passage_actus": 1798395606.0688205,
+ "dernier_appel_direct": 1798395921.6229398,
+ "dernier_passage_actus": 1798395975.1342764,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1585,11 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Que devient Edinson Cavani toujours sans club a 39 ans (RMC Sport)",
-   "t": 1798303439
-  },
   {
    "genre": "direct",
    "resume": "😱🔥 QUEL RATÉ ! Thierno Barry (Everton) manque une ÉNORME occasion à bout portant (86') ! Everton-Sunderland",
@@ -1984,6 +1979,11 @@
    "genre": "direct",
    "resume": "Compo officielle Crystal Palace-Arsenal",
    "t": 1798394742
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Manchester United-Nottingham Forest",
+   "t": 1798395930
   }
  ],
  "matchs": {
@@ -2071,6 +2071,7 @@
    "coup_envoi": 1798389000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
