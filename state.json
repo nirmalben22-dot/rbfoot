@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "428f9afcf368a1b1",
-  "877f290ff8018a0f",
-  "64e72b6a44c92bfe",
-  "1257f45e45cfcabc",
-  "a84a98a47755d551",
   "9da796569ba04cb6",
   "12c7aa9e1fdfd607",
   "71642164712a4837",
@@ -1499,12 +1494,18 @@
   "b9de6ef17d1b1369",
   "5058f066b7d421f5",
   "86e1fbdcaeb57f50",
-  "ad395b9b67a6e74a"
+  "ad395b9b67a6e74a",
+  "eb02fa5b363b254a",
+  "bf1ed757e103e36d",
+  "64991ad6c76c7a4b",
+  "81c127de69824f1a",
+  "09b2daecb1b9e614",
+  "dbfce9081bc5a684"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-27",
-   "n": 5
+   "n": 6
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1516,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-27",
-   "n": 5
+   "n": 6
   }
  },
  "dernier_appel_direct": 1798322432.2110934,
- "dernier_passage_actus": 1798340482.5037565,
+ "dernier_passage_actus": 1798341085.0860841,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1568,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Leonardo Bonucci refuse le poste d entraîneur de Lecce (L'Équipe)",
-   "t": 1798244835
-  },
   {
    "genre": "actu",
    "resume": "Kerem Aktürkoğlu en Égypte au chevet des enfants palestiniens (Record)",
@@ -1967,6 +1963,11 @@
    "genre": "actu",
    "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Maxifoot)",
    "t": 1798340497
+  },
+  {
+   "genre": "actu",
+   "resume": "Denzel Dumfries s'exprime sur sa situation au Real (Voetbal International)",
+   "t": 1798341100
   }
  ],
  "matchs": {
@@ -2583,6 +2584,11 @@
    "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Maxifoot)",
    "sujet": "Marcus Rashford",
    "t": 1798340497
+  },
+  {
+   "resume": "Denzel Dumfries s'exprime sur sa situation au Real (Voetbal International)",
+   "sujet": "Denzel Dumfries",
+   "t": 1798341100
   }
  ],
  "programme_jour": "2026-12-27",
