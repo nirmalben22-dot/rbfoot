@@ -1,19 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "937beaa5e5c88320",
-  "3ed0c96b8d58870e",
-  "78616f0a97507dc3",
-  "6e265b9a413302bc",
-  "5374f6ca022fab5e",
-  "f0cfb0b60efbab6c",
-  "79dfe3bf69327737",
-  "c98a32f1ed66826b",
-  "021a59a815c10c35",
-  "3617b210e9231a16",
-  "b6ebdedf33fcf89d",
-  "35f00b05bfa57184",
-  "96298b2fdc22bbee",
   "c2d7cca78209bc04",
   "39d3d77c2a334fd9",
   "82a1b712d7d98f5c",
@@ -1500,12 +1487,25 @@
   "3010add5fdbbfb96",
   "977ae5280ed62807",
   "814b62ff74248d0b",
-  "d65f96bc1dc5b997"
+  "d65f96bc1dc5b997",
+  "0fd2051f4328c775",
+  "6c5127f8ad5ef22a",
+  "69dbf0868b669d87",
+  "c8ae6ddc0eab4b7e",
+  "b564c2d85a7c810f",
+  "005aac3db7e3201b",
+  "27af6265037a49e4",
+  "dd7c339d475f6267",
+  "64bc0eec2fef21ed",
+  "72079b21e9be5f06",
+  "0ae82ec82390c070",
+  "2267635010a46951",
+  "ecf3c0d5a47b75f4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 10
+   "n": 11
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 11
+   "n": 12
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798468825.9760206,
+ "dernier_passage_actus": 1798469199.8629675,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1585,11 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Jérémy Doku fait trembler les filets (44') ! Newcastle United-Manchester City",
-   "t": 1798317951
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Newcastle United-Manchester City",
@@ -1984,6 +1979,11 @@
    "genre": "actu",
    "resume": "MANCHESTER UNITED FERME LA PORTE AU PRÊT DE JOSHUA ZIRKZEE (Sky Sport)",
    "t": 1798468083
+  },
+  {
+   "genre": "actu",
+   "resume": "PATRICE MOTSEPE OPTIMISTE POUR LA CAN 2027 EN AFRIQUE DE L EST (L'Équipe)",
+   "t": 1798469212
   }
  ],
  "matchs": {
@@ -2876,6 +2876,11 @@
    "resume": "MANCHESTER UNITED FERME LA PORTE AU PRÊT DE JOSHUA ZIRKZEE (Sky Sport)",
    "sujet": "Joshua Zirkzee",
    "t": 1798468083
+  },
+  {
+   "resume": "PATRICE MOTSEPE OPTIMISTE POUR LA CAN 2027 EN AFRIQUE DE L EST (L'Équipe)",
+   "sujet": "Patrice Motsepe",
+   "t": 1798469212
   }
  ],
  "programme_jour": "2026-12-28",
