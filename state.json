@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e539f653e51a90a3",
-  "1b26b80b66bcf1e0",
-  "44ba2c60f246150d",
-  "f35d5abfb75449c0",
-  "3499eacb6fac0122",
   "b41145abff2e6e97",
   "e989a3019167a875",
   "d37858720c8fceca",
@@ -1500,12 +1495,17 @@
   "b2e2dcb3ef0242b0",
   "1f937e2b8ed46d58",
   "3c62478d2675e4e5",
-  "73290d39b872000f"
+  "73290d39b872000f",
+  "642aacd089329fb1",
+  "5dee7ed92e1dba4d",
+  "367aaf7dbf88091c",
+  "cb1ecf2f3a83f3aa",
+  "9193d66a5b650f61"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 37
+   "n": 39
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798497173.8039756,
- "dernier_passage_actus": 1798496993.1641111,
+ "dernier_appel_direct": 1798497461.9218295,
+ "dernier_passage_actus": 1798497505.6697345,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,16 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Ephron Mason-Clark fait trembler les filets (76') ! Coventry City-Chelsea",
-   "t": 1798385802
-  },
-  {
-   "genre": "actu",
-   "resume": "Rafael Leão — Cristiano Ronaldo lance un defi cash a Rafael Leao (RMC Sport)",
-   "t": 1798386834
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Coventry City-Chelsea",
@@ -1964,6 +1954,16 @@
    "genre": "actu",
    "resume": "Faitout Maouassa mis a l essai par Angers en Ligue 1 (L'Équipe)",
    "t": 1798497001
+  },
+  {
+   "genre": "actu",
+   "resume": "L Inter Milan surveille la situation de John Stones (Sky Sport)",
+   "t": 1798497515
+  },
+  {
+   "genre": "actu",
+   "resume": "Ismaëlo Ganiou — Ismaelo Ganiou repond cash sur son avenir au RC Lens (Foot Mercato)",
+   "t": 1798497522
   }
  ],
  "matchs": {
@@ -2931,6 +2931,16 @@
    "resume": "Faitout Maouassa mis a l essai par Angers en Ligue 1 (L'Équipe)",
    "sujet": "Faitout Maouassa",
    "t": 1798497001
+  },
+  {
+   "resume": "L Inter Milan surveille la situation de John Stones (Sky Sport)",
+   "sujet": "John Stones",
+   "t": 1798497515
+  },
+  {
+   "resume": "Ismaëlo Ganiou — Ismaelo Ganiou repond cash sur son avenir au RC Lens (Foot Mercato)",
+   "sujet": "Ismaëlo Ganiou",
+   "t": 1798497522
   }
  ],
  "programme_jour": "2026-12-28",
