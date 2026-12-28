@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798492059.3300045,
+ "dernier_appel_direct": 1798492371.386565,
  "dernier_passage_actus": 1798492105.1273053,
  "evenements_vus": {
   "401878735": [
@@ -1545,7 +1545,9 @@
    "Goal|Own Goal|85|None|297764|12215"
   ],
   "401885352": [
-   "Goal|Normal Goal|12|None|364815|437"
+   "Goal|Normal Goal|12|None|364815|437",
+   "Goal|Normal Goal|20|None|405951|3472",
+   "Chance|Big Miss|20|None|216371|"
   ],
   "401885354": [
    "Chance|Post|3|None|300872|",
@@ -1561,11 +1563,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Rennes devra débourser 8 millions d euros pour Boulaye Dia (DailyMercato)",
-   "t": 1798381507
-  },
   {
    "genre": "actu",
    "resume": "ILIAS AKHOMACH TOUT PROCHE DE REJOINDRE VALENCE (Foot Mercato)",
@@ -1960,6 +1957,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Samu Aghehowa fait trembler les filets (12') ! FC Porto-C.D. Nacional",
    "t": 1798491729
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Njoya Kader fait trembler les filets (20') ! FC Porto-C.D. Nacional",
+   "t": 1798492234
   }
  ],
  "matchs": {
