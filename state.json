@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e8c6a03d0a383409",
-  "4f7aef3f6385e3db",
-  "9faadcc40ff87c6e",
-  "6878288218eeed4a",
-  "bb5e3bc1f90423f3",
-  "e406e073496118f4",
-  "f006601e791528a8",
-  "868f95062a741d93",
-  "d768e5ceebe79a55",
-  "01943d653cc12909",
-  "2f09728739f35d4f",
-  "cfc80f5dee4c4f33",
   "1a37ba4877d92b22",
   "dc62362926745a82",
   "287fe95d8ac29032",
@@ -1500,12 +1488,24 @@
   "5dac96c8334a277d",
   "14794204177ec5fa",
   "f43b467dd385f9eb",
-  "ca874decdbb853f3"
+  "ca874decdbb853f3",
+  "9869570c9db8d71f",
+  "1578cb4d61e0ebb5",
+  "8a3ff910d8a69432",
+  "4fc5733443ad4212",
+  "c56f5a0545b0501a",
+  "6b52e707e3a44b38",
+  "c33f0963291fcf3e",
+  "915efe0c3f4810b5",
+  "3a7f4f4bc3a6c0f5",
+  "5ea17fe50e85d087",
+  "4d458722986dcef2",
+  "7c575f781a5652dc"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 26
+   "n": 27
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798486060.0485616,
- "dernier_passage_actus": 1798485884.0431857,
+ "dernier_appel_direct": 1798486372.4369524,
+ "dernier_passage_actus": 1798486466.5769205,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1563,11 +1563,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Chelsea a tranché pour la vente de Malo Gusto cet hiver (Football365)",
-   "t": 1798375384
-  },
   {
    "genre": "actu",
    "resume": "Emerse Faé tout proche de s engager au MC Alger (Foot-Africa.com)",
@@ -1962,6 +1957,11 @@
    "genre": "actu",
    "resume": "Manchester United prêt à vendre Amad Diallo au PSG (Foot Mercato)",
    "t": 1798485891
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Stade de Reims s'intéresse au milieu de terrain d'Arsenal Ife Ibrahim (Get French Football News)",
+   "t": 1798486474
   }
  ],
  "matchs": {
@@ -2882,6 +2882,11 @@
    "resume": "Manchester United prêt à vendre Amad Diallo au PSG (Foot Mercato)",
    "sujet": "Amad Diallo",
    "t": 1798485891
+  },
+  {
+   "resume": "Le Stade de Reims s'intéresse au milieu de terrain d'Arsenal Ife Ibrahim (Get French Football News)",
+   "sujet": "Ife Ibrahim",
+   "t": 1798486474
   }
  ],
  "programme_jour": "2026-12-28",
