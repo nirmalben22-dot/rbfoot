@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "20b3e7cf8700557d",
-  "1fc6388b06728248",
-  "3129dcc0fcef7b3e",
-  "b9646c0380ca235a",
-  "9f4d7b76534b3d3f",
-  "47491e521a389529",
-  "701ddd5674dc6a92",
-  "3693daea788f1596",
-  "2dbdef9e5fe65801",
-  "a4f09d93c0606ab5",
-  "3b9180d23d32cce5",
-  "55e00a7bcf1f70bd",
-  "4c72646d18d2fc6c",
-  "0392d9c1bb675560",
-  "45b1484dc31edc4e",
-  "e0f81931f6199ff2",
-  "5734f36c27aae2f1",
-  "8b41d9f8b826ae0d",
-  "943af7387d89293d",
-  "5daf1748a5591ac6",
-  "7426fae424e07e87",
-  "da51253a3cf5b21c",
-  "dfc4f70f7b9c1210",
-  "a45d855681a3e667",
-  "dc9a2be8105ae9d8",
-  "432f7252683fcd8e",
-  "691ce94419490f4b",
-  "5f208743160ce408",
-  "1fdcd3c19e45e2a7",
-  "5e173771b74bb4bd",
-  "4f6d32c8e7094a0d",
-  "fa26e4067cb10863",
-  "975cf6dfde23611d",
-  "685a842dbcc78ccd",
-  "32c3fa15268df357",
-  "f9659128f9fe03e6",
-  "8e9f45984c61c9b4",
-  "08a26d27b5ea37c0",
-  "a843c284c9bfc388",
-  "aab78b4cf52c73e2",
   "c2146df112babcb8",
   "bc37e376e0849ef7",
   "2438bb9f159e7385",
@@ -1500,12 +1460,52 @@
   "9ebf54f1b7327485",
   "506467534be69623",
   "a0e8d1a384d52cf6",
-  "62bb66e54510a57b"
+  "62bb66e54510a57b",
+  "85169ab399a7db28",
+  "0141e9fec7b0c516",
+  "9a9c8da9f80156b9",
+  "458b7b9b681f54aa",
+  "537dbfdffd594293",
+  "9762392ae5835263",
+  "a84fed03b4e60d88",
+  "d0ad0cbf57a9af85",
+  "b3e9b083f55e1846",
+  "b2798156fd03f9e5",
+  "6f26248c9d828d1a",
+  "53f1a5c9f4cbd057",
+  "94473b4239e5527e",
+  "896759ee5c7e894b",
+  "54d12eddfdb9434f",
+  "c9f0b7db91ebc902",
+  "9c242f96cab22b5c",
+  "31d19ae24f26cb92",
+  "ffb0c2f248baeb61",
+  "c7f2a8e95293b4e5",
+  "9024c483a3aecce2",
+  "3aa3ae043d7488ea",
+  "902418255df9439d",
+  "cbc4a1f179b4e120",
+  "b15652a0afff3d8b",
+  "116992a065c0508f",
+  "b368715e38a4010a",
+  "4bcb9e6d1ee81cb5",
+  "8fa00d100a7a31fe",
+  "2768819c13327f75",
+  "f5cb3ad30f2da6c8",
+  "84bdca4189f88a7b",
+  "c26f6a1dd53a64de",
+  "2a2c584fbe0bf3f6",
+  "f975af37d0312da8",
+  "571ee80393fa23c8",
+  "e2fb48d552ebb147",
+  "b15f1b604c9a6949",
+  "bf50f78c45d8e315",
+  "c039c506a2d5912f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 4
+   "n": 6
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 5
+   "n": 7
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798437362.6307614,
+ "dernier_passage_actus": 1798459393.691488,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1590,16 +1590,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Barça et Seville se disputent le jeune talent Ilyas Hidaoui (Foot-Africa.com)",
-   "t": 1798310013
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! John Egan fait trembler les filets (60') ! Hull City-Liverpool",
-   "t": 1798311032
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Newcastle United-Manchester City",
@@ -1989,6 +1979,16 @@
    "genre": "direct",
    "resume": "Programme du jour (3 affiches)",
    "t": 1798448458
+  },
+  {
+   "genre": "actu",
+   "resume": "Le PSG se renseigne sur Amad Diallo (Foot Mercato)",
+   "t": 1798459407
+  },
+  {
+   "genre": "actu",
+   "resume": "Accueil totalement fou pour Victor Osimhen au Nigeria (Foot Mercato)",
+   "t": 1798459418
   }
  ],
  "matchs": {
@@ -2862,6 +2862,16 @@
    "resume": "Lucas Chevalier dans le viseur du RC Strasbourg cet hiver (Sport.fr)",
    "sujet": "Lucas Chevalier",
    "t": 1798427486
+  },
+  {
+   "resume": "Le PSG se renseigne sur Amad Diallo (Foot Mercato)",
+   "sujet": "Amad Diallo",
+   "t": 1798459407
+  },
+  {
+   "resume": "Accueil totalement fou pour Victor Osimhen au Nigeria (Foot Mercato)",
+   "sujet": "Victor Osimhen",
+   "t": 1798459418
   }
  ],
  "programme_jour": "2026-12-28",
