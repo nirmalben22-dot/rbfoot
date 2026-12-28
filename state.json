@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "558db1e5b34ccd62",
-  "cb6d538c87ce8c18",
-  "57182e4db342dbed",
-  "44e4ccd728099f3c",
-  "47ab6f1c799cee24",
-  "d793b051b20bd501",
-  "7b528dc4f3c998c1",
-  "a96731d9f1bd677a",
-  "d39cc3ff124ccf88",
-  "aac8ceb404636bdc",
-  "224b421e9ba38728",
   "4276b16c1eadf453",
   "980dbb72ffe6b6a1",
   "40fbc32938d4f6c3",
@@ -1500,12 +1489,23 @@
   "2b0b7cf4211aa51e",
   "3d908c74639c6cde",
   "e1cd03a4ccd1b482",
-  "c81a51579667ff5c"
+  "c81a51579667ff5c",
+  "f594e37257f3f685",
+  "49588b2ca967c40e",
+  "6fe80b9131152295",
+  "30720d8a5a45c784",
+  "61d72004e7d4541c",
+  "f097fd37ca413c82",
+  "213aba33cd972903",
+  "0058ff439ba94ab3",
+  "aee3f83a4a786067",
+  "a4ff3d7473bf5d3e",
+  "8c9f01c6d2f841c8"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 28
+   "n": 31
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798489066.0673094,
- "dernier_passage_actus": 1798488579.0651016,
+ "dernier_appel_direct": 1798489363.765781,
+ "dernier_passage_actus": 1798489426.708991,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1553,25 +1553,11 @@
   "401885355": [
    "Goal|Normal Goal|13|None|284853|15784",
    "Goal|Normal Goal|29|None|3100746|3699",
-   "Chance|Big Miss|57|None|400593|"
+   "Chance|Big Miss|57|None|400593|",
+   "Chance|Big Miss|56|None|400593|"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Manchester United s est renseigne sur Mahamadou Nagida de Rennes (Maxifoot)",
-   "t": 1798377129
-  },
-  {
-   "genre": "actu",
-   "resume": "Alisson Becker — Alisson monte au créneau pour défendre Alexander Isak (Foot Mercato)",
-   "t": 1798378383
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (7') ! Coventry City-Chelsea",
-   "t": 1798380489
-  },
   {
    "genre": "actu",
    "resume": "Pochettino fait une mise au point cash sur Marcus Rashford (Foot Mercato)",
@@ -1956,6 +1942,21 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Maritimo-Braga",
    "t": 1798487477
+  },
+  {
+   "genre": "actu",
+   "resume": "Formose Mendy s engage officiellement avec Angers SCO en pret (Foot Mercato)",
+   "t": 1798489434
+  },
+  {
+   "genre": "actu",
+   "resume": "Thibaut Courtois ne pense pas du tout a la retraite (Record)",
+   "t": 1798489443
+  },
+  {
+   "genre": "actu",
+   "resume": "Chelsea et Liverpool s interessent a Alvaro Carreras (BBC Sport)",
+   "t": 1798489451
   }
  ],
  "matchs": {
@@ -2875,6 +2876,21 @@
    "resume": "Rayan Cherki s'interroge sur son avenir à Manchester City (L'Équipe)",
    "sujet": "Rayan Cherki",
    "t": 1798487016
+  },
+  {
+   "resume": "Formose Mendy s engage officiellement avec Angers SCO en pret (Foot Mercato)",
+   "sujet": "Formose Mendy",
+   "t": 1798489434
+  },
+  {
+   "resume": "Thibaut Courtois ne pense pas du tout a la retraite (Record)",
+   "sujet": "Thibaut Courtois",
+   "t": 1798489443
+  },
+  {
+   "resume": "Chelsea et Liverpool s interessent a Alvaro Carreras (BBC Sport)",
+   "sujet": "Alvaro Carreras",
+   "t": 1798489451
   }
  ],
  "programme_jour": "2026-12-28",
