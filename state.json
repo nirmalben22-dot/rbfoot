@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b50562e5be9ab01f",
-  "9785cd8c687da33b",
-  "e9f175dd2651f7e7",
-  "9a0d400a1f80d7ca",
-  "b8dad5f151cd863e",
-  "2789b4e4968fda62",
-  "8dd59d8c5fb7dce1",
   "6c527d6e70dbc0fd",
   "51d699a6843aacfa",
   "bc582a149da9341e",
@@ -1500,12 +1493,19 @@
   "86917ce97f4a143f",
   "170aa9adace82dfb",
   "a88dcbbe1e3793c9",
-  "cf8f233fc682ebb4"
+  "cf8f233fc682ebb4",
+  "9e63f0729ae4600a",
+  "48c8f3232d2eff8c",
+  "cb74c70f538ebfe6",
+  "2e32c070f2eadfe6",
+  "12c0b4c2a69928d9",
+  "cb187a93c867e409",
+  "82d45bb530745460"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 41
+   "n": 42
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798501571.1613433,
+ "dernier_passage_actus": 1798502167.201513,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Pedro Ferreira fait trembler les filets (43') ! Santa Clara-Estrela",
-   "t": 1798388433
-  },
   {
    "genre": "actu",
    "resume": "Franco Mastantuono — La Fiorentina active des contacts pour l'avenir de Mastantuono (Sky Sport)",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Duda Sampaio quitte le Corinthians et signe un record historique (Record)",
    "t": 1798499796
+  },
+  {
+   "genre": "actu",
+   "resume": "Gabri Veiga snobe le derby de Lisbonne pour un anniversaire (Record)",
+   "t": 1798502177
   }
  ],
  "matchs": {
@@ -2952,6 +2952,11 @@
    "resume": "Duda Sampaio quitte le Corinthians et signe un record historique (Record)",
    "sujet": "Duda Sampaio",
    "t": 1798499796
+  },
+  {
+   "resume": "Gabri Veiga snobe le derby de Lisbonne pour un anniversaire (Record)",
+   "sujet": "Gabri Veiga",
+   "t": 1798502177
   }
  ],
  "programme_jour": "2026-12-28",
