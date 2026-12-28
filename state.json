@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "32fa1755244f39d2",
-  "709463ea57aac1e6",
-  "6119ff4bdac100d3",
-  "c6b501fd22341457",
-  "00eb0df2b1ffab40",
-  "5b35f35861574440",
-  "048710b352bf7de8",
-  "c39872e01343aee9",
-  "52a0441f4fd12ff7",
   "9866724a35b73b43",
   "54f9992ab229c30f",
   "e87e45e73ee64f23",
@@ -1500,12 +1491,21 @@
   "c4a9a4a287c462b2",
   "e4a73e2a89b107dd",
   "077e58f90a977d00",
-  "b94461a72255b3ab"
+  "b94461a72255b3ab",
+  "9c92703130591c5d",
+  "d02bf46d334f1ca0",
+  "7929dbb8125de5dd",
+  "94e9ae72018b6068",
+  "6052c6bf32fb8eac",
+  "eb5b1ccc95c4afb0",
+  "b72581bb625f5a92",
+  "88ac108dbac016d3",
+  "8e39463ac6034981"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 31
+   "n": 33
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798492371.386565,
- "dernier_passage_actus": 1798492105.1273053,
+ "dernier_appel_direct": 1798492668.7831633,
+ "dernier_passage_actus": 1798492795.7317877,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1563,16 +1563,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "ILIAS AKHOMACH TOUT PROCHE DE REJOINDRE VALENCE (Foot Mercato)",
-   "t": 1798382090
-  },
-  {
-   "genre": "actu",
-   "resume": "Le Real Madrid négocie le prêt de Thiago Pitarch cet hiver (Foot Mercato)",
-   "t": 1798383316
-  },
   {
    "genre": "actu",
    "resume": "Álvaro Arbeloa — FULHAM ENVISAGE DE LIMOGER ALVARO ARBELOA (talkSPORT)",
@@ -1962,6 +1952,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Njoya Kader fait trembler les filets (20') ! FC Porto-C.D. Nacional",
    "t": 1798492234
+  },
+  {
+   "genre": "actu",
+   "resume": "Davy Gui affole Beşiktaş et la Premier League (Foot Mercato)",
+   "t": 1798492802
+  },
+  {
+   "genre": "actu",
+   "resume": "Wesley Fofana refuse de s excuser et pourrait quitter Chelsea (L'Équipe)",
+   "t": 1798492810
   }
  ],
  "matchs": {
@@ -2899,6 +2899,16 @@
    "resume": "Chelsea et Liverpool s interessent a Alvaro Carreras (BBC Sport)",
    "sujet": "Alvaro Carreras",
    "t": 1798489451
+  },
+  {
+   "resume": "Davy Gui affole Beşiktaş et la Premier League (Foot Mercato)",
+   "sujet": "Davy Gui",
+   "t": 1798492802
+  },
+  {
+   "resume": "Wesley Fofana refuse de s excuser et pourrait quitter Chelsea (L'Équipe)",
+   "sujet": "Wesley Fofana",
+   "t": 1798492810
   }
  ],
  "programme_jour": "2026-12-28",
