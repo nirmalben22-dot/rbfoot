@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e5d710c00c4537e5",
-  "a86ec9e35d64d225",
-  "df929135e5025ba1",
-  "b2dee909926a72cb",
-  "c4fcff0ee30f5db7",
-  "d21e53c4ff094ef2",
-  "0b68904e3fba11d5",
   "aaca0df2a5844b0b",
   "ca5bbcdbb0c1cf1a",
   "653e5977b237901d",
@@ -1500,12 +1493,19 @@
   "8737430ecff040ef",
   "694e581e838bbda4",
   "2ace7848003afe62",
-  "577037bc8e95540a"
+  "577037bc8e95540a",
+  "32da044e011902c9",
+  "7fb4e564ec23485f",
+  "fdf753c00272199d",
+  "5bbe3ae662541f8f",
+  "833cb6f01945094b",
+  "d3f615c387b41fff",
+  "1b32dcaa8aa1ac8c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 8
+   "n": 9
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 9
+   "n": 10
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798466210.1660562,
+ "dernier_passage_actus": 1798466801.3648458,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1585,11 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Erling Haaland fait trembler les filets (17') ! Newcastle United-Manchester City",
-   "t": 1798316433
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jacob Murphy fait trembler les filets (41') ! Newcastle United-Manchester City",
@@ -1984,6 +1979,11 @@
    "genre": "actu",
    "resume": "Barcelone reve de Erling Haaland et inquiete le Real Madrid (Foot Mercato)",
    "t": 1798461149
+  },
+  {
+   "genre": "actu",
+   "resume": "Florentino Pérez — CHELSEA FONCE SUR UNE PEPITE DU REAL MADRID FLORENTINO PEREZ BLOQUE SON DEPART (Madrid-Barcelona)",
+   "t": 1798466814
   }
  ],
  "matchs": {
@@ -2866,6 +2866,11 @@
    "resume": "Barcelone reve de Erling Haaland et inquiete le Real Madrid (Foot Mercato)",
    "sujet": "Erling Haaland",
    "t": 1798461149
+  },
+  {
+   "resume": "Florentino Pérez — CHELSEA FONCE SUR UNE PEPITE DU REAL MADRID FLORENTINO PEREZ BLOQUE SON DEPART (Madrid-Barcelona)",
+   "sujet": "Florentino Pérez",
+   "t": 1798466814
   }
  ],
  "programme_jour": "2026-12-28",
