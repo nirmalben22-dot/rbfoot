@@ -1,21 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "93645eb1f47e031d",
-  "4fbf36851550f77a",
-  "c39d8855adf70b5c",
-  "699b5784ed9f1823",
-  "e019b41306612c94",
-  "bc9f0d0085cc6563",
-  "ad101385075c5a42",
-  "b0a5a9a8bad7c768",
-  "fe443b8893b03a95",
-  "c06b94912675c70e",
-  "f6693c53e4f28259",
-  "0299f624f0f73099",
-  "b04001b392753421",
-  "d018d0436a7afc5a",
-  "6678517f222ad43d",
   "0271df14016615ff",
   "865aad31cdc042b7",
   "f14d6a4383fdd3ea",
@@ -1500,12 +1485,27 @@
   "5272a5ed1495f92c",
   "2b71d9c38542d10c",
   "c442d70da1f48a81",
-  "4f5e755d5ee90648"
+  "4f5e755d5ee90648",
+  "dcaaa411a11d9923",
+  "b76f967fcc9cbee5",
+  "ebfc321bdce208ba",
+  "a4962e24bf3c477f",
+  "8aee8b045687cc1c",
+  "7309a86a4d55b557",
+  "e34c54afad991e23",
+  "6e620c1c4f2fa592",
+  "0c0ef7d928c7d228",
+  "caa31669a83f74e4",
+  "aef48dbd249b9dfd",
+  "8221ed732d8eda11",
+  "9e1d9de14e723fca",
+  "f81857ba0d5a61cd",
+  "24e6c809ae962280"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 21
+   "n": 22
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798482461.1141942,
- "dernier_passage_actus": 1798482211.3710551,
+ "dernier_appel_direct": 1798482763.5074732,
+ "dernier_passage_actus": 1798482807.7634165,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1557,11 +1557,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Frank Lampard est pret a retrouver Chelsea avec Coventry (L'Équipe)",
-   "t": 1798349490
-  },
   {
    "genre": "actu",
    "resume": "Mikel Arteta — Arsenal choisit de rester à Londres pendant les fêtes de fin d'année (L'Équipe)",
@@ -1956,6 +1951,11 @@
    "genre": "actu",
    "resume": "Jeffrey De Lange — L'OM en danger avec une doublure inexpérimentée au poste de gardien (L'Équipe)",
    "t": 1798482219
+  },
+  {
+   "genre": "actu",
+   "resume": "Florian Thauvin rejette une offre importante venue de Turquie (Foot Mercato)",
+   "t": 1798482814
   }
  ],
  "matchs": {
@@ -2849,6 +2849,11 @@
    "resume": "Jeffrey De Lange — L'OM en danger avec une doublure inexpérimentée au poste de gardien (L'Équipe)",
    "sujet": "Jeffrey De Lange",
    "t": 1798482219
+  },
+  {
+   "resume": "Florian Thauvin rejette une offre importante venue de Turquie (Foot Mercato)",
+   "sujet": "Florian Thauvin",
+   "t": 1798482814
   }
  ],
  "programme_jour": "2026-12-28",
