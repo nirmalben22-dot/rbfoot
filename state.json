@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "d10a697c8b3c324d",
-  "c83b6cfc780320f5",
-  "74594f9442ad3fd7",
-  "009e53a2b60c54ce",
-  "96b8c4f319045146",
-  "58ebaed766b82683",
-  "7b37140882ee3a22",
-  "45c710ab029d843a",
-  "b8d0b0e5b580898c",
-  "73b9a0238c78d44a",
-  "8e1d5d683e526523",
-  "3dd44d24bab6b005",
-  "d525d18e5028977b",
-  "e943489cbe87298e",
-  "0d241d1a5b82e9fa",
-  "382b1ad781c8d643",
-  "4476d0bb30f31dff",
-  "1ae169a89bb38b7e",
-  "1cc4529ee02e1f8d",
-  "3f6bc1a9f743e773",
-  "7c7e20382758057a",
-  "5c4d74abd63e71c3",
-  "7e61ee84eb8f2586",
-  "7769121e101141e5",
-  "d2c5878c5b46daf4",
-  "93e638dcdc4e521b",
-  "2e9617fad0770c37",
-  "aada89fba34988fd",
-  "4c135c9251fb42c9",
-  "a40106592c6f9685",
-  "3addd27ff1272621",
-  "2a6f3c95be3ed6bc",
-  "66f290ded79f2077",
-  "82b93169d6a3e3e1",
-  "fd9f1dc2c15ce27f",
-  "6767d7fc1bf7139b",
-  "84b3133552de7d19",
-  "b65481f098deafcf",
-  "4a8ab5d9fcd02660",
-  "bcf0ee20c8af8427",
   "5f4a3bb35d1c08b0",
   "6e0b0fb0f1d20ff5",
   "b549b56009ca4169",
@@ -1500,12 +1460,52 @@
   "1987b3276a4a1810",
   "cdf24a1d4a857881",
   "e4a8ef7e8c89b7bd",
-  "8814f0921736a3ac"
+  "8814f0921736a3ac",
+  "dc0a2f308b756c05",
+  "ae6ee0080e0087b2",
+  "0a915a83a7f2d55d",
+  "47fe0b7be7bdba07",
+  "70ca11bdf27dcbf4",
+  "b78a0e3098c5b815",
+  "71af073ac2011fcc",
+  "7833e7a184e0cf9a",
+  "19b92bf790e67cab",
+  "91349090743eeb66",
+  "55335b176ed24343",
+  "bf2de34d96d08723",
+  "03a7fe177a46649d",
+  "76147d53c067f8c4",
+  "722e7bfeff3a9b56",
+  "a5c7b46dd39993ee",
+  "73331586647f9b32",
+  "4495847b3ac4829a",
+  "32a0c9596e047e63",
+  "9862c2bc08beec1e",
+  "866b6085b67f0c40",
+  "3f179af45206bf0a",
+  "7058e4a22f05ef21",
+  "96b1f169e43e9fca",
+  "8c72cb40f934b5dc",
+  "ce3ca0f23af3203d",
+  "1c21ce8c916eabb6",
+  "057ca6088971e5c5",
+  "e0093851886bb91f",
+  "48de79c04ea1898b",
+  "02d1165048346d49",
+  "fa1d3152433846a4",
+  "28b74613991da6bc",
+  "d32c4af3bc6d5ad7",
+  "16c8124d880b2950",
+  "523c6a94cd0b0d7a",
+  "86437be202743f84",
+  "94680b31b338c7ae",
+  "997be707cc8ef92f",
+  "0b6ae3c808100d80"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 2
+   "n": 3
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 2
+   "n": 3
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798416080.5319672,
+ "dernier_passage_actus": 1798416704.8481336,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1590,11 +1590,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "LIVERPOOL ENVISAGE DE VENDRE JOE GOMEZ EN JANVIER (Demokratis.co.id)",
-   "t": 1798308247
-  },
   {
    "genre": "actu",
    "resume": "Antonio — Lecce officialise l arrivee de son nouvel entraineur (Foot Mercato)",
@@ -1989,6 +1984,11 @@
    "genre": "actu",
    "resume": "Amin Chiakha affole l'Europe et talonne Lamine Yamal (Just-InfoDZ)",
    "t": 1798416112
+  },
+  {
+   "genre": "actu",
+   "resume": "Paulo Duarte démissionne de son poste de sélectionneur de la Guinée (Afrik-Foot)",
+   "t": 1798416718
   }
  ],
  "matchs": {
@@ -2852,6 +2852,11 @@
    "resume": "Amin Chiakha affole l'Europe et talonne Lamine Yamal (Just-InfoDZ)",
    "sujet": "Amin Chiakha",
    "t": 1798416112
+  },
+  {
+   "resume": "Paulo Duarte démissionne de son poste de sélectionneur de la Guinée (Afrik-Foot)",
+   "sujet": "Paulo Duarte",
+   "t": 1798416718
   }
  ],
  "programme_jour": "2026-12-28",
