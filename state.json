@@ -1,8 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "af89bdab4eed3a42",
-  "dd61455ec5fdfd2b",
   "b451e118adf170b6",
   "5326fa89347841bf",
   "af236cf18fd06291",
@@ -1500,12 +1498,14 @@
   "9aa1c1c2c97cecb5",
   "1a355c63d6cc090a",
   "f3764dd872e50dbf",
-  "8dc8216a58407429"
+  "8dc8216a58407429",
+  "61ed8256b1a9980c",
+  "4b8a0370e33da139"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 14
+   "n": 15
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798472169.6159923,
+ "dernier_passage_actus": 1798472501.5288756,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1562,11 +1562,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Rayan Ait-Nouri — La Juventus envisage une opération concrète pour Ait-Nouri cet hiver (Sky Sport)",
-   "t": 1798332176
-  },
   {
    "genre": "actu",
    "resume": "L Ajax vise un double coup avec Kevin De Bruyne et Noa Lang (Walfoot.be)",
@@ -1961,6 +1956,11 @@
    "genre": "actu",
    "resume": "La date d attribution de la CAN 2028 connue (Foot-Africa.com)",
    "t": 1798470472
+  },
+  {
+   "genre": "actu",
+   "resume": "Clarence Seedorf dénonce les préjugés envers les entraîneurs noirs (L'Équipe)",
+   "t": 1798472509
   }
  ],
  "matchs": {
@@ -2828,6 +2828,11 @@
    "resume": "La date d attribution de la CAN 2028 connue (Foot-Africa.com)",
    "sujet": "",
    "t": 1798470472
+  },
+  {
+   "resume": "Clarence Seedorf dénonce les préjugés envers les entraîneurs noirs (L'Équipe)",
+   "sujet": "Clarence Seedorf",
+   "t": 1798472509
   }
  ],
  "programme_jour": "2026-12-28",
