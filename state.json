@@ -1,19 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "24e6c809ae962280",
-  "319c52aa78fc39ce",
-  "5e68ecdbac4d07a6",
-  "fc9d7e5be22ab642",
-  "db72361b7e2cc923",
-  "be4bc7917848d6af",
-  "3f19a2a539117d01",
-  "1379926abb8da48f",
-  "a459e303e85f6f1a",
-  "a9f15f2aa39d3040",
-  "536e9d8e9732c6c3",
-  "28ac7a19bd563053",
-  "0fa5e2a9be54fda3",
   "93645eb1f47e031d",
   "4fbf36851550f77a",
   "c39d8855adf70b5c",
@@ -1500,12 +1487,25 @@
   "3c417652ab107fa4",
   "de99c32c345e327c",
   "20020928ec4afb63",
-  "26f7f8163cb8b492"
+  "26f7f8163cb8b492",
+  "2bb46cec37f6316d",
+  "c3fd511bef353341",
+  "ab4c45247a073483",
+  "b7455eee1778ea44",
+  "4391fa8643f897f0",
+  "6605cdf74fedd649",
+  "c2aa7eb64c5f9d1d",
+  "24221951c5509e88",
+  "a410fcdf5b97db83",
+  "5272a5ed1495f92c",
+  "2b71d9c38542d10c",
+  "c442d70da1f48a81",
+  "4f5e755d5ee90648"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 20
+   "n": 21
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798481862.5607255,
- "dernier_passage_actus": 1798481658.735732,
+ "dernier_appel_direct": 1798482166.0276186,
+ "dernier_passage_actus": 1798482211.3710551,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1556,11 +1556,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Voetbal International)",
-   "t": 1798348886
-  },
   {
    "genre": "actu",
    "resume": "Frank Lampard est pret a retrouver Chelsea avec Coventry (L'Équipe)",
@@ -1955,6 +1950,11 @@
    "genre": "actu",
    "resume": "Formose Mendy vers un départ du FC Lorient cet hiver (Foot-Africa.com)",
    "t": 1798479770
+  },
+  {
+   "genre": "actu",
+   "resume": "Jeffrey De Lange — L'OM en danger avec une doublure inexpérimentée au poste de gardien (L'Équipe)",
+   "t": 1798482219
   }
  ],
  "matchs": {
@@ -2843,6 +2843,11 @@
    "resume": "Formose Mendy vers un départ du FC Lorient cet hiver (Foot-Africa.com)",
    "sujet": "Formose Mendy",
    "t": 1798479770
+  },
+  {
+   "resume": "Jeffrey De Lange — L'OM en danger avec une doublure inexpérimentée au poste de gardien (L'Équipe)",
+   "sujet": "Jeffrey De Lange",
+   "t": 1798482219
   }
  ],
  "programme_jour": "2026-12-28",
