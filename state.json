@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "d27cd69fac402a4c",
-  "1acf771a8d47980b",
-  "efee0b9f1ffe8beb",
-  "eb6194ef02ca8da7",
-  "1568a711871ec126",
-  "da2b984d25e03636",
-  "78d450c16f7736a7",
-  "291fd6c3af342dc1",
-  "7729ba6e51042d58",
   "9d90f3aceb1f6e15",
   "c0e79a862a7b93fc",
   "06d6a6e713ea625a",
@@ -1500,12 +1491,21 @@
   "3e8799b517589c92",
   "9d496dfa1f21d113",
   "48e51045911b36fc",
-  "34770d7150bbd6a4"
+  "34770d7150bbd6a4",
+  "04df507d979551f6",
+  "48af03c61af966d9",
+  "710f2fe5603044af",
+  "9744fa7baf069199",
+  "631f968f9ebea1a3",
+  "89a2f8d6a201b44f",
+  "236762eb6cb54251",
+  "9f084e8c9756934a",
+  "09bbd1da785a647c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 39
+   "n": 40
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798498586.0407825,
+ "dernier_passage_actus": 1798499168.618631,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Masterclass João Pedro (Chelsea-Coventry City)",
-   "t": 1798386992
-  },
   {
    "genre": "actu",
    "resume": "Maxima Goffi affole la Premier League après ses débuts étincelants (Foot Mercato)",
@@ -1964,6 +1959,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ FC Porto-C.D. Nacional",
    "t": 1798497632
+  },
+  {
+   "genre": "actu",
+   "resume": "Mamadou Sarr fait une revelation sur le penalty de Brahim Diaz (RMC Sport)",
+   "t": 1798499174
   }
  ],
  "matchs": {
@@ -2942,6 +2942,11 @@
    "resume": "Ismaëlo Ganiou — Ismaelo Ganiou repond cash sur son avenir au RC Lens (Foot Mercato)",
    "sujet": "Ismaëlo Ganiou",
    "t": 1798497522
+  },
+  {
+   "resume": "Mamadou Sarr fait une revelation sur le penalty de Brahim Diaz (RMC Sport)",
+   "sujet": "Mamadou Sarr",
+   "t": 1798499174
   }
  ],
  "programme_jour": "2026-12-28",
