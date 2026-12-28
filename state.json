@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "3ab61e4b308b7ae6",
-  "137e2de064eb60dc",
-  "01597a4f5de81c77",
-  "4a125bd84bc61762",
-  "3915cd1d12301e2c",
-  "89c4872b5f59d7ea",
-  "5b152c8348393342",
-  "c1b0b60175f958aa",
-  "7a8e9a3b15a21caf",
-  "6d5dec06d526d5c0",
-  "c634115b3377228a",
-  "fc7bf7bd60c557e6",
   "48cbd8ea666a6239",
   "bef705cb0643d49e",
   "de921f38350766e4",
@@ -1500,12 +1488,24 @@
   "b99618d101ae5921",
   "bd15b76213c68f76",
   "5197ca788288d8fe",
-  "fb5f25293d273f25"
+  "fb5f25293d273f25",
+  "8e24678a483e8b19",
+  "2679f4c14b25326f",
+  "b9ebcb8d192a84a6",
+  "c8c0cbdc23a634eb",
+  "a2d14b649b079b57",
+  "18ce7df076182785",
+  "eb60bd70fb5559b1",
+  "de5efdacdfb2fecd",
+  "f447015e8583fb01",
+  "cc5c11fad5ecb53e",
+  "085a80bbed6c4b1e",
+  "f837f1258db0f413"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 15
+   "n": 16
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798473074.9608526,
+ "dernier_passage_actus": 1798473700.1679995,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1562,11 +1562,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "L Ajax vise un double coup avec Kevin De Bruyne et Noa Lang (Walfoot.be)",
-   "t": 1798333300
-  },
   {
    "genre": "actu",
    "resume": "Jacobo Ramón — Tensions entre le Real Madrid et le jeune defensaire Jacobo Ramon (Fichajes.net)",
@@ -1961,6 +1956,11 @@
    "genre": "actu",
    "resume": "Clarence Seedorf dénonce les préjugés envers les entraîneurs noirs (L'Équipe)",
    "t": 1798472509
+  },
+  {
+   "genre": "actu",
+   "resume": "GEOVANY QUENDA POURRAIT ÊTRE PRÊTÉ À STRASBOURG CET HIVER (L'Équipe)",
+   "t": 1798473707
   }
  ],
  "matchs": {
@@ -2833,6 +2833,11 @@
    "resume": "Clarence Seedorf dénonce les préjugés envers les entraîneurs noirs (L'Équipe)",
    "sujet": "Clarence Seedorf",
    "t": 1798472509
+  },
+  {
+   "resume": "GEOVANY QUENDA POURRAIT ÊTRE PRÊTÉ À STRASBOURG CET HIVER (L'Équipe)",
+   "sujet": "Geovany Quenda",
+   "t": 1798473707
   }
  ],
  "programme_jour": "2026-12-28",
