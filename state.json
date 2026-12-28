@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798497461.9218295,
+ "dernier_appel_direct": 1798497623.8277013,
  "dernier_passage_actus": 1798497505.6697345,
  "evenements_vus": {
   "401878735": [
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Coventry City-Chelsea",
-   "t": 1798386985
-  },
   {
    "genre": "direct",
    "resume": "Masterclass João Pedro (Chelsea-Coventry City)",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Ismaëlo Ganiou — Ismaelo Ganiou repond cash sur son avenir au RC Lens (Foot Mercato)",
    "t": 1798497522
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ FC Porto-C.D. Nacional",
+   "t": 1798497632
   }
  ],
  "matchs": {
@@ -2017,6 +2017,7 @@
    "coup_envoi": 1798490700,
    "envoi_publie": true,
    "espn_slug": "por.1",
+   "fini": true,
    "league_id": 94,
    "suivi": true
   },
