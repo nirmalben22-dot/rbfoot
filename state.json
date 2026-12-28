@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "a29db747d733810e",
-  "ed0d2dca67b27aab",
-  "e3cc84f468adb5af",
-  "08daf1658a7a0425",
-  "932e9345e1e07762",
-  "b65425f05dcaf333",
-  "5f4d07943008a590",
-  "9436a5fa5c7f99e4",
-  "2cc8cd87f562b94d",
   "7d91184d7ccdc951",
   "6f6155b98af65c3c",
   "a24e76de7240f586",
@@ -1500,7 +1491,16 @@
   "7f6001bd7f0877fa",
   "2e520549bf92ba0f",
   "acb024020d85a72e",
-  "f16affcaaa90cdee"
+  "f16affcaaa90cdee",
+  "96284521cb4d0d81",
+  "a42585db6b18952e",
+  "7a5409b8f8e76b69",
+  "a55e7d7f874ece9a",
+  "6f78adb42cc8b6fe",
+  "6db02d46ba878e12",
+  "d30accbd99c9c51b",
+  "cabd0b5f1263f7ec",
+  "8b147393a245f09c"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798480358.07388,
+ "dernier_appel_direct": 1798480970.629844,
+ "dernier_passage_actus": 1798481195.7078958,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1550,6 +1550,9 @@
    "Goal|Normal Goal|58|None|374766|12215",
    "Goal|Normal Goal|68|None|141692|12215",
    "Goal|Own Goal|85|None|297764|12215"
+  ],
+  "401885354": [
+   "Chance|Post|3|None|300872|"
   ]
  },
  "historique": [
@@ -2022,8 +2025,10 @@
    "affiche": "Maritimo - Braga",
    "competition": "Liga Portugal",
    "coup_envoi": 1798480800,
+   "envoi_publie": true,
    "espn_slug": "por.1",
-   "league_id": 94
+   "league_id": 94,
+   "suivi": true
   },
   "401885355": {
    "affiche": "Gil Vicente - Arouca",
