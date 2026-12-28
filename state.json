@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "d0ec740d3b1da226",
-  "cba363405888cc1a",
-  "683b2d10d51336c8",
-  "5b1522be788d5377",
-  "dc20d6eab3388888",
-  "07598c13b72bafd3",
-  "9b4265611795d001",
   "3a5d6dfc38ff9528",
   "ca8e57b5b6ee0c80",
   "db8203db33501b31",
@@ -1500,7 +1493,14 @@
   "af42eafac552290c",
   "778f983b241d25fe",
   "a7bd967437fdfa76",
-  "73937b6e50ea29c3"
+  "73937b6e50ea29c3",
+  "fb9972db0500c1d8",
+  "c823db0c8a068d86",
+  "1718ba64e24fc55d",
+  "5a91f1d5f50a7b6f",
+  "fd7ed4523cc15c3b",
+  "1cf2317bbbd27808",
+  "5eb35501fda690ab"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798500390.6405058,
+ "dernier_passage_actus": 1798501015.819932,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
