@@ -1,20 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "8dab6159cbd42736",
-  "5d78e3a0d9d9ae20",
-  "e0f4c3dbfac1619d",
-  "7eae4fbc828b8ea7",
-  "ea00254f7dafaf9f",
-  "2f4997423cd244c4",
-  "93e865ca73ecb29a",
-  "3ae6a0d3830cc0e2",
-  "8f4b5c261437643e",
-  "2bcd28d9c017a21a",
-  "c0bfc0259fe79577",
-  "4f7b927506118980",
-  "373105beb5c61e35",
-  "ed2cab27bd311fd8",
   "6175960dd67e5132",
   "4e828fdf0048b117",
   "8f9c902f7cb612bf",
@@ -1500,12 +1486,26 @@
   "5fda6492710059d4",
   "791da31e4c2971a1",
   "db35781d5602440e",
-  "4ba2778174871872"
+  "4ba2778174871872",
+  "bb4c1f073ba61424",
+  "0c5299fbe971e27c",
+  "7b16071f33cd6917",
+  "0626c93f212c0d63",
+  "e6bf69fa231e4a25",
+  "2ab9ee1622018f62",
+  "27b5e73617943e50",
+  "4e297039f500ad42",
+  "df04a756445a25e7",
+  "59e9c8eb5a2af3b9",
+  "75beb0c0b70b74e9",
+  "ca9a3c27635f7de9",
+  "443c0849e12accad",
+  "4f1fb9227298633a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 23
+   "n": 24
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798483970.2787776,
- "dernier_passage_actus": 1798483803.9659293,
+ "dernier_appel_direct": 1798484255.0971413,
+ "dernier_passage_actus": 1798484298.75578,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1558,11 +1558,6 @@
   "401885355": []
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Programme du jour (4 affiches)",
-   "t": 1798362050
-  },
   {
    "genre": "actu",
    "resume": "Le PSG prêt à débourser 80 millions d'euros pour Kenan Yildiz (Get French Football News)",
@@ -1957,6 +1952,11 @@
    "genre": "actu",
    "resume": "LE DOMICILE DE MARQUINHOS CAMBRIOLÉ DANS LES YVELINES (Foot Mercato)",
    "t": 1798483811
+  },
+  {
+   "genre": "actu",
+   "resume": "Joško Gvardiol annoncé comme le grand renfort defensif du FC Barcelone (Blaugranas.fr)",
+   "t": 1798484306
   }
  ],
  "matchs": {
@@ -2862,6 +2862,11 @@
    "resume": "LE DOMICILE DE MARQUINHOS CAMBRIOLÉ DANS LES YVELINES (Foot Mercato)",
    "sujet": "Marquinhos",
    "t": 1798483811
+  },
+  {
+   "resume": "Joško Gvardiol annoncé comme le grand renfort defensif du FC Barcelone (Blaugranas.fr)",
+   "sujet": "Joško Gvardiol",
+   "t": 1798484306
   }
  ],
  "programme_jour": "2026-12-28",
