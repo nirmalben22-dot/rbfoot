@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "de0d37ec45dfd128",
-  "630584a009c007be",
-  "e6d7afe27cf3a9bd",
-  "812aefa10cf1229d",
-  "b54258d4359b5f44",
-  "16d8ef107dc2bf37",
   "8b4665aa33bf2575",
   "d0a0e03e22fa9375",
   "7971e27708398580",
@@ -1500,12 +1494,18 @@
   "c2ec114f890a7e88",
   "75ecefcf78f57724",
   "a56c8238cf46a20f",
-  "65bfea5311027447"
+  "65bfea5311027447",
+  "610ad57c723ee1e3",
+  "0f55b67003e126a8",
+  "8d538a483162cf7a",
+  "22456bb084b72f9f",
+  "97dabd9619cfac0a",
+  "ecea1452ab40657a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 35
+   "n": 36
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798495963.5809767,
- "dernier_passage_actus": 1798495710.875676,
+ "dernier_appel_direct": 1798496258.8563254,
+ "dernier_passage_actus": 1798496304.8873913,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (62') ! Coventry City-Chelsea",
-   "t": 1798384837
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Manchester United-Nottingham Forest",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Les U13 du PSG éliminent le Barça et chambrent (RMC Sport)",
    "t": 1798495724
+  },
+  {
+   "genre": "actu",
+   "resume": "Chelsea pourrait pousser Wesley Fofana vers la sortie cet hiver (Get French Football News)",
+   "t": 1798496312
   }
  ],
  "matchs": {
@@ -2921,6 +2921,11 @@
    "resume": "Les U13 du PSG éliminent le Barça et chambrent (RMC Sport)",
    "sujet": "",
    "t": 1798495724
+  },
+  {
+   "resume": "Chelsea pourrait pousser Wesley Fofana vers la sortie cet hiver (Get French Football News)",
+   "sujet": "Wesley Fofana",
+   "t": 1798496312
   }
  ],
  "programme_jour": "2026-12-28",
