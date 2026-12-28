@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "550aeb67e0f58662",
-  "d213db7c092b33f8",
-  "72303dec8f3bb679",
-  "97fd819d3672caeb",
-  "bef13d26ae07ca8a",
-  "42e7b7e64cf0df8a",
-  "fc64f7b020c474c3",
   "cdbb9c636dcf49f3",
   "2fde4037f5cbb83f",
   "6bf3cf13950d660e",
@@ -1500,12 +1493,19 @@
   "5f9a63fca86b80ae",
   "eca420aac4573c87",
   "e17ee7000e0516ad",
-  "e0a4899ecb09c103"
+  "e0a4899ecb09c103",
+  "b5bcaee96fa36c20",
+  "58a03170f9a5e589",
+  "79f452bd5d3c0bce",
+  "0c3ad443538661c1",
+  "6d153594985b6327",
+  "a47c458503bb7584",
+  "fbe19bc73fe3487f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 3
+   "n": 4
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 3
+   "n": 4
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798426871.854732,
+ "dernier_passage_actus": 1798427471.9803622,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1590,11 +1590,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Antonio — Lecce officialise l arrivee de son nouvel entraineur (Foot Mercato)",
-   "t": 1798308813
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Alexis Mac Allister fait trembler les filets (45+1') ! Hull City-Liverpool",
@@ -1989,6 +1984,11 @@
    "genre": "actu",
    "resume": "Paulo Duarte démissionne de son poste de sélectionneur de la Guinée (Afrik-Foot)",
    "t": 1798416718
+  },
+  {
+   "genre": "actu",
+   "resume": "Lucas Chevalier dans le viseur du RC Strasbourg cet hiver (Sport.fr)",
+   "t": 1798427486
   }
  ],
  "matchs": {
@@ -2857,6 +2857,11 @@
    "resume": "Paulo Duarte démissionne de son poste de sélectionneur de la Guinée (Afrik-Foot)",
    "sujet": "Paulo Duarte",
    "t": 1798416718
+  },
+  {
+   "resume": "Lucas Chevalier dans le viseur du RC Strasbourg cet hiver (Sport.fr)",
+   "sujet": "Lucas Chevalier",
+   "t": 1798427486
   }
  ],
  "programme_jour": "2026-12-28",
