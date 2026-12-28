@@ -1,9 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "c2d7cca78209bc04",
-  "39d3d77c2a334fd9",
-  "82a1b712d7d98f5c",
   "55d7a625bf3287fc",
   "878753c82d66eef0",
   "caca50aa743c92c7",
@@ -1500,12 +1497,15 @@
   "72079b21e9be5f06",
   "0ae82ec82390c070",
   "2267635010a46951",
-  "ecf3c0d5a47b75f4"
+  "ecf3c0d5a47b75f4",
+  "d14358255458a1d0",
+  "08255df6ed5ead82",
+  "7c2e6375db79af6f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 11
+   "n": 12
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 12
+   "n": 13
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798469199.8629675,
+ "dernier_passage_actus": 1798469955.3621085,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1585,11 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Newcastle United-Manchester City",
-   "t": 1798322440
-  },
   {
    "genre": "direct",
    "resume": "Masterclass Erling Haaland (Manchester City-Newcastle United)",
@@ -1984,6 +1979,11 @@
    "genre": "actu",
    "resume": "PATRICE MOTSEPE OPTIMISTE POUR LA CAN 2027 EN AFRIQUE DE L EST (L'Équipe)",
    "t": 1798469212
+  },
+  {
+   "genre": "actu",
+   "resume": "Luis Henrique vers un retour surprenant en Ligue 1 (Foot Sur 7)",
+   "t": 1798469972
   }
  ],
  "matchs": {
@@ -2881,6 +2881,11 @@
    "resume": "PATRICE MOTSEPE OPTIMISTE POUR LA CAN 2027 EN AFRIQUE DE L EST (L'Équipe)",
    "sujet": "Patrice Motsepe",
    "t": 1798469212
+  },
+  {
+   "resume": "Luis Henrique vers un retour surprenant en Ligue 1 (Foot Sur 7)",
+   "sujet": "Luis Henrique",
+   "t": 1798469972
   }
  ],
  "programme_jour": "2026-12-28",
