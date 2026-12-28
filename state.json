@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "616ee0e5ee3be43f",
-  "ea3a06b28280c327",
-  "2a934b29c7a77780",
-  "8ac977b5abf1c61d",
-  "8f492d2c99bca3b2",
   "b110d5c4a5851b51",
   "bbfad27a46297cf2",
   "d34df62369836bc7",
@@ -1500,12 +1495,17 @@
   "64989d639e2525c2",
   "2e3c867c90eb0d7c",
   "d0b601b8a0fb5417",
-  "fb3ad7d9c95487a4"
+  "fb3ad7d9c95487a4",
+  "cd5253d3e6542086",
+  "df9e2406ab070afa",
+  "8d2cc449d49d7314",
+  "ff9be1246a4e708d",
+  "e9113e63900cef88"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 16
+   "n": 17
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798474890.5995657,
+ "dernier_passage_actus": 1798475478.0502455,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1562,11 +1562,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Jacobo Ramón — Tensions entre le Real Madrid et le jeune defensaire Jacobo Ramon (Fichajes.net)",
-   "t": 1798333313
-  },
   {
    "genre": "actu",
    "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Maxifoot)",
@@ -1961,6 +1956,11 @@
    "genre": "actu",
    "resume": "GEOVANY QUENDA POURRAIT ÊTRE PRÊTÉ À STRASBOURG CET HIVER (L'Équipe)",
    "t": 1798473707
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Palmeiras entre dans la course pour recruter David Neres (Sky Sport)",
+   "t": 1798475488
   }
  ],
  "matchs": {
@@ -2838,6 +2838,11 @@
    "resume": "GEOVANY QUENDA POURRAIT ÊTRE PRÊTÉ À STRASBOURG CET HIVER (L'Équipe)",
    "sujet": "Geovany Quenda",
    "t": 1798473707
+  },
+  {
+   "resume": "Le Palmeiras entre dans la course pour recruter David Neres (Sky Sport)",
+   "sujet": "David Neres",
+   "t": 1798475488
   }
  ],
  "programme_jour": "2026-12-28",
