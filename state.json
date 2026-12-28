@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798491459.5729373,
+ "dernier_appel_direct": 1798491774.7303524,
  "dernier_passage_actus": 1798491507.6394403,
  "evenements_vus": {
   "401878735": [
@@ -1544,7 +1544,9 @@
    "Goal|Normal Goal|68|None|141692|12215",
    "Goal|Own Goal|85|None|297764|12215"
   ],
-  "401885352": [],
+  "401885352": [
+   "Goal|Normal Goal|12|None|364815|437"
+  ],
   "401885354": [
    "Chance|Post|3|None|300872|",
    "Chance|Big Miss|24|None|303808|",
@@ -1559,11 +1561,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Lula tacle la sélection du Brésil et cite Mbappé (RMC Sport)",
-   "t": 1798381499
-  },
   {
    "genre": "actu",
    "resume": "Rennes devra débourser 8 millions d euros pour Boulaye Dia (DailyMercato)",
@@ -1958,6 +1955,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Gil Vicente-Arouca",
    "t": 1798490440
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Samu Aghehowa fait trembler les filets (12') ! FC Porto-C.D. Nacional",
+   "t": 1798491729
   }
  ],
  "matchs": {
