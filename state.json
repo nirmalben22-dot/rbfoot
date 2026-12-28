@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "6175960dd67e5132",
-  "4e828fdf0048b117",
-  "8f9c902f7cb612bf",
-  "e7a5e3ca588d75f3",
-  "e6d29e54d0052944",
-  "0929381a15febd44",
-  "b34f7f34c5940adc",
   "a088a0804997b9e6",
   "4fb21f8b65afd903",
   "a07782d9addd6ed2",
@@ -1500,12 +1493,19 @@
   "75beb0c0b70b74e9",
   "ca9a3c27635f7de9",
   "443c0849e12accad",
-  "4f1fb9227298633a"
+  "4f1fb9227298633a",
+  "dcafc5d50eb1207a",
+  "e5731ad9f0df3733",
+  "da31f5ca3e948c24",
+  "a02b2098ad487d50",
+  "b24dac8d1cb2c433",
+  "da5a3469341e1a9d",
+  "8d5c9d55fa7aaaf7"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 24
+   "n": 25
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798484519.7916777,
- "dernier_passage_actus": 1798484298.75578,
+ "dernier_appel_direct": 1798484679.1490805,
+ "dernier_passage_actus": 1798484812.7687957,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1560,11 +1560,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Sone Aluko premier entraîneur africain de l'histoire en Premier League (L'Équipe)",
-   "t": 1798372935
-  },
   {
    "genre": "actu",
    "resume": "Simone Inzaghi opéré d urgence en Arabie Saoudite (Foot Mercato)",
@@ -1959,6 +1954,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Alfonso Trezza fait trembler les filets (13') ! Gil Vicente-Arouca",
    "t": 1798484474
+  },
+  {
+   "genre": "actu",
+   "resume": "Droits TV de la Ligue 1 : Disney+ reste en embuscade (Foot Mercato)",
+   "t": 1798484818
   }
  ],
  "matchs": {
@@ -2869,6 +2869,11 @@
    "resume": "Joško Gvardiol annoncé comme le grand renfort defensif du FC Barcelone (Blaugranas.fr)",
    "sujet": "Joško Gvardiol",
    "t": 1798484306
+  },
+  {
+   "resume": "Droits TV de la Ligue 1 : Disney+ reste en embuscade (Foot Mercato)",
+   "sujet": "",
+   "t": 1798484818
   }
  ],
  "programme_jour": "2026-12-28",
