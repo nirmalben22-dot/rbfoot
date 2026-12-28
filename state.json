@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b298a0850c43f7e7",
-  "eaa3e7ba15fd352b",
-  "aefdbfd1c8ddcca3",
-  "f3ac6b6d5bfb2725",
-  "5099a82077aff56c",
-  "006c45e2fa909686",
-  "2eba9f7623411863",
   "16ea59ef6afc1bd9",
   "937beaa5e5c88320",
   "3ed0c96b8d58870e",
@@ -1500,12 +1493,19 @@
   "bd93d29a66f10180",
   "02fbef445dd57c62",
   "6d84138df48ac241",
-  "874e6b18b158f53b"
+  "874e6b18b158f53b",
+  "ca395856a7150642",
+  "e2ad049dcfc36bfb",
+  "e8d89cd4c3003195",
+  "6fd03452426c13f5",
+  "3010add5fdbbfb96",
+  "977ae5280ed62807",
+  "814b62ff74248d0b"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 9
+   "n": 10
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 10
+   "n": 11
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798467404.407561,
+ "dernier_passage_actus": 1798468069.8269415,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1585,11 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Jacob Murphy fait trembler les filets (41') ! Newcastle United-Manchester City",
-   "t": 1798317938
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jérémy Doku fait trembler les filets (44') ! Newcastle United-Manchester City",
@@ -1984,6 +1979,11 @@
    "genre": "actu",
    "resume": "Florentino Pérez — CHELSEA FONCE SUR UNE PEPITE DU REAL MADRID FLORENTINO PEREZ BLOQUE SON DEPART (Madrid-Barcelona)",
    "t": 1798466814
+  },
+  {
+   "genre": "actu",
+   "resume": "MANCHESTER UNITED FERME LA PORTE AU PRÊT DE JOSHUA ZIRKZEE (Sky Sport)",
+   "t": 1798468083
   }
  ],
  "matchs": {
@@ -2871,6 +2871,11 @@
    "resume": "Florentino Pérez — CHELSEA FONCE SUR UNE PEPITE DU REAL MADRID FLORENTINO PEREZ BLOQUE SON DEPART (Madrid-Barcelona)",
    "sujet": "Florentino Pérez",
    "t": 1798466814
+  },
+  {
+   "resume": "MANCHESTER UNITED FERME LA PORTE AU PRÊT DE JOSHUA ZIRKZEE (Sky Sport)",
+   "sujet": "Joshua Zirkzee",
+   "t": 1798468083
   }
  ],
  "programme_jour": "2026-12-28",
