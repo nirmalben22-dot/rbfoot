@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "59bdfb9a1b7274b3",
-  "9186952ba69d3965",
-  "556dccd584008b4f",
-  "b9de6ef17d1b1369",
-  "5058f066b7d421f5",
-  "86e1fbdcaeb57f50",
-  "ad395b9b67a6e74a",
-  "eb02fa5b363b254a",
-  "bf1ed757e103e36d",
   "64991ad6c76c7a4b",
   "81c127de69824f1a",
   "09b2daecb1b9e614",
@@ -1500,12 +1491,21 @@
   "9bffc69351f8e756",
   "342f4d3438710f92",
   "36428cfa7ef5a06f",
-  "7c82b4da56a1335e"
+  "7c82b4da56a1335e",
+  "e4d471789cd11277",
+  "4b2f11185ca03423",
+  "c71705328d7e3c5b",
+  "7d82f747258ffece",
+  "907ab38fe3dae421",
+  "fe5ef75f7023d0bf",
+  "18d049bda1cc5144",
+  "83660992ee6d49ed",
+  "3ab8a7728d3ad458"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 18
+   "n": 19
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798476685.262615,
+ "dernier_passage_actus": 1798477418.546064,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1562,11 +1562,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Denzel Dumfries s'exprime sur sa situation au Real (Voetbal International)",
-   "t": 1798341100
-  },
   {
    "genre": "actu",
    "resume": "La valeur marchande de Luka Modric chute à trois millions d'euros (KarloBag.eu)",
@@ -1961,6 +1956,11 @@
    "genre": "actu",
    "resume": "Jorge Mendes scelle l avenir de Alejandro Balde au FC Barcelone (Sky Sport)",
    "t": 1798476099
+  },
+  {
+   "genre": "actu",
+   "resume": "Luis Enrique — Le PSG rafle tout aux Globe Soccer Awards 2026 (Foot Mercato)",
+   "t": 1798477425
   }
  ],
  "matchs": {
@@ -2848,6 +2848,11 @@
    "resume": "Jorge Mendes scelle l avenir de Alejandro Balde au FC Barcelone (Sky Sport)",
    "sujet": "Alejandro Balde",
    "t": 1798476099
+  },
+  {
+   "resume": "Luis Enrique — Le PSG rafle tout aux Globe Soccer Awards 2026 (Foot Mercato)",
+   "sujet": "Luis Enrique",
+   "t": 1798477425
   }
  ],
  "programme_jour": "2026-12-28",
