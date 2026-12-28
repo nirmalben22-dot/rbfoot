@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798487277.1016257,
+ "dernier_appel_direct": 1798487568.0306773,
  "dernier_passage_actus": 1798487319.3008597,
  "evenements_vus": {
   "401878732": [
@@ -1563,11 +1563,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Coventry City-Chelsea",
-   "t": 1798376744
-  },
   {
    "genre": "actu",
    "resume": "Manchester United s est renseigne sur Mahamadou Nagida de Rennes (Maxifoot)",
@@ -1962,6 +1957,11 @@
    "genre": "actu",
    "resume": "Rayan Cherki s'interroge sur son avenir à Manchester City (L'Équipe)",
    "t": 1798487016
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Maritimo-Braga",
+   "t": 1798487477
   }
  ],
  "matchs": {
@@ -2034,6 +2034,7 @@
    "coup_envoi": 1798480800,
    "envoi_publie": true,
    "espn_slug": "por.1",
+   "fini": true,
    "league_id": 94,
    "suivi": true
   },
