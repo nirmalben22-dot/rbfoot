@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "c2146df112babcb8",
-  "bc37e376e0849ef7",
-  "2438bb9f159e7385",
-  "72a9d29dc00feff3",
-  "99a3bad49dab6995",
-  "556350d5fcc711ab",
-  "93010415b08113fe",
-  "c1ca9a27c8cc4d8d",
-  "d324c1238c6eaf8e",
-  "08154f2c4d96821d",
-  "a59c787db68e7e42",
-  "040527273dcd3b33",
-  "7c6387e7e5043733",
-  "0dc7427b90b24497",
-  "75b87cdaa354452b",
-  "aa34464b1a3b28b6",
-  "7dfc5fdd5354f3d9",
-  "36636c555069ffd5",
-  "1ecfc96e2b0dc9c5",
-  "f5c8813412c146ac",
-  "f382049a06886af0",
-  "7ee844047fd5581d",
-  "bcea46734e8537f6",
-  "5256eb67d1b9a241",
-  "c2778cfe9e623042",
-  "6313211abb037a4e",
-  "88e2f6fa6b6dc92f",
-  "b050d3dbeb70f04f",
-  "d492d74b2f5b48d4",
-  "794b3dba9de28fdb",
-  "a4680e01e37858b0",
-  "ad5c0e00d6ce1915",
-  "913a08946fa2f1d7",
-  "e38152bac5737c40",
-  "0bd1b945afdbbc98",
-  "12e09633e6e9d1ab",
-  "da1b463352620ced",
-  "81e21bc5b5cb5767",
-  "7e94c0c9ee52f943",
-  "2e85d01318aee9bf",
   "f669bbe53c6a5d50",
   "01155d12788006cb",
   "288eb375d2fc35e3",
@@ -1500,12 +1460,52 @@
   "e2fb48d552ebb147",
   "b15f1b604c9a6949",
   "bf50f78c45d8e315",
-  "c039c506a2d5912f"
+  "c039c506a2d5912f",
+  "32ac2f7f1d16c6d9",
+  "1798a921785ccb78",
+  "dad1842596020968",
+  "9ca9ae186e32d229",
+  "9d008180a877b50b",
+  "adc856e899c1b2c0",
+  "871f40d25e597238",
+  "d5b330ee57cf8479",
+  "5699c2f17805b583",
+  "f727cdaaac89e092",
+  "04f40ff22a811453",
+  "018a0721cd81048c",
+  "ea732eb95449652c",
+  "99dd90773fcee17e",
+  "58022af75a74d0f2",
+  "23f7078ce4fa9deb",
+  "a61c442758d5e3d8",
+  "d86a071211e7c210",
+  "ec17b2f6ad5cf10a",
+  "44169e02eba4c4e7",
+  "e479b2eb7601f72a",
+  "6af1bc438168eac2",
+  "29b7d32b7e8fb9a9",
+  "16f0a1c1bdc117cf",
+  "08d6c2648a619e8d",
+  "7ee303a5a2e01729",
+  "613d3228f493199a",
+  "566c9b17036a2661",
+  "2e616128601ae0fd",
+  "9f1b0bd4f00c3a2c",
+  "b810b8b47b1cd98d",
+  "0d945b49009b9f7b",
+  "3ad53c4e28e7ec2a",
+  "ef72920e0289fbf6",
+  "3e2a144936751e14",
+  "e2c2e3e1d9a05ab4",
+  "880447fa33f1ff0b",
+  "6595bd9f633a41a6",
+  "ac010f41f7fc3cc1",
+  "c2b602618bc3dbee"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 6
+   "n": 7
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 7
+   "n": 8
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798459393.691488,
+ "dernier_passage_actus": 1798459907.1384676,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1590,11 +1590,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Newcastle United-Manchester City",
-   "t": 1798311940
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Hull City-Liverpool",
@@ -1989,6 +1984,11 @@
    "genre": "actu",
    "resume": "Accueil totalement fou pour Victor Osimhen au Nigeria (Foot Mercato)",
    "t": 1798459418
+  },
+  {
+   "genre": "actu",
+   "resume": "Adrien Rabiot — Véronique Rabiot fait patienter l AC Milan pour la prolongation (Foot Mercato)",
+   "t": 1798459922
   }
  ],
  "matchs": {
@@ -2872,6 +2872,11 @@
    "resume": "Accueil totalement fou pour Victor Osimhen au Nigeria (Foot Mercato)",
    "sujet": "Victor Osimhen",
    "t": 1798459418
+  },
+  {
+   "resume": "Adrien Rabiot — Véronique Rabiot fait patienter l AC Milan pour la prolongation (Foot Mercato)",
+   "sujet": "Adrien Rabiot",
+   "t": 1798459922
   }
  ],
  "programme_jour": "2026-12-28",
