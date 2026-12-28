@@ -1517,7 +1517,7 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 4
+   "n": 5
   }
  },
  "dernier_appel_direct": 1798404931.495053,
@@ -1590,11 +1590,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Alexis Mac Allister fait trembler les filets (45+1') ! Hull City-Liverpool",
-   "t": 1798309024
-  },
   {
    "genre": "actu",
    "resume": "Le Barça et Seville se disputent le jeune talent Ilyas Hidaoui (Foot-Africa.com)",
@@ -1989,6 +1984,11 @@
    "genre": "actu",
    "resume": "Lucas Chevalier dans le viseur du RC Strasbourg cet hiver (Sport.fr)",
    "t": 1798427486
+  },
+  {
+   "genre": "direct",
+   "resume": "Programme du jour (3 affiches)",
+   "t": 1798448458
   }
  ],
  "matchs": {
@@ -2866,6 +2866,6 @@
  ],
  "programme_jour": "2026-12-28",
  "programme_maj": 1798437649.4817214,
- "programme_publie_jour": "2026-12-27",
+ "programme_publie_jour": "2026-12-28",
  "programme_source": "espn"
 }
