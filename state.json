@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "4fec9496acc560d0",
-  "d902f4a69bff3591",
-  "d6a3b556d59dcf83",
-  "5a6d9855000e02fb",
-  "22f028c2effb0dc8",
-  "a1c37d09bb54da22",
   "04da07aa8a511f83",
   "9242d3a26f3a2cda",
   "31f1c1281aeb51cd",
@@ -1500,7 +1494,13 @@
   "fd13dd59dc2ea83e",
   "c2029e17e73f602f",
   "978fb43454a332d6",
-  "fe59789c1c5fce1d"
+  "fe59789c1c5fce1d",
+  "8ce047e111740b66",
+  "9fc0918b9e22c7cd",
+  "d9d72451cddb297c",
+  "0cac1299feeaa26e",
+  "da47959e6eaf8193",
+  "50999f0be708344c"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798490262.1285982,
- "dernier_passage_actus": 1798490051.6954124,
+ "dernier_appel_direct": 1798490429.9544075,
+ "dernier_passage_actus": 1798490568.5321949,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1558,11 +1558,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Pochettino fait une mise au point cash sur Marcus Rashford (Foot Mercato)",
-   "t": 1798380889
-  },
   {
    "genre": "actu",
    "resume": "Lula tacle la sélection du Brésil et cite Mbappé (RMC Sport)",
@@ -1957,6 +1952,11 @@
    "genre": "actu",
    "resume": "Chelsea et Liverpool s interessent a Alvaro Carreras (BBC Sport)",
    "t": 1798489451
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Gil Vicente-Arouca",
+   "t": 1798490440
   }
  ],
  "matchs": {
@@ -2027,6 +2027,7 @@
    "coup_envoi": 1798483500,
    "envoi_publie": true,
    "espn_slug": "por.1",
+   "fini": true,
    "league_id": 94,
    "suivi": true
   }
