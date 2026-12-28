@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "9d90f3aceb1f6e15",
-  "c0e79a862a7b93fc",
-  "06d6a6e713ea625a",
-  "756d5429baad6a46",
-  "00e7ace507ea575e",
-  "809aedbb42b0e782",
   "214b4cf7102afca9",
   "7abc5276a3c9ec23",
   "5dcfef24cd6e2940",
@@ -1500,12 +1494,18 @@
   "89a2f8d6a201b44f",
   "236762eb6cb54251",
   "9f084e8c9756934a",
-  "09bbd1da785a647c"
+  "09bbd1da785a647c",
+  "98193dbdca020ce4",
+  "fffeeedfb5a7231f",
+  "a79a30aca14228ee",
+  "5da3552f529044aa",
+  "396e0672b7001a37",
+  "47acd57ea076afbe"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 40
+   "n": 41
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798499168.618631,
+ "dernier_passage_actus": 1798499785.2261403,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Maxima Goffi affole la Premier League après ses débuts étincelants (Foot Mercato)",
-   "t": 1798388063
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Pedro Ferreira fait trembler les filets (43') ! Santa Clara-Estrela",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Mamadou Sarr fait une revelation sur le penalty de Brahim Diaz (RMC Sport)",
    "t": 1798499174
+  },
+  {
+   "genre": "actu",
+   "resume": "Duda Sampaio quitte le Corinthians et signe un record historique (Record)",
+   "t": 1798499796
   }
  ],
  "matchs": {
@@ -2947,6 +2947,11 @@
    "resume": "Mamadou Sarr fait une revelation sur le penalty de Brahim Diaz (RMC Sport)",
    "sujet": "Mamadou Sarr",
    "t": 1798499174
+  },
+  {
+   "resume": "Duda Sampaio quitte le Corinthians et signe un record historique (Record)",
+   "sujet": "Duda Sampaio",
+   "t": 1798499796
   }
  ],
  "programme_jour": "2026-12-28",
