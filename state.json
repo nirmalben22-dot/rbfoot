@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "117db5cd3da46251",
-  "bd4eb8b238d85bf3",
-  "b97887890e2506fa",
-  "5b0474415c952151",
-  "264c9b42dc001830",
-  "57b29f193de6a9cb",
-  "d5b66c4b212ff4a5",
-  "3e4702cb7c92ccd6",
-  "f13e6c68b331c9fb",
   "c5bc1cc86318203b",
   "8408571b33bbc04a",
   "8efad432740ab989",
@@ -1500,12 +1491,21 @@
   "a443ea4add4b6a9f",
   "99c5dd25dfa03c89",
   "5bd9854a8cd79ae8",
-  "2f68027f182d49fd"
+  "2f68027f182d49fd",
+  "f833f4b22e08bf00",
+  "3e8fa4f501dfee70",
+  "c7606f486d0442ef",
+  "29415daf65892ca5",
+  "0787b2f8efa095f6",
+  "377b95b15b77b734",
+  "60236e52242939ec",
+  "6f28659973361c25",
+  "ab0f53641e417947"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 19
+   "n": 20
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798479075.0250235,
+ "dernier_passage_actus": 1798479763.4872494,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1553,11 +1553,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "La valeur marchande de Luka Modric chute à trois millions d'euros (KarloBag.eu)",
-   "t": 1798345884
-  },
   {
    "genre": "actu",
    "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Voetbal International)",
@@ -1952,6 +1947,11 @@
    "genre": "actu",
    "resume": "Luis Enrique — Le PSG rafle tout aux Globe Soccer Awards 2026 (Foot Mercato)",
    "t": 1798477425
+  },
+  {
+   "genre": "actu",
+   "resume": "Formose Mendy vers un départ du FC Lorient cet hiver (Foot-Africa.com)",
+   "t": 1798479770
   }
  ],
  "matchs": {
@@ -2833,6 +2833,11 @@
    "resume": "Luis Enrique — Le PSG rafle tout aux Globe Soccer Awards 2026 (Foot Mercato)",
    "sujet": "Luis Enrique",
    "t": 1798477425
+  },
+  {
+   "resume": "Formose Mendy vers un départ du FC Lorient cet hiver (Foot-Africa.com)",
+   "sujet": "Formose Mendy",
+   "t": 1798479770
   }
  ],
  "programme_jour": "2026-12-28",
