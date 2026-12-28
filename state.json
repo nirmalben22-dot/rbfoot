@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b110d5c4a5851b51",
-  "bbfad27a46297cf2",
-  "d34df62369836bc7",
-  "7539fdae4b06bc85",
-  "41e4de0a7954b4d3",
-  "b0dbb24c69e51850",
-  "cb605f4cbc47b20e",
-  "80bdb945e43c9ed3",
-  "770ed07f3023aa26",
-  "626fab13460e8f47",
-  "a275b098a4cc5a25",
   "e7dc849f8dfc2b37",
   "6ba05599900b1dda",
   "88348c122ed48d27",
@@ -1500,12 +1489,23 @@
   "df9e2406ab070afa",
   "8d2cc449d49d7314",
   "ff9be1246a4e708d",
-  "e9113e63900cef88"
+  "e9113e63900cef88",
+  "7b424063e612976e",
+  "ffa2f10fb6d2ed7f",
+  "e0d39c059028de93",
+  "a9838779a41b0eb9",
+  "8628e9a0ed582430",
+  "a954f5a8a8ccb5ce",
+  "2ea1c2934a702107",
+  "a30d5de673282ae8",
+  "f68cd31668925265",
+  "009f64424eb65aca",
+  "4992d682d36fd877"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 17
+   "n": 18
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798475478.0502455,
+ "dernier_passage_actus": 1798476090.6261897,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1562,11 +1562,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Marcus Rashford donne son feu vert pour rejoindre le Bayern Munich (Maxifoot)",
-   "t": 1798340497
-  },
   {
    "genre": "actu",
    "resume": "Denzel Dumfries s'exprime sur sa situation au Real (Voetbal International)",
@@ -1961,6 +1956,11 @@
    "genre": "actu",
    "resume": "Le Palmeiras entre dans la course pour recruter David Neres (Sky Sport)",
    "t": 1798475488
+  },
+  {
+   "genre": "actu",
+   "resume": "Jorge Mendes scelle l avenir de Alejandro Balde au FC Barcelone (Sky Sport)",
+   "t": 1798476099
   }
  ],
  "matchs": {
@@ -2843,6 +2843,11 @@
    "resume": "Le Palmeiras entre dans la course pour recruter David Neres (Sky Sport)",
    "sujet": "David Neres",
    "t": 1798475488
+  },
+  {
+   "resume": "Jorge Mendes scelle l avenir de Alejandro Balde au FC Barcelone (Sky Sport)",
+   "sujet": "Alejandro Balde",
+   "t": 1798476099
   }
  ],
  "programme_jour": "2026-12-28",
