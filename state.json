@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f1f586c0f6bd2720",
-  "67cd2c14a4efd20e",
-  "88df9f4a8191cddb",
-  "4ebc752c9b716e1f",
   "e8c6a03d0a383409",
   "4f7aef3f6385e3db",
   "9faadcc40ff87c6e",
@@ -1500,12 +1496,16 @@
   "96ec5768b6f33dd1",
   "f11c167034a5a837",
   "1d56cf8d8e163372",
-  "f72a89c61811c65f"
+  "f72a89c61811c65f",
+  "5dac96c8334a277d",
+  "14794204177ec5fa",
+  "f43b467dd385f9eb",
+  "ca874decdbb853f3"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 25
+   "n": 26
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798485478.5944114,
- "dernier_passage_actus": 1798485303.6006987,
+ "dernier_appel_direct": 1798485775.8955991,
+ "dernier_passage_actus": 1798485884.0431857,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1563,11 +1563,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "L AC Milan et l Atletico de Madrid ciblent Gonçalo Oliveira (Foot Mercato)",
-   "t": 1798374711
-  },
   {
    "genre": "actu",
    "resume": "Chelsea a tranché pour la vente de Malo Gusto cet hiver (Football365)",
@@ -1962,6 +1957,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Andreas Lausen fait trembler les filets (29') ! Gil Vicente-Arouca",
    "t": 1798485388
+  },
+  {
+   "genre": "actu",
+   "resume": "Manchester United prêt à vendre Amad Diallo au PSG (Foot Mercato)",
+   "t": 1798485891
   }
  ],
  "matchs": {
@@ -2877,6 +2877,11 @@
    "resume": "Droits TV de la Ligue 1 : Disney+ reste en embuscade (Foot Mercato)",
    "sujet": "",
    "t": 1798484818
+  },
+  {
+   "resume": "Manchester United prêt à vendre Amad Diallo au PSG (Foot Mercato)",
+   "sujet": "Amad Diallo",
+   "t": 1798485891
   }
  ],
  "programme_jour": "2026-12-28",
