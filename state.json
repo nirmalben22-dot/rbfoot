@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b221702c941f3874",
-  "d8a6ed65aa0ddd41",
-  "2c69ffdbfc60f405",
-  "7efb4160727fc20c",
-  "4b11ed311e85af27",
-  "de35cebe7577a3af",
-  "88d9a963f716e454",
-  "d31c2bec8a78f288",
-  "95e5383a0ed631c2",
-  "da792a9915fbd5e9",
-  "48c78626e5830384",
-  "56c98b47e39efb66",
-  "3103e9e1e19a83cb",
-  "e18cba88a11845ab",
-  "1d8179a21f4c8c1a",
-  "9384251b4ecd2cd9",
-  "67d725667de253b1",
-  "8e5037ba25ce2185",
-  "552682631acfbded",
-  "b69fee6375b36e97",
-  "2a557c73ea6c7556",
-  "7a324ea0d657407f",
-  "cb1de6d41ecdfac2",
-  "ff74c949c6a08216",
-  "2e36a071bd4bd89f",
-  "515010ebb33fdaee",
-  "669201e4fb04a215",
-  "a83b958139ac43ae",
-  "acfcd040d0419697",
-  "5b2959d0a4ac361f",
-  "cda648568044ee03",
-  "7ddf9e2810ec855a",
-  "f482f14e78e499e1",
-  "f54e211b2c1a0baf",
-  "656786fa9afd454b",
-  "bf4b001a94174f86",
-  "2122441c5080ff63",
-  "ac7e6362eb0798f0",
-  "c07cdea68447c698",
-  "7a2d844b890e8fad",
   "296609c754be888c",
   "2c6809342b4946c7",
   "7e92062e5c9ba99b",
@@ -1500,12 +1460,52 @@
   "702f8f6180942bc9",
   "258545ca5d9a2c19",
   "8d4f687d8d6fa983",
-  "3c12fbe7a7c2ee0c"
+  "3c12fbe7a7c2ee0c",
+  "ea5db59d3750143a",
+  "43f96516ffe08c69",
+  "c408c869652c2a00",
+  "29de28600669de78",
+  "588ce77f8967db40",
+  "db4275f8d5211257",
+  "010f70910ca17920",
+  "12300f4ec383c07a",
+  "52d53fafd508bb21",
+  "f6a0bf25e4db682b",
+  "a32ff88b416b61c7",
+  "6f16475f300811ce",
+  "0b6512f8ff456835",
+  "aa4cfed62937f074",
+  "3dbef2a1e3cfac2e",
+  "4b2740e90c78bfec",
+  "7462a3a73c5df4c1",
+  "f53a27d9b80b7790",
+  "8c410596e96e12dd",
+  "5f32658c3145cf76",
+  "0f103cb09464d8bd",
+  "5aa62791045243a3",
+  "70f18f8f00c17b0d",
+  "82d294ee828e8769",
+  "1b0b35b5db67f995",
+  "c5b53baf36177e28",
+  "226a9e0c91feee44",
+  "9840326a6cf7d39b",
+  "671be3c2a57942d2",
+  "8342f69eeb785bd6",
+  "48c665fcd74f105e",
+  "2699097a321a8d44",
+  "d8cbfc60dd578229",
+  "b6b959b3bbe565d8",
+  "6b3a4d0dd9bdc035",
+  "e50bb89fd0ce2d4f",
+  "338e0b425f1bc905",
+  "37906d82ad038cd6",
+  "da6eee52b07f4677",
+  "c316ae7a96bb01fe"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 7
+   "n": 8
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 8
+   "n": 9
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798460475.5308843,
+ "dernier_passage_actus": 1798461134.0769725,
  "evenements_vus": {
   "401878731": [
    "Goal|Normal Goal|12|None|194450|367",
@@ -1562,11 +1562,6 @@
    "Goal|Normal Goal|62|None|284960|363",
    "Goal|Normal Goal|76|None|246954|388"
   ],
-  "401878737": [
-   "Goal|Normal Goal|16|None|308524|362",
-   "Goal|Own Goal|28|None|30116|362",
-   "Chance|Post|66|None|281125|"
-  ],
   "401879195": [
    "Goal|Normal Goal|47|None|193297|360",
    "Goal|Normal Goal|51|None|230945|360"
@@ -1590,11 +1585,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Hull City-Liverpool",
-   "t": 1798313133
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Erling Haaland fait trembler les filets (17') ! Newcastle United-Manchester City",
@@ -1989,6 +1979,11 @@
    "genre": "actu",
    "resume": "Adrien Rabiot — Véronique Rabiot fait patienter l AC Milan pour la prolongation (Foot Mercato)",
    "t": 1798459922
+  },
+  {
+   "genre": "actu",
+   "resume": "Barcelone reve de Erling Haaland et inquiete le Real Madrid (Foot Mercato)",
+   "t": 1798461149
   }
  ],
  "matchs": {
@@ -2059,17 +2054,6 @@
    "fini": true,
    "league_id": 39,
    "masterclass_publiee": true,
-   "suivi": true
-  },
-  "401878737": {
-   "affiche": "Aston Villa - Leeds United",
-   "competition": "Premier League",
-   "coup_envoi": 1798288200,
-   "envoi_publie": true,
-   "espn_slug": "eng.1",
-   "fini": true,
-   "league_id": 39,
-   "occasions_publiees": 1,
    "suivi": true
   },
   "401879195": {
@@ -2877,6 +2861,11 @@
    "resume": "Adrien Rabiot — Véronique Rabiot fait patienter l AC Milan pour la prolongation (Foot Mercato)",
    "sujet": "Adrien Rabiot",
    "t": 1798459922
+  },
+  {
+   "resume": "Barcelone reve de Erling Haaland et inquiete le Real Madrid (Foot Mercato)",
+   "sujet": "Erling Haaland",
+   "t": 1798461149
   }
  ],
  "programme_jour": "2026-12-28",
