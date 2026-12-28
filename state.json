@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798490861.6466045,
+ "dernier_appel_direct": 1798491161.529578,
  "dernier_passage_actus": 1798490936.288535,
  "evenements_vus": {
   "401878735": [
@@ -2009,8 +2009,10 @@
    "affiche": "FC Porto - C.D. Nacional",
    "competition": "Liga Portugal",
    "coup_envoi": 1798490700,
+   "envoi_publie": true,
    "espn_slug": "por.1",
-   "league_id": 94
+   "league_id": 94,
+   "suivi": true
   },
   "401885354": {
    "affiche": "Maritimo - Braga",
