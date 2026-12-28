@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1a37ba4877d92b22",
-  "dc62362926745a82",
-  "287fe95d8ac29032",
-  "f963f470438f5826",
-  "51c22c89726872e5",
-  "e3e0f54738db75db",
-  "43eb982e0a5a42b0",
-  "c589db702649e3f8",
-  "bf3fdbee339dcf6b",
-  "64196ad235966de5",
   "3e0bd66b800c8cbd",
   "da12f2a5368791f9",
   "38cc414e44f007e6",
@@ -1500,12 +1490,22 @@
   "3a7f4f4bc3a6c0f5",
   "5ea17fe50e85d087",
   "4d458722986dcef2",
-  "7c575f781a5652dc"
+  "7c575f781a5652dc",
+  "b1ce939db7cc3ad1",
+  "4547037dafd008b5",
+  "bfa1eb3e9cf7a72c",
+  "43189ceea51e2124",
+  "119f7cfd75e40973",
+  "19dfb5fa4a6cc1b7",
+  "5b16f6ebf52ed842",
+  "cc8fa41f2aad7354",
+  "9b3d6089dad21455",
+  "72c589582d93d629"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 27
+   "n": 28
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798486662.266847,
- "dernier_passage_actus": 1798486466.5769205,
+ "dernier_appel_direct": 1798486963.053674,
+ "dernier_passage_actus": 1798487006.36853,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1563,11 +1563,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Emerse Faé tout proche de s engager au MC Alger (Foot-Africa.com)",
-   "t": 1798376516
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Coventry City-Chelsea",
@@ -1962,6 +1957,11 @@
    "genre": "actu",
    "resume": "Le Stade de Reims s'intéresse au milieu de terrain d'Arsenal Ife Ibrahim (Get French Football News)",
    "t": 1798486474
+  },
+  {
+   "genre": "actu",
+   "resume": "Rayan Cherki s'interroge sur son avenir à Manchester City (L'Équipe)",
+   "t": 1798487016
   }
  ],
  "matchs": {
@@ -2887,6 +2887,11 @@
    "resume": "Le Stade de Reims s'intéresse au milieu de terrain d'Arsenal Ife Ibrahim (Get French Football News)",
    "sujet": "Ife Ibrahim",
    "t": 1798486474
+  },
+  {
+   "resume": "Rayan Cherki s'interroge sur son avenir à Manchester City (L'Équipe)",
+   "sujet": "Rayan Cherki",
+   "t": 1798487016
   }
  ],
  "programme_jour": "2026-12-28",
