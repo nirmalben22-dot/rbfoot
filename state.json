@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798484255.0971413,
+ "dernier_appel_direct": 1798484519.7916777,
  "dernier_passage_actus": 1798484298.75578,
  "evenements_vus": {
   "401878732": [
@@ -1555,14 +1555,11 @@
    "Chance|Post|3|None|300872|",
    "Chance|Big Miss|24|None|303808|"
   ],
-  "401885355": []
+  "401885355": [
+   "Goal|Normal Goal|13|None|284853|15784"
+  ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le PSG prêt à débourser 80 millions d'euros pour Kenan Yildiz (Get French Football News)",
-   "t": 1798372922
-  },
   {
    "genre": "actu",
    "resume": "Sone Aluko premier entraîneur africain de l'histoire en Premier League (L'Équipe)",
@@ -1957,6 +1954,11 @@
    "genre": "actu",
    "resume": "Joško Gvardiol annoncé comme le grand renfort defensif du FC Barcelone (Blaugranas.fr)",
    "t": 1798484306
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Alfonso Trezza fait trembler les filets (13') ! Gil Vicente-Arouca",
+   "t": 1798484474
   }
  ],
  "matchs": {
