@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "55d7a625bf3287fc",
-  "878753c82d66eef0",
-  "caca50aa743c92c7",
-  "17d7769a9573c6a9",
-  "7b4a904d302b0b8a",
-  "e4eabdbdbd049e4d",
   "1c75b7e820c01e13",
   "db65453d87374508",
   "49682e977815060b",
@@ -1500,12 +1494,18 @@
   "ecf3c0d5a47b75f4",
   "d14358255458a1d0",
   "08255df6ed5ead82",
-  "7c2e6375db79af6f"
+  "7c2e6375db79af6f",
+  "8cb1e2286dbe7057",
+  "02305e072e96965c",
+  "ad80d30cef0a3e48",
+  "8167f1560c0152fd",
+  "8a3cae84011a2d6f",
+  "f0441bc8c1a23e82"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 12
+   "n": 14
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-28",
-   "n": 13
+   "n": 15
   }
  },
  "dernier_appel_direct": 1798404931.495053,
- "dernier_passage_actus": 1798469955.3621085,
+ "dernier_passage_actus": 1798470448.9777572,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1562,16 +1562,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Masterclass Erling Haaland (Manchester City-Newcastle United)",
-   "t": 1798322445
-  },
-  {
-   "genre": "actu",
-   "resume": "Le terrible bilan de Gianluigi Donnarumma avec Manchester City et sa sélection (L'Équipe)",
-   "t": 1798329693
-  },
   {
    "genre": "actu",
    "resume": "Rayan Ait-Nouri — La Juventus envisage une opération concrète pour Ait-Nouri cet hiver (Sky Sport)",
@@ -1961,6 +1951,16 @@
    "genre": "actu",
    "resume": "Luis Henrique vers un retour surprenant en Ligue 1 (Foot Sur 7)",
    "t": 1798469972
+  },
+  {
+   "genre": "actu",
+   "resume": "Artem Dovbyk convoité en Espagne et en Italie (Sky Sport)",
+   "t": 1798470462
+  },
+  {
+   "genre": "actu",
+   "resume": "La date d attribution de la CAN 2028 connue (Foot-Africa.com)",
+   "t": 1798470472
   }
  ],
  "matchs": {
@@ -2818,6 +2818,16 @@
    "resume": "Luis Henrique vers un retour surprenant en Ligue 1 (Foot Sur 7)",
    "sujet": "Luis Henrique",
    "t": 1798469972
+  },
+  {
+   "resume": "Artem Dovbyk convoité en Espagne et en Italie (Sky Sport)",
+   "sujet": "Artem Dovbyk",
+   "t": 1798470462
+  },
+  {
+   "resume": "La date d attribution de la CAN 2028 connue (Foot-Africa.com)",
+   "sujet": "",
+   "t": 1798470472
   }
  ],
  "programme_jour": "2026-12-28",
