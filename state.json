@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "25a7790b65e7cf76",
-  "fadf72a6774bda2e",
-  "693a298e5cc94d98",
-  "c4267723a1d83548",
-  "1438ed315173a734",
-  "8d6477bee5c53f62",
-  "5c00beee163fe8a2",
-  "152232c95f9b1efe",
-  "4f1051abb5621d48",
-  "e233bf1941ef9a99",
-  "29f9663c61ffc420",
   "de0d37ec45dfd128",
   "630584a009c007be",
   "e6d7afe27cf3a9bd",
@@ -1500,12 +1489,23 @@
   "4cdc37e7d2fa7947",
   "6e2d969a69dd66b1",
   "ac219732228e5f7f",
-  "4743ae2666e3266a"
+  "4743ae2666e3266a",
+  "6d013874575a32ee",
+  "ffb0898c701e2a22",
+  "ab09833e511a04b1",
+  "b8c4c661418aa37d",
+  "93a13079d3a99a73",
+  "af28e52d1bb5240f",
+  "c1c0c2f805900ae1",
+  "c2ec114f890a7e88",
+  "75ecefcf78f57724",
+  "a56c8238cf46a20f",
+  "65bfea5311027447"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 33
+   "n": 35
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798495371.979652,
- "dernier_passage_actus": 1798495129.50184,
+ "dernier_appel_direct": 1798495663.0970805,
+ "dernier_passage_actus": 1798495710.875676,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,16 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "NABIL BENTALEB LE REVENANT QUI ILLUMINE LE LOSC (Get French Football News)",
-   "t": 1798384467
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (56') ! Coventry City-Chelsea",
-   "t": 1798384531
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (62') ! Coventry City-Chelsea",
@@ -1964,6 +1954,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jan Bednarek fait trembler les filets (49') ! FC Porto-C.D. Nacional",
    "t": 1798494951
+  },
+  {
+   "genre": "actu",
+   "resume": "Le PSG fonce sur Kenan Yildiz avec une offre majeure (Foot Mercato)",
+   "t": 1798495717
+  },
+  {
+   "genre": "actu",
+   "resume": "Les U13 du PSG éliminent le Barça et chambrent (RMC Sport)",
+   "t": 1798495724
   }
  ],
  "matchs": {
@@ -2911,6 +2911,16 @@
    "resume": "Wesley Fofana refuse de s excuser et pourrait quitter Chelsea (L'Équipe)",
    "sujet": "Wesley Fofana",
    "t": 1798492810
+  },
+  {
+   "resume": "Le PSG fonce sur Kenan Yildiz avec une offre majeure (Foot Mercato)",
+   "sujet": "Kenan Yildiz",
+   "t": 1798495717
+  },
+  {
+   "resume": "Les U13 du PSG éliminent le Barça et chambrent (RMC Sport)",
+   "sujet": "",
+   "t": 1798495724
   }
  ],
  "programme_jour": "2026-12-28",
