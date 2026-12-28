@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "8b4665aa33bf2575",
-  "d0a0e03e22fa9375",
-  "7971e27708398580",
-  "b9d867b1ebb3ee0a",
-  "88056869e91e5cbd",
   "e539f653e51a90a3",
   "1b26b80b66bcf1e0",
   "44ba2c60f246150d",
@@ -1500,12 +1495,17 @@
   "8d538a483162cf7a",
   "22456bb084b72f9f",
   "97dabd9619cfac0a",
-  "ecea1452ab40657a"
+  "ecea1452ab40657a",
+  "158bc9febae34b6f",
+  "b2e2dcb3ef0242b0",
+  "1f937e2b8ed46d58",
+  "3c62478d2675e4e5",
+  "73290d39b872000f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 36
+   "n": 37
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798496571.703186,
- "dernier_passage_actus": 1798496304.8873913,
+ "dernier_appel_direct": 1798496860.0575008,
+ "dernier_passage_actus": 1798496993.1641111,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Manchester United-Nottingham Forest",
-   "t": 1798385745
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Ephron Mason-Clark fait trembler les filets (76') ! Coventry City-Chelsea",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Chelsea pourrait pousser Wesley Fofana vers la sortie cet hiver (Get French Football News)",
    "t": 1798496312
+  },
+  {
+   "genre": "actu",
+   "resume": "Faitout Maouassa mis a l essai par Angers en Ligue 1 (L'Équipe)",
+   "t": 1798497001
   }
  ],
  "matchs": {
@@ -2926,6 +2926,11 @@
    "resume": "Chelsea pourrait pousser Wesley Fofana vers la sortie cet hiver (Get French Football News)",
    "sujet": "Wesley Fofana",
    "t": 1798496312
+  },
+  {
+   "resume": "Faitout Maouassa mis a l essai par Angers en Ligue 1 (L'Équipe)",
+   "sujet": "Faitout Maouassa",
+   "t": 1798497001
   }
  ],
  "programme_jour": "2026-12-28",
