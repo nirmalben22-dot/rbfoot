@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "0dd42b51086e53a5",
-  "f42e211d0f26b09f",
-  "e2889f36e4afc219",
-  "1ecf6a3924a618a7",
   "8dab6159cbd42736",
   "5d78e3a0d9d9ae20",
   "e0f4c3dbfac1619d",
@@ -1500,12 +1496,16 @@
   "efd6c2f8a64a3be5",
   "7eabb8d7d1526157",
   "7c20824c6ea7a575",
-  "9b4239ef8737d17b"
+  "9b4239ef8737d17b",
+  "5fda6492710059d4",
+  "791da31e4c2971a1",
+  "db35781d5602440e",
+  "4ba2778174871872"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-28",
-   "n": 22
+   "n": 23
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798483363.4064815,
- "dernier_passage_actus": 1798483406.1971622,
+ "dernier_appel_direct": 1798483683.076291,
+ "dernier_passage_actus": 1798483803.9659293,
  "evenements_vus": {
   "401878732": [
    "Goal|Normal Goal|17|None|253989|382",
@@ -1554,14 +1554,10 @@
   "401885354": [
    "Chance|Post|3|None|300872|",
    "Chance|Big Miss|24|None|303808|"
-  ]
+  ],
+  "401885355": []
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Mikel Arteta — Arsenal choisit de rester à Londres pendant les fêtes de fin d'année (L'Équipe)",
-   "t": 1798350680
-  },
   {
    "genre": "direct",
    "resume": "Programme du jour (4 affiches)",
@@ -1956,6 +1952,11 @@
    "genre": "actu",
    "resume": "Florian Thauvin rejette une offre importante venue de Turquie (Foot Mercato)",
    "t": 1798482814
+  },
+  {
+   "genre": "actu",
+   "resume": "LE DOMICILE DE MARQUINHOS CAMBRIOLÉ DANS LES YVELINES (Foot Mercato)",
+   "t": 1798483811
   }
  ],
  "matchs": {
@@ -2035,8 +2036,10 @@
    "affiche": "Gil Vicente - Arouca",
    "competition": "Liga Portugal",
    "coup_envoi": 1798483500,
+   "envoi_publie": true,
    "espn_slug": "por.1",
-   "league_id": 94
+   "league_id": 94,
+   "suivi": true
   }
  },
  "memoire_actus": [
@@ -2854,6 +2857,11 @@
    "resume": "Florian Thauvin rejette une offre importante venue de Turquie (Foot Mercato)",
    "sujet": "Florian Thauvin",
    "t": 1798482814
+  },
+  {
+   "resume": "LE DOMICILE DE MARQUINHOS CAMBRIOLÉ DANS LES YVELINES (Foot Mercato)",
+   "sujet": "Marquinhos",
+   "t": 1798483811
   }
  ],
  "programme_jour": "2026-12-28",
