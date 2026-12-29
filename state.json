@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "ddc42026d4733da4",
-  "88b898ea11650f32",
-  "321c5dfc888bfa4d",
-  "116aec3b038a6dac",
   "5bf1f5f6c88f9a46",
   "9268e6be7a9a7add",
   "80befbda7eeb7257",
@@ -1500,12 +1496,16 @@
   "2b6894462b850f86",
   "bb4430da52cbc47f",
   "8d9fe9d3e18b437a",
-  "8aa71aafaf9c304f"
+  "8aa71aafaf9c304f",
+  "b5548f9f058fc8e3",
+  "594463e313fd0f6f",
+  "11f0478b511c7669",
+  "185d5ea41d7ed74c"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2026-12-28",
-   "n": 42
+   "jour": "2026-12-29",
+   "n": 1
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1516,12 +1516,12 @@
    "n": 3
   },
   "stories_publiees": {
-   "jour": "2026-12-28",
-   "n": 15
+   "jour": "2026-12-29",
+   "n": 1
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798522873.093205,
+ "dernier_passage_actus": 1798523467.9265826,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Franco Mastantuono — La Fiorentina active des contacts pour l'avenir de Mastantuono (Sky Sport)",
-   "t": 1798389572
-  },
   {
    "genre": "actu",
    "resume": "Rafael Leão — Rafael Leao raconte son echange avec Cristiano Ronaldo (BeFoot)",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Gabri Veiga snobe le derby de Lisbonne pour un anniversaire (Record)",
    "t": 1798502177
+  },
+  {
+   "genre": "actu",
+   "resume": "Le design des futurs maillots de Liverpool fuite sur la toile (Footy Headlines)",
+   "t": 1798523478
   }
  ],
  "matchs": {
@@ -2992,6 +2992,11 @@
    "resume": "Gabri Veiga snobe le derby de Lisbonne pour un anniversaire (Record)",
    "sujet": "Gabri Veiga",
    "t": 1798502177
+  },
+  {
+   "resume": "Le design des futurs maillots de Liverpool fuite sur la toile (Footy Headlines)",
+   "sujet": "",
+   "t": 1798523478
   }
  ],
  "programme_jour": "2026-12-29",
