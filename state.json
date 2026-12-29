@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "313640c76f9e0cd2",
-  "129239a15e32210e",
-  "166404ee34551131",
-  "e99c2164c07bd7c8",
-  "71264e856eec6894",
-  "7e153da0eb5fc9ca",
-  "f4fd43ae30fb7e75",
-  "98d77b58c2d42571",
   "2513150d23f42de9",
   "c0b142a10fcfa6c1",
   "4e663843fa54f9f4",
@@ -1500,12 +1492,20 @@
   "4d184343f220f6f6",
   "6db20e18c3b781fe",
   "83133f017c671324",
-  "1f943174237c0c69"
+  "1f943174237c0c69",
+  "2ae68d52849abea8",
+  "5af6ad04e1633f06",
+  "6c2e62f7dae14774",
+  "6c84e8dc27d8781c",
+  "76430c55ff28baff",
+  "e9ee52267881ba50",
+  "a446ec2a63de9bef",
+  "ec6a8db4c90f5166"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 24
+   "n": 26
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798569672.364433,
+ "dernier_appel_direct": 1798570061.7925053,
+ "dernier_passage_actus": 1798570144.734817,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1546,19 +1546,10 @@
    "Goal|Normal Goal|29|None|3100746|3699",
    "Chance|Big Miss|57|None|400593|",
    "Chance|Big Miss|56|None|400593|"
-  ]
+  ],
+  "401885357": []
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Xabi Alonso exige des excuses publiques de Wesley Fofana (RMC Sport)",
-   "t": 1798416096
-  },
-  {
-   "genre": "actu",
-   "resume": "Amin Chiakha affole l'Europe et talonne Lamine Yamal (Just-InfoDZ)",
-   "t": 1798416112
-  },
   {
    "genre": "actu",
    "resume": "Paulo Duarte démissionne de son poste de sélectionneur de la Guinée (Afrik-Foot)",
@@ -1948,6 +1939,16 @@
    "genre": "actu",
    "resume": "Alessandro Del Piero propose de passer au 10 contre 10 pour dynamiser le football (RMC Sport)",
    "t": 1798569678
+  },
+  {
+   "genre": "actu",
+   "resume": "Kevin De Bruyne pourrait rejoindre le PSG au lieu du PSV (L'Avenir)",
+   "t": 1798570153
+  },
+  {
+   "genre": "actu",
+   "resume": "Christian Kofane — Le Bayer Leverkusen refuse une offre de 60 millions d'euros (Foot-Africa.com)",
+   "t": 1798570160
   }
  ],
  "matchs": {
@@ -2025,8 +2026,10 @@
    "affiche": "Casa Pia - FC Famalicao",
    "competition": "Liga Portugal",
    "coup_envoi": 1798569900,
+   "envoi_publie": true,
    "espn_slug": "por.1",
-   "league_id": 94
+   "league_id": 94,
+   "suivi": true
   }
  },
  "memoire_actus": [
@@ -3064,6 +3067,16 @@
    "resume": "Alessandro Del Piero propose de passer au 10 contre 10 pour dynamiser le football (RMC Sport)",
    "sujet": "Alessandro Del Piero",
    "t": 1798569678
+  },
+  {
+   "resume": "Kevin De Bruyne pourrait rejoindre le PSG au lieu du PSV (L'Avenir)",
+   "sujet": "Kevin De Bruyne",
+   "t": 1798570153
+  },
+  {
+   "resume": "Christian Kofane — Le Bayer Leverkusen refuse une offre de 60 millions d'euros (Foot-Africa.com)",
+   "sujet": "Christian Kofane",
+   "t": 1798570160
   }
  ],
  "programme_jour": "2026-12-29",
