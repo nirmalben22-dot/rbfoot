@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "eaf74ee91dbde762",
-  "1c2155214b375bd1",
-  "3e637702f5d47511",
-  "af07ec0b7317056e",
-  "9434bcfb8a326943",
   "ca5dc595b62f149f",
   "ac9908184356c40c",
   "ca2f56c8ead5a756",
@@ -1500,12 +1495,17 @@
   "f0a2cee17ba2e218",
   "89e7d3fd9c5c78b2",
   "8a5f5a47ebc7b750",
-  "44307691e6adc01c"
+  "44307691e6adc01c",
+  "e2a0b7c044e95b3f",
+  "b83d4f7568f67c73",
+  "1f75126c51de2cd1",
+  "211270f0e5946e56",
+  "b356ae443ec11ea1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 27
+   "n": 28
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,14 +1520,9 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798570658.3148153,
- "dernier_passage_actus": 1798570702.4072876,
+ "dernier_appel_direct": 1798570972.6044443,
+ "dernier_passage_actus": 1798571015.8791573,
  "evenements_vus": {
-  "401878735": [
-   "Goal|Normal Goal|71|None|231182|359",
-   "Chance|Big Miss|74|None|293236|",
-   "Goal|Normal Goal|80|None|231718|384"
-  ],
   "401885352": [
    "Goal|Normal Goal|12|None|364815|437",
    "Goal|Normal Goal|20|None|405951|3472",
@@ -1552,11 +1547,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Programme du jour (3 affiches)",
-   "t": 1798448458
-  },
   {
    "genre": "actu",
    "resume": "Le PSG se renseigne sur Amad Diallo (Foot Mercato)",
@@ -1951,20 +1941,14 @@
    "genre": "actu",
    "resume": "Toulouse passe à l'offensive pour le défenseur tunisien Montassar Talbi (Foot Mercato)",
    "t": 1798570709
+  },
+  {
+   "genre": "actu",
+   "resume": "Memphis Depay au cœur d'une polémique avec le président de Corinthians (Foot Mercato)",
+   "t": 1798571022
   }
  ],
  "matchs": {
-  "401878735": {
-   "affiche": "Crystal Palace - Arsenal",
-   "competition": "Premier League",
-   "compo_publiee": true,
-   "coup_envoi": 1798398000,
-   "envoi_publie": true,
-   "espn_slug": "eng.1",
-   "fini": true,
-   "league_id": 39,
-   "suivi": true
-  },
   "401879186": {
    "affiche": "Tottenham Hotspur - Brighton & Hove Albion",
    "competition": "Premier League",
@@ -3084,6 +3068,11 @@
    "resume": "Toulouse passe à l'offensive pour le défenseur tunisien Montassar Talbi (Foot Mercato)",
    "sujet": "Montassar Talbi",
    "t": 1798570709
+  },
+  {
+   "resume": "Memphis Depay au cœur d'une polémique avec le président de Corinthians (Foot Mercato)",
+   "sujet": "Memphis Depay",
+   "t": 1798571022
   }
  ],
  "programme_jour": "2026-12-29",
