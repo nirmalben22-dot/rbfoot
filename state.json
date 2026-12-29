@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1e43d71d5a0a9585",
-  "a086e1a0909ddb2d",
-  "3852b9313c57cb1f",
-  "c489783b8a4fa999",
-  "77f86a81501352c6",
-  "cb86315e1570578f",
-  "531e02dd412c97ee",
-  "7e648fe6911f8cd0",
-  "7246b13d5951f8e9",
-  "23a12ff02d79cd13",
-  "e437a7bf87a14a18",
   "87909cb94ed83686",
   "1fe5677738f7b348",
   "75d65dd099acf805",
@@ -1500,12 +1489,23 @@
   "986cf07e2a43c0c3",
   "1cca4da0a0bb499e",
   "b1347352322995b2",
-  "45f8b530e6f48d74"
+  "45f8b530e6f48d74",
+  "3d45817286350fb9",
+  "0d4e65b94bebfc58",
+  "8e2b1c24c289dc41",
+  "b46097957cf29b1d",
+  "16fae1a7de7b52a9",
+  "7f152d3f94897b03",
+  "15f381277c77be10",
+  "7293d00dab686c96",
+  "e81d9e0880a0a9e9",
+  "c839c0f547916339",
+  "88dae695404109db"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 7
+   "n": 8
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 8
+   "n": 9
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798551758.8194227,
+ "dernier_passage_actus": 1798552369.474439,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "😱 BUT CONTRE SON CAMP de Luan Patrick (85') ! Santa Clara-Estrela",
-   "t": 1798391824
-  },
   {
    "genre": "actu",
    "resume": "Xabi Alonso exige des excuses à Wesley Fofana (Foot Mercato)",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Wesley Fofana présente ses excuses aux supporters de Chelsea (Sky Sports)",
    "t": 1798551774
+  },
+  {
+   "genre": "actu",
+   "resume": "Amad Diallo donne son accord pour rejoindre le PSG (Foot-Africa.com)",
+   "t": 1798552418
   }
  ],
  "matchs": {
@@ -3027,6 +3027,11 @@
    "resume": "Wesley Fofana présente ses excuses aux supporters de Chelsea (Sky Sports)",
    "sujet": "Wesley Fofana",
    "t": 1798551774
+  },
+  {
+   "resume": "Amad Diallo donne son accord pour rejoindre le PSG (Foot-Africa.com)",
+   "sujet": "Amad Diallo",
+   "t": 1798552418
   }
  ],
  "programme_jour": "2026-12-29",
