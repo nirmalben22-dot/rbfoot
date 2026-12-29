@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798579073.413779,
+ "dernier_appel_direct": 1798579377.120928,
  "dernier_passage_actus": 1798579127.1978521,
  "evenements_vus": {
   "401879186": [
@@ -1571,11 +1571,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Joško Gvardiol annoncé comme le grand renfort defensif du FC Barcelone (Blaugranas.fr)",
-   "t": 1798484306
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Alfonso Trezza fait trembler les filets (13') ! Gil Vicente-Arouca",
@@ -1970,6 +1965,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Anton Stach fait trembler les filets (87') ! Hull City-Leeds United",
    "t": 1798579082
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Tottenham Hotspur-Brighton & Hove Albion",
+   "t": 1798579286
   }
  ],
  "matchs": {
@@ -1980,6 +1980,7 @@
    "coup_envoi": 1798572600,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
