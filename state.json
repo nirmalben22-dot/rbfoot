@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "bc22209b385e6606",
-  "b00187182a92e72d",
-  "5a776bc201ca2075",
-  "da354effa694bd0c",
-  "5d9146a09a7ba2a7",
   "f27af78d7f07a2b5",
   "93ae5cb7d0c0a023",
   "da02a89fb33ceabe",
@@ -1500,12 +1495,17 @@
   "18d36774fd50ff59",
   "f8231f53caec6204",
   "bf5c4f756fa5ccb5",
-  "05d67a6e38a6135a"
+  "05d67a6e38a6135a",
+  "6499925dd00d39b8",
+  "fab53e2c50ebd4ec",
+  "6c2a552a411b0e58",
+  "d6445500276f6491",
+  "d4ab0cfae7ef3e5f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 5
+   "n": 6
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 6
+   "n": 7
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798550474.6262734,
+ "dernier_passage_actus": 1798551201.8245537,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "La Fédération sénégalaise va verser 360 millions pour Sadio Mané (Foot-Africa.com)",
-   "t": 1798391351
-  },
   {
    "genre": "actu",
    "resume": "Manchester United bloque le départ en prêt de Patrick Dorgu (cwibc.co.id)",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Achraf Hakimi sacré meilleur défenseur de l'année aux Globe Soccer Awards (Foot-Africa.com)",
    "t": 1798550489
+  },
+  {
+   "genre": "actu",
+   "resume": "Everton accélère pour s'offrir Roberto Fernandez pour 35 millions d'euros (Foot Mercato)",
+   "t": 1798551213
   }
  ],
  "matchs": {
@@ -3017,6 +3017,11 @@
    "resume": "Achraf Hakimi sacré meilleur défenseur de l'année aux Globe Soccer Awards (Foot-Africa.com)",
    "sujet": "Achraf Hakimi",
    "t": 1798550489
+  },
+  {
+   "resume": "Everton accélère pour s'offrir Roberto Fernandez pour 35 millions d'euros (Foot Mercato)",
+   "sujet": "Roberto Fernandez",
+   "t": 1798551213
   }
  ],
  "programme_jour": "2026-12-29",
