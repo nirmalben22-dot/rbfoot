@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e0a4899ecb09c103",
-  "b5bcaee96fa36c20",
-  "58a03170f9a5e589",
-  "79f452bd5d3c0bce",
-  "0c3ad443538661c1",
-  "6d153594985b6327",
-  "a47c458503bb7584",
   "fbe19bc73fe3487f",
   "a9d97fa0d964e756",
   "91d2f714600c8935",
@@ -1500,12 +1493,19 @@
   "5c90e81de4638bab",
   "469dc73780da050f",
   "c1378cc8a98f8a87",
-  "870644c97c4f7147"
+  "870644c97c4f7147",
+  "222b6fd19199305b",
+  "c004b7b64c733100",
+  "2879b02ba4dd72cd",
+  "0660b3b17fc0b47b",
+  "e39af5a2eb5dc942",
+  "2524c556d58a7d88",
+  "55c2cdefe4b87ca6"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 28
+   "n": 29
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1513,15 +1513,15 @@
   },
   "compos_publiees": {
    "jour": "2026-12-29",
-   "n": 1
+   "n": 2
   },
   "stories_publiees": {
    "jour": "2026-12-29",
    "n": 15
   }
  },
- "dernier_appel_direct": 1798571871.3022223,
- "dernier_passage_actus": 1798571605.6040435,
+ "dernier_appel_direct": 1798572186.7872095,
+ "dernier_passage_actus": 1798572232.8445399,
  "evenements_vus": {
   "401885352": [
    "Goal|Normal Goal|12|None|364815|437",
@@ -1544,20 +1544,11 @@
   ],
   "401885357": [
    "Goal|Normal Goal|4|None|297368|12698",
-   "Goal|Normal Goal|27|None|345624|21581"
+   "Goal|Normal Goal|27|None|345624|21581",
+   "Chance|Crossbar|34|None|367661|"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Accueil totalement fou pour Victor Osimhen au Nigeria (Foot Mercato)",
-   "t": 1798459418
-  },
-  {
-   "genre": "actu",
-   "resume": "Adrien Rabiot — Véronique Rabiot fait patienter l AC Milan pour la prolongation (Foot Mercato)",
-   "t": 1798459922
-  },
   {
    "genre": "actu",
    "resume": "Barcelone reve de Erling Haaland et inquiete le Real Madrid (Foot Mercato)",
@@ -1947,6 +1938,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Mohamed Salah El Boukammiri fait trembler les filets (27') ! Casa Pia-FC Famalicao",
    "t": 1798571736
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Everton-Manchester City",
+   "t": 1798572048
+  },
+  {
+   "genre": "actu",
+   "resume": "Ousmane Dembélé — Benfica est passe a cote d Ousmane Dembele et Eden Hazard (Foot Mercato)",
+   "t": 1798572240
   }
  ],
  "matchs": {
@@ -1968,6 +1969,7 @@
   "401879192": {
    "affiche": "Everton - Manchester City",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798575300,
    "espn_slug": "eng.1",
    "league_id": 39
@@ -3074,6 +3076,11 @@
    "resume": "Memphis Depay au cœur d'une polémique avec le président de Corinthians (Foot Mercato)",
    "sujet": "Memphis Depay",
    "t": 1798571022
+  },
+  {
+   "resume": "Ousmane Dembélé — Benfica est passe a cote d Ousmane Dembele et Eden Hazard (Foot Mercato)",
+   "sujet": "Ousmane Dembélé",
+   "t": 1798572240
   }
  ],
  "programme_jour": "2026-12-29",
