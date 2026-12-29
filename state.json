@@ -1,24 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e68c4af6f5ad8857",
-  "ffa1a5800e403ba0",
-  "2235ff7b2a6c09f6",
-  "167af5bf2cb6ba1a",
-  "6b8bccdef7a030aa",
-  "e7b7fa4fd341110b",
-  "b3c925fa913cc3bb",
-  "4c07c70e061bcb51",
-  "37f8825bfc70083c",
-  "7113cc6e1cdfd56e",
-  "dd48d63c1a969a51",
-  "edd5335de7714604",
-  "0d7e109f83779294",
-  "516283af663dcafe",
-  "9db1e56f3e89084f",
-  "1987b3276a4a1810",
-  "cdf24a1d4a857881",
-  "e4a8ef7e8c89b7bd",
   "8814f0921736a3ac",
   "dc0a2f308b756c05",
   "ae6ee0080e0087b2",
@@ -1500,12 +1482,30 @@
   "b29b616934f8dc15",
   "31e2e8bb1181c9f9",
   "a803171fe33e93a1",
-  "11d7a095febc874f"
+  "11d7a095febc874f",
+  "938faca9a3375ecf",
+  "dd8fc8c72d1d2421",
+  "ebd26366f2d275e0",
+  "7921507fdb6f6dc6",
+  "296480d3175fef8d",
+  "5414612f88f7738c",
+  "d83a8f4c3d461e98",
+  "b7e3c67619e935d9",
+  "4af1594f416de5bc",
+  "08d5a51a6cef40ab",
+  "0ec176dc749d2738",
+  "4971802e1e73b573",
+  "033c3f5c960ff6cf",
+  "251000ae97d0a8a1",
+  "bb11aa69ee64ab55",
+  "1ba7ff317faab5b8",
+  "9eab7498aa74b21a",
+  "caa6034d9d277159"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 9
+   "n": 10
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 10
+   "n": 11
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798553487.6350093,
+ "dernier_passage_actus": 1798554197.5169334,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1559,11 +1559,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Santa Clara-Estrela",
-   "t": 1798392333
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Youri Tielemans fait trembler les filets (47') ! Manchester United-Nottingham Forest",
@@ -1958,6 +1953,11 @@
    "genre": "actu",
    "resume": "Roberto De Zerbi fixe ses exigences a Omar Marmoush (L'Équipe)",
    "t": 1798553500
+  },
+  {
+   "genre": "actu",
+   "resume": "Djylian N'Guessan va s'engager avec Liverpool au mois de janvier (Get French Football News)",
+   "t": 1798554213
   }
  ],
  "matchs": {
@@ -3019,6 +3019,11 @@
    "resume": "Roberto De Zerbi fixe ses exigences a Omar Marmoush (L'Équipe)",
    "sujet": "Roberto De Zerbi",
    "t": 1798553500
+  },
+  {
+   "resume": "Djylian N'Guessan va s'engager avec Liverpool au mois de janvier (Get French Football News)",
+   "sujet": "Djylian N'Guessan",
+   "t": 1798554213
   }
  ],
  "programme_jour": "2026-12-29",
