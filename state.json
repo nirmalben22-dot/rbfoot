@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e44b39154488b3e8",
-  "b356f72871860fd6",
-  "64f46f642be1398c",
-  "e44fe95ad199bb71",
-  "a65d5fa7c57fd5ff",
-  "7bfe9639ef051b7b",
-  "59c09e3890e8ad71",
-  "e810486f8ab0dc2e",
   "87fb3a8a4be67b11",
   "2de5eadce47f2f57",
   "52abd8ab62e7ee70",
@@ -1500,12 +1492,20 @@
   "60ee5a6f544a652a",
   "3f08b0f095b17170",
   "cfee50ef65d0da26",
-  "f982a16f24bb1d00"
+  "f982a16f24bb1d00",
+  "2bfb21f89a1df94e",
+  "208c4f7dd2215b35",
+  "065cbc32616fc939",
+  "881f266a3327cc18",
+  "8ee3b1c520c413b3",
+  "2632365abdd7938b",
+  "9dda50a3391eacdf",
+  "28b71155b77adec8"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 3
+   "n": 4
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 4
+   "n": 5
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798549297.4407043,
+ "dernier_passage_actus": 1798549950.4784868,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Pedro Pacheco fait trembler les filets (68') ! Santa Clara-Estrela",
-   "t": 1798390846
-  },
   {
    "genre": "actu",
    "resume": "Monaco et Marseille se disputent l attaquant Jayden Danns (Get French Football News)",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Roberto De Zerbi reintègre Omar Marmoush dans le groupe de Tottenham (Foot-Africa.com)",
    "t": 1798549315
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Real Madrid cible la pépite uruguayenne Gonzalo Petit (Foot Mercato)",
+   "t": 1798549961
   }
  ],
  "matchs": {
@@ -3007,6 +3007,11 @@
    "resume": "Roberto De Zerbi reintègre Omar Marmoush dans le groupe de Tottenham (Foot-Africa.com)",
    "sujet": "Omar Marmoush",
    "t": 1798549315
+  },
+  {
+   "resume": "Le Real Madrid cible la pépite uruguayenne Gonzalo Petit (Foot Mercato)",
+   "sujet": "Gonzalo Petit",
+   "t": 1798549961
   }
  ],
  "programme_jour": "2026-12-29",
