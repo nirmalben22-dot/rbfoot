@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "5a1ad3db04e858ad",
-  "316a4f87d1cb19af",
-  "0022ce894510b4ac",
-  "c3fd22462c8a5962",
-  "231fff61c6f282e2",
-  "f14aec654d9f0edb",
-  "1ee66fdfdf99fecf",
-  "9179e50d47914a13",
-  "08bfdc4efb13b4f5",
-  "167e3afea9192fa8",
   "cf6ff0bf60f30a2b",
   "20895edd7601fdfd",
   "cf30d6f5c1e6218d",
@@ -1500,7 +1490,17 @@
   "750b23c32d859dfa",
   "3970683c0ce8bde2",
   "8618497a7615ff85",
-  "14952cedc75a80ed"
+  "14952cedc75a80ed",
+  "ace636254f409ff4",
+  "6ec40cc7b9af1a0f",
+  "f04375768898ebdf",
+  "57a64f85dffcb1eb",
+  "9a3e900abc266ff0",
+  "8f73e3ed0fe221b0",
+  "9250de7b9a65b655",
+  "71c06861f8b68a1f",
+  "feff8b9e94de77a7",
+  "332dff2576e457df"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798576656.1767623,
- "dernier_passage_actus": 1798576414.1627328,
+ "dernier_appel_direct": 1798576992.810195,
+ "dernier_passage_actus": 1798577036.6117437,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1534,6 +1534,7 @@
    "Goal|Normal Goal|40|None|212237|357"
   ],
   "401879192": [],
+  "401885350": [],
   "401885352": [
    "Goal|Normal Goal|12|None|364815|437",
    "Goal|Normal Goal|20|None|405951|3472",
@@ -1557,15 +1558,11 @@
    "Goal|Normal Goal|4|None|297368|12698",
    "Goal|Normal Goal|27|None|345624|21581",
    "Chance|Crossbar|34|None|367661|",
-   "Goal|Penalty|53|None|304317|12698"
+   "Goal|Penalty|53|None|304317|12698",
+   "Goal|Normal Goal|90|5|385189|21581"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Jorge Mendes scelle l avenir de Alejandro Balde au FC Barcelone (Sky Sport)",
-   "t": 1798476099
-  },
   {
    "genre": "actu",
    "resume": "Luis Enrique — Le PSG rafle tout aux Globe Soccer Awards 2026 (Foot Mercato)",
@@ -1960,6 +1957,11 @@
    "genre": "actu",
    "resume": "CJ Egan-Riley arrivé libre à l OM vaut déjà 12 millions d euros (DailyMercato)",
    "t": 1798575831
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Casa Pia-FC Famalicao",
+   "t": 1798576857
   }
  ],
  "matchs": {
@@ -2035,6 +2037,7 @@
    "coup_envoi": 1798569900,
    "envoi_publie": true,
    "espn_slug": "por.1",
+   "fini": true,
    "league_id": 94,
    "suivi": true
   }
