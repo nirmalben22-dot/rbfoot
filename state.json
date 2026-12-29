@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "cbc4a1f179b4e120",
-  "b15652a0afff3d8b",
-  "116992a065c0508f",
-  "b368715e38a4010a",
-  "4bcb9e6d1ee81cb5",
-  "8fa00d100a7a31fe",
-  "2768819c13327f75",
-  "f5cb3ad30f2da6c8",
-  "84bdca4189f88a7b",
   "c26f6a1dd53a64de",
   "2a2c584fbe0bf3f6",
   "f975af37d0312da8",
@@ -1500,12 +1491,21 @@
   "bf511109cd602395",
   "a54c4c11543a681a",
   "29e650bd7dc671d8",
-  "0ca41b4c1af20688"
+  "0ca41b4c1af20688",
+  "625616c38e6877a2",
+  "25e14bd874866dff",
+  "3be9bfc5975a48fb",
+  "3a0d1d1cd32228bd",
+  "7a8089d8542b3147",
+  "2561a2c758e4b2a0",
+  "a455e9153513eece",
+  "ec1f3d57a5ac60fb",
+  "0d79eeb34ac3ae1a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 36
+   "n": 37
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798579983.0065243,
- "dernier_passage_actus": 1798579774.777831,
+ "dernier_appel_direct": 1798580259.7080412,
+ "dernier_passage_actus": 1798580358.0215087,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1572,11 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Andreas Lausen fait trembler les filets (29') ! Gil Vicente-Arouca",
-   "t": 1798485388
-  },
   {
    "genre": "actu",
    "resume": "Manchester United prêt à vendre Amad Diallo au PSG (Foot Mercato)",
@@ -1971,6 +1966,11 @@
    "genre": "actu",
    "resume": "Wayne Rooney conseille a Manchester United de miser sur Victor Osimhen (Foot-Africa.com)",
    "t": 1798579795
+  },
+  {
+   "genre": "actu",
+   "resume": "Mike Maignan se livre sans filtre sur ses colères dans le vestiaire (Sky Sport)",
+   "t": 1798580366
   }
  ],
  "matchs": {
@@ -3150,6 +3150,11 @@
    "resume": "Wayne Rooney conseille a Manchester United de miser sur Victor Osimhen (Foot-Africa.com)",
    "sujet": "Wayne Rooney",
    "t": 1798579795
+  },
+  {
+   "resume": "Mike Maignan se livre sans filtre sur ses colères dans le vestiaire (Sky Sport)",
+   "sujet": "Mike Maignan",
+   "t": 1798580366
   }
  ],
  "programme_jour": "2026-12-29",
