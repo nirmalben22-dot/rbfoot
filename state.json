@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798582060.8316083,
+ "dernier_appel_direct": 1798582368.2801168,
  "dernier_passage_actus": 1798582162.1726017,
  "evenements_vus": {
   "401879186": [
@@ -1572,11 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Stade de Reims s'intéresse au milieu de terrain d'Arsenal Ife Ibrahim (Get French Football News)",
-   "t": 1798486474
-  },
   {
    "genre": "actu",
    "resume": "Rayan Cherki s'interroge sur son avenir à Manchester City (L'Équipe)",
@@ -1971,6 +1966,11 @@
    "genre": "actu",
    "resume": "Elon Musk cité parmi les investisseurs potentiels à Manchester United (Foot Mercato)",
    "t": 1798582168
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Everton-Manchester City",
+   "t": 1798582232
   }
  ],
  "matchs": {
@@ -2002,6 +2002,7 @@
    "coup_envoi": 1798575300,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
