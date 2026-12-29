@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "3abbc4f853a94699",
-  "9335cb8632cfa6bf",
-  "02b6b58e1f15e9d4",
-  "6998c70f040d1efd",
-  "058c194ab399d8ad",
-  "afbd0b5f51a93e3f",
-  "ecfc1e9596c39adf",
   "e44b39154488b3e8",
   "b356f72871860fd6",
   "64f46f642be1398c",
@@ -1500,12 +1493,19 @@
   "b5053c490851130b",
   "f91b12e65c1226e6",
   "25108ebd73e9cc70",
-  "dfc717772edd2e6a"
+  "dfc717772edd2e6a",
+  "3c5d7af5f42adea6",
+  "bfc531b02bb7aab4",
+  "9871295fc24b57c4",
+  "60ee5a6f544a652a",
+  "3f08b0f095b17170",
+  "cfee50ef65d0da26",
+  "f982a16f24bb1d00"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 2
+   "n": 3
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 3
+   "n": 4
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798548759.676867,
+ "dernier_passage_actus": 1798549297.4407043,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "L ancien joueur Jonathan Valle sera juge pour trafic de drogue en fevrier (L'Équipe)",
-   "t": 1798390803
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Pedro Pacheco fait trembler les filets (68') ! Santa Clara-Estrela",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Lautaro Martínez — Lautaro Martinez se confie sur ses origines (Sky Sport)",
    "t": 1798546924
+  },
+  {
+   "genre": "actu",
+   "resume": "Roberto De Zerbi reintègre Omar Marmoush dans le groupe de Tottenham (Foot-Africa.com)",
+   "t": 1798549315
   }
  ],
  "matchs": {
@@ -3002,6 +3002,11 @@
    "resume": "Lautaro Martínez — Lautaro Martinez se confie sur ses origines (Sky Sport)",
    "sujet": "Lautaro Martínez",
    "t": 1798546924
+  },
+  {
+   "resume": "Roberto De Zerbi reintègre Omar Marmoush dans le groupe de Tottenham (Foot-Africa.com)",
+   "sujet": "Omar Marmoush",
+   "t": 1798549315
   }
  ],
  "programme_jour": "2026-12-29",
