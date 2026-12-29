@@ -1520,11 +1520,12 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798574571.930946,
+ "dernier_appel_direct": 1798574877.5529053,
  "dernier_passage_actus": 1798574615.2421076,
  "evenements_vus": {
   "401879186": [
-   "Goal|Normal Goal|4|None|303745|367"
+   "Goal|Normal Goal|4|None|303745|367",
+   "Goal|Normal Goal|33|None|387655|331"
   ],
   "401879190": [
    "Goal|Penalty|5|None|197717|357",
@@ -1557,11 +1558,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Luis Henrique vers un retour surprenant en Ligue 1 (Foot Sur 7)",
-   "t": 1798469972
-  },
   {
    "genre": "actu",
    "resume": "Artem Dovbyk convoité en Espagne et en Italie (Sky Sport)",
@@ -1956,6 +1952,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT SUR PENALTY ! Georgios Koutsias transforme à la 53' ! Casa Pia-FC Famalicao",
    "t": 1798574269
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Charalambos Kostoulas fait trembler les filets (33') ! Tottenham Hotspur-Brighton & Hove Albion",
+   "t": 1798574741
   }
  ],
  "matchs": {
