@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "018a0721cd81048c",
-  "ea732eb95449652c",
-  "99dd90773fcee17e",
-  "58022af75a74d0f2",
-  "23f7078ce4fa9deb",
-  "a61c442758d5e3d8",
-  "d86a071211e7c210",
-  "ec17b2f6ad5cf10a",
-  "44169e02eba4c4e7",
-  "e479b2eb7601f72a",
-  "6af1bc438168eac2",
   "29b7d32b7e8fb9a9",
   "16f0a1c1bdc117cf",
   "08d6c2648a619e8d",
@@ -1500,12 +1489,23 @@
   "06b6111c54a18998",
   "532bed7b0f25dda1",
   "3c5e1542be0587eb",
-  "d10550f8635693d1"
+  "d10550f8635693d1",
+  "dd8ebc06e2b7f096",
+  "f50ad5e106e7bdb5",
+  "a0c8a880ee21cc71",
+  "39f74a4f9b77e229",
+  "3faeee6209fd920f",
+  "b8d90243b340a58a",
+  "96b823b4942c950f",
+  "b2d129c192f51716",
+  "345a0177ca603cd8",
+  "7a15996ae8d9b4f6",
+  "2ff7f3b5aaa4a859"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 38
+   "n": 39
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798582368.2801168,
- "dernier_passage_actus": 1798582162.1726017,
+ "dernier_appel_direct": 1798582663.2736325,
+ "dernier_passage_actus": 1798582705.2038634,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1572,11 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Rayan Cherki s'interroge sur son avenir à Manchester City (L'Équipe)",
-   "t": 1798487016
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Maritimo-Braga",
@@ -1971,6 +1966,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Everton-Manchester City",
    "t": 1798582232
+  },
+  {
+   "genre": "actu",
+   "resume": "Marcus Thuram — Le classement des cinq joueurs français les plus chers en Serie A (DailyMercato)",
+   "t": 1798582716
   }
  ],
  "matchs": {
@@ -3161,6 +3161,11 @@
    "resume": "Elon Musk cité parmi les investisseurs potentiels à Manchester United (Foot Mercato)",
    "sujet": "Elon Musk",
    "t": 1798582168
+  },
+  {
+   "resume": "Marcus Thuram — Le classement des cinq joueurs français les plus chers en Serie A (DailyMercato)",
+   "sujet": "Marcus Thuram",
+   "t": 1798582716
   }
  ],
  "programme_jour": "2026-12-29",
