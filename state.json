@@ -1,21 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "cd30c7c8d0b93488",
-  "2985166aaf8f66c7",
-  "0d2407d7159ec569",
-  "fbad39dd2581e015",
-  "54dcef0350f13586",
-  "51474e997c64005d",
-  "20faf5007add68e3",
-  "1430b76cf25f6ab4",
-  "e4098cb624161263",
-  "09e1c6024149d750",
-  "2f5a7d5c2190ca87",
-  "8281111b71a21280",
-  "e4f47b27646fd283",
-  "99e0c76bf23d19f5",
-  "7b2506d859e78e92",
   "e68c4af6f5ad8857",
   "ffa1a5800e403ba0",
   "2235ff7b2a6c09f6",
@@ -1500,12 +1485,27 @@
   "b1d0886fe08f1c61",
   "8750363c8e3cd8c1",
   "cd439bb6868996e9",
-  "2b3874e90d9c9b80"
+  "2b3874e90d9c9b80",
+  "d61c807b59e2908c",
+  "fae1333642abd211",
+  "08f6bbeffbfab9e6",
+  "366ccd089c7e5df4",
+  "493b98722bea8baa",
+  "4b16a4862631b48e",
+  "6c7f076a339ab47b",
+  "68ab144401666238",
+  "02543ab406093f0e",
+  "acc1eb22d715426d",
+  "3075c4701a46fb1a",
+  "b29b616934f8dc15",
+  "31e2e8bb1181c9f9",
+  "a803171fe33e93a1",
+  "11d7a095febc874f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 8
+   "n": 9
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 9
+   "n": 10
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798552908.4735248,
+ "dernier_passage_actus": 1798553487.6350093,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1559,11 +1559,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Xabi Alonso exige des excuses à Wesley Fofana (Foot Mercato)",
-   "t": 1798391940
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Santa Clara-Estrela",
@@ -1958,6 +1953,11 @@
    "genre": "actu",
    "resume": "Amad Diallo donne son accord pour rejoindre le PSG (Foot-Africa.com)",
    "t": 1798552418
+  },
+  {
+   "genre": "actu",
+   "resume": "Roberto De Zerbi fixe ses exigences a Omar Marmoush (L'Équipe)",
+   "t": 1798553500
   }
  ],
  "matchs": {
@@ -3014,6 +3014,11 @@
    "resume": "Amad Diallo donne son accord pour rejoindre le PSG (Foot-Africa.com)",
    "sujet": "Amad Diallo",
    "t": 1798552418
+  },
+  {
+   "resume": "Roberto De Zerbi fixe ses exigences a Omar Marmoush (L'Équipe)",
+   "sujet": "Roberto De Zerbi",
+   "t": 1798553500
   }
  ],
  "programme_jour": "2026-12-29",
