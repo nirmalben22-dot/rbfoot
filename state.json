@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "fbe19bc73fe3487f",
-  "a9d97fa0d964e756",
-  "91d2f714600c8935",
-  "fcc3118c570b8755",
-  "4df53e61f4b2eeb9",
-  "37572b3b626a20f4",
-  "a5ed5b42909baa4e",
-  "156a77d737aa6efa",
-  "4cac5edc0d902fed",
-  "89e39a5e4585f9c2",
-  "5191016404bf4997",
-  "8e5b414d368a8b1b",
   "a4f7fc569b24307c",
   "af815b927eff24a9",
   "a902e95c9a6dc23d",
@@ -1500,7 +1488,19 @@
   "0660b3b17fc0b47b",
   "e39af5a2eb5dc942",
   "2524c556d58a7d88",
-  "55c2cdefe4b87ca6"
+  "55c2cdefe4b87ca6",
+  "51e602082db296a3",
+  "24b70b6ba51f8ab6",
+  "faf35a06bc7700b0",
+  "9f75e2a95a7187c5",
+  "ee7024bd88365de2",
+  "b3e342c16639eeb6",
+  "04da2272aad9c132",
+  "5e9d7c158536167c",
+  "9df684168e35e5c6",
+  "779b6bb33eb7a824",
+  "256d0cea961e4d12",
+  "3e392d6d9f47b374"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,9 +1520,11 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798572457.9386744,
- "dernier_passage_actus": 1798572232.8445399,
+ "dernier_appel_direct": 1798572767.907338,
+ "dernier_passage_actus": 1798572900.632421,
  "evenements_vus": {
+  "401879186": [],
+  "401879190": [],
   "401885352": [
    "Goal|Normal Goal|12|None|364815|437",
    "Goal|Normal Goal|20|None|405951|3472",
@@ -1956,15 +1958,19 @@
    "competition": "Premier League",
    "compo_publiee": true,
    "coup_envoi": 1798572600,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879190": {
    "affiche": "Hull City - Leeds United",
    "competition": "Premier League",
    "coup_envoi": 1798572600,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879192": {
    "affiche": "Everton - Manchester City",
