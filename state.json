@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "24ca0b6f53ea2bb5",
-  "7d5143a753d0d019",
-  "11b4d312de713ae1",
-  "c01620e98b9e430a",
-  "17cc74532537623f",
-  "20f88b4a1d92a24c",
-  "1cde63dfcafb2598",
-  "796a94220893e82d",
-  "d68dfb8e37d96678",
-  "7f1b30d6c6fa2eac",
-  "9ff79a364e653aa7",
-  "55deeaf6d0c6f9b7",
   "647a258523e27fce",
   "dc67a0bddd762843",
   "52f6c908a570be2a",
@@ -1500,12 +1488,24 @@
   "c39a1a4df49d7188",
   "b45b7beaf5d2cc56",
   "535613310e1c34e8",
-  "1bc7b11fc8034edb"
+  "1bc7b11fc8034edb",
+  "acb9f0b66d8f7510",
+  "36e673053645a785",
+  "80c79573650d79cd",
+  "03daf01e4c8ecd1d",
+  "98d283e9cb66bb8a",
+  "5b5ba82d9e8cb22e",
+  "f454a306ed9e96c8",
+  "85f17cf73ec973ec",
+  "384ef52587f79c7f",
+  "9b3f70b5c6e9ee90",
+  "6e388e215709243b",
+  "c99f462dff174c7c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 13
+   "n": 14
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 14
+   "n": 15
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798560081.8032308,
+ "dernier_passage_actus": 1798560765.2149668,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1553,11 +1553,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Austin Amutu — UN JOUEUR ARRACHE LE BRASSARD DE SON CAPITAINE EN PLEIN MATCH (RMC Sport)",
-   "t": 1798394454
-  },
   {
    "genre": "actu",
    "resume": "YANIS HAMACHE TOUT PROCHE DE S ENGAGER EN ESPAGNE (Afrik-Foot)",
@@ -1952,6 +1947,11 @@
    "genre": "actu",
    "resume": "Antonio Rüdiger — Avenir decisif pour Antonio Rudiger en fin de contrat au Real Madrid (Foot Mercato)",
    "t": 1798558923
+  },
+  {
+   "genre": "actu",
+   "resume": "James Rodríguez — James Rodriguez raconte ses cours d'allemand avec Thomas Muller au Bayern (Foot Mercato)",
+   "t": 1798560779
   }
  ],
  "matchs": {
@@ -3023,6 +3023,11 @@
    "resume": "Antonio Rüdiger — Avenir decisif pour Antonio Rudiger en fin de contrat au Real Madrid (Foot Mercato)",
    "sujet": "Antonio Rüdiger",
    "t": 1798558923
+  },
+  {
+   "resume": "James Rodríguez — James Rodriguez raconte ses cours d'allemand avec Thomas Muller au Bayern (Foot Mercato)",
+   "sujet": "James Rodríguez",
+   "t": 1798560779
   }
  ],
  "programme_jour": "2026-12-29",
