@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "647a258523e27fce",
-  "dc67a0bddd762843",
-  "52f6c908a570be2a",
-  "b2c5134450cf3174",
-  "e9d2359f43dba6fb",
-  "c1869666491ccf8c",
-  "51ca136b95c45bec",
-  "b7891b1acabf9d59",
-  "49c0e6a78d47d152",
   "f3a86614ed39dfce",
   "d2fe616a51145a83",
   "98374e4b07b49969",
@@ -1500,12 +1491,21 @@
   "384ef52587f79c7f",
   "9b3f70b5c6e9ee90",
   "6e388e215709243b",
-  "c99f462dff174c7c"
+  "c99f462dff174c7c",
+  "7b8513b84bc68573",
+  "bb23c6c3ed521f48",
+  "264859fab895923f",
+  "81fd926cecfa59dc",
+  "796c2bbf9f754778",
+  "10281e6499d3c43c",
+  "51f761c7ce23f846",
+  "2acef11e2103b0d9",
+  "84ba16fbb19af439"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 14
+   "n": 16
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798560765.2149668,
+ "dernier_passage_actus": 1798561308.3109953,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1553,16 +1553,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "YANIS HAMACHE TOUT PROCHE DE S ENGAGER EN ESPAGNE (Afrik-Foot)",
-   "t": 1798394461
-  },
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Crystal Palace-Arsenal",
-   "t": 1798394742
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Manchester United-Nottingham Forest",
@@ -1952,6 +1942,16 @@
    "genre": "actu",
    "resume": "James Rodríguez — James Rodriguez raconte ses cours d'allemand avec Thomas Muller au Bayern (Foot Mercato)",
    "t": 1798560779
+  },
+  {
+   "genre": "actu",
+   "resume": "Gernot Rohr prolonge son aventure avec le Benin jusqu en 2028 (Foot-Africa.com)",
+   "t": 1798561320
+  },
+  {
+   "genre": "actu",
+   "resume": "Jun-ho Bae — L Olympique Lyonnais revient a la charge pour Jun ho Bae (Foot Mercato)",
+   "t": 1798561327
   }
  ],
  "matchs": {
@@ -3028,6 +3028,16 @@
    "resume": "James Rodríguez — James Rodriguez raconte ses cours d'allemand avec Thomas Muller au Bayern (Foot Mercato)",
    "sujet": "James Rodríguez",
    "t": 1798560779
+  },
+  {
+   "resume": "Gernot Rohr prolonge son aventure avec le Benin jusqu en 2028 (Foot-Africa.com)",
+   "sujet": "Gernot Rohr",
+   "t": 1798561320
+  },
+  {
+   "resume": "Jun-ho Bae — L Olympique Lyonnais revient a la charge pour Jun ho Bae (Foot Mercato)",
+   "sujet": "Jun-ho Bae",
+   "t": 1798561327
   }
  ],
  "programme_jour": "2026-12-29",
