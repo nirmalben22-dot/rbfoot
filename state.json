@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "2513150d23f42de9",
-  "c0b142a10fcfa6c1",
-  "4e663843fa54f9f4",
-  "2360ac4945f2db4f",
-  "65c916a751d8d262",
-  "afd569ddbdd8716f",
-  "ffec57a713983814",
-  "5699d46e0edfb095",
-  "6b2e7119bb51383b",
-  "cc4695962c8c98d6",
-  "88fb7ec6dd2afd8e",
   "eaf74ee91dbde762",
   "1c2155214b375bd1",
   "3e637702f5d47511",
@@ -1500,12 +1489,23 @@
   "76430c55ff28baff",
   "e9ee52267881ba50",
   "a446ec2a63de9bef",
-  "ec6a8db4c90f5166"
+  "ec6a8db4c90f5166",
+  "49b0f8abe5cbae5c",
+  "d22b9ee00080b761",
+  "e21c81f1e2e48a2d",
+  "2adec0bd5e8a1fba",
+  "ee02336e6982e848",
+  "4dc651e1d3a2b451",
+  "a673cf5138637129",
+  "f0a2cee17ba2e218",
+  "89e7d3fd9c5c78b2",
+  "8a5f5a47ebc7b750",
+  "44307691e6adc01c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 26
+   "n": 27
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798570369.4586048,
- "dernier_passage_actus": 1798570144.734817,
+ "dernier_appel_direct": 1798570658.3148153,
+ "dernier_passage_actus": 1798570702.4072876,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1552,11 +1552,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Lucas Chevalier dans le viseur du RC Strasbourg cet hiver (Sport.fr)",
-   "t": 1798427486
-  },
   {
    "genre": "direct",
    "resume": "Programme du jour (3 affiches)",
@@ -1951,6 +1946,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Óscar Aranda fait trembler les filets (4') ! Casa Pia-FC Famalicao",
    "t": 1798570234
+  },
+  {
+   "genre": "actu",
+   "resume": "Toulouse passe à l'offensive pour le défenseur tunisien Montassar Talbi (Foot Mercato)",
+   "t": 1798570709
   }
  ],
  "matchs": {
@@ -3079,6 +3079,11 @@
    "resume": "Christian Kofane — Le Bayer Leverkusen refuse une offre de 60 millions d'euros (Foot-Africa.com)",
    "sujet": "Christian Kofane",
    "t": 1798570160
+  },
+  {
+   "resume": "Toulouse passe à l'offensive pour le défenseur tunisien Montassar Talbi (Foot Mercato)",
+   "sujet": "Montassar Talbi",
+   "t": 1798570709
   }
  ],
  "programme_jour": "2026-12-29",
