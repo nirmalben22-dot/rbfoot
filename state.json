@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "87fb3a8a4be67b11",
-  "2de5eadce47f2f57",
-  "52abd8ab62e7ee70",
-  "d4c147aae9623e3c",
-  "d4ac869ed02032cd",
-  "a7b05cdf0a9905b6",
-  "948d70415299461b",
   "bc22209b385e6606",
   "b00187182a92e72d",
   "5a776bc201ca2075",
@@ -1500,12 +1493,19 @@
   "8ee3b1c520c413b3",
   "2632365abdd7938b",
   "9dda50a3391eacdf",
-  "28b71155b77adec8"
+  "28b71155b77adec8",
+  "78864ad54ad1baa6",
+  "91d927e4fcf142c4",
+  "9f4fb50015f22629",
+  "18d36774fd50ff59",
+  "f8231f53caec6204",
+  "bf5c4f756fa5ccb5",
+  "05d67a6e38a6135a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 4
+   "n": 5
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 5
+   "n": 6
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798549950.4784868,
+ "dernier_passage_actus": 1798550474.6262734,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Monaco et Marseille se disputent l attaquant Jayden Danns (Get French Football News)",
-   "t": 1798391343
-  },
   {
    "genre": "actu",
    "resume": "La Fédération sénégalaise va verser 360 millions pour Sadio Mané (Foot-Africa.com)",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Le Real Madrid cible la pépite uruguayenne Gonzalo Petit (Foot Mercato)",
    "t": 1798549961
+  },
+  {
+   "genre": "actu",
+   "resume": "Achraf Hakimi sacré meilleur défenseur de l'année aux Globe Soccer Awards (Foot-Africa.com)",
+   "t": 1798550489
   }
  ],
  "matchs": {
@@ -3012,6 +3012,11 @@
    "resume": "Le Real Madrid cible la pépite uruguayenne Gonzalo Petit (Foot Mercato)",
    "sujet": "Gonzalo Petit",
    "t": 1798549961
+  },
+  {
+   "resume": "Achraf Hakimi sacré meilleur défenseur de l'année aux Globe Soccer Awards (Foot-Africa.com)",
+   "sujet": "Achraf Hakimi",
+   "t": 1798550489
   }
  ],
  "programme_jour": "2026-12-29",
