@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "70ca11bdf27dcbf4",
-  "b78a0e3098c5b815",
-  "71af073ac2011fcc",
-  "7833e7a184e0cf9a",
-  "19b92bf790e67cab",
   "91349090743eeb66",
   "55335b176ed24343",
   "bf2de34d96d08723",
@@ -1500,12 +1495,17 @@
   "794b746e35061697",
   "c092cb5e8b8b0b00",
   "37f8825bfc70083c",
-  "68adb8e06dfd7dee"
+  "68adb8e06dfd7dee",
+  "656e658efb65cd6e",
+  "9911f9d12dc2c232",
+  "56673d1bf1bc7ab5",
+  "5f3950f2f3525d7d",
+  "cdd6d7b3f7396c0f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 10
+   "n": 11
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 11
+   "n": 12
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798554686.4459543,
+ "dernier_passage_actus": 1798555278.149298,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1559,11 +1559,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Youri Tielemans fait trembler les filets (47') ! Manchester United-Nottingham Forest",
-   "t": 1798392994
-  },
   {
    "genre": "actu",
    "resume": "Leonardo Balerdi — Le point sur les joueurs partis de l'OM l'été dernier (L'Équipe)",
@@ -1958,6 +1953,11 @@
    "genre": "actu",
    "resume": "Djylian N'Guessan va s'engager avec Liverpool au mois de janvier (Get French Football News)",
    "t": 1798554213
+  },
+  {
+   "genre": "actu",
+   "resume": "La légende Jay-Jay Okocha survit miraculeusement à un crash d'avion (Foot-Africa.com)",
+   "t": 1798555291
   }
  ],
  "matchs": {
@@ -3024,6 +3024,11 @@
    "resume": "Djylian N'Guessan va s'engager avec Liverpool au mois de janvier (Get French Football News)",
    "sujet": "Djylian N'Guessan",
    "t": 1798554213
+  },
+  {
+   "resume": "La légende Jay-Jay Okocha survit miraculeusement à un crash d'avion (Foot-Africa.com)",
+   "sujet": "Jay-Jay Okocha",
+   "t": 1798555291
   }
  ],
  "programme_jour": "2026-12-29",
