@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f27af78d7f07a2b5",
-  "93ae5cb7d0c0a023",
-  "da02a89fb33ceabe",
-  "2bf5365dfa5060fe",
-  "9b030bd2011a3078",
-  "3d38d9ff6fc3c719",
-  "acd9145a26b04d74",
-  "9bcf216399906e81",
   "1e43d71d5a0a9585",
   "a086e1a0909ddb2d",
   "3852b9313c57cb1f",
@@ -1500,12 +1492,20 @@
   "fab53e2c50ebd4ec",
   "6c2a552a411b0e58",
   "d6445500276f6491",
-  "d4ab0cfae7ef3e5f"
+  "d4ab0cfae7ef3e5f",
+  "25bf202e39a62986",
+  "f3da5dd96d438eff",
+  "387a95062a833858",
+  "d24bedc3ccc5d5f8",
+  "986cf07e2a43c0c3",
+  "1cca4da0a0bb499e",
+  "b1347352322995b2",
+  "45f8b530e6f48d74"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 6
+   "n": 7
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 7
+   "n": 8
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798551201.8245537,
+ "dernier_passage_actus": 1798551758.8194227,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Manchester United bloque le départ en prêt de Patrick Dorgu (cwibc.co.id)",
-   "t": 1798391359
-  },
   {
    "genre": "direct",
    "resume": "😱 BUT CONTRE SON CAMP de Luan Patrick (85') ! Santa Clara-Estrela",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Everton accélère pour s'offrir Roberto Fernandez pour 35 millions d'euros (Foot Mercato)",
    "t": 1798551213
+  },
+  {
+   "genre": "actu",
+   "resume": "Wesley Fofana présente ses excuses aux supporters de Chelsea (Sky Sports)",
+   "t": 1798551774
   }
  ],
  "matchs": {
@@ -3022,6 +3022,11 @@
    "resume": "Everton accélère pour s'offrir Roberto Fernandez pour 35 millions d'euros (Foot Mercato)",
    "sujet": "Roberto Fernandez",
    "t": 1798551213
+  },
+  {
+   "resume": "Wesley Fofana présente ses excuses aux supporters de Chelsea (Sky Sports)",
+   "sujet": "Wesley Fofana",
+   "t": 1798551774
   }
  ],
  "programme_jour": "2026-12-29",
