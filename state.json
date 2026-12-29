@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "dad1842596020968",
-  "9ca9ae186e32d229",
-  "9d008180a877b50b",
-  "adc856e899c1b2c0",
-  "871f40d25e597238",
-  "d5b330ee57cf8479",
-  "5699c2f17805b583",
-  "f727cdaaac89e092",
-  "04f40ff22a811453",
   "018a0721cd81048c",
   "ea732eb95449652c",
   "99dd90773fcee17e",
@@ -1500,12 +1491,21 @@
   "e17287c0c03f8aa1",
   "e22d6fa2b87e5f4f",
   "ae4a70861b947eb4",
-  "c26f6a1dd53a64de"
+  "c26f6a1dd53a64de",
+  "0a9df85220b72498",
+  "3c3f366c2d7111ea",
+  "c160ee44639d29c1",
+  "3bd62a829a54196f",
+  "3b35931cb123d73c",
+  "06b6111c54a18998",
+  "532bed7b0f25dda1",
+  "3c5e1542be0587eb",
+  "d10550f8635693d1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 37
+   "n": 38
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798581765.4054518,
- "dernier_passage_actus": 1798581505.3862083,
+ "dernier_appel_direct": 1798582060.8316083,
+ "dernier_passage_actus": 1798582162.1726017,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1572,11 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Manchester United prêt à vendre Amad Diallo au PSG (Foot Mercato)",
-   "t": 1798485891
-  },
   {
    "genre": "actu",
    "resume": "Le Stade de Reims s'intéresse au milieu de terrain d'Arsenal Ife Ibrahim (Get French Football News)",
@@ -1971,6 +1966,11 @@
    "genre": "actu",
    "resume": "Mike Maignan se livre sans filtre sur ses colères dans le vestiaire (Sky Sport)",
    "t": 1798580366
+  },
+  {
+   "genre": "actu",
+   "resume": "Elon Musk cité parmi les investisseurs potentiels à Manchester United (Foot Mercato)",
+   "t": 1798582168
   }
  ],
  "matchs": {
@@ -3155,6 +3155,11 @@
    "resume": "Mike Maignan se livre sans filtre sur ses colères dans le vestiaire (Sky Sport)",
    "sujet": "Mike Maignan",
    "t": 1798580366
+  },
+  {
+   "resume": "Elon Musk cité parmi les investisseurs potentiels à Manchester United (Foot Mercato)",
+   "sujet": "Elon Musk",
+   "t": 1798582168
   }
  ],
  "programme_jour": "2026-12-29",
