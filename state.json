@@ -1,21 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "ef72920e0289fbf6",
-  "3e2a144936751e14",
-  "e2c2e3e1d9a05ab4",
-  "880447fa33f1ff0b",
-  "6595bd9f633a41a6",
-  "ac010f41f7fc3cc1",
-  "c2b602618bc3dbee",
-  "9e17ebdcec54ec2a",
-  "8f3bedc19ef69b24",
-  "9459ab78514f6c00",
-  "ed0126f8322c86e7",
-  "f382049a06886af0",
-  "b6707a4c68cb0b2e",
-  "120b725739908ed4",
-  "f3f9defbe98ef382",
   "c434934614ad2195",
   "c8484326627fe9c4",
   "fe9450ba8b97f684",
@@ -1500,12 +1485,27 @@
   "f2529c69d78e0d69",
   "ae5d89765eea94a2",
   "49cd6053d32c80c8",
-  "44169e02eba4c4e7"
+  "44169e02eba4c4e7",
+  "ad0194f50b713309",
+  "fe1402a26329dea7",
+  "9293bea72823236b",
+  "c3cda5273f1b785d",
+  "af922cbab38fd0c6",
+  "7e4c69296751087a",
+  "2ba171aba3c2f132",
+  "2fbe34afbbe0b7bf",
+  "e94cb81cbce59d21",
+  "10d33ac40a2f5907",
+  "085542bd0f3b4a98",
+  "185a53e9e6a88a88",
+  "3f7a1a9548f886f7",
+  "2e52d1caf6c4d159",
+  "7ee303a5a2e01729"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 39
+   "n": 40
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798583569.7739284,
- "dernier_passage_actus": 1798583370.026498,
+ "dernier_appel_direct": 1798583862.492672,
+ "dernier_passage_actus": 1798583967.713124,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1542,7 +1542,8 @@
    "Goal|Normal Goal|5|None|287494|2250",
    "Chance|Crossbar|14|None|361429|",
    "Goal|Normal Goal|25|None|220819|1929",
-   "Goal|Normal Goal|34|None|339191|1929"
+   "Goal|Normal Goal|34|None|339191|1929",
+   "Chance|Crossbar|81|None|304106|"
   ],
   "401885352": [
    "Goal|Normal Goal|12|None|364815|437",
@@ -1572,11 +1573,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Maritimo-Braga",
-   "t": 1798487477
-  },
   {
    "genre": "actu",
    "resume": "Formose Mendy s engage officiellement avec Angers SCO en pret (Foot Mercato)",
@@ -1971,6 +1967,11 @@
    "genre": "actu",
    "resume": "Marcus Thuram — Le classement des cinq joueurs français les plus chers en Serie A (DailyMercato)",
    "t": 1798582716
+  },
+  {
+   "genre": "actu",
+   "resume": "Arne Slot prévient sur la pression et les nerfs dans la course au titre (Premier League)",
+   "t": 1798583979
   }
  ],
  "matchs": {
@@ -3166,6 +3167,11 @@
    "resume": "Marcus Thuram — Le classement des cinq joueurs français les plus chers en Serie A (DailyMercato)",
    "sujet": "Marcus Thuram",
    "t": 1798582716
+  },
+  {
+   "resume": "Arne Slot prévient sur la pression et les nerfs dans la course au titre (Premier League)",
+   "sujet": "Arne Slot",
+   "t": 1798583979
   }
  ],
  "programme_jour": "2026-12-29",
