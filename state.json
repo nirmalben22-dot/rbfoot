@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "80c817907b3d8d3c",
-  "213febeb5ccf1026",
-  "a3a7e251b70ea7f3",
-  "fffd3d9f9603e04d",
-  "914fcf5f9821c44e",
-  "a03c8a08eb97f7a1",
   "313640c76f9e0cd2",
   "129239a15e32210e",
   "166404ee34551131",
@@ -1500,12 +1494,18 @@
   "81332f64cd9764e7",
   "5258dd256bdb70b1",
   "7297b9c2ff88b182",
-  "8c2f3de75293e931"
+  "8c2f3de75293e931",
+  "56f9998094f4a6a2",
+  "abc937373b9ef87b",
+  "4d184343f220f6f6",
+  "6db20e18c3b781fe",
+  "83133f017c671324",
+  "1f943174237c0c69"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 23
+   "n": 24
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798569086.7025468,
+ "dernier_passage_actus": 1798569672.364433,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1549,11 +1549,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Crystal Palace-Arsenal",
-   "t": 1798404940
-  },
   {
    "genre": "actu",
    "resume": "Xabi Alonso exige des excuses publiques de Wesley Fofana (RMC Sport)",
@@ -1948,6 +1943,11 @@
    "genre": "direct",
    "resume": "Compo officielle Tottenham Hotspur-Brighton & Hove Albion",
    "t": 1798569341
+  },
+  {
+   "genre": "actu",
+   "resume": "Alessandro Del Piero propose de passer au 10 contre 10 pour dynamiser le football (RMC Sport)",
+   "t": 1798569678
   }
  ],
  "matchs": {
@@ -3059,6 +3059,11 @@
    "resume": "Olympique de Marseille — Le Levski Sofia saisit le TAS contre les sanctions de l'UEFA (Foot Mercato)",
    "sujet": "Olympique de Marseille",
    "t": 1798567286
+  },
+  {
+   "resume": "Alessandro Del Piero propose de passer au 10 contre 10 pour dynamiser le football (RMC Sport)",
+   "sujet": "Alessandro Del Piero",
+   "t": 1798569678
   }
  ],
  "programme_jour": "2026-12-29",
