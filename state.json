@@ -1520,11 +1520,15 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798572767.907338,
+ "dernier_appel_direct": 1798573078.026104,
  "dernier_passage_actus": 1798572900.632421,
  "evenements_vus": {
-  "401879186": [],
-  "401879190": [],
+  "401879186": [
+   "Goal|Normal Goal|4|None|303745|367"
+  ],
+  "401879190": [
+   "Goal|Penalty|5|None|197717|357"
+  ],
   "401885352": [
    "Goal|Normal Goal|12|None|364815|437",
    "Goal|Normal Goal|20|None|405951|3472",
@@ -1551,16 +1555,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Barcelone reve de Erling Haaland et inquiete le Real Madrid (Foot Mercato)",
-   "t": 1798461149
-  },
-  {
-   "genre": "actu",
-   "resume": "Florentino Pérez — CHELSEA FONCE SUR UNE PEPITE DU REAL MADRID FLORENTINO PEREZ BLOQUE SON DEPART (Madrid-Barcelona)",
-   "t": 1798466814
-  },
   {
    "genre": "actu",
    "resume": "MANCHESTER UNITED FERME LA PORTE AU PRÊT DE JOSHUA ZIRKZEE (Sky Sport)",
@@ -1950,6 +1944,16 @@
    "genre": "actu",
    "resume": "Ousmane Dembélé — Benfica est passe a cote d Ousmane Dembele et Eden Hazard (Foot Mercato)",
    "t": 1798572240
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Omar Marmoush fait trembler les filets (4') ! Tottenham Hotspur-Brighton & Hove Albion",
+   "t": 1798572934
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT SUR PENALTY ! Dominic Calvert-Lewin transforme à la 5' ! Hull City-Leeds United",
+   "t": 1798572987
   }
  ],
  "matchs": {
