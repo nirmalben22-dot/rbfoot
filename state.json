@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "50a4efbe9e36454f",
-  "69e4c642d1386d21",
-  "5b0c7488b5547ad3",
-  "ea655c1921a5f5bc",
-  "d45d5648671091ba",
-  "306ca67e51735476",
-  "5b7becc3f2ba6032",
-  "15354ba07d8cc9fb",
-  "e9edf88dddfd6ee1",
-  "0627514364948149",
-  "32daf8e074749032",
   "897543a33a51ca5b",
   "0db4eac6cacf5d8f",
   "88c51a1d9f85a510",
@@ -1500,12 +1489,23 @@
   "bfe32ccdbe9d29d0",
   "35d8de7aadc6320c",
   "7d6bba45092dba36",
-  "73a2617926dcbe5b"
+  "73a2617926dcbe5b",
+  "886a3e72fe125c9c",
+  "d009b9ff97918f2a",
+  "d094305b19ca01a7",
+  "d7070b26c28e6617",
+  "b24ad6662c9afdf4",
+  "1f79fbccc9a1829d",
+  "a6875f6445295db4",
+  "ebb88ee35b2555a2",
+  "a71c418bf5e6f7a4",
+  "0632ff89e3ef820c",
+  "e8eb69dd4ac9c614"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 16
+   "n": 18
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798563099.0354972,
+ "dernier_passage_actus": 1798563678.4381566,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1549,16 +1549,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Manchester United-Nottingham Forest",
-   "t": 1798395930
-  },
-  {
-   "genre": "actu",
-   "resume": "Paris Saint-Germain — Les supporters de Concarneau indignés par les tarifs face au PSG (RMC Sport)",
-   "t": 1798396579
-  },
   {
    "genre": "actu",
    "resume": "Jonathan Varane veut ecrire sa propre histoire en Championship (Foot Mercato)",
@@ -1948,6 +1938,16 @@
    "genre": "actu",
    "resume": "Jun-ho Bae — L Olympique Lyonnais revient a la charge pour Jun ho Bae (Foot Mercato)",
    "t": 1798561327
+  },
+  {
+   "genre": "actu",
+   "resume": "Alessandro Antonello est le nouveau directeur général de la Fiorentina (Sky Sport)",
+   "t": 1798563690
+  },
+  {
+   "genre": "actu",
+   "resume": "Motor Lublin bloque le départ de Jacques Ndiaye (Foot-Africa.com)",
+   "t": 1798563698
   }
  ],
  "matchs": {
@@ -3023,6 +3023,16 @@
    "resume": "Jun-ho Bae — L Olympique Lyonnais revient a la charge pour Jun ho Bae (Foot Mercato)",
    "sujet": "Jun-ho Bae",
    "t": 1798561327
+  },
+  {
+   "resume": "Alessandro Antonello est le nouveau directeur général de la Fiorentina (Sky Sport)",
+   "sujet": "Alessandro Antonello",
+   "t": 1798563690
+  },
+  {
+   "resume": "Motor Lublin bloque le départ de Jacques Ndiaye (Foot-Africa.com)",
+   "sujet": "Jacques Ndiaye",
+   "t": 1798563698
   }
  ],
  "programme_jour": "2026-12-29",
