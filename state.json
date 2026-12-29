@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798573963.1327837,
+ "dernier_appel_direct": 1798574258.4235635,
  "dernier_passage_actus": 1798574010.2923164,
  "evenements_vus": {
   "401879186": [
@@ -1552,15 +1552,11 @@
   "401885357": [
    "Goal|Normal Goal|4|None|297368|12698",
    "Goal|Normal Goal|27|None|345624|21581",
-   "Chance|Crossbar|34|None|367661|"
+   "Chance|Crossbar|34|None|367661|",
+   "Goal|Penalty|53|None|304317|12698"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "PATRICE MOTSEPE OPTIMISTE POUR LA CAN 2027 EN AFRIQUE DE L EST (L'Équipe)",
-   "t": 1798469212
-  },
   {
    "genre": "actu",
    "resume": "Luis Henrique vers un retour surprenant en Ligue 1 (Foot Sur 7)",
@@ -1955,6 +1951,11 @@
    "genre": "actu",
    "resume": "Tiago Pinto proche de devenir le nouveau directeur sportif de Manchester United (Record)",
    "t": 1798573436
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT SUR PENALTY ! Georgios Koutsias transforme à la 53' ! Casa Pia-FC Famalicao",
+   "t": 1798574269
   }
  ],
  "matchs": {
