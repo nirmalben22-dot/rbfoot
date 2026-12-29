@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "42c087a1946dfdd2",
-  "ff9c094bbb345e91",
-  "c7b108f270fd0e30",
-  "bdfc523ff2ce7c18",
-  "73ca9945a20688b8",
-  "43fba2c28ecd8540",
-  "4348f67a732e11ea",
-  "6faecbcbd1603b47",
-  "d02d1d2e55affeca",
-  "efce3107b9a742b1",
   "fb09ae948419b531",
   "2263d2e88bb7a0b2",
   "3d67e220c243a68b",
@@ -1500,12 +1490,22 @@
   "21f6779f33ff76da",
   "2172bcebf91c0b51",
   "3a32ced06e174ba4",
-  "b733c5aabc9f645f"
+  "b733c5aabc9f645f",
+  "57405e82bda54d25",
+  "6009f6d493061e14",
+  "ce13f256c11068c7",
+  "ed859ca7644d536a",
+  "2badb5d87c8df434",
+  "c855e051a545f4a2",
+  "2b70101bac0e16d8",
+  "243360845d083807",
+  "e657da9a9c4ec0d1",
+  "cd844d716bb8bfeb"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 20
+   "n": 21
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798564290.599315,
+ "dernier_passage_actus": 1798564899.8121872,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1549,11 +1549,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Besiktas insiste pour Amir Rrahmani mais Naples reste ferme (Sky Sport)",
-   "t": 1798402485
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Kai Havertz fait trembler les filets (71') ! Crystal Palace-Arsenal",
@@ -1948,6 +1943,11 @@
    "genre": "actu",
    "resume": "L'Olympique Lyonnais cible Ludovic Ajorque pour renforcer son attaque (Foot Mercato)",
    "t": 1798564306
+  },
+  {
+   "genre": "actu",
+   "resume": "Ibrahima Konaté — Ibrahima Konate cash sur sa fin d aventure a Liverpool (L'Équipe)",
+   "t": 1798564907
   }
  ],
  "matchs": {
@@ -3043,6 +3043,11 @@
    "resume": "L'Olympique Lyonnais cible Ludovic Ajorque pour renforcer son attaque (Foot Mercato)",
    "sujet": "Ludovic Ajorque",
    "t": 1798564306
+  },
+  {
+   "resume": "Ibrahima Konaté — Ibrahima Konate cash sur sa fin d aventure a Liverpool (L'Équipe)",
+   "sujet": "Ibrahima Konaté",
+   "t": 1798564907
   }
  ],
  "programme_jour": "2026-12-29",
