@@ -1,9 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "cd818eb45868dc8d",
-  "6d59d3aadd8db24e",
-  "322d117147fd5ec6",
   "e3833e2a343bea96",
   "8bc633750f11f0ea",
   "4aa5df0ce24795f3",
@@ -1500,12 +1497,15 @@
   "b1694248bc38d4df",
   "826cc2fa93233346",
   "25a465d254621f91",
-  "8b646a3afef2fcb1"
+  "8b646a3afef2fcb1",
+  "21a24886b67f9eef",
+  "3621fc208890dcba",
+  "084e063f9b61a3fd"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 11
+   "n": 12
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 12
+   "n": 13
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798557737.6981044,
+ "dernier_passage_actus": 1798558302.7677088,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1531,12 +1531,6 @@
   "401879195": [
    "Goal|Normal Goal|47|None|193297|360",
    "Goal|Normal Goal|51|None|230945|360"
-  ],
-  "401885351": [
-   "Goal|Normal Goal|43|None|306663|12215",
-   "Goal|Normal Goal|58|None|374766|12215",
-   "Goal|Normal Goal|68|None|141692|12215",
-   "Goal|Own Goal|85|None|297764|12215"
   ],
   "401885352": [
    "Goal|Normal Goal|12|None|364815|437",
@@ -1559,11 +1553,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Leonardo Balerdi — Le point sur les joueurs partis de l'OM l'été dernier (L'Équipe)",
-   "t": 1798393226
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Marcus Rashford fait trembler les filets (51') ! Manchester United-Nottingham Forest",
@@ -1958,6 +1947,11 @@
    "genre": "actu",
    "resume": "La légende Jay-Jay Okocha survit miraculeusement à un crash d'avion (Foot-Africa.com)",
    "t": 1798555291
+  },
+  {
+   "genre": "actu",
+   "resume": "Les maillots de gardien de l'Allemagne chez Nike ont fuité (Footy Headlines)",
+   "t": 1798558317
   }
  ],
  "matchs": {
@@ -2010,16 +2004,6 @@
    "coup_envoi": 1798577100,
    "espn_slug": "por.1",
    "league_id": 94
-  },
-  "401885351": {
-   "affiche": "Santa Clara - Estrela",
-   "competition": "Liga Portugal",
-   "coup_envoi": 1798385400,
-   "envoi_publie": true,
-   "espn_slug": "por.1",
-   "fini": true,
-   "league_id": 94,
-   "suivi": true
   },
   "401885352": {
    "affiche": "FC Porto - C.D. Nacional",
@@ -3029,6 +3013,11 @@
    "resume": "La légende Jay-Jay Okocha survit miraculeusement à un crash d'avion (Foot-Africa.com)",
    "sujet": "Jay-Jay Okocha",
    "t": 1798555291
+  },
+  {
+   "resume": "Les maillots de gardien de l'Allemagne chez Nike ont fuité (Footy Headlines)",
+   "sujet": "Allemagne",
+   "t": 1798558317
   }
  ],
  "programme_jour": "2026-12-29",
