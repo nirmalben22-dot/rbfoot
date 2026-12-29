@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "ea5db59d3750143a",
-  "43f96516ffe08c69",
-  "c408c869652c2a00",
-  "29de28600669de78",
-  "588ce77f8967db40",
-  "db4275f8d5211257",
-  "010f70910ca17920",
-  "12300f4ec383c07a",
-  "52d53fafd508bb21",
   "f6a0bf25e4db682b",
   "a32ff88b416b61c7",
   "6f16475f300811ce",
@@ -1500,12 +1491,21 @@
   "a84a98a47755d551",
   "e0370cbbcb474a9c",
   "964264dd0405a5c2",
-  "2a5694d292562bf1"
+  "2a5694d292562bf1",
+  "3146e1207941a37c",
+  "5aa298b9fb1ce549",
+  "3113ed61a69663fa",
+  "c825354545168d2e",
+  "5dba5489b4346536",
+  "d661dfcf3ae60da6",
+  "b75c65ee892afc79",
+  "9ce4c7024dc4f6ff",
+  "b263d6036f718073"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 41
+   "n": 42
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798586783.5190046,
+ "dernier_passage_actus": 1798587369.9197538,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Gil Vicente-Arouca",
-   "t": 1798490440
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Samu Aghehowa fait trembler les filets (12') ! FC Porto-C.D. Nacional",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Angel Di Maria — Un leader ultra argentin condamné à dix ans de prison pour menaces (RMC Sport)",
    "t": 1798586790
+  },
+  {
+   "genre": "actu",
+   "resume": "Benfica inflige une deuxieme defaite a Paulo Fonseca (L'Équipe)",
+   "t": 1798587376
   }
  ],
  "matchs": {
@@ -3179,6 +3179,11 @@
    "resume": "Angel Di Maria — Un leader ultra argentin condamné à dix ans de prison pour menaces (RMC Sport)",
    "sujet": "Angel Di Maria",
    "t": 1798586790
+  },
+  {
+   "resume": "Benfica inflige une deuxieme defaite a Paulo Fonseca (L'Équipe)",
+   "sujet": "Paulo Fonseca",
+   "t": 1798587376
   }
  ],
  "programme_jour": "2026-12-29",
