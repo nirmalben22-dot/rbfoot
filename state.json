@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798571561.2507792,
+ "dernier_appel_direct": 1798571871.3022223,
  "dernier_passage_actus": 1798571605.6040435,
  "evenements_vus": {
   "401885352": [
@@ -1543,15 +1543,11 @@
    "Chance|Big Miss|56|None|400593|"
   ],
   "401885357": [
-   "Goal|Normal Goal|4|None|297368|12698"
+   "Goal|Normal Goal|4|None|297368|12698",
+   "Goal|Normal Goal|27|None|345624|21581"
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le PSG se renseigne sur Amad Diallo (Foot Mercato)",
-   "t": 1798459407
-  },
   {
    "genre": "actu",
    "resume": "Accueil totalement fou pour Victor Osimhen au Nigeria (Foot Mercato)",
@@ -1946,6 +1942,11 @@
    "genre": "actu",
    "resume": "Memphis Depay au cœur d'une polémique avec le président de Corinthians (Foot Mercato)",
    "t": 1798571022
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Mohamed Salah El Boukammiri fait trembler les filets (27') ! Casa Pia-FC Famalicao",
+   "t": 1798571736
   }
  ],
  "matchs": {
