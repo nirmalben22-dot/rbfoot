@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "87909cb94ed83686",
-  "1fe5677738f7b348",
-  "75d65dd099acf805",
-  "4a4be79e38c3f29d",
   "cd30c7c8d0b93488",
   "2985166aaf8f66c7",
   "0d2407d7159ec569",
@@ -1500,7 +1496,11 @@
   "7293d00dab686c96",
   "e81d9e0880a0a9e9",
   "c839c0f547916339",
-  "88dae695404109db"
+  "88dae695404109db",
+  "b1d0886fe08f1c61",
+  "8750363c8e3cd8c1",
+  "cd439bb6868996e9",
+  "2b3874e90d9c9b80"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1521,18 +1521,12 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798552369.474439,
+ "dernier_passage_actus": 1798552908.4735248,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
    "Chance|Big Miss|74|None|293236|",
    "Goal|Normal Goal|80|None|231718|384"
-  ],
-  "401878736": [
-   "Goal|Normal Goal|7|None|284960|363",
-   "Goal|Normal Goal|56|None|284960|363",
-   "Goal|Normal Goal|62|None|284960|363",
-   "Goal|Normal Goal|76|None|246954|388"
   ],
   "401879195": [
    "Goal|Normal Goal|47|None|193297|360",
@@ -1976,18 +1970,6 @@
    "espn_slug": "eng.1",
    "fini": true,
    "league_id": 39,
-   "suivi": true
-  },
-  "401878736": {
-   "affiche": "Coventry City - Chelsea",
-   "competition": "Premier League",
-   "compo_publiee": true,
-   "coup_envoi": 1798380000,
-   "envoi_publie": true,
-   "espn_slug": "eng.1",
-   "fini": true,
-   "league_id": 39,
-   "masterclass_publiee": true,
    "suivi": true
   },
   "401879186": {
