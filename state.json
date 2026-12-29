@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e3833e2a343bea96",
-  "8bc633750f11f0ea",
-  "4aa5df0ce24795f3",
-  "1f17adb69e2cab35",
-  "7ad6c54abde3703e",
-  "0c28bcb222f0eca7",
-  "43c904ab03736a11",
-  "6d85eeac87be9419",
   "01faef6da4e323a1",
   "d99c7973515d2a16",
   "f8625cfea6544cec",
@@ -1500,12 +1492,20 @@
   "8b646a3afef2fcb1",
   "21a24886b67f9eef",
   "3621fc208890dcba",
-  "084e063f9b61a3fd"
+  "084e063f9b61a3fd",
+  "141cf3a76bdd7a58",
+  "b2cff3c6923d7914",
+  "6bca171e31d7a8a7",
+  "ae656cbf94ae48a7",
+  "efbef6acab8f0235",
+  "75a2a052deb1ba74",
+  "5b692a38f3752d5f",
+  "7ba5c91e7eb2bb99"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 12
+   "n": 13
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 13
+   "n": 14
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798558302.7677088,
+ "dernier_passage_actus": 1798558909.5208983,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1553,11 +1553,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Marcus Rashford fait trembler les filets (51') ! Manchester United-Nottingham Forest",
-   "t": 1798393262
-  },
   {
    "genre": "actu",
    "resume": "Austin Amutu — UN JOUEUR ARRACHE LE BRASSARD DE SON CAPITAINE EN PLEIN MATCH (RMC Sport)",
@@ -1952,6 +1947,11 @@
    "genre": "actu",
    "resume": "Les maillots de gardien de l'Allemagne chez Nike ont fuité (Footy Headlines)",
    "t": 1798558317
+  },
+  {
+   "genre": "actu",
+   "resume": "Antonio Rüdiger — Avenir decisif pour Antonio Rudiger en fin de contrat au Real Madrid (Foot Mercato)",
+   "t": 1798558923
   }
  ],
  "matchs": {
@@ -3018,6 +3018,11 @@
    "resume": "Les maillots de gardien de l'Allemagne chez Nike ont fuité (Footy Headlines)",
    "sujet": "Allemagne",
    "t": 1798558317
+  },
+  {
+   "resume": "Antonio Rüdiger — Avenir decisif pour Antonio Rudiger en fin de contrat au Real Madrid (Foot Mercato)",
+   "sujet": "Antonio Rüdiger",
+   "t": 1798558923
   }
  ],
  "programme_jour": "2026-12-29",
