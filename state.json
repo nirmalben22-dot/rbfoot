@@ -1512,8 +1512,8 @@
    "n": 4
   },
   "compos_publiees": {
-   "jour": "2026-12-27",
-   "n": 3
+   "jour": "2026-12-29",
+   "n": 1
   },
   "stories_publiees": {
    "jour": "2026-12-29",
@@ -1549,11 +1549,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "PAUL POGBA ET LA GENERATION 1993 DE L EQUIPE DE FRANCE (Foot Mercato)",
-   "t": 1798404263
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Crystal Palace-Arsenal",
@@ -1948,6 +1943,11 @@
    "genre": "actu",
    "resume": "Olympique de Marseille — Le Levski Sofia saisit le TAS contre les sanctions de l'UEFA (Foot Mercato)",
    "t": 1798567286
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Tottenham Hotspur-Brighton & Hove Albion",
+   "t": 1798569341
   }
  ],
  "matchs": {
@@ -1965,6 +1965,7 @@
   "401879186": {
    "affiche": "Tottenham Hotspur - Brighton & Hove Albion",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798572600,
    "espn_slug": "eng.1",
    "league_id": 39
