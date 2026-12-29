@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "fb09ae948419b531",
-  "2263d2e88bb7a0b2",
-  "3d67e220c243a68b",
-  "41f3069383cfe9c4",
-  "937bf59813bec95b",
-  "25ddcd8ca50afc69",
   "0650faa461fea87b",
   "c98387b9f1513ab0",
   "e70aed7c555e62e4",
@@ -1500,12 +1494,18 @@
   "2b70101bac0e16d8",
   "243360845d083807",
   "e657da9a9c4ec0d1",
-  "cd844d716bb8bfeb"
+  "cd844d716bb8bfeb",
+  "47d917a10fea8ab4",
+  "5812ae79ebad6e0e",
+  "d97dd2bafa9f3963",
+  "78a817dc6baf13f6",
+  "146a059a72edeb0f",
+  "605941db7b83100c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 21
+   "n": 22
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798564899.8121872,
+ "dernier_passage_actus": 1798565526.4485073,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1549,11 +1549,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Kai Havertz fait trembler les filets (71') ! Crystal Palace-Arsenal",
-   "t": 1798403436
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Axel Disasi fait trembler les filets (80') ! Crystal Palace-Arsenal",
@@ -1948,6 +1943,11 @@
    "genre": "actu",
    "resume": "Ibrahima Konaté — Ibrahima Konate cash sur sa fin d aventure a Liverpool (L'Équipe)",
    "t": 1798564907
+  },
+  {
+   "genre": "actu",
+   "resume": "REIMS VEUT UNE OPTION D ACHAT POUR IFE IBRAHIM (Get French Football News)",
+   "t": 1798565534
   }
  ],
  "matchs": {
@@ -3048,6 +3048,11 @@
    "resume": "Ibrahima Konaté — Ibrahima Konate cash sur sa fin d aventure a Liverpool (L'Équipe)",
    "sujet": "Ibrahima Konaté",
    "t": 1798564907
+  },
+  {
+   "resume": "REIMS VEUT UNE OPTION D ACHAT POUR IFE IBRAHIM (Get French Football News)",
+   "sujet": "Ife Ibrahim",
+   "t": 1798565534
   }
  ],
  "programme_jour": "2026-12-29",
