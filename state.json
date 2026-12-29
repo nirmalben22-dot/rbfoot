@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "404491e8660e9dd4",
-  "9ae99a8eeb283c59",
-  "847cf3eee73b0747",
-  "2ca580b5da93292f",
-  "0a4b5d4647cb82f4",
-  "702f8f6180942bc9",
-  "258545ca5d9a2c19",
-  "8d4f687d8d6fa983",
-  "3c12fbe7a7c2ee0c",
   "ea5db59d3750143a",
   "43f96516ffe08c69",
   "c408c869652c2a00",
@@ -1500,12 +1491,21 @@
   "4874217ea4bb8a0f",
   "56a127fb2a44f9e6",
   "08719878a3c033a9",
-  "d69f5b05965222fe"
+  "d69f5b05965222fe",
+  "0c6dc4420345c1dd",
+  "5de69f3db1336c83",
+  "aa847e72d464ef3d",
+  "915f555b50858213",
+  "fccb9ec24486b2b9",
+  "a84a98a47755d551",
+  "e0370cbbcb474a9c",
+  "964264dd0405a5c2",
+  "2a5694d292562bf1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 40
+   "n": 41
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798586238.9890718,
+ "dernier_passage_actus": 1798586783.5190046,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Chelsea et Liverpool s interessent a Alvaro Carreras (BBC Sport)",
-   "t": 1798489451
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Gil Vicente-Arouca",
@@ -1973,6 +1968,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Benfica-Sporting CP",
    "t": 1798584415
+  },
+  {
+   "genre": "actu",
+   "resume": "Angel Di Maria — Un leader ultra argentin condamné à dix ans de prison pour menaces (RMC Sport)",
+   "t": 1798586790
   }
  ],
  "matchs": {
@@ -3174,6 +3174,11 @@
    "resume": "Arne Slot prévient sur la pression et les nerfs dans la course au titre (Premier League)",
    "sujet": "Arne Slot",
    "t": 1798583979
+  },
+  {
+   "resume": "Angel Di Maria — Un leader ultra argentin condamné à dix ans de prison pour menaces (RMC Sport)",
+   "sujet": "Angel Di Maria",
+   "t": 1798586790
   }
  ],
  "programme_jour": "2026-12-29",
