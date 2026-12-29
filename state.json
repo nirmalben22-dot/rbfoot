@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "506467534be69623",
-  "a0e8d1a384d52cf6",
-  "62bb66e54510a57b",
-  "85169ab399a7db28",
   "0141e9fec7b0c516",
   "9a9c8da9f80156b9",
   "458b7b9b681f54aa",
@@ -1500,12 +1496,16 @@
   "75b70405ce35ffbe",
   "fc165d70235583ca",
   "16f5eafddcf938e0",
-  "689bf3e746690768"
+  "689bf3e746690768",
+  "bfc0ec82200b27fc",
+  "a67358c01c7c9a40",
+  "7f80497519c55182",
+  "5e38d68bc6e69e50"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 33
+   "n": 34
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798577563.3873627,
- "dernier_passage_actus": 1798577606.47083,
+ "dernier_appel_direct": 1798577893.5377316,
+ "dernier_passage_actus": 1798577954.3577814,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1535,7 +1535,9 @@
    "Goal|Normal Goal|40|None|212237|357"
   ],
   "401879192": [],
-  "401885350": [],
+  "401885350": [
+   "Goal|Normal Goal|5|None|287494|2250"
+  ],
   "401885352": [
    "Goal|Normal Goal|12|None|364815|437",
    "Goal|Normal Goal|20|None|405951|3472",
@@ -1564,16 +1566,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Luis Enrique — Le PSG rafle tout aux Globe Soccer Awards 2026 (Foot Mercato)",
-   "t": 1798477425
-  },
-  {
-   "genre": "actu",
-   "resume": "Formose Mendy vers un départ du FC Lorient cet hiver (Foot-Africa.com)",
-   "t": 1798479770
-  },
   {
    "genre": "actu",
    "resume": "Jeffrey De Lange — L'OM en danger avec une doublure inexpérimentée au poste de gardien (L'Équipe)",
@@ -1963,6 +1955,16 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Casa Pia-FC Famalicao",
    "t": 1798576857
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Rodrigo Zalazar fait trembler les filets (5') ! Benfica-Sporting CP",
+   "t": 1798577757
+  },
+  {
+   "genre": "actu",
+   "resume": "Jacques Piriou explique le choix du stade face au PSG (RMC Sport)",
+   "t": 1798577960
   }
  ],
  "matchs": {
@@ -3125,6 +3127,11 @@
    "resume": "CJ Egan-Riley arrivé libre à l OM vaut déjà 12 millions d euros (DailyMercato)",
    "sujet": "CJ Egan-Riley",
    "t": 1798575831
+  },
+  {
+   "resume": "Jacques Piriou explique le choix du stade face au PSG (RMC Sport)",
+   "sujet": "Jacques Piriou",
+   "t": 1798577960
   }
  ],
  "programme_jour": "2026-12-29",
