@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "5ce72e38a8eaf6b0",
-  "f056279257f243e3",
-  "15719fd391113552",
-  "4c7976078a7b3f1f",
-  "9248b2e456e9697a",
   "5984dcaa9a2c5d36",
   "8d57aa835abec478",
   "91b60b739ecdb143",
@@ -1500,12 +1495,17 @@
   "3eeafd8062baec6c",
   "467e06026190db44",
   "4dc80d88670c59c1",
-  "5c0f865bb078c19c"
+  "5c0f865bb078c19c",
+  "2ec829aa373e4c66",
+  "4093769bebbda580",
+  "2ef0f216ea7da8d6",
+  "71bccdbe76cf5e7f",
+  "7b393fac7f98dd9a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 32
+   "n": 33
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798575485.173019,
- "dernier_passage_actus": 1798575244.7454531,
+ "dernier_appel_direct": 1798575764.686987,
+ "dernier_passage_actus": 1798575820.0459337,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1561,11 +1561,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Palmeiras entre dans la course pour recruter David Neres (Sky Sport)",
-   "t": 1798475488
-  },
   {
    "genre": "actu",
    "resume": "Jorge Mendes scelle l avenir de Alejandro Balde au FC Barcelone (Sky Sport)",
@@ -1960,6 +1955,11 @@
    "genre": "actu",
    "resume": "Ange Postecoglou — TOTTENHAM PRÊT À PATIENTER JUSQU À L ÉTÉ POUR UN BUTEUR À 100M (talkSPORT)",
    "t": 1798575264
+  },
+  {
+   "genre": "actu",
+   "resume": "CJ Egan-Riley arrivé libre à l OM vaut déjà 12 millions d euros (DailyMercato)",
+   "t": 1798575831
   }
  ],
  "matchs": {
@@ -3114,6 +3114,11 @@
    "resume": "Ange Postecoglou — TOTTENHAM PRÊT À PATIENTER JUSQU À L ÉTÉ POUR UN BUTEUR À 100M (talkSPORT)",
    "sujet": "Ange Postecoglou",
    "t": 1798575264
+  },
+  {
+   "resume": "CJ Egan-Riley arrivé libre à l OM vaut déjà 12 millions d euros (DailyMercato)",
+   "sujet": "CJ Egan-Riley",
+   "t": 1798575831
   }
  ],
  "programme_jour": "2026-12-29",
