@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "94473b4239e5527e",
-  "896759ee5c7e894b",
-  "54d12eddfdb9434f",
-  "c9f0b7db91ebc902",
-  "9c242f96cab22b5c",
-  "31d19ae24f26cb92",
-  "ffb0c2f248baeb61",
-  "c7f2a8e95293b4e5",
-  "9024c483a3aecce2",
-  "3aa3ae043d7488ea",
-  "902418255df9439d",
   "cbc4a1f179b4e120",
   "b15652a0afff3d8b",
   "116992a065c0508f",
@@ -1500,12 +1489,23 @@
   "a89d749eb71e7693",
   "c721ba537ca0cfce",
   "394148dd481a5f39",
-  "42ef5ada8088294f"
+  "42ef5ada8088294f",
+  "6bf503574db936be",
+  "ec2d894a0c341a70",
+  "3fb1313e02a7f357",
+  "fd6fd5d7b170acb1",
+  "b91ef979afd05e24",
+  "7cb4a3cb60ce362e",
+  "374fd549dcb8cea8",
+  "bf511109cd602395",
+  "a54c4c11543a681a",
+  "29e650bd7dc671d8",
+  "0ca41b4c1af20688"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 34
+   "n": 36
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798579377.120928,
- "dernier_passage_actus": 1798579127.1978521,
+ "dernier_appel_direct": 1798579682.1970732,
+ "dernier_passage_actus": 1798579774.777831,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1541,7 +1541,8 @@
   "401885350": [
    "Goal|Normal Goal|5|None|287494|2250",
    "Chance|Crossbar|14|None|361429|",
-   "Goal|Normal Goal|25|None|220819|1929"
+   "Goal|Normal Goal|25|None|220819|1929",
+   "Goal|Normal Goal|34|None|339191|1929"
   ],
   "401885352": [
    "Goal|Normal Goal|12|None|364815|437",
@@ -1571,26 +1572,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Alfonso Trezza fait trembler les filets (13') ! Gil Vicente-Arouca",
-   "t": 1798484474
-  },
-  {
-   "genre": "actu",
-   "resume": "Droits TV de la Ligue 1 : Disney+ reste en embuscade (Foot Mercato)",
-   "t": 1798484818
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Gabriel Silva fait trembler les filets (53') ! Maritimo-Braga",
-   "t": 1798485034
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Gabriel Silva fait trembler les filets (58') ! Maritimo-Braga",
-   "t": 1798485331
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Andreas Lausen fait trembler les filets (29') ! Gil Vicente-Arouca",
@@ -1970,6 +1951,26 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Tottenham Hotspur-Brighton & Hove Albion",
    "t": 1798579286
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Hull City-Leeds United",
+   "t": 1798579534
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Gianluca Prestianni fait trembler les filets (34') ! Benfica-Sporting CP",
+   "t": 1798579546
+  },
+  {
+   "genre": "actu",
+   "resume": "Kenan Yildiz a donne sa reponse au Paris Saint Germain (But! Football Club)",
+   "t": 1798579783
+  },
+  {
+   "genre": "actu",
+   "resume": "Wayne Rooney conseille a Manchester United de miser sur Victor Osimhen (Foot-Africa.com)",
+   "t": 1798579795
   }
  ],
  "matchs": {
@@ -1990,6 +1991,7 @@
    "coup_envoi": 1798572600,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
@@ -3138,6 +3140,16 @@
    "resume": "Jacques Piriou explique le choix du stade face au PSG (RMC Sport)",
    "sujet": "Jacques Piriou",
    "t": 1798577960
+  },
+  {
+   "resume": "Kenan Yildiz a donne sa reponse au Paris Saint Germain (But! Football Club)",
+   "sujet": "Kenan Yildiz",
+   "t": 1798579783
+  },
+  {
+   "resume": "Wayne Rooney conseille a Manchester United de miser sur Victor Osimhen (Foot-Africa.com)",
+   "sujet": "Wayne Rooney",
+   "t": 1798579795
   }
  ],
  "programme_jour": "2026-12-29",
