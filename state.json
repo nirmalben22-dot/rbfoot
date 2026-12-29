@@ -1517,7 +1517,7 @@
   },
   "stories_publiees": {
    "jour": "2026-12-29",
-   "n": 1
+   "n": 2
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
@@ -1565,11 +1565,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Rafael Leão — Rafael Leao raconte son echange avec Cristiano Ronaldo (BeFoot)",
-   "t": 1798390112
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Fernando fait trembler les filets (58') ! Santa Clara-Estrela",
@@ -1964,6 +1959,11 @@
    "genre": "actu",
    "resume": "Le design des futurs maillots de Liverpool fuite sur la toile (Footy Headlines)",
    "t": 1798523478
+  },
+  {
+   "genre": "direct",
+   "resume": "Programme du jour (5 affiches)",
+   "t": 1798534844
   }
  ],
  "matchs": {
@@ -3001,6 +3001,6 @@
  ],
  "programme_jour": "2026-12-29",
  "programme_maj": 1798524325.3601987,
- "programme_publie_jour": "2026-12-28",
+ "programme_publie_jour": "2026-12-29",
  "programme_source": "espn"
 }
