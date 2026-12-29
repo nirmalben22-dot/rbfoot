@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "cfd7fc7ccc2cd287",
-  "754636679c9deab8",
-  "68223af8b34919fe",
-  "836623bb5acfe017",
-  "dda30de60820b631",
-  "8d62e3a5af544763",
-  "17d7a114f5b7b532",
-  "eb81a4edc1986a44",
-  "2024a42efb240e7b",
-  "a04a5fa26768f029",
-  "51b5318ed8c45a55",
   "2633f8aaa96e6f9e",
   "bc0d5fe33d8e08d7",
   "41aff8f73ed740ad",
@@ -1500,12 +1489,23 @@
   "075286d4bfe34a38",
   "65a64f353923a328",
   "aaf1be3e2e2d94eb",
-  "396f424096ba34b4"
+  "396f424096ba34b4",
+  "6ec6c4ea058fa1ee",
+  "0eb14eb699123a29",
+  "b90e4de7dfb02b3d",
+  "7d87422e8bc908ea",
+  "7817b695ad433293",
+  "6f36290ae79d79bc",
+  "38b4921ec86afc6b",
+  "65f952512dc8b8b6",
+  "e51d7cb65fe933ca",
+  "af95ec3112975f11",
+  "2a47e324947ec537"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 22
+   "n": 23
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798566706.3084345,
+ "dernier_passage_actus": 1798567279.886331,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1549,11 +1549,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Axel Disasi fait trembler les filets (80') ! Crystal Palace-Arsenal",
-   "t": 1798404034
-  },
   {
    "genre": "actu",
    "resume": "PAUL POGBA ET LA GENERATION 1993 DE L EQUIPE DE FRANCE (Foot Mercato)",
@@ -1948,6 +1943,11 @@
    "genre": "actu",
    "resume": "REIMS VEUT UNE OPTION D ACHAT POUR IFE IBRAHIM (Get French Football News)",
    "t": 1798565534
+  },
+  {
+   "genre": "actu",
+   "resume": "Olympique de Marseille — Le Levski Sofia saisit le TAS contre les sanctions de l'UEFA (Foot Mercato)",
+   "t": 1798567286
   }
  ],
  "matchs": {
@@ -3053,6 +3053,11 @@
    "resume": "REIMS VEUT UNE OPTION D ACHAT POUR IFE IBRAHIM (Get French Football News)",
    "sujet": "Ife Ibrahim",
    "t": 1798565534
+  },
+  {
+   "resume": "Olympique de Marseille — Le Levski Sofia saisit le TAS contre les sanctions de l'UEFA (Foot Mercato)",
+   "sujet": "Olympique de Marseille",
+   "t": 1798567286
   }
  ],
  "programme_jour": "2026-12-29",
