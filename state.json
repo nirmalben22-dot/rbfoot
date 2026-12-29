@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "897543a33a51ca5b",
-  "0db4eac6cacf5d8f",
-  "88c51a1d9f85a510",
-  "d500ad8ab51a6a49",
-  "6f71e3ecf468d794",
-  "282745aa2a7643a0",
-  "01503093610abc8b",
-  "678330fefdd844ee",
-  "648eaaa1f826d1bd",
-  "5e1cda23ccf8a426",
   "42c087a1946dfdd2",
   "ff9c094bbb345e91",
   "c7b108f270fd0e30",
@@ -1500,12 +1490,22 @@
   "ebb88ee35b2555a2",
   "a71c418bf5e6f7a4",
   "0632ff89e3ef820c",
-  "e8eb69dd4ac9c614"
+  "e8eb69dd4ac9c614",
+  "c35f515d81b73465",
+  "f6ae58c853c75660",
+  "9198d22ebab9c0ab",
+  "6a6b72ef04e5e818",
+  "5917eaf8474b773e",
+  "504e29be709ca2fa",
+  "21f6779f33ff76da",
+  "2172bcebf91c0b51",
+  "3a32ced06e174ba4",
+  "b733c5aabc9f645f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 18
+   "n": 20
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798497623.8277013,
- "dernier_passage_actus": 1798563678.4381566,
+ "dernier_passage_actus": 1798564290.599315,
  "evenements_vus": {
   "401878735": [
    "Goal|Normal Goal|71|None|231182|359",
@@ -1549,16 +1549,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Jonathan Varane veut ecrire sa propre histoire en Championship (Foot Mercato)",
-   "t": 1798398901
-  },
-  {
-   "genre": "actu",
-   "resume": "Morgan Gibbs-White — Manchester United envisage de recruter Morgan Gibbs White (Demokratis.co.id)",
-   "t": 1798400617
-  },
   {
    "genre": "actu",
    "resume": "Besiktas insiste pour Amir Rrahmani mais Naples reste ferme (Sky Sport)",
@@ -1948,6 +1938,16 @@
    "genre": "actu",
    "resume": "Motor Lublin bloque le départ de Jacques Ndiaye (Foot-Africa.com)",
    "t": 1798563698
+  },
+  {
+   "genre": "actu",
+   "resume": "André arrive à Naples pour passer sa visite médicale (Sky Sport)",
+   "t": 1798564299
+  },
+  {
+   "genre": "actu",
+   "resume": "L'Olympique Lyonnais cible Ludovic Ajorque pour renforcer son attaque (Foot Mercato)",
+   "t": 1798564306
   }
  ],
  "matchs": {
@@ -3033,6 +3033,16 @@
    "resume": "Motor Lublin bloque le départ de Jacques Ndiaye (Foot-Africa.com)",
    "sujet": "Jacques Ndiaye",
    "t": 1798563698
+  },
+  {
+   "resume": "André arrive à Naples pour passer sa visite médicale (Sky Sport)",
+   "sujet": "André",
+   "t": 1798564299
+  },
+  {
+   "resume": "L'Olympique Lyonnais cible Ludovic Ajorque pour renforcer son attaque (Foot Mercato)",
+   "sujet": "Ludovic Ajorque",
+   "t": 1798564306
   }
  ],
  "programme_jour": "2026-12-29",
