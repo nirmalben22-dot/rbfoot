@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "a4f7fc569b24307c",
-  "af815b927eff24a9",
-  "a902e95c9a6dc23d",
-  "61e7a581a067d793",
-  "a680ce207fbb78d0",
   "c8be6ef96c7d92a2",
   "07dfe5cead0af0bf",
   "6cebfda7c78bdd65",
@@ -1500,12 +1495,17 @@
   "9df684168e35e5c6",
   "779b6bb33eb7a824",
   "256d0cea961e4d12",
-  "3e392d6d9f47b374"
+  "3e392d6d9f47b374",
+  "70f2cd007cc368da",
+  "833b5d3759fe4e1d",
+  "5988b679505e782f",
+  "8d32e2ca8fe23815",
+  "3d95b4cd76e55756"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-29",
-   "n": 29
+   "n": 30
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798573078.026104,
- "dernier_passage_actus": 1798572900.632421,
+ "dernier_appel_direct": 1798573361.4949932,
+ "dernier_passage_actus": 1798573428.2124894,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367"
@@ -1555,11 +1555,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "MANCHESTER UNITED FERME LA PORTE AU PRÊT DE JOSHUA ZIRKZEE (Sky Sport)",
-   "t": 1798468083
-  },
   {
    "genre": "actu",
    "resume": "PATRICE MOTSEPE OPTIMISTE POUR LA CAN 2027 EN AFRIQUE DE L EST (L'Équipe)",
@@ -1954,6 +1949,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT SUR PENALTY ! Dominic Calvert-Lewin transforme à la 5' ! Hull City-Leeds United",
    "t": 1798572987
+  },
+  {
+   "genre": "actu",
+   "resume": "Tiago Pinto proche de devenir le nouveau directeur sportif de Manchester United (Record)",
+   "t": 1798573436
   }
  ],
  "matchs": {
@@ -3091,6 +3091,11 @@
    "resume": "Ousmane Dembélé — Benfica est passe a cote d Ousmane Dembele et Eden Hazard (Foot Mercato)",
    "sujet": "Ousmane Dembélé",
    "t": 1798572240
+  },
+  {
+   "resume": "Tiago Pinto proche de devenir le nouveau directeur sportif de Manchester United (Record)",
+   "sujet": "Tiago Pinto",
+   "t": 1798573436
   }
  ],
  "programme_jour": "2026-12-29",
