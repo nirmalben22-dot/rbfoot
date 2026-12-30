@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "2b6894462b850f86",
-  "bb4430da52cbc47f",
-  "8d9fe9d3e18b437a",
-  "8aa71aafaf9c304f",
-  "b5548f9f058fc8e3",
-  "594463e313fd0f6f",
-  "11f0478b511c7669",
-  "185d5ea41d7ed74c",
   "6b056a48c8d239e3",
   "fdca5eede011ca0b",
   "302319230d74b664",
@@ -1500,12 +1492,20 @@
   "8580837f120f1c84",
   "745c68195272c434",
   "062dac22da3e97cc",
-  "cb16a9fb08ce3f9a"
+  "cb16a9fb08ce3f9a",
+  "23a81e63513636a1",
+  "f1fc8be516ff353e",
+  "a7cd855f21f025c7",
+  "adbe7b6dd22cd49d",
+  "b239733d765a99a8",
+  "b75e8208ea1ea779",
+  "4cd187dfb175ff24",
+  "7f1bcfe143936c42"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 31
+   "n": 32
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1513,7 +1513,7 @@
   },
   "compos_publiees": {
    "jour": "2026-12-30",
-   "n": 2
+   "n": 4
   },
   "stories_publiees": {
    "jour": "2026-12-30",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798657870.0986686,
+ "dernier_passage_actus": 1798658644.4912503,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1562,21 +1562,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Motor Lublin bloque le départ de Jacques Ndiaye (Foot-Africa.com)",
-   "t": 1798563698
-  },
-  {
-   "genre": "actu",
-   "resume": "André arrive à Naples pour passer sa visite médicale (Sky Sport)",
-   "t": 1798564299
-  },
-  {
-   "genre": "actu",
-   "resume": "L'Olympique Lyonnais cible Ludovic Ajorque pour renforcer son attaque (Foot Mercato)",
-   "t": 1798564306
-  },
   {
    "genre": "actu",
    "resume": "Ibrahima Konaté — Ibrahima Konate cash sur sa fin d aventure a Liverpool (L'Équipe)",
@@ -1961,6 +1946,21 @@
    "genre": "actu",
    "resume": "Jean-Alain Boumsong prend la défense de Karim Benzema sur son entourage (RMC Sport)",
    "t": 1798657288
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Ipswich Town-Chelsea",
+   "t": 1798658447
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Aston Villa-Liverpool",
+   "t": 1798658468
+  },
+  {
+   "genre": "actu",
+   "resume": "Manchester United et le Bayern Munich en bataille pour Igor Matanovic (BBC Sport)",
+   "t": 1798658651
   }
  ],
  "matchs": {
@@ -2000,6 +2000,7 @@
   "401879189": {
    "affiche": "Ipswich Town - Chelsea",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798661700,
    "espn_slug": "eng.1",
    "league_id": 39
@@ -2043,6 +2044,7 @@
   "401879194": {
    "affiche": "Aston Villa - Liverpool",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798661700,
    "espn_slug": "eng.1",
    "league_id": 39
@@ -3365,6 +3367,11 @@
    "resume": "Jean-Alain Boumsong prend la défense de Karim Benzema sur son entourage (RMC Sport)",
    "sujet": "Karim Benzema",
    "t": 1798657288
+  },
+  {
+   "resume": "Manchester United et le Bayern Munich en bataille pour Igor Matanovic (BBC Sport)",
+   "sujet": "Igor Matanovic",
+   "t": 1798658651
   }
  ],
  "programme_jour": "2026-12-30",
