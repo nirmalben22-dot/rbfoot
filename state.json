@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "88ac108dbac016d3",
-  "8e39463ac6034981",
-  "7842ce99322b8048",
-  "8b3dab528762ebd9",
-  "b20f1e2557793375",
   "9ac7b4599935084d",
   "781379159d3d0a2c",
   "60bba55b578f6e92",
@@ -1500,12 +1495,17 @@
   "c6928fb3c237a500",
   "d7bb523bbaabf192",
   "a613a75f4ba65207",
-  "1f880fc17c4fc7fc"
+  "1f880fc17c4fc7fc",
+  "f082dfe4c2d31bdc",
+  "19efe0da2d8ab145",
+  "7fd90c71e4283eee",
+  "454da08dc13872a9",
+  "ad6af2810e970ad4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 12
+   "n": 13
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-30",
-   "n": 13
+   "n": 14
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798642055.6092334,
+ "dernier_passage_actus": 1798642573.4264324,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Mamadou Sarr fait une revelation sur le penalty de Brahim Diaz (RMC Sport)",
-   "t": 1798499174
-  },
   {
    "genre": "actu",
    "resume": "Duda Sampaio quitte le Corinthians et signe un record historique (Record)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "MOHAMED ZOUGRANA ATTIRE LES CONVOITISES EN LIGUE 1 ALGÉRIENNE (Foot Mercato)",
    "t": 1798639693
+  },
+  {
+   "genre": "actu",
+   "resume": "Cédric Carrasso rejoint l'encadrement de l'OGC Nice (Foot Mercato)",
+   "t": 1798642586
   }
  ],
  "matchs": {
@@ -3300,6 +3300,11 @@
    "resume": "MOHAMED ZOUGRANA ATTIRE LES CONVOITISES EN LIGUE 1 ALGÉRIENNE (Foot Mercato)",
    "sujet": "Mohamed Zougrana",
    "t": 1798639693
+  },
+  {
+   "resume": "Cédric Carrasso rejoint l'encadrement de l'OGC Nice (Foot Mercato)",
+   "sujet": "Cédric Carrasso",
+   "t": 1798642586
   }
  ],
  "programme_jour": "2026-12-30",
