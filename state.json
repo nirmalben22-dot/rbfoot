@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "46d775f9a3dbb4ba",
-  "73a44ab27f609eb9",
-  "eb1dadc594346047",
-  "a724c2b840770e86",
-  "d39b5bea636772a1",
-  "dedbf9a3175d9f31",
-  "7812ffc04701e202",
   "e8de4324af93d041",
   "8e5a10a834e5ab18",
   "e39a0f81972d7fdf",
@@ -1500,12 +1493,19 @@
   "db119270302e8f2f",
   "3fd7ef2e027e4355",
   "cc7aaa96796fc8a1",
-  "25a1486906eb9c8d"
+  "25a1486906eb9c8d",
+  "ab7e32c083516c9c",
+  "d491fb35dbee2b2f",
+  "0640d97cedc9787f",
+  "8b76dcaff7a0c2dd",
+  "1077748f9c00256d",
+  "143cf8a0c7666799",
+  "e6e1a222fb8127e4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 14
+   "n": 16
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798643244.471229,
+ "dernier_passage_actus": 1798643920.3495643,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,16 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Gabri Veiga snobe le derby de Lisbonne pour un anniversaire (Record)",
-   "t": 1798502177
-  },
-  {
-   "genre": "actu",
-   "resume": "Le design des futurs maillots de Liverpool fuite sur la toile (Footy Headlines)",
-   "t": 1798523478
-  },
   {
    "genre": "direct",
    "resume": "Programme du jour (5 affiches)",
@@ -1973,6 +1963,16 @@
    "genre": "actu",
    "resume": "LE FC BARCELONE PRÊT À PRÊTER HAMZA ABDELKARIM À L OL (Foot Mercato)",
    "t": 1798643257
+  },
+  {
+   "genre": "actu",
+   "resume": "Rayan Aït-Nouri — Manchester City veut un transfert definitif pour Rayan Ait Nouri (Foot Mercato)",
+   "t": 1798643926
+  },
+  {
+   "genre": "actu",
+   "resume": "André — Andre est arrive a Naples pour passer sa visite medicale (Sky Sport)",
+   "t": 1798643935
   }
  ],
  "matchs": {
@@ -3310,6 +3310,16 @@
    "resume": "LE FC BARCELONE PRÊT À PRÊTER HAMZA ABDELKARIM À L OL (Foot Mercato)",
    "sujet": "Hamza Abdelkarim",
    "t": 1798643257
+  },
+  {
+   "resume": "Rayan Aït-Nouri — Manchester City veut un transfert definitif pour Rayan Ait Nouri (Foot Mercato)",
+   "sujet": "Rayan Aït-Nouri",
+   "t": 1798643926
+  },
+  {
+   "resume": "André — Andre est arrive a Naples pour passer sa visite medicale (Sky Sport)",
+   "sujet": "André",
+   "t": 1798643935
   }
  ],
  "programme_jour": "2026-12-30",
