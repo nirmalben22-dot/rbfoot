@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "9b4239ef8737d17b",
-  "5fda6492710059d4",
-  "791da31e4c2971a1",
-  "db35781d5602440e",
-  "4ba2778174871872",
-  "bb4c1f073ba61424",
-  "0c5299fbe971e27c",
-  "7b16071f33cd6917",
-  "0626c93f212c0d63",
-  "e6bf69fa231e4a25",
   "2ab9ee1622018f62",
   "27b5e73617943e50",
   "4e297039f500ad42",
@@ -1500,12 +1490,22 @@
   "9a71c547aefbd883",
   "87a8d2788ed4a21e",
   "b43cdbb6f51dc9d7",
-  "fce37beb8a9084ca"
+  "fce37beb8a9084ca",
+  "bb4d3e8473454f57",
+  "c453fbc331b8bd8f",
+  "11873569d20e2e8a",
+  "bb18fa3116e6fd05",
+  "7917cccdf8d53e11",
+  "fd51df93ad3ca2f2",
+  "a57795cea245d5a3",
+  "305581a46add8566",
+  "06d1a158d31efaf7",
+  "2c5f654cc2114a92"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 8
+   "n": 9
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-30",
-   "n": 9
+   "n": 10
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798635105.0536692,
+ "dernier_passage_actus": 1798635703.746502,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Faitout Maouassa mis a l essai par Angers en Ligue 1 (L'Équipe)",
-   "t": 1798497001
-  },
   {
    "genre": "actu",
    "resume": "L Inter Milan surveille la situation de John Stones (Sky Sport)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Le gardien de Santos Diogenes retrouve mort apres un drame en mer (RMC Sport)",
    "t": 1798634590
+  },
+  {
+   "genre": "actu",
+   "resume": "Tottenham vise Junior Kroupi pour l été prochain (AllFootball)",
+   "t": 1798635718
   }
  ],
  "matchs": {
@@ -3280,6 +3280,11 @@
    "resume": "Le gardien de Santos Diogenes retrouve mort apres un drame en mer (RMC Sport)",
    "sujet": "Diogenes",
    "t": 1798634590
+  },
+  {
+   "resume": "Tottenham vise Junior Kroupi pour l été prochain (AllFootball)",
+   "sujet": "Junior Kroupi",
+   "t": 1798635718
   }
  ],
  "programme_jour": "2026-12-30",
