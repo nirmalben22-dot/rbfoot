@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798665177.323859,
+ "dernier_appel_direct": 1798665476.269262,
  "dernier_passage_actus": 1798665223.001534,
  "evenements_vus": {
   "401878730": [
@@ -1528,7 +1528,8 @@
    "Goal|Normal Goal|27|None|286967|388",
    "Chance|Post|39|None|286967|",
    "Goal|Penalty|45|None|301894|337",
-   "Card|Red Card|66|None|258491|388"
+   "Card|Red Card|66|None|258491|388",
+   "Chance|Post|87|None|301894|"
   ],
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
