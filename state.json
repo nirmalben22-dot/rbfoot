@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "73937b6e50ea29c3",
-  "fb9972db0500c1d8",
-  "c823db0c8a068d86",
-  "1718ba64e24fc55d",
-  "5a91f1d5f50a7b6f",
-  "fd7ed4523cc15c3b",
-  "1cf2317bbbd27808",
   "5eb35501fda690ab",
   "86917ce97f4a143f",
   "170aa9adace82dfb",
@@ -1500,12 +1493,19 @@
   "e2d9f40217b67a17",
   "144e05c0943b2753",
   "3b9075734441c38a",
-  "3d4561a0ad9cbab3"
+  "3d4561a0ad9cbab3",
+  "45787d03d92fafb0",
+  "91533a28607f1353",
+  "318e1ed874eb4f32",
+  "58875fed2802bcfe",
+  "3d426ce858103a5d",
+  "54cb7fa9478924f6",
+  "ef3342ef51879022"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 22
+   "n": 24
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798650547.2183447,
+ "dernier_passage_actus": 1798650987.2400153,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,16 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Wesley Fofana présente ses excuses aux supporters de Chelsea (Sky Sports)",
-   "t": 1798551774
-  },
-  {
-   "genre": "actu",
-   "resume": "Amad Diallo donne son accord pour rejoindre le PSG (Foot-Africa.com)",
-   "t": 1798552418
-  },
   {
    "genre": "actu",
    "resume": "Roberto De Zerbi fixe ses exigences a Omar Marmoush (L'Équipe)",
@@ -1973,6 +1963,16 @@
    "genre": "actu",
    "resume": "Derek Cornelius de retour à l entraînement de l OM (L'Équipe)",
    "t": 1798650563
+  },
+  {
+   "genre": "actu",
+   "resume": "Wesley Sneijder — Sneijder et Van der Vaart tacles les binationaux marocains (RMC Sport)",
+   "t": 1798650996
+  },
+  {
+   "genre": "actu",
+   "resume": "Moustapha Mbow vers un départ du Paris FC en janvier (L'Équipe)",
+   "t": 1798651006
   }
  ],
  "matchs": {
@@ -3350,6 +3350,16 @@
    "resume": "Derek Cornelius de retour à l entraînement de l OM (L'Équipe)",
    "sujet": "Derek Cornelius",
    "t": 1798650563
+  },
+  {
+   "resume": "Wesley Sneijder — Sneijder et Van der Vaart tacles les binationaux marocains (RMC Sport)",
+   "sujet": "Wesley Sneijder",
+   "t": 1798650996
+  },
+  {
+   "resume": "Moustapha Mbow vers un départ du Paris FC en janvier (L'Équipe)",
+   "sujet": "Moustapha Mbow",
+   "t": 1798651006
   }
  ],
  "programme_jour": "2026-12-30",
