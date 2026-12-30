@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "cf8f233fc682ebb4",
-  "9e63f0729ae4600a",
-  "48c8f3232d2eff8c",
-  "cb74c70f538ebfe6",
-  "2e32c070f2eadfe6",
-  "12c0b4c2a69928d9",
-  "cb187a93c867e409",
-  "82d45bb530745460",
-  "931cb9cd5dcc3e30",
-  "bf8bc6df88a39867",
   "5134c7b8e845e24e",
   "ace950926e73cca1",
   "f60a9bd69fee36e5",
@@ -1500,12 +1490,22 @@
   "37183e9747c11a9c",
   "0319f2e289268202",
   "3de9a70a651f559b",
-  "00ba9f48961a3a2a"
+  "00ba9f48961a3a2a",
+  "50b7ebf33c530379",
+  "c187ea2d10d67945",
+  "c967b6399d3cbb8b",
+  "d6eb93ad8d5e1b6d",
+  "59a0f9dfbf82eec2",
+  "59264909f328fee5",
+  "9c16f74a747e26ff",
+  "635da404c52200e3",
+  "57454b17bac24bde",
+  "36a507610342f6b9"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 24
+   "n": 25
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798651586.6718347,
+ "dernier_passage_actus": 1798652264.4146073,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Roberto De Zerbi fixe ses exigences a Omar Marmoush (L'Équipe)",
-   "t": 1798553500
-  },
   {
    "genre": "actu",
    "resume": "Djylian N'Guessan va s'engager avec Liverpool au mois de janvier (Get French Football News)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Moustapha Mbow vers un départ du Paris FC en janvier (L'Équipe)",
    "t": 1798651006
+  },
+  {
+   "genre": "actu",
+   "resume": "Omar Daf nommé nouveau sélectionneur de l equipe nationale du Congo (L'Équipe)",
+   "t": 1798652276
   }
  ],
  "matchs": {
@@ -3360,6 +3360,11 @@
    "resume": "Moustapha Mbow vers un départ du Paris FC en janvier (L'Équipe)",
    "sujet": "Moustapha Mbow",
    "t": 1798651006
+  },
+  {
+   "resume": "Omar Daf nommé nouveau sélectionneur de l equipe nationale du Congo (L'Équipe)",
+   "sujet": "Omar Daf",
+   "t": 1798652276
   }
  ],
  "programme_jour": "2026-12-30",
