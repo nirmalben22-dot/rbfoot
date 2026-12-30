@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "6b056a48c8d239e3",
-  "fdca5eede011ca0b",
-  "302319230d74b664",
-  "81264623257cfbe2",
   "9a9ef595311950dd",
   "c9e86d555c6fe342",
   "694e47002733856c",
@@ -1500,12 +1496,16 @@
   "b239733d765a99a8",
   "b75e8208ea1ea779",
   "4cd187dfb175ff24",
-  "7f1bcfe143936c42"
+  "7f1bcfe143936c42",
+  "a6c44d63597ce6f4",
+  "9367abf7fca96100",
+  "e0f72c0aa552fb1a",
+  "299133ec71d33f8e"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 32
+   "n": 33
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,15 +1520,18 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798658644.4912503,
+ "dernier_appel_direct": 1798659164.308329,
+ "dernier_passage_actus": 1798659207.2969775,
  "evenements_vus": {
+  "401878730": [],
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
    "Goal|Normal Goal|33|None|387655|331",
    "Chance|Crossbar|57|None|303745|",
    "Chance|Post|83|None|268533|"
   ],
+  "401879187": [],
+  "401879188": [],
   "401879190": [
    "Goal|Penalty|5|None|197717|357",
    "Chance|Big Miss|15|None|232325|",
@@ -1537,7 +1540,9 @@
    "Goal|Normal Goal|80|None|304802|357",
    "Goal|Normal Goal|87|None|304802|357"
   ],
+  "401879191": [],
   "401879192": [],
+  "401879193": [],
   "401885350": [
    "Goal|Normal Goal|5|None|287494|2250",
    "Chance|Crossbar|14|None|361429|",
@@ -1562,11 +1567,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Ibrahima Konaté — Ibrahima Konate cash sur sa fin d aventure a Liverpool (L'Équipe)",
-   "t": 1798564907
-  },
   {
    "genre": "actu",
    "resume": "REIMS VEUT UNE OPTION D ACHAT POUR IFE IBRAHIM (Get French Football News)",
@@ -1961,6 +1961,11 @@
    "genre": "actu",
    "resume": "Manchester United et le Bayern Munich en bataille pour Igor Matanovic (BBC Sport)",
    "t": 1798658651
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Paris Saint Germain reprend l entrainement au Campus de Poissy (L'Équipe)",
+   "t": 1798659213
   }
  ],
  "matchs": {
@@ -1968,8 +1973,10 @@
    "affiche": "Coventry City - Brentford",
    "competition": "Premier League",
    "coup_envoi": 1798659000,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879186": {
    "affiche": "Tottenham Hotspur - Brighton & Hove Albion",
@@ -1986,16 +1993,20 @@
    "affiche": "Newcastle United - Nottingham Forest",
    "competition": "Premier League",
    "coup_envoi": 1798659000,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879188": {
    "affiche": "Manchester United - Sunderland",
    "competition": "Premier League",
    "compo_publiee": true,
    "coup_envoi": 1798659000,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879189": {
    "affiche": "Ipswich Town - Chelsea",
@@ -2020,8 +2031,10 @@
    "competition": "Premier League",
    "compo_publiee": true,
    "coup_envoi": 1798659000,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879192": {
    "affiche": "Everton - Manchester City",
@@ -2038,8 +2051,10 @@
    "affiche": "Crystal Palace - AFC Bournemouth",
    "competition": "Premier League",
    "coup_envoi": 1798659000,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879194": {
    "affiche": "Aston Villa - Liverpool",
@@ -3372,6 +3387,11 @@
    "resume": "Manchester United et le Bayern Munich en bataille pour Igor Matanovic (BBC Sport)",
    "sujet": "Igor Matanovic",
    "t": 1798658651
+  },
+  {
+   "resume": "Le Paris Saint Germain reprend l entrainement au Campus de Poissy (L'Équipe)",
+   "sujet": "",
+   "t": 1798659213
   }
  ],
  "programme_jour": "2026-12-30",
