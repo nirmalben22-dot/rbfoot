@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "c724e048349a6842",
-  "806e10ec22ec244b",
-  "3fffdac2ada6cc9e",
-  "1f39ebb9be051222",
-  "f7d9024ec9a73bee",
   "1638b218be3944f6",
   "8a1a2d75407fb90b",
   "84b2efe5b54be557",
@@ -1500,7 +1495,12 @@
   "76f7b677125a9527",
   "d16975eb28b6d2d4",
   "28438e365a5a3d3f",
-  "44dee7036cc06059"
+  "44dee7036cc06059",
+  "a3f7d9859fbd895f",
+  "3d154d54a9cd5c0c",
+  "46d31aa8451be456",
+  "87c2156f21818909",
+  "3ed86577b39f4196"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1512,7 +1512,7 @@
    "n": 4
   },
   "compos_publiees": {
-   "jour": "2026-12-29",
+   "jour": "2026-12-30",
    "n": 2
   },
   "stories_publiees": {
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798655168.5026453,
+ "dernier_passage_actus": 1798656065.339392,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1568,16 +1568,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "James Rodríguez — James Rodriguez raconte ses cours d'allemand avec Thomas Muller au Bayern (Foot Mercato)",
-   "t": 1798560779
-  },
-  {
-   "genre": "actu",
-   "resume": "Gernot Rohr prolonge son aventure avec le Benin jusqu en 2028 (Foot-Africa.com)",
-   "t": 1798561320
-  },
   {
    "genre": "actu",
    "resume": "Jun-ho Bae — L Olympique Lyonnais revient a la charge pour Jun ho Bae (Foot Mercato)",
@@ -1967,6 +1957,16 @@
    "genre": "actu",
    "resume": "Stephen Ramos snobe l Argentine et choisit Haïti (L'Équipe)",
    "t": 1798654640
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Manchester United-Sunderland",
+   "t": 1798655752
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Fulham-Arsenal",
+   "t": 1798655770
   }
  ],
  "matchs": {
@@ -1998,6 +1998,7 @@
   "401879188": {
    "affiche": "Manchester United - Sunderland",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798659000,
    "espn_slug": "eng.1",
    "league_id": 39
@@ -2022,6 +2023,7 @@
   "401879191": {
    "affiche": "Fulham - Arsenal",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798659000,
    "espn_slug": "eng.1",
    "league_id": 39
