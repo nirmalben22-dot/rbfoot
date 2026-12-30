@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "631f968f9ebea1a3",
-  "89a2f8d6a201b44f",
-  "236762eb6cb54251",
-  "9f084e8c9756934a",
   "09bbd1da785a647c",
   "98193dbdca020ce4",
   "fffeeedfb5a7231f",
@@ -1500,12 +1496,16 @@
   "ff001c91cc8ebae8",
   "5152b9b9141816bd",
   "7b40a1664ce26986",
-  "a2c16743e7b8a154"
+  "a2c16743e7b8a154",
+  "6b54ad48b43e3b11",
+  "160b3edacf5993ea",
+  "ffa78ef4df9d40d0",
+  "f37b042b5af713f8"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 19
+   "n": 20
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798648591.2711952,
+ "dernier_passage_actus": 1798649218.456402,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Real Madrid cible la pépite uruguayenne Gonzalo Petit (Foot Mercato)",
-   "t": 1798549961
-  },
   {
    "genre": "actu",
    "resume": "Achraf Hakimi sacré meilleur défenseur de l'année aux Globe Soccer Awards (Foot-Africa.com)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Joan Laporta — Le FC Barcelone ne devrait pas faire de folies cet hiver sur le marché des transferts (Foot Mercato)",
    "t": 1798648598
+  },
+  {
+   "genre": "actu",
+   "resume": "Robbie Savage — Le fils sauve son pere du licenciement en Angleterre (RMC Sport)",
+   "t": 1798649227
   }
  ],
  "matchs": {
@@ -3335,6 +3335,11 @@
    "resume": "Joan Laporta — Le FC Barcelone ne devrait pas faire de folies cet hiver sur le marché des transferts (Foot Mercato)",
    "sujet": "Joan Laporta",
    "t": 1798648598
+  },
+  {
+   "resume": "Robbie Savage — Le fils sauve son pere du licenciement en Angleterre (RMC Sport)",
+   "sujet": "Robbie Savage",
+   "t": 1798649227
   }
  ],
  "programme_jour": "2026-12-30",
