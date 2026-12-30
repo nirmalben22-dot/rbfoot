@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "a0908bb8703f1b43",
-  "f0224c9415352df6",
-  "2f0452d2fafa3d3f",
-  "3fc87a77e9348f45",
-  "372c74a8e414615c",
-  "514cc3dde3194781",
-  "bc4950e325ae4a90",
-  "e6bb104bf03f9b31",
-  "c769aa49dbc9d824",
-  "9cefcf473a3d279a",
-  "eb5902bcccb62871",
   "5496007fe78136b4",
   "22f32b4ea622b8b3",
   "44f0f1473a9633f8",
@@ -1500,12 +1489,23 @@
   "056deaf7c564e5de",
   "f5aa043aaf5ee8ba",
   "9c9a8b4f7c99d4c7",
-  "494c5696bb52e879"
+  "494c5696bb52e879",
+  "ddc42026d4733da4",
+  "e4ce86a2f1e4b415",
+  "e7dd5951a8c1d4bb",
+  "1721f1f4ca6d1c9a",
+  "20fa02558cdb9835",
+  "4c3cf4b403519d5c",
+  "794f451921df90c6",
+  "098ab52b7e091920",
+  "1defa35fafebbe25",
+  "204317520ac586b0",
+  "822a01dfce4975c1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 44
+   "n": 45
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798667884.5311546,
- "dernier_passage_actus": 1798667641.3593042,
+ "dernier_appel_direct": 1798668167.8125331,
+ "dernier_passage_actus": 1798668210.897836,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1615,11 +1615,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Neymar mobilise son hélicoptère pour retrouver son coéquipier disparu (Foot Mercato)",
-   "t": 1798633355
-  },
   {
    "genre": "actu",
    "resume": "Miroslav Klose dresse un constat brutal sur le football moderne (Foot Mercato)",
@@ -2014,6 +2009,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (83') ! Ipswich Town-Chelsea",
    "t": 1798667793
+  },
+  {
+   "genre": "actu",
+   "resume": "David Raya offre une passe decisive incroyable avec Arsenal (RMC Sport)",
+   "t": 1798668216
   }
  ],
  "matchs": {
@@ -3497,6 +3497,11 @@
    "resume": "Fabian Rieder vise un transfert record vers Arsenal depuis l Augsbourg (Foot Mercato)",
    "sujet": "Fabian Rieder",
    "t": 1798665848
+  },
+  {
+   "resume": "David Raya offre une passe decisive incroyable avec Arsenal (RMC Sport)",
+   "sujet": "David Raya",
+   "t": 1798668216
   }
  ],
  "programme_jour": "2026-12-30",
