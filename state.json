@@ -1,23 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "c3a1b9fe36ef19c2",
-  "494970a4df429d4c",
-  "a1d46450f018270d",
-  "b8572667cc5b125a",
-  "8f35e7f514089f90",
-  "badff84a71e2d6b5",
-  "d67f72388155133a",
-  "65149f9bbda95178",
-  "3874fee9ad2435b1",
-  "d0d666d0bb3e33cd",
-  "6872f5da885c2c69",
-  "aa7affcd620c75d0",
-  "80212c713e55a8cf",
-  "db9daf4639f2193e",
-  "04872993f810ea17",
-  "6464837d629565b1",
-  "530e80753de00483",
   "952cf1042bc9262e",
   "bd1cd62fb6ad813f",
   "04b0fa6cb2a384e2",
@@ -1500,12 +1483,29 @@
   "ecee91e9b81e6441",
   "464713c576058cac",
   "93ffdf9371a05e72",
-  "966dd5727bb5debf"
+  "966dd5727bb5debf",
+  "844df1d8e0995435",
+  "b11e709b42d726b0",
+  "07eb88594d1873d6",
+  "1cea894d74570238",
+  "f830b307e7bb7519",
+  "9a3ba30ed588e116",
+  "ba6456b6b7b1ebee",
+  "42e61da96ba41ead",
+  "862d62ffd8d629ab",
+  "513e0908eb7eb716",
+  "fc97d28ec3b16be4",
+  "a6e3c19279aa57a0",
+  "e6c5f3d81718272c",
+  "73d85fa9242d6b25",
+  "9f1832f1786116f0",
+  "389839c5def95f4a",
+  "d21fac28b3d26528"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 33
+   "n": 36
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798659785.2610407,
- "dernier_passage_actus": 1798659619.9798934,
+ "dernier_appel_direct": 1798660074.0082283,
+ "dernier_passage_actus": 1798660172.9898434,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337"
@@ -1533,7 +1533,8 @@
    "Chance|Post|83|None|268533|"
   ],
   "401879187": [
-   "Goal|Normal Goal|10|None|243386|361"
+   "Goal|Normal Goal|10|None|243386|361",
+   "Chance|Big Miss|14|None|338894|"
   ],
   "401879188": [
    "Goal|Normal Goal|2|None|230945|360"
@@ -1546,7 +1547,9 @@
    "Goal|Normal Goal|80|None|304802|357",
    "Goal|Normal Goal|87|None|304802|357"
   ],
-  "401879191": [],
+  "401879191": [
+   "Goal|Normal Goal|12|None|263110|370"
+  ],
   "401879192": [],
   "401879193": [],
   "401885350": [
@@ -1573,26 +1576,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Alessandro Del Piero propose de passer au 10 contre 10 pour dynamiser le football (RMC Sport)",
-   "t": 1798569678
-  },
-  {
-   "genre": "actu",
-   "resume": "Kevin De Bruyne pourrait rejoindre le PSG au lieu du PSV (L'Avenir)",
-   "t": 1798570153
-  },
-  {
-   "genre": "actu",
-   "resume": "Christian Kofane — Le Bayer Leverkusen refuse une offre de 60 millions d'euros (Foot-Africa.com)",
-   "t": 1798570160
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Óscar Aranda fait trembler les filets (4') ! Casa Pia-FC Famalicao",
-   "t": 1798570234
-  },
   {
    "genre": "actu",
    "resume": "Toulouse passe à l'offensive pour le défenseur tunisien Montassar Talbi (Foot Mercato)",
@@ -1972,6 +1955,26 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Harvey Barnes fait trembler les filets (10') ! Newcastle United-Nottingham Forest",
    "t": 1798659694
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Calvin Bassey fait trembler les filets (12') ! Fulham-Arsenal",
+   "t": 1798659937
+  },
+  {
+   "genre": "actu",
+   "resume": "Grégory Lorenzi envoie un tacle avant son retour à Brest (Foot Mercato)",
+   "t": 1798660178
+  },
+  {
+   "genre": "actu",
+   "resume": "Hakan Çalhanoğlu tout proche d une prolongation à l Inter Milan (Sky Sport)",
+   "t": 1798660186
+  },
+  {
+   "genre": "actu",
+   "resume": "Diogo Jota officiel forfait pour le choc entre Arsenal et Liverpool (Premier League)",
+   "t": 1798660192
   }
  ],
  "matchs": {
@@ -3398,6 +3401,21 @@
    "resume": "Le Paris Saint Germain reprend l entrainement au Campus de Poissy (L'Équipe)",
    "sujet": "",
    "t": 1798659213
+  },
+  {
+   "resume": "Grégory Lorenzi envoie un tacle avant son retour à Brest (Foot Mercato)",
+   "sujet": "Grégory Lorenzi",
+   "t": 1798660178
+  },
+  {
+   "resume": "Hakan Çalhanoğlu tout proche d une prolongation à l Inter Milan (Sky Sport)",
+   "sujet": "Hakan Çalhanoğlu",
+   "t": 1798660186
+  },
+  {
+   "resume": "Diogo Jota officiel forfait pour le choc entre Arsenal et Liverpool (Premier League)",
+   "sujet": "Diogo Jota",
+   "t": 1798660192
   }
  ],
  "programme_jour": "2026-12-30",
