@@ -1520,14 +1520,15 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798663963.5622106,
+ "dernier_appel_direct": 1798664290.025754,
  "dernier_passage_actus": 1798664043.7179325,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
    "Goal|Normal Goal|27|None|286967|388",
    "Chance|Post|39|None|286967|",
-   "Goal|Penalty|45|None|301894|337"
+   "Goal|Penalty|45|None|301894|337",
+   "Card|Red Card|66|None|258491|388"
   ],
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1547,9 +1548,13 @@
    "Goal|Normal Goal|2|None|230945|360",
    "Goal|Missed Penalty|25|None|124091|360",
    "Chance|Big Miss|61|None|417825|",
-   "Chance|Big Miss|60|None|417825|"
+   "Chance|Big Miss|60|None|417825|",
+   "Chance|Post|66|None|157073|",
+   "Goal|Normal Goal|67|None|124091|360"
   ],
-  "401879189": [],
+  "401879189": [
+   "Goal|Normal Goal|37|None|289877|363"
+  ],
   "401879190": [
    "Goal|Penalty|5|None|197717|357",
    "Chance|Big Miss|15|None|232325|",
@@ -1570,7 +1575,8 @@
   ],
   "401879194": [
    "Goal|Normal Goal|21|None|251100|362",
-   "Goal|Penalty|26|None|162843|362"
+   "Goal|Penalty|26|None|162843|362",
+   "Card|Red Card|40|None|181312|362"
   ],
   "401885350": [
    "Goal|Normal Goal|5|None|287494|2250",
@@ -1592,26 +1598,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Jacques Piriou explique le choix du stade face au PSG (RMC Sport)",
-   "t": 1798577960
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Anton Stach fait trembler les filets (80') ! Hull City-Leeds United",
-   "t": 1798578636
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Vangelis Pavlidis fait trembler les filets (25') ! Benfica-Sporting CP",
-   "t": 1798578983
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Anton Stach fait trembler les filets (87') ! Hull City-Leeds United",
-   "t": 1798579082
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Tottenham Hotspur-Brighton & Hove Albion",
@@ -1991,6 +1977,26 @@
    "genre": "actu",
    "resume": "Le Beitar Jerusalem interpelle par une coalition arabe apres des accusations de chants racistes (RMC Sport)",
    "t": 1798664049
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Moisés Caicedo fait trembler les filets (37') ! Ipswich Town-Chelsea",
+   "t": 1798664142
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Bruno Fernandes fait trembler les filets (67') ! Manchester United-Sunderland",
+   "t": 1798664245
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨🟥 CARTON ROUGE ! Frank Onyeka (Coventry City) est EXPULSÉ (66') ! Coventry City-Brentford",
+   "t": 1798664299
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨🟥 CARTON ROUGE ! Tyrone Mings (Aston Villa) est EXPULSÉ (40') ! Aston Villa-Liverpool",
+   "t": 1798664308
   }
  ],
  "matchs": {
