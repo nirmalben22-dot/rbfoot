@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "5134c7b8e845e24e",
-  "ace950926e73cca1",
-  "f60a9bd69fee36e5",
-  "dfc69135abc7d814",
-  "195ec25ab1200a08",
-  "7d42d4521fc4ae56",
-  "67ba325ab44b18bc",
-  "09fcb30d53eeb08f",
-  "bc6670eaf34976b4",
-  "05f8d311627da4c7",
-  "9ead02182dc770f3",
   "f8eec8bcfa7a1aff",
   "e0e846fa22308416",
   "2c74089b92d38fc5",
@@ -1500,12 +1489,23 @@
   "9c16f74a747e26ff",
   "635da404c52200e3",
   "57454b17bac24bde",
-  "36a507610342f6b9"
+  "36a507610342f6b9",
+  "9a1e422c707e752e",
+  "a610944fd66282bc",
+  "37670cfca933bf58",
+  "3b7cd0cd48336919",
+  "59e12fb83d8ef2e7",
+  "08bf5008a0ef3cdd",
+  "e60f1d6ef872fb18",
+  "c222702028665a73",
+  "e49000b7b5070cf1",
+  "4facbd40aac670f2",
+  "4edf98753a0c44f4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 25
+   "n": 26
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798652264.4146073,
+ "dernier_passage_actus": 1798652868.7350066,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Djylian N'Guessan va s'engager avec Liverpool au mois de janvier (Get French Football News)",
-   "t": 1798554213
-  },
   {
    "genre": "actu",
    "resume": "La légende Jay-Jay Okocha survit miraculeusement à un crash d'avion (Foot-Africa.com)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Omar Daf nommé nouveau sélectionneur de l equipe nationale du Congo (L'Équipe)",
    "t": 1798652276
+  },
+  {
+   "genre": "actu",
+   "resume": "KHVITCHA KVARATSKHELIA SACRÉ JOUEUR GÉORGIEN DE L ANNÉE POUR LA 6E FOIS (L'Équipe)",
+   "t": 1798652876
   }
  ],
  "matchs": {
@@ -3365,6 +3365,11 @@
    "resume": "Omar Daf nommé nouveau sélectionneur de l equipe nationale du Congo (L'Équipe)",
    "sujet": "Omar Daf",
    "t": 1798652276
+  },
+  {
+   "resume": "KHVITCHA KVARATSKHELIA SACRÉ JOUEUR GÉORGIEN DE L ANNÉE POUR LA 6E FOIS (L'Équipe)",
+   "sujet": "Khvitcha Kvaratskhelia",
+   "t": 1798652876
   }
  ],
  "programme_jour": "2026-12-30",
