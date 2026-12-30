@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798665770.8385692,
+ "dernier_appel_direct": 1798666096.6597865,
  "dernier_passage_actus": 1798665841.8499024,
  "evenements_vus": {
   "401878730": [
@@ -1544,7 +1544,8 @@
    "Goal|Normal Goal|20|None|243386|361",
    "Chance|Post|39|None|338894|",
    "Goal|Normal Goal|49|None|307114|393",
-   "Goal|Normal Goal|62|None|243396|393"
+   "Goal|Normal Goal|62|None|243396|393",
+   "Card|Red Card|90|3|198138|361"
   ],
   "401879188": [
    "Goal|Normal Goal|2|None|230945|360",
@@ -1555,7 +1556,8 @@
    "Goal|Normal Goal|67|None|124091|360"
   ],
   "401879189": [
-   "Goal|Normal Goal|37|None|289877|363"
+   "Goal|Normal Goal|37|None|289877|363",
+   "Goal|Normal Goal|50|None|289877|363"
   ],
   "401879190": [
    "Goal|Penalty|5|None|197717|357",
@@ -1574,7 +1576,8 @@
   "401879192": [],
   "401879193": [
    "Chance|Big Miss|35|None|231718|",
-   "Goal|Normal Goal|72|None|72487|349"
+   "Goal|Normal Goal|72|None|72487|349",
+   "Goal|Penalty|90|2|245916|349"
   ],
   "401879194": [
    "Goal|Normal Goal|21|None|251100|362",
@@ -1603,31 +1606,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Marcus Thuram — Le classement des cinq joueurs français les plus chers en Serie A (DailyMercato)",
-   "t": 1798582716
-  },
-  {
-   "genre": "actu",
-   "resume": "Arne Slot prévient sur la pression et les nerfs dans la course au titre (Premier League)",
-   "t": 1798583979
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Dodi Lukébakio fait trembler les filets (90+1') ! Benfica-Sporting CP",
-   "t": 1798584360
-  },
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Benfica-Sporting CP",
-   "t": 1798584415
-  },
-  {
-   "genre": "actu",
-   "resume": "Angel Di Maria — Un leader ultra argentin condamné à dix ans de prison pour menaces (RMC Sport)",
-   "t": 1798586790
-  },
   {
    "genre": "actu",
    "resume": "Benfica inflige une deuxieme defaite a Paulo Fonseca (L'Équipe)",
@@ -2002,6 +1980,31 @@
    "genre": "actu",
    "resume": "Fabian Rieder vise un transfert record vers Arsenal depuis l Augsbourg (Foot Mercato)",
    "t": 1798665848
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨🟥 CARTON ROUGE ! Dan Burn (Newcastle United) est EXPULSÉ (90+3') ! Newcastle United-Nottingham Forest",
+   "t": 1798665930
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Moisés Caicedo fait trembler les filets (50') ! Ipswich Town-Chelsea",
+   "t": 1798665938
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Coventry City-Brentford",
+   "t": 1798665992
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Newcastle United-Nottingham Forest",
+   "t": 1798666044
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT SUR PENALTY ! Justin Kluivert transforme à la 90+2' ! Crystal Palace-AFC Bournemouth",
+   "t": 1798666051
   }
  ],
  "matchs": {
@@ -2011,6 +2014,7 @@
    "coup_envoi": 1798659000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
@@ -2031,6 +2035,7 @@
    "coup_envoi": 1798659000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
