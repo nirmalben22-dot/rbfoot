@@ -1,19 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "a4ff3d7473bf5d3e",
-  "8c9f01c6d2f841c8",
-  "1b88090d212f6d49",
-  "93a18e2880d03ae3",
-  "2a4a60f7ddae05e5",
-  "fd13dd59dc2ea83e",
-  "c2029e17e73f602f",
-  "978fb43454a332d6",
-  "fe59789c1c5fce1d",
-  "8ce047e111740b66",
-  "9fc0918b9e22c7cd",
-  "d9d72451cddb297c",
-  "0cac1299feeaa26e",
   "da47959e6eaf8193",
   "50999f0be708344c",
   "423517fec92097e0",
@@ -1500,12 +1487,25 @@
   "6d61f06d2768efcb",
   "3eb5c38230d5361d",
   "cdb9d18e8cb77a2f",
-  "ed99841225698de0"
+  "ed99841225698de0",
+  "8ecd68bdbe88bf68",
+  "669d793ccda12164",
+  "58e37c663439d1d9",
+  "20453a59c937367a",
+  "8161bb74669e03d3",
+  "c006f09d5339d038",
+  "fba6fc071dc97552",
+  "18c9dc40973fea35",
+  "0233890367979150",
+  "4105811f2f491688",
+  "b9dd09243668f3c4",
+  "c510bd13fe72529a",
+  "446569de7e609a0e"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 11
+   "n": 12
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-30",
-   "n": 12
+   "n": 13
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798639107.6065161,
+ "dernier_passage_actus": 1798639680.2510822,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ FC Porto-C.D. Nacional",
-   "t": 1798497632
-  },
   {
    "genre": "actu",
    "resume": "Mamadou Sarr fait une revelation sur le penalty de Brahim Diaz (RMC Sport)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Romelu Lukaku d accord avec le Celta Vigo (Foot Mercato)",
    "t": 1798639121
+  },
+  {
+   "genre": "actu",
+   "resume": "MOHAMED ZOUGRANA ATTIRE LES CONVOITISES EN LIGUE 1 ALGÉRIENNE (Foot Mercato)",
+   "t": 1798639693
   }
  ],
  "matchs": {
@@ -3295,6 +3295,11 @@
    "resume": "Romelu Lukaku d accord avec le Celta Vigo (Foot Mercato)",
    "sujet": "Romelu Lukaku",
    "t": 1798639121
+  },
+  {
+   "resume": "MOHAMED ZOUGRANA ATTIRE LES CONVOITISES EN LIGUE 1 ALGÉRIENNE (Foot Mercato)",
+   "sujet": "Mohamed Zougrana",
+   "t": 1798639693
   }
  ],
  "programme_jour": "2026-12-30",
