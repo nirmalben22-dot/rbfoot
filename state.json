@@ -1553,12 +1553,6 @@
    "Goal|Normal Goal|33|None|292268|437",
    "Goal|Normal Goal|49|None|221788|437"
   ],
-  "401885354": [
-   "Chance|Post|3|None|300872|",
-   "Chance|Big Miss|24|None|303808|",
-   "Goal|Normal Goal|53|None|297080|2994",
-   "Goal|Normal Goal|58|None|297080|2994"
-  ],
   "401885355": [
    "Goal|Normal Goal|13|None|284853|15784",
    "Goal|Normal Goal|29|None|3100746|3699",
@@ -2071,16 +2065,6 @@
    "affiche": "FC Porto - C.D. Nacional",
    "competition": "Liga Portugal",
    "coup_envoi": 1798490700,
-   "envoi_publie": true,
-   "espn_slug": "por.1",
-   "fini": true,
-   "league_id": 94,
-   "suivi": true
-  },
-  "401885354": {
-   "affiche": "Maritimo - Braga",
-   "competition": "Liga Portugal",
-   "coup_envoi": 1798480800,
    "envoi_publie": true,
    "espn_slug": "por.1",
    "fini": true,
