@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e8de4324af93d041",
-  "8e5a10a834e5ab18",
-  "e39a0f81972d7fdf",
-  "47224618b1479a3a",
   "4cdc37e7d2fa7947",
   "6e2d969a69dd66b1",
   "ac219732228e5f7f",
@@ -1500,12 +1496,16 @@
   "8b76dcaff7a0c2dd",
   "1077748f9c00256d",
   "143cf8a0c7666799",
-  "e6e1a222fb8127e4"
+  "e6e1a222fb8127e4",
+  "72e332567d8362f0",
+  "c064ade1657758c6",
+  "4e08e43072596322",
+  "b8963c5e76bcb07c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 16
+   "n": 17
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798643920.3495643,
+ "dernier_passage_actus": 1798644374.4142804,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Programme du jour (5 affiches)",
-   "t": 1798534844
-  },
   {
    "genre": "actu",
    "resume": "Lautaro Martínez — Lautaro Martinez se confie sur ses origines (Sky Sport)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "André — Andre est arrive a Naples pour passer sa visite medicale (Sky Sport)",
    "t": 1798643935
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Club Bruges se separe de son entraineur Ivan Leko (L'Équipe)",
+   "t": 1798644383
   }
  ],
  "matchs": {
@@ -3320,6 +3320,11 @@
    "resume": "André — Andre est arrive a Naples pour passer sa visite medicale (Sky Sport)",
    "sujet": "André",
    "t": 1798643935
+  },
+  {
+   "resume": "Le Club Bruges se separe de son entraineur Ivan Leko (L'Équipe)",
+   "sujet": "Ivan Leko",
+   "t": 1798644383
   }
  ],
  "programme_jour": "2026-12-30",
