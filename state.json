@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798664575.464622,
+ "dernier_appel_direct": 1798664867.8027766,
  "dernier_passage_actus": 1798664620.3636634,
  "evenements_vus": {
   "401878730": [
@@ -1571,7 +1571,8 @@
   ],
   "401879192": [],
   "401879193": [
-   "Chance|Big Miss|35|None|231718|"
+   "Chance|Big Miss|35|None|231718|",
+   "Goal|Normal Goal|72|None|72487|349"
   ],
   "401879194": [
    "Goal|Normal Goal|21|None|251100|362",
@@ -1599,11 +1600,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Hull City-Leeds United",
-   "t": 1798579534
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Gianluca Prestianni fait trembler les filets (34') ! Benfica-Sporting CP",
@@ -1998,6 +1994,11 @@
    "genre": "actu",
    "resume": "Alexis Mac Allister sort du silence sur sa situation à Liverpool (Foot-Africa.com)",
    "t": 1798664628
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! David Brooks fait trembler les filets (72') ! Crystal Palace-AFC Bournemouth",
+   "t": 1798664822
   }
  ],
  "matchs": {
