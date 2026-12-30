@@ -1,35 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "bfa1eb3e9cf7a72c",
-  "43189ceea51e2124",
-  "119f7cfd75e40973",
-  "19dfb5fa4a6cc1b7",
-  "5b16f6ebf52ed842",
-  "cc8fa41f2aad7354",
-  "9b3d6089dad21455",
-  "72c589582d93d629",
-  "bd75ce2ed8f024ed",
-  "a1553c29d3fd4e84",
-  "def0dc255d5b8f53",
-  "ebe925a210724c18",
-  "0f5c7420a4cb2064",
-  "2fd0599d643da7a5",
-  "15f65fa2c4105cf9",
-  "cbc1e770771eb801",
-  "2b0b7cf4211aa51e",
-  "3d908c74639c6cde",
-  "e1cd03a4ccd1b482",
-  "c81a51579667ff5c",
-  "f594e37257f3f685",
-  "49588b2ca967c40e",
-  "6fe80b9131152295",
-  "30720d8a5a45c784",
-  "61d72004e7d4541c",
-  "f097fd37ca413c82",
-  "213aba33cd972903",
-  "0058ff439ba94ab3",
-  "aee3f83a4a786067",
   "a4ff3d7473bf5d3e",
   "8c9f01c6d2f841c8",
   "1b88090d212f6d49",
@@ -1500,12 +1471,41 @@
   "953f48e4aba60b11",
   "d748e09e7539680b",
   "7d07af0badd5ed99",
-  "46bdedde90a90fce"
+  "46bdedde90a90fce",
+  "b43d281f25d18a94",
+  "166196b8b3cd1d0e",
+  "3aca17e6bf1de539",
+  "91f9760064696014",
+  "2b06620a66270129",
+  "c364bfff0835d5e2",
+  "ac36987b57ec191c",
+  "114dfb6e4e7614f1",
+  "e6180d5f93c808ff",
+  "8620ea066de0737a",
+  "42bb65e566fc97c0",
+  "0dcf1646596c05af",
+  "3c64bfcefd4755e3",
+  "6bf9eac246769758",
+  "e8240edf97088db5",
+  "b336a734b05e83c7",
+  "e13d611215d3fdf2",
+  "c6740ddac127a0dd",
+  "094e56334df0fe12",
+  "a3bf1a13b963f394",
+  "acb200458e613313",
+  "b42bd0826c4b099d",
+  "89f9d73a1194ed53",
+  "b7911949e008f19d",
+  "326b2069ee76adcc",
+  "6d61f06d2768efcb",
+  "3eb5c38230d5361d",
+  "cdb9d18e8cb77a2f",
+  "ed99841225698de0"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 10
+   "n": 11
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-30",
-   "n": 11
+   "n": 12
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798638495.2916408,
+ "dernier_passage_actus": 1798639107.6065161,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Ismaëlo Ganiou — Ismaelo Ganiou repond cash sur son avenir au RC Lens (Foot Mercato)",
-   "t": 1798497522
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ FC Porto-C.D. Nacional",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Lorenzo Lucca passe sa visite médicale avec le Genoa (Sky Sport)",
    "t": 1798637585
+  },
+  {
+   "genre": "actu",
+   "resume": "Romelu Lukaku d accord avec le Celta Vigo (Foot Mercato)",
+   "t": 1798639121
   }
  ],
  "matchs": {
@@ -3290,6 +3290,11 @@
    "resume": "Lorenzo Lucca passe sa visite médicale avec le Genoa (Sky Sport)",
    "sujet": "Lorenzo Lucca",
    "t": 1798637585
+  },
+  {
+   "resume": "Romelu Lukaku d accord avec le Celta Vigo (Foot Mercato)",
+   "sujet": "Romelu Lukaku",
+   "t": 1798639121
   }
  ],
  "programme_jour": "2026-12-30",
