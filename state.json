@@ -1,28 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "c5e7842a20e1b943",
-  "9901502b3b1e9365",
-  "53b8eb3dcace4b2b",
-  "4b72434ea854cd94",
-  "69db8dabb9491faa",
-  "14c6ce876bd9b38f",
-  "36f72778bb394610",
-  "9a4ee8f5a5c99889",
-  "6ae244f96820cb4a",
-  "ca3d1f59bd0ea7d2",
-  "c11c3a344991cd80",
-  "ec31e15d7659b5f0",
-  "298b0f723b3082cb",
-  "f75329437ed474dc",
-  "3845e2228d9c5a84",
-  "aca89c9fcf8d60af",
-  "5d2420e511a4037d",
-  "cd00e762c36f121b",
-  "c30d2e4aabd096bf",
-  "36d32cc238b8e1e1",
-  "25c7163df4a25b48",
-  "55cc7b1b3f49422d",
   "1c9c0972d4fc5422",
   "01a62fd1730e9a8c",
   "00658fbf48d2293b",
@@ -1500,12 +1478,34 @@
   "a91ccced92f407c1",
   "47db588a006c26a1",
   "5da3154bc53ed098",
-  "5777546e10998f24"
+  "5777546e10998f24",
+  "bca76ed93e4530c4",
+  "9faf771d78423f00",
+  "3565beeb1467c570",
+  "56d46e7cdf17f4e6",
+  "9a2926968dee9de7",
+  "5bfc6c4df2003f07",
+  "b2362f49fe6973e0",
+  "51ad9ff03018a76b",
+  "cbcad1ef4a38a844",
+  "edf35f09e9814688",
+  "5323dfb9e72924a5",
+  "dd930ad5d7c725fc",
+  "19625e9317605d4c",
+  "3a501477326fc5d9",
+  "ce3c4317d1acd9de",
+  "d4ed7563bc1cd99a",
+  "56758c1028c68c2c",
+  "dce4fa982093bcf8",
+  "aba82db0051cb834",
+  "fca415c3a75aa67a",
+  "0b4ec135ac77a3d3",
+  "ddb86ed684869e7d"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 38
+   "n": 40
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,13 +1520,14 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798661577.9912412,
- "dernier_passage_actus": 1798661332.6380353,
+ "dernier_appel_direct": 1798661874.962036,
+ "dernier_passage_actus": 1798661946.6581972,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
    "Goal|Normal Goal|27|None|286967|388",
-   "Chance|Post|39|None|286967|"
+   "Chance|Post|39|None|286967|",
+   "Goal|Penalty|45|None|301894|337"
   ],
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1589,21 +1590,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Tiago Pinto proche de devenir le nouveau directeur sportif de Manchester United (Record)",
-   "t": 1798573436
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT SUR PENALTY ! Georgios Koutsias transforme à la 53' ! Casa Pia-FC Famalicao",
-   "t": 1798574269
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Charalambos Kostoulas fait trembler les filets (33') ! Tottenham Hotspur-Brighton & Hove Albion",
-   "t": 1798574741
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! James Justin fait trembler les filets (37') ! Hull City-Leeds United",
@@ -1988,6 +1974,21 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Christos Tzolis fait trembler les filets (41') ! Fulham-Arsenal",
    "t": 1798661532
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT SUR PENALTY ! Igor Thiago transforme à la 45' ! Coventry City-Brentford",
+   "t": 1798661739
+  },
+  {
+   "genre": "actu",
+   "resume": "Wesley Fofana sur le banc à Chelsea malgré ses excuses (L'Équipe)",
+   "t": 1798661955
+  },
+  {
+   "genre": "actu",
+   "resume": "David Trezeguet prend publiquement la defense de Randal Kolo Muani (Foot Mercato)",
+   "t": 1798661961
   }
  ],
  "matchs": {
@@ -2035,8 +2036,10 @@
    "competition": "Premier League",
    "compo_publiee": true,
    "coup_envoi": 1798661700,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879190": {
    "affiche": "Hull City - Leeds United",
@@ -2083,8 +2086,10 @@
    "competition": "Premier League",
    "compo_publiee": true,
    "coup_envoi": 1798661700,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401885350": {
    "affiche": "Benfica - Sporting CP",
@@ -3439,6 +3444,16 @@
    "resume": "Le gardien bresilien Diogenes meurt en tentant de sauver son bebe (RMC Sport)",
    "sujet": "",
    "t": 1798661340
+  },
+  {
+   "resume": "Wesley Fofana sur le banc à Chelsea malgré ses excuses (L'Équipe)",
+   "sujet": "Wesley Fofana",
+   "t": 1798661955
+  },
+  {
+   "resume": "David Trezeguet prend publiquement la defense de Randal Kolo Muani (Foot Mercato)",
+   "sujet": "David Trezeguet",
+   "t": 1798661961
   }
  ],
  "programme_jour": "2026-12-30",
