@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "952cf1042bc9262e",
-  "bd1cd62fb6ad813f",
-  "04b0fa6cb2a384e2",
-  "974a75100c883307",
-  "7fd179bd85120846",
   "e9074004d6fe9c11",
   "b7ebd804096e7f30",
   "17044b098397592b",
@@ -1500,12 +1495,17 @@
   "73d85fa9242d6b25",
   "9f1832f1786116f0",
   "389839c5def95f4a",
-  "d21fac28b3d26528"
+  "d21fac28b3d26528",
+  "0544888e34f1b5ee",
+  "5b4871d02cde157f",
+  "a21832fd25ac29c4",
+  "bf5f8ee0c95f5a7a",
+  "a91ccced92f407c1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 36
+   "n": 37
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,11 +1520,12 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798660380.7316601,
- "dernier_passage_actus": 1798660172.9898434,
+ "dernier_appel_direct": 1798660672.2516973,
+ "dernier_passage_actus": 1798660725.1953728,
  "evenements_vus": {
   "401878730": [
-   "Goal|Normal Goal|5|None|307657|337"
+   "Goal|Normal Goal|5|None|307657|337",
+   "Goal|Normal Goal|27|None|286967|388"
   ],
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1538,7 +1539,8 @@
    "Goal|Normal Goal|20|None|243386|361"
   ],
   "401879188": [
-   "Goal|Normal Goal|2|None|230945|360"
+   "Goal|Normal Goal|2|None|230945|360",
+   "Goal|Missed Penalty|25|None|124091|360"
   ],
   "401879190": [
    "Goal|Penalty|5|None|197717|357",
@@ -1550,7 +1552,8 @@
   ],
   "401879191": [
    "Goal|Normal Goal|12|None|263110|370",
-   "Goal|Normal Goal|20|None|292062|359"
+   "Goal|Normal Goal|20|None|292062|359",
+   "Chance|Crossbar|24|None|197163|"
   ],
   "401879192": [],
   "401879193": [],
@@ -1578,21 +1581,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Mohamed Salah El Boukammiri fait trembler les filets (27') ! Casa Pia-FC Famalicao",
-   "t": 1798571736
-  },
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Everton-Manchester City",
-   "t": 1798572048
-  },
-  {
-   "genre": "actu",
-   "resume": "Ousmane Dembélé — Benfica est passe a cote d Ousmane Dembele et Eden Hazard (Foot Mercato)",
-   "t": 1798572240
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Omar Marmoush fait trembler les filets (4') ! Tottenham Hotspur-Brighton & Hove Albion",
@@ -1977,6 +1965,21 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Harvey Barnes fait trembler les filets (20') ! Newcastle United-Nottingham Forest",
    "t": 1798660290
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨❌ PENALTY RATÉ ! Bruno Fernandes (Manchester United) manque sa tentative (25') ! Manchester United-Sunderland",
+   "t": 1798660578
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Jack Rudoni fait trembler les filets (27') ! Coventry City-Brentford",
+   "t": 1798660681
+  },
+  {
+   "genre": "actu",
+   "resume": "Un gardien marque pour la premiere fois de l histoire de Birmingham (Record)",
+   "t": 1798660734
   }
  ],
  "matchs": {
@@ -3418,6 +3421,11 @@
    "resume": "Diogo Jota officiel forfait pour le choc entre Arsenal et Liverpool (Premier League)",
    "sujet": "Diogo Jota",
    "t": 1798660192
+  },
+  {
+   "resume": "Un gardien marque pour la premiere fois de l histoire de Birmingham (Record)",
+   "sujet": "",
+   "t": 1798660734
   }
  ],
  "programme_jour": "2026-12-30",
