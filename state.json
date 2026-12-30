@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "ab09833e511a04b1",
-  "b8c4c661418aa37d",
-  "93a13079d3a99a73",
-  "af28e52d1bb5240f",
-  "c1c0c2f805900ae1",
-  "c2ec114f890a7e88",
-  "75ecefcf78f57724",
   "a56c8238cf46a20f",
   "65bfea5311027447",
   "610ad57c723ee1e3",
@@ -1500,12 +1493,19 @@
   "7590a3597e1ac2be",
   "18d7a9e148b89fcd",
   "0c8d1f8723fc4923",
-  "867c88bd4df1373c"
+  "867c88bd4df1373c",
+  "3e91d6ddb5db292e",
+  "2c19c1c19db2c24a",
+  "56d221d34e7b5753",
+  "4201eb37af97428c",
+  "afd5ac5b632b9808",
+  "a7e4d97f6c77b354",
+  "e5d9bd0ae6a1cbad"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 17
+   "n": 18
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798645099.650339,
+ "dernier_passage_actus": 1798645581.0533464,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Lautaro Martínez — Lautaro Martinez se confie sur ses origines (Sky Sport)",
-   "t": 1798546924
-  },
   {
    "genre": "actu",
    "resume": "Roberto De Zerbi reintègre Omar Marmoush dans le groupe de Tottenham (Foot-Africa.com)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Le Club Bruges se separe de son entraineur Ivan Leko (L'Équipe)",
    "t": 1798644383
+  },
+  {
+   "genre": "actu",
+   "resume": "Désiré Doué — Le milieu du Paris Saint Germain Desire Doue victime d une grave blessure (Get French Football News)",
+   "t": 1798645589
   }
  ],
  "matchs": {
@@ -3325,6 +3325,11 @@
    "resume": "Le Club Bruges se separe de son entraineur Ivan Leko (L'Équipe)",
    "sujet": "Ivan Leko",
    "t": 1798644383
+  },
+  {
+   "resume": "Désiré Doué — Le milieu du Paris Saint Germain Desire Doue victime d une grave blessure (Get French Football News)",
+   "sujet": "Désiré Doué",
+   "t": 1798645589
   }
  ],
  "programme_jour": "2026-12-30",
