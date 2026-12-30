@@ -1,20 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "5aff132c9d9cce61",
-  "fe9c1fb71662eb9a",
-  "6568013510923dae",
-  "f8f99d279ec2991c",
-  "3dced3b17be3ad77",
-  "71a60767c5717420",
-  "638e924d7b55e934",
-  "b9b02a0b915f025b",
-  "beb43503518cc521",
-  "a123fc3563a3bd85",
-  "bd34aca1ea9a580d",
-  "28e687e3086776bd",
-  "6687d07d71fabe10",
-  "462bdc453a3bc199",
   "d7e8fdb44eb51021",
   "77babc840bfb5a58",
   "4096fb056622d8ac",
@@ -1500,12 +1486,26 @@
   "34a4e7bea25dc3c8",
   "e6e4877dc78bb8d7",
   "3854fb452bb8c282",
-  "892c04fc3882e05f"
+  "892c04fc3882e05f",
+  "ac2c5ab5ebcb3aa0",
+  "39c34baaec814179",
+  "5db133d8dc568ded",
+  "46fb521edfe31193",
+  "ca91e45da91f3ba9",
+  "180a34fd28df2d05",
+  "392575d2af32b1c5",
+  "a59525c9d401640e",
+  "29466a148b9613fb",
+  "1cb1ac40388bde7a",
+  "4e89d336254beafb",
+  "e1a0828e86f776a4",
+  "ab249a9dbba40ecd",
+  "0e4f24370a6cea7f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 26
+   "n": 29
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798653969.6704738,
+ "dernier_passage_actus": 1798654620.263742,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1568,21 +1568,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "La légende Jay-Jay Okocha survit miraculeusement à un crash d'avion (Foot-Africa.com)",
-   "t": 1798555291
-  },
-  {
-   "genre": "actu",
-   "resume": "Les maillots de gardien de l'Allemagne chez Nike ont fuité (Footy Headlines)",
-   "t": 1798558317
-  },
-  {
-   "genre": "actu",
-   "resume": "Antonio Rüdiger — Avenir decisif pour Antonio Rudiger en fin de contrat au Real Madrid (Foot Mercato)",
-   "t": 1798558923
-  },
   {
    "genre": "actu",
    "resume": "James Rodríguez — James Rodriguez raconte ses cours d'allemand avec Thomas Muller au Bayern (Foot Mercato)",
@@ -1967,6 +1952,21 @@
    "genre": "actu",
    "resume": "KHVITCHA KVARATSKHELIA SACRÉ JOUEUR GÉORGIEN DE L ANNÉE POUR LA 6E FOIS (L'Équipe)",
    "t": 1798652876
+  },
+  {
+   "genre": "actu",
+   "resume": "Tottenham passe à l offensive pour Gustavo Varela (Foot Mercato)",
+   "t": 1798654626
+  },
+  {
+   "genre": "actu",
+   "resume": "Mario Hermoso prolonge à la AS Roma jusqu en 2028 (Sky Sport)",
+   "t": 1798654633
+  },
+  {
+   "genre": "actu",
+   "resume": "Stephen Ramos snobe l Argentine et choisit Haïti (L'Équipe)",
+   "t": 1798654640
   }
  ],
  "matchs": {
@@ -3354,10 +3354,25 @@
    "resume": "KHVITCHA KVARATSKHELIA SACRÉ JOUEUR GÉORGIEN DE L ANNÉE POUR LA 6E FOIS (L'Équipe)",
    "sujet": "Khvitcha Kvaratskhelia",
    "t": 1798652876
+  },
+  {
+   "resume": "Tottenham passe à l offensive pour Gustavo Varela (Foot Mercato)",
+   "sujet": "Gustavo Varela",
+   "t": 1798654626
+  },
+  {
+   "resume": "Mario Hermoso prolonge à la AS Roma jusqu en 2028 (Sky Sport)",
+   "sujet": "Mario Hermoso",
+   "t": 1798654633
+  },
+  {
+   "resume": "Stephen Ramos snobe l Argentine et choisit Haïti (L'Équipe)",
+   "sujet": "Stephen Ramos",
+   "t": 1798654640
   }
  ],
  "programme_jour": "2026-12-30",
- "programme_maj": 1798632627.6527894,
+ "programme_maj": 1798654518.2410142,
  "programme_publie_jour": "2026-12-30",
  "programme_source": "espn"
 }
