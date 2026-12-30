@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "9cc0555cc2f3ad70",
-  "235916e029d0bc7a",
-  "667b4d08578bd537",
-  "686c6cc96d960cf4",
   "18576aa5951cd045",
   "6b2e8f81cadecf40",
   "ad1c017d4be46955",
@@ -1500,12 +1496,16 @@
   "e3eadd7e80238775",
   "24dbbc17b6791259",
   "50378f6ec65d60cd",
-  "2e2a64ecf7439983"
+  "2e2a64ecf7439983",
+  "1a69869e7bb5e152",
+  "ca5393e115646128",
+  "1a8a2f4d7867f8a5",
+  "064662af65e30e5a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 41
+   "n": 42
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798663661.5977376,
- "dernier_passage_actus": 1798663446.1589618,
+ "dernier_appel_direct": 1798663963.5622106,
+ "dernier_passage_actus": 1798664043.7179325,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1540,11 +1540,14 @@
    "Chance|Big Miss|14|None|338894|",
    "Goal|Normal Goal|20|None|243386|361",
    "Chance|Post|39|None|338894|",
-   "Goal|Normal Goal|49|None|307114|393"
+   "Goal|Normal Goal|49|None|307114|393",
+   "Goal|Normal Goal|62|None|243396|393"
   ],
   "401879188": [
    "Goal|Normal Goal|2|None|230945|360",
-   "Goal|Missed Penalty|25|None|124091|360"
+   "Goal|Missed Penalty|25|None|124091|360",
+   "Chance|Big Miss|61|None|417825|",
+   "Chance|Big Miss|60|None|417825|"
   ],
   "401879189": [],
   "401879190": [
@@ -1589,16 +1592,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Casa Pia-FC Famalicao",
-   "t": 1798576857
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Rodrigo Zalazar fait trembler les filets (5') ! Benfica-Sporting CP",
-   "t": 1798577757
-  },
   {
    "genre": "actu",
    "resume": "Jacques Piriou explique le choix du stade face au PSG (RMC Sport)",
@@ -1988,6 +1981,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT SUR PENALTY ! John McGinn transforme à la 26' ! Aston Villa-Liverpool",
    "t": 1798663400
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Morgan Gibbs-White fait trembler les filets (62') ! Newcastle United-Nottingham Forest",
+   "t": 1798663974
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Beitar Jerusalem interpelle par une coalition arabe apres des accusations de chants racistes (RMC Sport)",
+   "t": 1798664049
   }
  ],
  "matchs": {
@@ -3450,6 +3453,11 @@
    "resume": "Saïf Kareem — Un gardien expulsé après vingt secondes de jeu en Irak (L'Équipe)",
    "sujet": "Saïf Kareem",
    "t": 1798663134
+  },
+  {
+   "resume": "Le Beitar Jerusalem interpelle par une coalition arabe apres des accusations de chants racistes (RMC Sport)",
+   "sujet": "",
+   "t": 1798664049
   }
  ],
  "programme_jour": "2026-12-30",
