@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798666378.633497,
+ "dernier_appel_direct": 1798666670.4265053,
  "dernier_passage_actus": 1798666424.6658995,
  "evenements_vus": {
   "401878730": [
@@ -1596,7 +1596,8 @@
    "Goal|Normal Goal|90|1|229443|1929"
   ],
   "401885356": [
-   "Goal|Normal Goal|3|None|272488|12216"
+   "Goal|Normal Goal|3|None|272488|12216",
+   "Goal|Normal Goal|60|None|364697|21613"
   ],
   "401885357": [
    "Goal|Normal Goal|4|None|297368|12698",
@@ -1607,11 +1608,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Everton et Manchester United ciblent John Stones selon les derniers rapports (Sky Sports)",
-   "t": 1798588904
-  },
   {
    "genre": "actu",
    "resume": "Le Nord-Irlandais James McClean annonce officiellement sa retraite sportive (BBC Sport)",
@@ -2006,6 +2002,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Crystal Palace-AFC Bournemouth",
    "t": 1798666243
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Steven Baseya fait trembler les filets (60') ! Estoril-Alverca",
+   "t": 1798666625
   }
  ],
  "matchs": {
