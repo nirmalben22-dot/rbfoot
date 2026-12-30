@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "37ca62b91c34425b",
-  "58592d59df19e5c7",
-  "1fd7d87f8d52c77e",
-  "1084b75dd60142d4",
-  "b4fe46df3dd2a545",
-  "0b65e196a2d4418a",
-  "bd93d29a66f10180",
-  "02fbef445dd57c62",
-  "6d84138df48ac241",
-  "874e6b18b158f53b",
-  "ca395856a7150642",
-  "e2ad049dcfc36bfb",
-  "e8d89cd4c3003195",
-  "6fd03452426c13f5",
-  "3010add5fdbbfb96",
-  "977ae5280ed62807",
-  "814b62ff74248d0b",
-  "d65f96bc1dc5b997",
-  "0fd2051f4328c775",
-  "6c5127f8ad5ef22a",
-  "69dbf0868b669d87",
-  "c8ae6ddc0eab4b7e",
-  "b564c2d85a7c810f",
-  "005aac3db7e3201b",
-  "27af6265037a49e4",
-  "dd7c339d475f6267",
-  "64bc0eec2fef21ed",
-  "72079b21e9be5f06",
-  "0ae82ec82390c070",
-  "2267635010a46951",
-  "ecf3c0d5a47b75f4",
-  "d14358255458a1d0",
-  "08255df6ed5ead82",
-  "7c2e6375db79af6f",
-  "8cb1e2286dbe7057",
-  "02305e072e96965c",
-  "ad80d30cef0a3e48",
-  "8167f1560c0152fd",
-  "8a3cae84011a2d6f",
-  "f0441bc8c1a23e82",
   "ca4ea47d8e9c3741",
   "4315d679e6832b9e",
   "a950d3833679c172",
@@ -1500,12 +1460,52 @@
   "a73173453b5f50d3",
   "32c6e20afbb04c11",
   "4f0878b14bfc130f",
-  "5dfbe96b23e9f98c"
+  "5dfbe96b23e9f98c",
+  "104e4f9bbc6903d7",
+  "6ec50ec97da76867",
+  "d7f4328414dbee19",
+  "e57bbe988cce869c",
+  "1b41277d7790c21f",
+  "6024bcc57076cac3",
+  "f02efe943bae937c",
+  "b79b66d06fba1672",
+  "84eb48c0d9b90090",
+  "65ab94b9f1173346",
+  "84a4fd89da4f2cb5",
+  "ef293f3a6ff345b8",
+  "20750e03f24ccc29",
+  "3fff211db8ccab44",
+  "280b53ac3fed9e2b",
+  "cec5269431c0e323",
+  "0752998fb9cd2814",
+  "d558f9f8eb43b1d4",
+  "386b5455194d644a",
+  "7671c68212b43eda",
+  "6bf944ec66de242a",
+  "2d149c356a82284e",
+  "513a384f779126ec",
+  "d38ecc2fea95c8b8",
+  "16be31e287acbada",
+  "21b0efcae6de4bcb",
+  "9d4cf59a0a1eb079",
+  "85142dc28e4aeaac",
+  "bdf68ae670ab2c2a",
+  "ffeeb3601ec884a5",
+  "630584a009c007be",
+  "5191efaea225cd20",
+  "665a080d1a5b5649",
+  "60e4c97baed7b34f",
+  "c4bc08ee83d5946d",
+  "e90f4154368cfff1",
+  "e7ff34c2b0ff683d",
+  "a9f15f2aa39d3040",
+  "a33c0c56477c3cbe",
+  "ca016215ca283b0f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 3
+   "n": 4
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-30",
-   "n": 4
+   "n": 5
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798610166.2076602,
+ "dernier_passage_actus": 1798632123.9753067,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Borja Sainz fait trembler les filets (33') ! FC Porto-C.D. Nacional",
-   "t": 1798492953
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jan Bednarek fait trembler les filets (49') ! FC Porto-C.D. Nacional",
@@ -1973,6 +1968,11 @@
    "genre": "direct",
    "resume": "Programme du jour (8 affiches)",
    "t": 1798621245
+  },
+  {
+   "genre": "actu",
+   "resume": "La Juventus vise Mason Greenwood pour remplacer Kenan Yildiz (Foot Mercato)",
+   "t": 1798632139
   }
  ],
  "matchs": {
@@ -3255,6 +3255,11 @@
    "resume": "Dortmund veut Jeremie Frimpong en pret (Record)",
    "sujet": "Jeremie Frimpong",
    "t": 1798591899
+  },
+  {
+   "resume": "La Juventus vise Mason Greenwood pour remplacer Kenan Yildiz (Foot Mercato)",
+   "sujet": "Mason Greenwood",
+   "t": 1798632139
   }
  ],
  "programme_jour": "2026-12-30",
