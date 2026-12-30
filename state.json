@@ -1,8 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "710f2fe5603044af",
-  "9744fa7baf069199",
   "631f968f9ebea1a3",
   "89a2f8d6a201b44f",
   "236762eb6cb54251",
@@ -1500,12 +1498,14 @@
   "5966699d0b1d3603",
   "2b88ca736238df41",
   "ff001c91cc8ebae8",
-  "5152b9b9141816bd"
+  "5152b9b9141816bd",
+  "7b40a1664ce26986",
+  "a2c16743e7b8a154"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 18
+   "n": 19
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798647991.0123842,
+ "dernier_passage_actus": 1798648591.2711952,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Roberto De Zerbi reintègre Omar Marmoush dans le groupe de Tottenham (Foot-Africa.com)",
-   "t": 1798549315
-  },
   {
    "genre": "actu",
    "resume": "Le Real Madrid cible la pépite uruguayenne Gonzalo Petit (Foot Mercato)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Désiré Doué — Le milieu du Paris Saint Germain Desire Doue victime d une grave blessure (Get French Football News)",
    "t": 1798645589
+  },
+  {
+   "genre": "actu",
+   "resume": "Joan Laporta — Le FC Barcelone ne devrait pas faire de folies cet hiver sur le marché des transferts (Foot Mercato)",
+   "t": 1798648598
   }
  ],
  "matchs": {
@@ -3330,6 +3330,11 @@
    "resume": "Désiré Doué — Le milieu du Paris Saint Germain Desire Doue victime d une grave blessure (Get French Football News)",
    "sujet": "Désiré Doué",
    "t": 1798645589
+  },
+  {
+   "resume": "Joan Laporta — Le FC Barcelone ne devrait pas faire de folies cet hiver sur le marché des transferts (Foot Mercato)",
+   "sujet": "Joan Laporta",
+   "t": 1798648598
   }
  ],
  "programme_jour": "2026-12-30",
