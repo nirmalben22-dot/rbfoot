@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "18576aa5951cd045",
-  "6b2e8f81cadecf40",
-  "ad1c017d4be46955",
-  "0d995f02034cc693",
-  "d168dca05e36c87e",
-  "ab1008346306929c",
-  "ce12c4beb5960329",
-  "1de2eaa9bc567d29",
-  "9c2d702084dc7c77",
-  "761fd9e7f6b73694",
-  "8b3312a5474e3978",
   "60f8f044a4672aed",
   "79bd823fe941068e",
   "fed11290592c0800",
@@ -1500,12 +1489,23 @@
   "1a69869e7bb5e152",
   "ca5393e115646128",
   "1a8a2f4d7867f8a5",
-  "064662af65e30e5a"
+  "064662af65e30e5a",
+  "424d76d91e496493",
+  "2ff7d9e406f1526f",
+  "f3ddb2a1ee92647d",
+  "3c0ed9996da56f53",
+  "d911392455ebd7dc",
+  "f7d31ec81a895f07",
+  "7654a2a62de89759",
+  "33b33d3830af36de",
+  "41496d8953a0a8bc",
+  "b676943ad31f49f4",
+  "2078b82219eb170b"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 42
+   "n": 43
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798664290.025754,
- "dernier_passage_actus": 1798664043.7179325,
+ "dernier_appel_direct": 1798664575.464622,
+ "dernier_passage_actus": 1798664620.3636634,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1576,7 +1576,8 @@
   "401879194": [
    "Goal|Normal Goal|21|None|251100|362",
    "Goal|Penalty|26|None|162843|362",
-   "Card|Red Card|40|None|181312|362"
+   "Card|Red Card|40|None|181312|362",
+   "Chance|Crossbar|42|None|257206|"
   ],
   "401885350": [
    "Goal|Normal Goal|5|None|287494|2250",
@@ -1598,11 +1599,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Tottenham Hotspur-Brighton & Hove Albion",
-   "t": 1798579286
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Hull City-Leeds United",
@@ -1997,6 +1993,11 @@
    "genre": "direct",
    "resume": "🚨🟥 CARTON ROUGE ! Tyrone Mings (Aston Villa) est EXPULSÉ (40') ! Aston Villa-Liverpool",
    "t": 1798664308
+  },
+  {
+   "genre": "actu",
+   "resume": "Alexis Mac Allister sort du silence sur sa situation à Liverpool (Foot-Africa.com)",
+   "t": 1798664628
   }
  ],
  "matchs": {
@@ -3464,6 +3465,11 @@
    "resume": "Le Beitar Jerusalem interpelle par une coalition arabe apres des accusations de chants racistes (RMC Sport)",
    "sujet": "",
    "t": 1798664049
+  },
+  {
+   "resume": "Alexis Mac Allister sort du silence sur sa situation à Liverpool (Foot-Africa.com)",
+   "sujet": "Alexis Mac Allister",
+   "t": 1798664628
   }
  ],
  "programme_jour": "2026-12-30",
