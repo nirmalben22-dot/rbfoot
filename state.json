@@ -1,20 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "98193dbdca020ce4",
-  "fffeeedfb5a7231f",
-  "a79a30aca14228ee",
-  "5da3552f529044aa",
-  "396e0672b7001a37",
-  "47acd57ea076afbe",
-  "925dd1f8d9135c2b",
-  "21eb635e309fa699",
-  "0a98e8dd933f32ad",
-  "5a325eb56ab68325",
-  "80a5467148c1cf55",
-  "af42eafac552290c",
-  "778f983b241d25fe",
-  "a7bd967437fdfa76",
   "73937b6e50ea29c3",
   "fb9972db0500c1d8",
   "c823db0c8a068d86",
@@ -1500,12 +1486,26 @@
   "160b3edacf5993ea",
   "ffa78ef4df9d40d0",
   "f37b042b5af713f8",
-  "bba85874af3ff612"
+  "bba85874af3ff612",
+  "8b148ab6f423758e",
+  "2567d37daf0ec103",
+  "5d9e5dff399de441",
+  "65c7fbefc89a2d27",
+  "93159c61b0cc2171",
+  "ff8a9d90263ef250",
+  "925d2f285c2ef90d",
+  "2fe7941c5c0ac0e5",
+  "be827097c78d757a",
+  "0fce0b98c4868378",
+  "e2d9f40217b67a17",
+  "144e05c0943b2753",
+  "3b9075734441c38a",
+  "3d4561a0ad9cbab3"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 20
+   "n": 22
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798650047.5275779,
+ "dernier_passage_actus": 1798650547.2183447,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,16 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Achraf Hakimi sacré meilleur défenseur de l'année aux Globe Soccer Awards (Foot-Africa.com)",
-   "t": 1798550489
-  },
-  {
-   "genre": "actu",
-   "resume": "Everton accélère pour s'offrir Roberto Fernandez pour 35 millions d'euros (Foot Mercato)",
-   "t": 1798551213
-  },
   {
    "genre": "actu",
    "resume": "Wesley Fofana présente ses excuses aux supporters de Chelsea (Sky Sports)",
@@ -1973,6 +1963,16 @@
    "genre": "actu",
    "resume": "Robbie Savage — Le fils sauve son pere du licenciement en Angleterre (RMC Sport)",
    "t": 1798649227
+  },
+  {
+   "genre": "actu",
+   "resume": "Une offre XXL se prépare pour Diego Simeone (Foot Mercato)",
+   "t": 1798650554
+  },
+  {
+   "genre": "actu",
+   "resume": "Derek Cornelius de retour à l entraînement de l OM (L'Équipe)",
+   "t": 1798650563
   }
  ],
  "matchs": {
@@ -3340,6 +3340,16 @@
    "resume": "Robbie Savage — Le fils sauve son pere du licenciement en Angleterre (RMC Sport)",
    "sujet": "Robbie Savage",
    "t": 1798649227
+  },
+  {
+   "resume": "Une offre XXL se prépare pour Diego Simeone (Foot Mercato)",
+   "sujet": "Diego Simeone",
+   "t": 1798650554
+  },
+  {
+   "resume": "Derek Cornelius de retour à l entraînement de l OM (L'Équipe)",
+   "sujet": "Derek Cornelius",
+   "t": 1798650563
   }
  ],
  "programme_jour": "2026-12-30",
