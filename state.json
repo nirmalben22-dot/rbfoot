@@ -1,8 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f53a27d9b80b7790",
-  "8c410596e96e12dd",
   "5f32658c3145cf76",
   "0f103cb09464d8bd",
   "5aa62791045243a3",
@@ -1500,12 +1498,14 @@
   "943d561f5f53c23e",
   "963e4b6606c20def",
   "4c4f9ce265eb2274",
-  "f68256eb021255c5"
+  "f68256eb021255c5",
+  "44345372fe67a4ad",
+  "fdad9f9fcb5b5716"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2026-12-29",
-   "n": 42
+   "jour": "2026-12-30",
+   "n": 1
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1516,12 +1516,12 @@
    "n": 2
   },
   "stories_publiees": {
-   "jour": "2026-12-29",
-   "n": 15
+   "jour": "2026-12-30",
+   "n": 1
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798588568.7280402,
+ "dernier_passage_actus": 1798588884.73638,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Samu Aghehowa fait trembler les filets (12') ! FC Porto-C.D. Nacional",
-   "t": 1798491729
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Njoya Kader fait trembler les filets (20') ! FC Porto-C.D. Nacional",
@@ -1973,9 +1968,21 @@
    "genre": "actu",
    "resume": "Benfica inflige une deuxieme defaite a Paulo Fonseca (L'Équipe)",
    "t": 1798587376
+  },
+  {
+   "genre": "actu",
+   "resume": "Everton et Manchester United ciblent John Stones selon les derniers rapports (Sky Sports)",
+   "t": 1798588904
   }
  ],
  "matchs": {
+  "401878730": {
+   "affiche": "Coventry City - Brentford",
+   "competition": "Premier League",
+   "coup_envoi": 1798659000,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
   "401879186": {
    "affiche": "Tottenham Hotspur - Brighton & Hove Albion",
    "competition": "Premier League",
@@ -1987,6 +1994,27 @@
    "league_id": 39,
    "suivi": true
   },
+  "401879187": {
+   "affiche": "Newcastle United - Nottingham Forest",
+   "competition": "Premier League",
+   "coup_envoi": 1798659000,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401879188": {
+   "affiche": "Manchester United - Sunderland",
+   "competition": "Premier League",
+   "coup_envoi": 1798659000,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401879189": {
+   "affiche": "Ipswich Town - Chelsea",
+   "competition": "Premier League",
+   "coup_envoi": 1798661700,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
   "401879190": {
    "affiche": "Hull City - Leeds United",
    "competition": "Premier League",
@@ -1996,6 +2024,13 @@
    "fini": true,
    "league_id": 39,
    "suivi": true
+  },
+  "401879191": {
+   "affiche": "Fulham - Arsenal",
+   "competition": "Premier League",
+   "coup_envoi": 1798659000,
+   "espn_slug": "eng.1",
+   "league_id": 39
   },
   "401879192": {
    "affiche": "Everton - Manchester City",
@@ -2007,6 +2042,20 @@
    "fini": true,
    "league_id": 39,
    "suivi": true
+  },
+  "401879193": {
+   "affiche": "Crystal Palace - AFC Bournemouth",
+   "competition": "Premier League",
+   "coup_envoi": 1798659000,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
+  "401879194": {
+   "affiche": "Aston Villa - Liverpool",
+   "competition": "Premier League",
+   "coup_envoi": 1798661700,
+   "espn_slug": "eng.1",
+   "league_id": 39
   },
   "401885350": {
    "affiche": "Benfica - Sporting CP",
@@ -2047,6 +2096,13 @@
    "fini": true,
    "league_id": 94,
    "suivi": true
+  },
+  "401885356": {
+   "affiche": "Estoril - Alverca",
+   "competition": "Liga Portugal",
+   "coup_envoi": 1798661700,
+   "espn_slug": "por.1",
+   "league_id": 94
   },
   "401885357": {
    "affiche": "Casa Pia - FC Famalicao",
@@ -3184,10 +3240,15 @@
    "resume": "Benfica inflige une deuxieme defaite a Paulo Fonseca (L'Équipe)",
    "sujet": "Paulo Fonseca",
    "t": 1798587376
+  },
+  {
+   "resume": "Everton et Manchester United ciblent John Stones selon les derniers rapports (Sky Sports)",
+   "sujet": "John Stones",
+   "t": 1798588904
   }
  ],
- "programme_jour": "2026-12-29",
- "programme_maj": 1798568126.408929,
+ "programme_jour": "2026-12-30",
+ "programme_maj": 1798588839.4296565,
  "programme_publie_jour": "2026-12-29",
  "programme_source": "espn"
 }
