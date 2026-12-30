@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "3f63225f99570ebb",
-  "0734ede6503bc384",
-  "3eb9534f149fdff6",
-  "71cb32929a1f4a35",
-  "400b5997ba287f60",
-  "aa8ef6534e0c6534",
-  "dfebd95b25389b63",
-  "19f535d80234a85c",
-  "90aeac5c27f89cae",
   "732022354c539f25",
   "2955b78807f7bc3c",
   "64615812cbd2df0d",
@@ -1500,12 +1491,21 @@
   "98abef0c2b8f8f83",
   "96278a424ad076fd",
   "8ff6e5f31b5d2531",
-  "17b946946d0094b8"
+  "17b946946d0094b8",
+  "4dccecfee398a5c1",
+  "fc9d2440b6a695dc",
+  "dbe45617b1a2f851",
+  "5e5621c25a6367d9",
+  "9dd2af73eb07b840",
+  "3613d9e0426ef113",
+  "b698ff8901cf28a9",
+  "8a32f1913d1dcee2",
+  "54661631d1c1488b"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 30
+   "n": 31
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798656670.3841856,
+ "dernier_passage_actus": 1798657281.3206613,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1562,11 +1562,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Alessandro Antonello est le nouveau directeur général de la Fiorentina (Sky Sport)",
-   "t": 1798563690
-  },
   {
    "genre": "actu",
    "resume": "Motor Lublin bloque le départ de Jacques Ndiaye (Foot-Africa.com)",
@@ -1961,6 +1956,11 @@
    "genre": "actu",
    "resume": "Aaron Ramsey quitte Oxford pour entraîner Bristol City en Championship (L'Équipe)",
    "t": 1798656680
+  },
+  {
+   "genre": "actu",
+   "resume": "Jean-Alain Boumsong prend la défense de Karim Benzema sur son entourage (RMC Sport)",
+   "t": 1798657288
   }
  ],
  "matchs": {
@@ -3360,6 +3360,11 @@
    "resume": "Aaron Ramsey quitte Oxford pour entraîner Bristol City en Championship (L'Équipe)",
    "sujet": "Aaron Ramsey",
    "t": 1798656680
+  },
+  {
+   "resume": "Jean-Alain Boumsong prend la défense de Karim Benzema sur son entourage (RMC Sport)",
+   "sujet": "Karim Benzema",
+   "t": 1798657288
   }
  ],
  "programme_jour": "2026-12-30",
