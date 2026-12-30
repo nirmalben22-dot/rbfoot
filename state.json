@@ -1,9 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e9074004d6fe9c11",
-  "b7ebd804096e7f30",
-  "17044b098397592b",
   "c5e7842a20e1b943",
   "9901502b3b1e9365",
   "53b8eb3dcace4b2b",
@@ -1500,12 +1497,15 @@
   "5b4871d02cde157f",
   "a21832fd25ac29c4",
   "bf5f8ee0c95f5a7a",
-  "a91ccced92f407c1"
+  "a91ccced92f407c1",
+  "47db588a006c26a1",
+  "5da3154bc53ed098",
+  "5777546e10998f24"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 37
+   "n": 38
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798660970.848857,
- "dernier_passage_actus": 1798660725.1953728,
+ "dernier_appel_direct": 1798661285.5167952,
+ "dernier_passage_actus": 1798661332.6380353,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1556,7 +1556,9 @@
    "Chance|Crossbar|24|None|197163|"
   ],
   "401879192": [],
-  "401879193": [],
+  "401879193": [
+   "Chance|Big Miss|35|None|231718|"
+  ],
   "401885350": [
    "Goal|Normal Goal|5|None|287494|2250",
    "Chance|Crossbar|14|None|361429|",
@@ -1581,11 +1583,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Omar Marmoush fait trembler les filets (4') ! Tottenham Hotspur-Brighton & Hove Albion",
-   "t": 1798572934
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT SUR PENALTY ! Dominic Calvert-Lewin transforme à la 5' ! Hull City-Leeds United",
@@ -1980,6 +1977,11 @@
    "genre": "actu",
    "resume": "Un gardien marque pour la premiere fois de l histoire de Birmingham (Record)",
    "t": 1798660734
+  },
+  {
+   "genre": "actu",
+   "resume": "Le gardien bresilien Diogenes meurt en tentant de sauver son bebe (RMC Sport)",
+   "t": 1798661340
   }
  ],
  "matchs": {
@@ -3426,6 +3428,11 @@
    "resume": "Un gardien marque pour la premiere fois de l histoire de Birmingham (Record)",
    "sujet": "",
    "t": 1798660734
+  },
+  {
+   "resume": "Le gardien bresilien Diogenes meurt en tentant de sauver son bebe (RMC Sport)",
+   "sujet": "",
+   "t": 1798661340
   }
  ],
  "programme_jour": "2026-12-30",
