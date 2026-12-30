@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "9ac7b4599935084d",
-  "781379159d3d0a2c",
-  "60bba55b578f6e92",
-  "8ebc503dbfbc29dc",
-  "c7aa3afc0a0d96a7",
-  "becfef3bf2642a73",
-  "f20c157386dc0995",
   "46d775f9a3dbb4ba",
   "73a44ab27f609eb9",
   "eb1dadc594346047",
@@ -1500,12 +1493,19 @@
   "19efe0da2d8ab145",
   "7fd90c71e4283eee",
   "454da08dc13872a9",
-  "ad6af2810e970ad4"
+  "ad6af2810e970ad4",
+  "716cb31b1ddb4d9c",
+  "1e1cbfe0299b1761",
+  "57dedb366f3483df",
+  "db119270302e8f2f",
+  "3fd7ef2e027e4355",
+  "cc7aaa96796fc8a1",
+  "25a1486906eb9c8d"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 13
+   "n": 14
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-30",
-   "n": 14
+   "n": 15
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798642573.4264324,
+ "dernier_passage_actus": 1798643244.471229,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Duda Sampaio quitte le Corinthians et signe un record historique (Record)",
-   "t": 1798499796
-  },
   {
    "genre": "actu",
    "resume": "Gabri Veiga snobe le derby de Lisbonne pour un anniversaire (Record)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Cédric Carrasso rejoint l'encadrement de l'OGC Nice (Foot Mercato)",
    "t": 1798642586
+  },
+  {
+   "genre": "actu",
+   "resume": "LE FC BARCELONE PRÊT À PRÊTER HAMZA ABDELKARIM À L OL (Foot Mercato)",
+   "t": 1798643257
   }
  ],
  "matchs": {
@@ -3305,6 +3305,11 @@
    "resume": "Cédric Carrasso rejoint l'encadrement de l'OGC Nice (Foot Mercato)",
    "sujet": "Cédric Carrasso",
    "t": 1798642586
+  },
+  {
+   "resume": "LE FC BARCELONE PRÊT À PRÊTER HAMZA ABDELKARIM À L OL (Foot Mercato)",
+   "sujet": "Hamza Abdelkarim",
+   "t": 1798643257
   }
  ],
  "programme_jour": "2026-12-30",
