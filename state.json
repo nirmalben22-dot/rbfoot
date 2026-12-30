@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "37906d82ad038cd6",
-  "da6eee52b07f4677",
-  "c316ae7a96bb01fe",
-  "1f2f91e061f3d1c0",
   "515010ebb33fdaee",
   "61bf6e79bb51a8b2",
   "e8bb1fd99124ab38",
@@ -1500,12 +1496,16 @@
   "6ab967a3d48aa05c",
   "e34d3bf6cce04741",
   "afbcf337cd852934",
-  "2b56fcd1e6622dea"
+  "2b56fcd1e6622dea",
+  "8585da9d8302f356",
+  "d0828bed9f175feb",
+  "ef24a1919b55c2e1",
+  "24e606d76a47545f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 2
+   "n": 3
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-30",
-   "n": 2
+   "n": 3
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798591513.0440936,
+ "dernier_passage_actus": 1798591886.0292652,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Davy Gui affole Beşiktaş et la Premier League (Foot Mercato)",
-   "t": 1798492802
-  },
   {
    "genre": "actu",
    "resume": "Wesley Fofana refuse de s excuser et pourrait quitter Chelsea (L'Équipe)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Le Nord-Irlandais James McClean annonce officiellement sa retraite sportive (BBC Sport)",
    "t": 1798591524
+  },
+  {
+   "genre": "actu",
+   "resume": "Dortmund veut Jeremie Frimpong en pret (Record)",
+   "t": 1798591899
   }
  ],
  "matchs": {
@@ -3250,6 +3250,11 @@
    "resume": "Le Nord-Irlandais James McClean annonce officiellement sa retraite sportive (BBC Sport)",
    "sujet": "James McClean",
    "t": 1798591524
+  },
+  {
+   "resume": "Dortmund veut Jeremie Frimpong en pret (Record)",
+   "sujet": "Jeremie Frimpong",
+   "t": 1798591899
   }
  ],
  "programme_jour": "2026-12-30",
