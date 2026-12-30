@@ -1,24 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1638b218be3944f6",
-  "8a1a2d75407fb90b",
-  "84b2efe5b54be557",
-  "e4184d7c66870f02",
-  "5195e747dbfa7b9f",
-  "5bd48dc04c04d722",
-  "11c1683cd7130d3f",
-  "d057873bf8f6c404",
-  "517ca83b2dcd3ae9",
-  "ca0c3ad16f44c0ce",
-  "35e7d49fd2d12841",
-  "41b0cc55bc9d3c8d",
-  "83374525f6c3808a",
-  "4ce24b8784c97574",
-  "071455162678edbc",
-  "514dd43a7d7d5d6d",
-  "b7e5c91bd4f40f8c",
-  "b85638565c26a46a",
   "3f63225f99570ebb",
   "0734ede6503bc384",
   "3eb9534f149fdff6",
@@ -1500,12 +1482,30 @@
   "3d154d54a9cd5c0c",
   "46d31aa8451be456",
   "87c2156f21818909",
-  "3ed86577b39f4196"
+  "3ed86577b39f4196",
+  "6d354012c9343214",
+  "b215533c97d04b26",
+  "09c97dca59351fca",
+  "28c87a81758ed9b7",
+  "2edd06cefe9e216b",
+  "f0e2304fab926d8d",
+  "fd8927e9efa3e61d",
+  "76e356898e53da69",
+  "730308a20e064d1d",
+  "e002f4be4ad23a2e",
+  "535d38a080aa990a",
+  "72aacaa7249c2990",
+  "f2f8fe805da0e0cc",
+  "c0c552beb47fd88e",
+  "98abef0c2b8f8f83",
+  "96278a424ad076fd",
+  "8ff6e5f31b5d2531",
+  "17b946946d0094b8"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 29
+   "n": 30
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798656065.339392,
+ "dernier_passage_actus": 1798656670.3841856,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1562,11 +1562,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Jun-ho Bae — L Olympique Lyonnais revient a la charge pour Jun ho Bae (Foot Mercato)",
-   "t": 1798561327
-  },
   {
    "genre": "actu",
    "resume": "Alessandro Antonello est le nouveau directeur général de la Fiorentina (Sky Sport)",
@@ -1961,6 +1956,11 @@
    "genre": "direct",
    "resume": "Compo officielle Fulham-Arsenal",
    "t": 1798655770
+  },
+  {
+   "genre": "actu",
+   "resume": "Aaron Ramsey quitte Oxford pour entraîner Bristol City en Championship (L'Équipe)",
+   "t": 1798656680
   }
  ],
  "matchs": {
@@ -3355,6 +3355,11 @@
    "resume": "Stephen Ramos snobe l Argentine et choisit Haïti (L'Équipe)",
    "sujet": "Stephen Ramos",
    "t": 1798654640
+  },
+  {
+   "resume": "Aaron Ramsey quitte Oxford pour entraîner Bristol City en Championship (L'Équipe)",
+   "sujet": "Aaron Ramsey",
+   "t": 1798656680
   }
  ],
  "programme_jour": "2026-12-30",
