@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "89fa70a764a0abcb",
-  "6893075af7d9715b",
-  "a59eddc3381f3855",
-  "5955dbe899f6f1ea",
-  "1aba322dad95f59c",
-  "9e87ea718a8de501",
   "978c58fb1bb869fb",
   "3a9a98769d31e26a",
   "991408d224d1ac98",
@@ -1500,12 +1494,18 @@
   "c386399e88911e5e",
   "28c7c56aa74ce4f3",
   "4cda49869459939e",
-  "126d593d7a085c7a"
+  "126d593d7a085c7a",
+  "c609c2074f77a722",
+  "f549f5c9fce53f25",
+  "d975e58b61b66d6b",
+  "af97b80e87a9ce07",
+  "cb45ee263ae86398",
+  "4e719e9b825d2923"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 43
+   "n": 44
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798665476.269262,
- "dernier_passage_actus": 1798665223.001534,
+ "dernier_appel_direct": 1798665770.8385692,
+ "dernier_passage_actus": 1798665841.8499024,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1529,7 +1529,8 @@
    "Chance|Post|39|None|286967|",
    "Goal|Penalty|45|None|301894|337",
    "Card|Red Card|66|None|258491|388",
-   "Chance|Post|87|None|301894|"
+   "Chance|Post|87|None|301894|",
+   "Goal|Normal Goal|87|None|231049|337"
   ],
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1602,31 +1603,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Kenan Yildiz a donne sa reponse au Paris Saint Germain (But! Football Club)",
-   "t": 1798579783
-  },
-  {
-   "genre": "actu",
-   "resume": "Wayne Rooney conseille a Manchester United de miser sur Victor Osimhen (Foot-Africa.com)",
-   "t": 1798579795
-  },
-  {
-   "genre": "actu",
-   "resume": "Mike Maignan se livre sans filtre sur ses colères dans le vestiaire (Sky Sport)",
-   "t": 1798580366
-  },
-  {
-   "genre": "actu",
-   "resume": "Elon Musk cité parmi les investisseurs potentiels à Manchester United (Foot Mercato)",
-   "t": 1798582168
-  },
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Everton-Manchester City",
-   "t": 1798582232
-  },
   {
    "genre": "actu",
    "resume": "Marcus Thuram — Le classement des cinq joueurs français les plus chers en Serie A (DailyMercato)",
@@ -2001,6 +1977,31 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Trey Nyoni fait trembler les filets (45+8') ! Aston Villa-Liverpool",
    "t": 1798665040
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Fábio Carvalho fait trembler les filets (87') ! Coventry City-Brentford",
+   "t": 1798665634
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Manchester United-Sunderland",
+   "t": 1798665781
+  },
+  {
+   "genre": "direct",
+   "resume": "Masterclass Marcus Rashford (Manchester United-Sunderland)",
+   "t": 1798665787
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Fulham-Arsenal",
+   "t": 1798665795
+  },
+  {
+   "genre": "actu",
+   "resume": "Fabian Rieder vise un transfert record vers Arsenal depuis l Augsbourg (Foot Mercato)",
+   "t": 1798665848
   }
  ],
  "matchs": {
@@ -2040,7 +2041,9 @@
    "coup_envoi": 1798659000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
+   "masterclass_publiee": true,
    "suivi": true
   },
   "401879189": {
@@ -2070,6 +2073,7 @@
    "coup_envoi": 1798659000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
@@ -3473,6 +3477,11 @@
    "resume": "Alexis Mac Allister sort du silence sur sa situation à Liverpool (Foot-Africa.com)",
    "sujet": "Alexis Mac Allister",
    "t": 1798664628
+  },
+  {
+   "resume": "Fabian Rieder vise un transfert record vers Arsenal depuis l Augsbourg (Foot Mercato)",
+   "sujet": "Fabian Rieder",
+   "t": 1798665848
   }
  ],
  "programme_jour": "2026-12-30",
