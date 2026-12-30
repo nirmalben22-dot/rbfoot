@@ -1,8 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e50bb89fd0ce2d4f",
-  "338e0b425f1bc905",
   "37906d82ad038cd6",
   "da6eee52b07f4677",
   "c316ae7a96bb01fe",
@@ -1500,12 +1498,14 @@
   "f2ab91ebca74a882",
   "d198e0de4df4fd82",
   "6ab967a3d48aa05c",
-  "e34d3bf6cce04741"
+  "e34d3bf6cce04741",
+  "afbcf337cd852934",
+  "2b56fcd1e6622dea"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-30",
-   "n": 1
+   "n": 2
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-30",
-   "n": 1
+   "n": 2
   }
  },
  "dernier_appel_direct": 1798584405.14473,
- "dernier_passage_actus": 1798590674.3156462,
+ "dernier_passage_actus": 1798591513.0440936,
  "evenements_vus": {
   "401879186": [
    "Goal|Normal Goal|4|None|303745|367",
@@ -1574,11 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Njoya Kader fait trembler les filets (20') ! FC Porto-C.D. Nacional",
-   "t": 1798492234
-  },
   {
    "genre": "actu",
    "resume": "Davy Gui affole Beşiktaş et la Premier League (Foot Mercato)",
@@ -1973,6 +1968,11 @@
    "genre": "actu",
    "resume": "Everton et Manchester United ciblent John Stones selon les derniers rapports (Sky Sports)",
    "t": 1798588904
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Nord-Irlandais James McClean annonce officiellement sa retraite sportive (BBC Sport)",
+   "t": 1798591524
   }
  ],
  "matchs": {
@@ -3245,6 +3245,11 @@
    "resume": "Everton et Manchester United ciblent John Stones selon les derniers rapports (Sky Sports)",
    "sujet": "John Stones",
    "t": 1798588904
+  },
+  {
+   "resume": "Le Nord-Irlandais James McClean annonce officiellement sa retraite sportive (BBC Sport)",
+   "sujet": "James McClean",
+   "t": 1798591524
   }
  ],
  "programme_jour": "2026-12-30",
