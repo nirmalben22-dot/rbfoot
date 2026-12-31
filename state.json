@@ -1,21 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "8f1a03849f776852",
-  "6ce9212dfd6d1f6f",
-  "801fce63a2487f83",
-  "6bf09d569c1d3b8e",
-  "bda57b7c0152f518",
-  "ad43ef24e43f60e8",
-  "9bca8d2076aca3f4",
-  "5b05b7a6e5ff08f6",
-  "e6644ea9a21779ee",
-  "1364055d6e89a9dd",
-  "af592026a997fa16",
-  "70ce7a2b3cd181a1",
-  "dfc584edbbaa5b25",
-  "7cc2129484e6014b",
-  "cd190a6426262bf1",
   "1eb8c7164e99414f",
   "6f07b852f00af65c",
   "576f2cbfb62f1d09",
@@ -1500,12 +1485,27 @@
   "cedb2ce9bff14305",
   "d19a906d4637d376",
   "8c3c907482c71de6",
-  "73660edfc66041ba"
+  "73660edfc66041ba",
+  "4a7596ae879436e6",
+  "13415b7e58cdaa35",
+  "b87c30690b5d68f3",
+  "911e19f332e854b3",
+  "b65275dea4b1fd49",
+  "588e49aa53241c8c",
+  "0a9df85220b72498",
+  "3daac488be3e9684",
+  "5e2c15b32ea7b614",
+  "53e30cae00336afd",
+  "149a5c28aac5a772",
+  "78503d5aba5a6bdb",
+  "69f90a0909608fbc",
+  "25065c87070a516e",
+  "4d82187046fc9652"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 9
+   "n": 10
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 10
+   "n": 11
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798724776.5221856,
+ "dernier_passage_actus": 1798725452.4717553,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Wesley Sneijder — Sneijder et Van der Vaart tacles les binationaux marocains (RMC Sport)",
-   "t": 1798650996
-  },
   {
    "genre": "actu",
    "resume": "Moustapha Mbow vers un départ du Paris FC en janvier (L'Équipe)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Bruno Genesio jette un gros froid sur le mercato d hiver de l OM (Foot Mercato)",
    "t": 1798724238
+  },
+  {
+   "genre": "actu",
+   "resume": "Santos va verser l intégralité du salaire de Diógenes (Foot-Africa.com)",
+   "t": 1798725467
   }
  ],
  "matchs": {
@@ -3561,6 +3561,11 @@
    "resume": "Bruno Genesio jette un gros froid sur le mercato d hiver de l OM (Foot Mercato)",
    "sujet": "Bruno Genesio",
    "t": 1798724238
+  },
+  {
+   "resume": "Santos va verser l intégralité du salaire de Diógenes (Foot-Africa.com)",
+   "sujet": "Diógenes",
+   "t": 1798725467
   }
  ],
  "programme_jour": "2026-12-31",
