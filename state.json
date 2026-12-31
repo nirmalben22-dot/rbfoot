@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "876b7b5da233d57c",
-  "8d3591a4f2c2d40a",
-  "cddb2d36a8fe09c7",
-  "882eab532d9ffa52",
-  "949da5a9dfd74e65",
-  "bf9246ebff233ca6",
-  "2c71e8d9e612f2a0",
-  "fea3cde98e6274da",
-  "ddcc3b9ed32d635f",
-  "493540b189edd565",
   "744ab021aa080df4",
   "d413844feab76fcf",
   "45312c62e2ff1be3",
@@ -1500,12 +1490,22 @@
   "345b6c15cd2d2fc1",
   "8679a46067f9bd04",
   "5b05b7a6e5ff08f6",
-  "680a606f0fafcde3"
+  "680a606f0fafcde3",
+  "84ec0df65ec26038",
+  "2677c39839df4655",
+  "c47bc14b6d54721c",
+  "298b0f723b3082cb",
+  "e7931286139e31df",
+  "4e5d0f1cf6a5c7a0",
+  "a8adeed498cba6cf",
+  "3ffa0fc736b73c6a",
+  "acc044acc958aeb2",
+  "a669f4a98d2d0c70"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 10
+   "n": 11
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 11
+   "n": 12
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798726146.8553982,
+ "dernier_passage_actus": 1798726596.8707986,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Moustapha Mbow vers un départ du Paris FC en janvier (L'Équipe)",
-   "t": 1798651006
-  },
   {
    "genre": "actu",
    "resume": "Omar Daf nommé nouveau sélectionneur de l equipe nationale du Congo (L'Équipe)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Santos va verser l intégralité du salaire de Diógenes (Foot-Africa.com)",
    "t": 1798725467
+  },
+  {
+   "genre": "actu",
+   "resume": "Daniel Farke prolonge officiellement à la tête de Leeds United jusqu en 2029 (Foot Mercato)",
+   "t": 1798726610
   }
  ],
  "matchs": {
@@ -3566,6 +3566,11 @@
    "resume": "Santos va verser l intégralité du salaire de Diógenes (Foot-Africa.com)",
    "sujet": "Diógenes",
    "t": 1798725467
+  },
+  {
+   "resume": "Daniel Farke prolonge officiellement à la tête de Leeds United jusqu en 2029 (Foot Mercato)",
+   "sujet": "Daniel Farke",
+   "t": 1798726610
   }
  ],
  "programme_jour": "2026-12-31",
