@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "744ab021aa080df4",
-  "d413844feab76fcf",
-  "45312c62e2ff1be3",
-  "5086ca37b2409408",
-  "0890257835dd328b",
-  "a618d279674faa08",
-  "dca8c7057dcfb805",
-  "3e1edb2e696b372a",
-  "16fad57b290f4f07",
   "d8ed5885880d6cb8",
   "0a11b7c72dd89ca5",
   "eee37405cb4531e4",
@@ -1500,12 +1491,21 @@
   "a8adeed498cba6cf",
   "3ffa0fc736b73c6a",
   "acc044acc958aeb2",
-  "a669f4a98d2d0c70"
+  "a669f4a98d2d0c70",
+  "c5fecc918fefc732",
+  "e65ec6a97970f7c7",
+  "b4ddd37e40216cd3",
+  "a727ebe072c0d46d",
+  "823a0768420e3264",
+  "bec106242fa07d96",
+  "4e4d7b56784f73ec",
+  "2b37becb74ba5765",
+  "f4d792391c02f202"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 11
+   "n": 12
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 12
+   "n": 13
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798726596.8707986,
+ "dernier_passage_actus": 1798727299.2257156,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Omar Daf nommé nouveau sélectionneur de l equipe nationale du Congo (L'Équipe)",
-   "t": 1798652276
-  },
   {
    "genre": "actu",
    "resume": "KHVITCHA KVARATSKHELIA SACRÉ JOUEUR GÉORGIEN DE L ANNÉE POUR LA 6E FOIS (L'Équipe)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Daniel Farke prolonge officiellement à la tête de Leeds United jusqu en 2029 (Foot Mercato)",
    "t": 1798726610
+  },
+  {
+   "genre": "actu",
+   "resume": "Premier contrat pro à Arsenal pour la pépite Max Dowman (L'Équipe)",
+   "t": 1798727315
   }
  ],
  "matchs": {
@@ -3571,6 +3571,11 @@
    "resume": "Daniel Farke prolonge officiellement à la tête de Leeds United jusqu en 2029 (Foot Mercato)",
    "sujet": "Daniel Farke",
    "t": 1798726610
+  },
+  {
+   "resume": "Premier contrat pro à Arsenal pour la pépite Max Dowman (L'Équipe)",
+   "sujet": "Max Dowman",
+   "t": 1798727315
   }
  ],
  "programme_jour": "2026-12-31",
