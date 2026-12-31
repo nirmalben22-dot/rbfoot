@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "cd294d7b64d36ed7",
-  "3aeac4d04f7faa72",
-  "36d2d12b8cc12dac",
-  "2acb9f6fa0519852",
-  "63b83016d2b24dcf",
-  "5408e335bdd90e89",
   "140cd068f7199c51",
   "e58c8b3dfae69a03",
   "ae123049a3e272c9",
@@ -1500,12 +1494,18 @@
   "d15b2a07e09cf6ef",
   "c088c1d9b7417e05",
   "d5abbd082df28fcb",
-  "6784ba79be6fdb61"
+  "6784ba79be6fdb61",
+  "eae0580ea9f90072",
+  "74f35afb83719de5",
+  "1d3058f7380bb668",
+  "ee184ca67805099f",
+  "5d7847eb2f735e8c",
+  "5ac6b214b9b50cfd"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 22
+   "n": 23
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798740454.1411622,
- "dernier_passage_actus": 1798740223.605551,
+ "dernier_appel_direct": 1798740761.772275,
+ "dernier_passage_actus": 1798740807.6713843,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1620,11 +1620,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Marcus Rashford fait trembler les filets (2') ! Manchester United-Sunderland",
-   "t": 1798659331
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jaidon Anthony fait trembler les filets (5') ! Coventry City-Brentford",
@@ -2019,6 +2014,11 @@
    "genre": "actu",
    "resume": "Harry Maguire — Le penalty sur Maguire contre Arsenal était une erreur selon la commission (AOL.co.uk)",
    "t": 1798740233
+  },
+  {
+   "genre": "actu",
+   "resume": "Le milieu André débarque officiellement à Naples en vidéo (Sky Sport)",
+   "t": 1798740816
   }
  ],
  "matchs": {
@@ -3632,6 +3632,11 @@
    "resume": "Harry Maguire — Le penalty sur Maguire contre Arsenal était une erreur selon la commission (AOL.co.uk)",
    "sujet": "Harry Maguire",
    "t": 1798740233
+  },
+  {
+   "resume": "Le milieu André débarque officiellement à Naples en vidéo (Sky Sport)",
+   "sujet": "André",
+   "t": 1798740816
   }
  ],
  "programme_jour": "2026-12-31",
