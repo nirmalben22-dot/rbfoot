@@ -1,28 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "cec5269431c0e323",
-  "0752998fb9cd2814",
-  "d558f9f8eb43b1d4",
-  "386b5455194d644a",
-  "7671c68212b43eda",
-  "6bf944ec66de242a",
-  "2d149c356a82284e",
-  "513a384f779126ec",
-  "d38ecc2fea95c8b8",
-  "16be31e287acbada",
-  "21b0efcae6de4bcb",
-  "9d4cf59a0a1eb079",
-  "85142dc28e4aeaac",
-  "bdf68ae670ab2c2a",
-  "ffeeb3601ec884a5",
-  "630584a009c007be",
-  "5191efaea225cd20",
-  "665a080d1a5b5649",
-  "60e4c97baed7b34f",
-  "c4bc08ee83d5946d",
-  "e90f4154368cfff1",
-  "e7ff34c2b0ff683d",
   "a9f15f2aa39d3040",
   "a33c0c56477c3cbe",
   "ca016215ca283b0f",
@@ -1500,12 +1478,34 @@
   "6b5b030351e28990",
   "eaa875d10798f84b",
   "33d75972252d930c",
-  "0d4b076b7e27afbb"
+  "0d4b076b7e27afbb",
+  "e0cd7ba58145ceda",
+  "7eda679f94d4b814",
+  "a0a154703e467784",
+  "62abce1462166cae",
+  "f11caa27b70cd31d",
+  "d781e979a90ff43c",
+  "65c395bbbedcee7c",
+  "c872323d30d7889d",
+  "dae0934fe1b38c19",
+  "15e29d56dee10d51",
+  "112d6cfa1a2fe77e",
+  "14161fb0a76ef282",
+  "04660de702ae1f99",
+  "d7a0383eb1a6fa7b",
+  "fb416604d05f7c68",
+  "65868b5ce6de5da9",
+  "65044cfd62d94bc0",
+  "9dace70c19a7bec2",
+  "24903f0665634b06",
+  "b2c16c416270e86e",
+  "29fb54506482b6ab",
+  "196d9b9bb246ab55"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 14
+   "n": 16
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798730331.1981215,
+ "dernier_passage_actus": 1798731164.21412,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,16 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Mario Hermoso prolonge à la AS Roma jusqu en 2028 (Sky Sport)",
-   "t": 1798654633
-  },
-  {
-   "genre": "actu",
-   "resume": "Stephen Ramos snobe l Argentine et choisit Haïti (L'Équipe)",
-   "t": 1798654640
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Manchester United-Sunderland",
@@ -2016,6 +2006,16 @@
    "genre": "actu",
    "resume": "Filipe Luís ferme la porte au départ de Lamine Camara (Get French Football News)",
    "t": 1798730347
+  },
+  {
+   "genre": "actu",
+   "resume": "Alexis Sanchez résilie son contrat et quitte Montréal (Foot Mercato)",
+   "t": 1798731171
+  },
+  {
+   "genre": "actu",
+   "resume": "Nasser Al-Khelaïfi — Nasser Al Khelaifi fixe les objectifs majeurs du PSG (RMC Sport)",
+   "t": 1798731177
   }
  ],
  "matchs": {
@@ -3586,6 +3586,16 @@
    "resume": "Filipe Luís ferme la porte au départ de Lamine Camara (Get French Football News)",
    "sujet": "Filipe Luís",
    "t": 1798730347
+  },
+  {
+   "resume": "Alexis Sanchez résilie son contrat et quitte Montréal (Foot Mercato)",
+   "sujet": "Alexis Sanchez",
+   "t": 1798731171
+  },
+  {
+   "resume": "Nasser Al-Khelaïfi — Nasser Al Khelaifi fixe les objectifs majeurs du PSG (RMC Sport)",
+   "sujet": "Nasser Al-Khelaïfi",
+   "t": 1798731177
   }
  ],
  "programme_jour": "2026-12-31",
