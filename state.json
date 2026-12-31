@@ -1,20 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "56f9998094f4a6a2",
-  "abc937373b9ef87b",
-  "4d184343f220f6f6",
-  "6db20e18c3b781fe",
-  "83133f017c671324",
-  "1f943174237c0c69",
-  "2ae68d52849abea8",
-  "5af6ad04e1633f06",
-  "6c2e62f7dae14774",
-  "6c84e8dc27d8781c",
-  "76430c55ff28baff",
-  "e9ee52267881ba50",
-  "a446ec2a63de9bef",
-  "ec6a8db4c90f5166",
   "49b0f8abe5cbae5c",
   "d22b9ee00080b761",
   "e21c81f1e2e48a2d",
@@ -1500,12 +1486,26 @@
   "0e0e590953ef012e",
   "e158fa93372fa769",
   "4bca478347664f37",
-  "fd7c5c7c13e7a6ee"
+  "fd7c5c7c13e7a6ee",
+  "33b9dad0450797e8",
+  "38516fdfbdea7457",
+  "7e1e8201fdd2de43",
+  "d95958fbb6eed948",
+  "0824edad994f4f13",
+  "084e063f9b61a3fd",
+  "92f8de65e6f645a4",
+  "1321b2350249bf2c",
+  "028fb6037d7896ec",
+  "574decef14defa79",
+  "9613a7719ff97fec",
+  "df515528a3a794b5",
+  "fc81e7ed386e8a69",
+  "1292abee03ecbc84"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 3
+   "n": 4
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 3
+   "n": 4
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798693579.0298338,
+ "dernier_passage_actus": 1798694254.1843903,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "André — Andre est arrive a Naples pour passer sa visite medicale (Sky Sport)",
-   "t": 1798643935
-  },
   {
    "genre": "actu",
    "resume": "Le Club Bruges se separe de son entraineur Ivan Leko (L'Équipe)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "SC Farense — Le club de Farense sanctionné après une interview insolite (Record)",
    "t": 1798690287
+  },
+  {
+   "genre": "actu",
+   "resume": "Nouveau coup dur pour Bradley Barcola avec Liverpool (RMC Sport)",
+   "t": 1798694269
   }
  ],
  "matchs": {
@@ -3531,6 +3531,11 @@
    "resume": "SC Farense — Le club de Farense sanctionné après une interview insolite (Record)",
    "sujet": "SC Farense",
    "t": 1798690287
+  },
+  {
+   "resume": "Nouveau coup dur pour Bradley Barcola avec Liverpool (RMC Sport)",
+   "sujet": "Bradley Barcola",
+   "t": 1798694269
   }
  ],
  "programme_jour": "2026-12-31",
