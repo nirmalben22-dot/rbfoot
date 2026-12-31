@@ -1561,7 +1561,6 @@
    "Chance|Crossbar|24|None|197163|",
    "Goal|Normal Goal|41|None|303793|359"
   ],
-  "401879192": [],
   "401879193": [
    "Chance|Big Miss|35|None|231718|",
    "Goal|Normal Goal|72|None|72487|349",
@@ -2054,17 +2053,6 @@
    "competition": "Premier League",
    "compo_publiee": true,
    "coup_envoi": 1798659000,
-   "envoi_publie": true,
-   "espn_slug": "eng.1",
-   "fini": true,
-   "league_id": 39,
-   "suivi": true
-  },
-  "401879192": {
-   "affiche": "Everton - Manchester City",
-   "competition": "Premier League",
-   "compo_publiee": true,
-   "coup_envoi": 1798575300,
    "envoi_publie": true,
    "espn_slug": "eng.1",
    "fini": true,
