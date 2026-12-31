@@ -1,25 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f6c024ff72bbbac0",
-  "7b003fbd40c36e34",
-  "930ad824b87f9cc4",
-  "983cfad427af6eea",
-  "9538777e342f3907",
-  "afe43203d0c63530",
-  "faba2d1ba3c40eee",
-  "2c87ccabedcedc53",
-  "f2ab91ebca74a882",
-  "d198e0de4df4fd82",
-  "6ab967a3d48aa05c",
-  "e34d3bf6cce04741",
-  "afbcf337cd852934",
-  "2b56fcd1e6622dea",
-  "8585da9d8302f356",
-  "d0828bed9f175feb",
-  "ef24a1919b55c2e1",
-  "24e606d76a47545f",
-  "bc2096f29fcee286",
   "6f5c070241a88b8c",
   "f8aebff31e1253d8",
   "e8168d7c69e95f06",
@@ -1500,12 +1481,31 @@
   "e598bf24a71d29de",
   "d2b6ca3a16f3844c",
   "75c06008631ed046",
-  "e6420bbdea06058e"
+  "e6420bbdea06058e",
+  "e1d47b0384b023b8",
+  "a35abfb12617f79f",
+  "d7bb5353eab2f9e6",
+  "4d1b59373333ef8b",
+  "47343da03c981c3f",
+  "c20b300d439dc190",
+  "9e2b11b48a605bae",
+  "0bf7f011a44ea3cc",
+  "10cf1d24625cbb59",
+  "8075868556461062",
+  "fe895334138dadd9",
+  "0483bf1feb5cfa9b",
+  "0d8333088ca6c5d2",
+  "2f7e6052b5f85ec8",
+  "6458bb6332ff316f",
+  "529a6a3a208576c5",
+  "8e3de4f8a6112367",
+  "fb0423b0e6b35fef",
+  "0bcbb203982af6ba"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 5
+   "n": 6
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 6
+   "n": 7
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798721173.0905685,
+ "dernier_passage_actus": 1798721857.8658655,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Joan Laporta — Le FC Barcelone ne devrait pas faire de folies cet hiver sur le marché des transferts (Foot Mercato)",
-   "t": 1798648598
-  },
   {
    "genre": "actu",
    "resume": "Robbie Savage — Le fils sauve son pere du licenciement en Angleterre (RMC Sport)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Mauro Icardi recale sechement Gaziantep avec une punchline cinglante (Foot Mercato)",
    "t": 1798719106
+  },
+  {
+   "genre": "actu",
+   "resume": "Leandro Paredes sacré Roi d'Amérique pour l'année 2026 (KarloBag.eu)",
+   "t": 1798721874
   }
  ],
  "matchs": {
@@ -3541,6 +3541,11 @@
    "resume": "Mauro Icardi recale sechement Gaziantep avec une punchline cinglante (Foot Mercato)",
    "sujet": "Mauro Icardi",
    "t": 1798719106
+  },
+  {
+   "resume": "Leandro Paredes sacré Roi d'Amérique pour l'année 2026 (KarloBag.eu)",
+   "sujet": "Leandro Paredes",
+   "t": 1798721874
   }
  ],
  "programme_jour": "2026-12-31",
