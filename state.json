@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1b41277d7790c21f",
-  "6024bcc57076cac3",
-  "f02efe943bae937c",
-  "b79b66d06fba1672",
-  "84eb48c0d9b90090",
-  "65ab94b9f1173346",
-  "84a4fd89da4f2cb5",
-  "ef293f3a6ff345b8",
-  "20750e03f24ccc29",
-  "3fff211db8ccab44",
-  "280b53ac3fed9e2b",
   "cec5269431c0e323",
   "0752998fb9cd2814",
   "d558f9f8eb43b1d4",
@@ -1500,12 +1489,23 @@
   "7491bf96be96952d",
   "7f6c3513fe085fca",
   "e3abf141eae491bb",
-  "be52e29bad72099f"
+  "be52e29bad72099f",
+  "0b1e699ecc4890f1",
+  "1a3e6473ba623b3a",
+  "91e552baa61dba53",
+  "cb6df2da266d3c55",
+  "ef85b287c19978e0",
+  "a11d0c6976ad3a5e",
+  "6e311d21e2584838",
+  "6b5b030351e28990",
+  "eaa875d10798f84b",
+  "33d75972252d930c",
+  "0d4b076b7e27afbb"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 13
+   "n": 14
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 14
+   "n": 15
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798729564.031868,
+ "dernier_passage_actus": 1798730331.1981215,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Tottenham passe à l offensive pour Gustavo Varela (Foot Mercato)",
-   "t": 1798654626
-  },
   {
    "genre": "actu",
    "resume": "Mario Hermoso prolonge à la AS Roma jusqu en 2028 (Sky Sport)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Fabián Ruiz — Fabian Ruiz se confie sur Luis Enrique et le PSG (L'Équipe)",
    "t": 1798727805
+  },
+  {
+   "genre": "actu",
+   "resume": "Filipe Luís ferme la porte au départ de Lamine Camara (Get French Football News)",
+   "t": 1798730347
   }
  ],
  "matchs": {
@@ -3581,6 +3581,11 @@
    "resume": "Fabián Ruiz — Fabian Ruiz se confie sur Luis Enrique et le PSG (L'Équipe)",
    "sujet": "Fabián Ruiz",
    "t": 1798727805
+  },
+  {
+   "resume": "Filipe Luís ferme la porte au départ de Lamine Camara (Get French Football News)",
+   "sujet": "Filipe Luís",
+   "t": 1798730347
   }
  ],
  "programme_jour": "2026-12-31",
