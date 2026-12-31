@@ -1517,7 +1517,7 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 4
+   "n": 5
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Club Bruges se separe de son entraineur Ivan Leko (L'Équipe)",
-   "t": 1798644383
-  },
   {
    "genre": "actu",
    "resume": "Désiré Doué — Le milieu du Paris Saint Germain Desire Doue victime d une grave blessure (Get French Football News)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Nouveau coup dur pour Bradley Barcola avec Liverpool (RMC Sport)",
    "t": 1798694269
+  },
+  {
+   "genre": "direct",
+   "resume": "Programme du jour (1 affiches)",
+   "t": 1798707644
   }
  ],
  "matchs": {
@@ -3540,6 +3540,6 @@
  ],
  "programme_jour": "2026-12-31",
  "programme_maj": 1798697142.6510177,
- "programme_publie_jour": "2026-12-30",
+ "programme_publie_jour": "2026-12-31",
  "programme_source": "espn"
 }
