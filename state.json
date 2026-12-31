@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "07b7b6b6d2a380ae",
-  "5e10839c07ec4b02",
-  "6b8658474cdad58b",
-  "3298103776d9ad92",
   "f718bbea43296fda",
   "17569328bfb3764b",
   "b04643ef9cf67672",
@@ -1500,12 +1496,16 @@
   "bb20727c0831695d",
   "75035243f286235f",
   "17f75935b51b6fb7",
-  "540265b977c4c818"
+  "540265b977c4c818",
+  "a725284a55d663c6",
+  "070158bc93140591",
+  "927576d1c316d97a",
+  "1c221095dff4c565"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 25
+   "n": 26
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798741656.3906412,
- "dernier_passage_actus": 1798741472.5821998,
+ "dernier_appel_direct": 1798741963.7883325,
+ "dernier_passage_actus": 1798742037.7369926,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1621,11 +1621,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Grégory Lorenzi envoie un tacle avant son retour à Brest (Foot Mercato)",
-   "t": 1798660178
-  },
   {
    "genre": "actu",
    "resume": "Hakan Çalhanoğlu tout proche d une prolongation à l Inter Milan (Sky Sport)",
@@ -2020,6 +2015,11 @@
    "genre": "actu",
    "resume": "Ignatius Ganago se dirige vers un départ libre du FC Nantes (Foot Mercato)",
    "t": 1798741486
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Real Madrid officialise la signature de JJ Gabriel (RMC Sport)",
+   "t": 1798742045
   }
  ],
  "matchs": {
@@ -3648,6 +3648,11 @@
    "resume": "Ignatius Ganago se dirige vers un départ libre du FC Nantes (Foot Mercato)",
    "sujet": "Ignatius Ganago",
    "t": 1798741486
+  },
+  {
+   "resume": "Le Real Madrid officialise la signature de JJ Gabriel (RMC Sport)",
+   "sujet": "JJ Gabriel",
+   "t": 1798742045
   }
  ],
  "programme_jour": "2026-12-31",
