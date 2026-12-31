@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "89cd6d53c2148d94",
-  "2cd20b5944fb6938",
-  "b8986e3cabcfb7f6",
-  "88f86881e75e74c9",
-  "50ef9c9eebf22860",
-  "3eba9d613b590cfb",
-  "8497ba3ba0d6ff74",
-  "0c5ba482ddeff3b1",
-  "471f2ee564afb51b",
-  "c5a03e09aa44b74e",
   "90ce4dea1a795773",
   "9d6f4dc39f49a666",
   "e58075ed5e221033",
@@ -1500,12 +1490,22 @@
   "c57863506b2e1372",
   "31f0d35258ae1ba4",
   "62bdcf45d0096ff6",
-  "a30c2fd9848c3b7a"
+  "a30c2fd9848c3b7a",
+  "5ebfeb264d7582fa",
+  "d7e33994a2c41d89",
+  "21b6df47f3a4053d",
+  "a4e0bca5b6d152da",
+  "7fa05a3e619a08e4",
+  "e1b08a13cad1f2c2",
+  "e6e7be978d246332",
+  "d0d5ccc387be2eb3",
+  "c6e921a196ca9623",
+  "494b3f1f7eb5125f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 19
+   "n": 20
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798734856.8916357,
+ "dernier_passage_actus": 1798735328.6527894,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Ipswich Town-Chelsea",
-   "t": 1798658447
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Aston Villa-Liverpool",
@@ -2016,6 +2011,11 @@
    "genre": "direct",
    "resume": "Compo officielle Al Ittihad-Al Taawoun",
    "t": 1798733144
+  },
+  {
+   "genre": "actu",
+   "resume": "Inquiétudes et retards sur l organisation de la CAN 2027 (L'Équipe)",
+   "t": 1798735335
   }
  ],
  "matchs": {
@@ -3612,6 +3612,11 @@
    "resume": "Robert Lewandowski fait son retour au centre d entraînement du FC Barcelone (RMC Sport)",
    "sujet": "Robert Lewandowski",
    "t": 1798732302
+  },
+  {
+   "resume": "Inquiétudes et retards sur l organisation de la CAN 2027 (L'Équipe)",
+   "sujet": "",
+   "t": 1798735335
   }
  ],
  "programme_jour": "2026-12-31",
