@@ -1,22 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "ca504c27e80a6e81",
-  "5094d0e66eef48c4",
-  "a11a748b1594c38c",
-  "0ef6262fe93c1f2e",
-  "03f0fa3085f13fa8",
-  "6b20cd7c6d8c0360",
-  "a6d30f6f8eb16933",
-  "8f3409bc64f71e4b",
-  "806d32393197ee3a",
-  "8b4b08704d98867c",
-  "bd4941735deff8c7",
-  "0e230e1790a8707f",
-  "582e877fb267abd4",
-  "69152a269948e783",
-  "948caa3e8b4e71c5",
-  "ef6be36bf4e87916",
   "bb9d186cf5151521",
   "36f4cfb98bbf9c23",
   "00784f846a83345a",
@@ -1500,12 +1484,28 @@
   "20400e60345f96e5",
   "dccf4c361e3704e9",
   "2ae00a487687f637",
-  "79f82feaf7dee0eb"
+  "79f82feaf7dee0eb",
+  "04336e66c93f5759",
+  "b077243c91431697",
+  "7dbfad742099152e",
+  "fb75d681db7505df",
+  "0743cbdadaffe436",
+  "b85826d39ea55594",
+  "9f94528084b0e9fa",
+  "c8b6025e3e863eff",
+  "080e02f914591cb8",
+  "e069d777e28b2388",
+  "3b6f2e5837910703",
+  "cebc9bb92d671655",
+  "eaafcca0312a45d4",
+  "9695a228403513cd",
+  "4c13988268718bd9",
+  "0db5ec48b07d33ce"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 7
+   "n": 9
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 8
+   "n": 10
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798723658.4630828,
+ "dernier_passage_actus": 1798724212.1945095,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,16 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Une offre XXL se prépare pour Diego Simeone (Foot Mercato)",
-   "t": 1798650554
-  },
-  {
-   "genre": "actu",
-   "resume": "Derek Cornelius de retour à l entraînement de l OM (L'Équipe)",
-   "t": 1798650563
-  },
   {
    "genre": "actu",
    "resume": "Wesley Sneijder — Sneijder et Van der Vaart tacles les binationaux marocains (RMC Sport)",
@@ -2016,6 +2006,16 @@
    "genre": "actu",
    "resume": "Valence est tout proche d un accord pour le pret d Artem Dovbyk (KarloBag.eu)",
    "t": 1798723017
+  },
+  {
+   "genre": "actu",
+   "resume": "Permis retiré pour la jeune pépite du Bayern Munich Lennart Karl (Foot Mercato)",
+   "t": 1798724226
+  },
+  {
+   "genre": "actu",
+   "resume": "Bruno Genesio jette un gros froid sur le mercato d hiver de l OM (Foot Mercato)",
+   "t": 1798724238
   }
  ],
  "matchs": {
@@ -3551,6 +3551,16 @@
    "resume": "Valence est tout proche d un accord pour le pret d Artem Dovbyk (KarloBag.eu)",
    "sujet": "Artem Dovbyk",
    "t": 1798723017
+  },
+  {
+   "resume": "Permis retiré pour la jeune pépite du Bayern Munich Lennart Karl (Foot Mercato)",
+   "sujet": "Lennart Karl",
+   "t": 1798724226
+  },
+  {
+   "resume": "Bruno Genesio jette un gros froid sur le mercato d hiver de l OM (Foot Mercato)",
+   "sujet": "Bruno Genesio",
+   "t": 1798724238
   }
  ],
  "programme_jour": "2026-12-31",
