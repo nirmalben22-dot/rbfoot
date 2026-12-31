@@ -1,22 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "fc284ba23372616e",
-  "d975922d03854791",
-  "0c82072d93e2dff7",
-  "848a31fac36b78b4",
-  "91530cbfbb2309c9",
-  "58a2cdd36ba72f9e",
-  "53aacaa2556d023f",
-  "17911e2e3b5bf47c",
-  "48baec6d20e272df",
-  "233f8e3c08ed8eb7",
-  "c88fe3be38cbeade",
-  "003b7911818bc272",
-  "38c042e4c4f84a72",
-  "5097a7f53537e8a5",
-  "fa626400f9f85818",
-  "96f486b21e8c5eb2",
   "d693cfd4a3653218",
   "722a2c867a3df12e",
   "abe32366c38fcb4f",
@@ -1500,12 +1484,28 @@
   "45ab0836209b8d50",
   "b9198cc455681abc",
   "e857f4cf0441647e",
-  "6ed5f06d24fa61e5"
+  "6ed5f06d24fa61e5",
+  "2aa2bb2cbcecb05d",
+  "3f22883a54c40537",
+  "2f1273c7d85c5ba7",
+  "4b929d0045256eef",
+  "3cc4c5944942966c",
+  "73d1e597fbcd5d16",
+  "a0f3e8cb5522850e",
+  "eabedef3fdd92f31",
+  "0661d4a530f32869",
+  "e227eff97b189b7b",
+  "2a64633b96434635",
+  "3477ff6c5106915c",
+  "4b2a2712e2b62235",
+  "f571c893ac290a30",
+  "5f4b1cc5c5d35e9d",
+  "90dab0eb1a475cae"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2026-12-30",
-   "n": 45
+   "jour": "2026-12-31",
+   "n": 1
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1516,12 +1516,12 @@
    "n": 4
   },
   "stories_publiees": {
-   "jour": "2026-12-30",
-   "n": 15
+   "jour": "2026-12-31",
+   "n": 1
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798682174.612652,
+ "dernier_passage_actus": 1798682855.5736072,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Cédric Carrasso rejoint l'encadrement de l'OGC Nice (Foot Mercato)",
-   "t": 1798642586
-  },
   {
    "genre": "actu",
    "resume": "LE FC BARCELONE PRÊT À PRÊTER HAMZA ABDELKARIM À L OL (Foot Mercato)",
@@ -2016,6 +2011,11 @@
    "genre": "direct",
    "resume": "Masterclass Florian Wirtz (Liverpool-Aston Villa)",
    "t": 1798669247
+  },
+  {
+   "genre": "actu",
+   "resume": "La CAF revoit la répartition des matchs de la CAN 2027 (Linfodrome)",
+   "t": 1798682864
   }
  ],
  "matchs": {
@@ -3516,6 +3516,11 @@
    "resume": "David Raya offre une passe decisive incroyable avec Arsenal (RMC Sport)",
    "sujet": "David Raya",
    "t": 1798668216
+  },
+  {
+   "resume": "La CAF revoit la répartition des matchs de la CAN 2027 (Linfodrome)",
+   "sujet": "",
+   "t": 1798682864
   }
  ],
  "programme_jour": "2026-12-31",
