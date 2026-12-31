@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "15b41f8537d4577d",
-  "d00a63276f9a96da",
-  "2f0115c2ddecfbf7",
-  "e9d3f4131e3d4a02",
-  "33c5526dd22f434c",
-  "e6ac8c5f75a8be1b",
-  "c42e22ebe118c86e",
-  "aadff866bf718773",
-  "3c4f5cbe2f0b4e75",
   "f975af37d0312da8",
   "f33fbb8db9e64414",
   "0683339aaf107848",
@@ -1500,12 +1491,21 @@
   "bfa7e6f438e12e0b",
   "d7162f9c80d26220",
   "ede96c0cdf6cefd9",
-  "370a35a13aa51252"
+  "370a35a13aa51252",
+  "83bf6101de283166",
+  "889fe23a7d5d5cc4",
+  "1e8e91fb7855ddd2",
+  "77273609cb7dcbfb",
+  "82423633c1a2e2c5",
+  "c2d19715b27e6732",
+  "96f568fd4f770663",
+  "5ec96f60ef4664cb",
+  "f9a8220e4e729842"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 20
+   "n": 21
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798736853.683724,
- "dernier_passage_actus": 1798736632.4620924,
+ "dernier_appel_direct": 1798737179.3617804,
+ "dernier_passage_actus": 1798737275.9427829,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1618,11 +1618,6 @@
   "401900843": []
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Aston Villa-Liverpool",
-   "t": 1798658468
-  },
   {
    "genre": "actu",
    "resume": "Manchester United et le Bayern Munich en bataille pour Igor Matanovic (BBC Sport)",
@@ -2017,6 +2012,11 @@
    "genre": "actu",
    "resume": "Inquiétudes et retards sur l organisation de la CAN 2027 (L'Équipe)",
    "t": 1798735335
+  },
+  {
+   "genre": "actu",
+   "resume": "Hatem Ben Arfa — Boumsong estime que Ben Arfa était le Cristiano Ronaldo gaucher (www.lyonfoot.com)",
+   "t": 1798737283
   }
  ],
  "matchs": {
@@ -3620,6 +3620,11 @@
    "resume": "Inquiétudes et retards sur l organisation de la CAN 2027 (L'Équipe)",
    "sujet": "",
    "t": 1798735335
+  },
+  {
+   "resume": "Hatem Ben Arfa — Boumsong estime que Ben Arfa était le Cristiano Ronaldo gaucher (www.lyonfoot.com)",
+   "sujet": "Hatem Ben Arfa",
+   "t": 1798737283
   }
  ],
  "programme_jour": "2026-12-31",
