@@ -1578,14 +1578,6 @@
    "Goal|Normal Goal|87|None|350661|364",
    "Goal|Normal Goal|89|None|303748|364"
   ],
-  "401885350": [
-   "Goal|Normal Goal|5|None|287494|2250",
-   "Chance|Crossbar|14|None|361429|",
-   "Goal|Normal Goal|25|None|220819|1929",
-   "Goal|Normal Goal|34|None|339191|1929",
-   "Chance|Crossbar|81|None|304106|",
-   "Goal|Normal Goal|90|1|229443|1929"
-  ],
   "401885356": [
    "Goal|Normal Goal|3|None|272488|12216",
    "Goal|Normal Goal|60|None|364697|21613",
@@ -2079,16 +2071,6 @@
    "fini": true,
    "league_id": 39,
    "masterclass_publiee": true,
-   "suivi": true
-  },
-  "401885350": {
-   "affiche": "Benfica - Sporting CP",
-   "competition": "Liga Portugal",
-   "coup_envoi": 1798577100,
-   "envoi_publie": true,
-   "espn_slug": "por.1",
-   "fini": true,
-   "league_id": 94,
    "suivi": true
   },
   "401885356": {
