@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798743155.7702522,
+ "dernier_appel_direct": 1798743463.4671228,
  "dernier_passage_actus": 1798743266.5338817,
  "evenements_vus": {
   "401878730": [
@@ -1611,15 +1611,11 @@
   "401900843": [
    "Goal|Normal Goal|29|None|242736|2276",
    "Goal|Normal Goal|57|None|185520|18459",
-   "Goal|Normal Goal|88|None|202276|2276"
+   "Goal|Normal Goal|88|None|202276|2276",
+   "Goal|Normal Goal|90|3|367367|18459"
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Piero Hincapié fait trembler les filets (20') ! Fulham-Arsenal",
-   "t": 1798660237
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Harvey Barnes fait trembler les filets (20') ! Newcastle United-Nottingham Forest",
@@ -2014,6 +2010,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Ahmed Sharahili fait trembler les filets (88') ! Al Ittihad-Al Taawoun",
    "t": 1798743163
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Mohammed Al Aqel fait trembler les filets (90+3') ! Al Ittihad-Al Taawoun",
+   "t": 1798743418
   }
  ],
  "matchs": {
