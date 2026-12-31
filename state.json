@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "8620ea066de0737a",
-  "42bb65e566fc97c0",
-  "0dcf1646596c05af",
-  "3c64bfcefd4755e3",
-  "6bf9eac246769758",
-  "e8240edf97088db5",
-  "b336a734b05e83c7",
-  "e13d611215d3fdf2",
   "c6740ddac127a0dd",
   "094e56334df0fe12",
   "a3bf1a13b963f394",
@@ -1500,12 +1492,20 @@
   "1d3feffae0c871b0",
   "8abd80a01e46f794",
   "a69ac00a2ba10e86",
-  "6b4ea0714fcd1214"
+  "6b4ea0714fcd1214",
+  "91903ae5337139a8",
+  "fbd8fde95bf49a52",
+  "dcb97f37f481a1a4",
+  "43b3f0b63042b9ad",
+  "fa66436536c47063",
+  "5e8ea2a51f010916",
+  "5c2fc5f4e8d097ce",
+  "bc8ee7a32a5853b4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 31
+   "n": 32
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798743775.33242,
- "dernier_passage_actus": 1798751463.730505,
+ "dernier_passage_actus": 1798752067.1302226,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1594,11 +1594,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT SUR PENALTY ! Igor Thiago transforme à la 45' ! Coventry City-Brentford",
-   "t": 1798661739
-  },
   {
    "genre": "actu",
    "resume": "Wesley Fofana sur le banc à Chelsea malgré ses excuses (L'Équipe)",
@@ -1993,6 +1988,11 @@
    "genre": "actu",
    "resume": "Arsenal fonce sur une star de Premier League à 100 millions (Football365)",
    "t": 1798750275
+  },
+  {
+   "genre": "actu",
+   "resume": "Everton passe à l action pour recruter un joueur de Tottenham (CaughtOffside)",
+   "t": 1798752074
   }
  ],
  "matchs": {
@@ -3600,6 +3600,11 @@
    "resume": "Arsenal fonce sur une star de Premier League à 100 millions (Football365)",
    "sujet": "",
    "t": 1798750275
+  },
+  {
+   "resume": "Everton passe à l action pour recruter un joueur de Tottenham (CaughtOffside)",
+   "sujet": "",
+   "t": 1798752074
   }
  ],
  "programme_jour": "2026-12-31",
