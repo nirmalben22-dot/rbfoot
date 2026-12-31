@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "a1bc666cd9200302",
-  "28ac7a19bd563053",
-  "c4ebc8b258a2706a",
-  "47326770e80e3c7d",
   "b61788f2b3e55afb",
   "0bffb7bc75ec46b9",
   "b81702fc54ba2b6c",
@@ -1500,12 +1496,16 @@
   "b187c4c976771f05",
   "f21035136f8c1582",
   "4e936e623cc3262a",
-  "fa7b5d331a6fac82"
+  "fa7b5d331a6fac82",
+  "ac0c0af658cc5856",
+  "601015ef9da49506",
+  "af22fea405a4419a",
+  "694a40e6089572b4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 1
+   "n": 2
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 1
+   "n": 2
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798687265.5496676,
+ "dernier_passage_actus": 1798687876.2789917,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "LE FC BARCELONE PRÊT À PRÊTER HAMZA ABDELKARIM À L OL (Foot Mercato)",
-   "t": 1798643257
-  },
   {
    "genre": "actu",
    "resume": "Rayan Aït-Nouri — Manchester City veut un transfert definitif pour Rayan Ait Nouri (Foot Mercato)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "La CAF revoit la répartition des matchs de la CAN 2027 (Linfodrome)",
    "t": 1798682864
+  },
+  {
+   "genre": "actu",
+   "resume": "La CAF modifie officiellement le calendrier de la CAN 2027 (UEFA.com)",
+   "t": 1798687895
   }
  ],
  "matchs": {
@@ -3521,6 +3521,11 @@
    "resume": "La CAF revoit la répartition des matchs de la CAN 2027 (Linfodrome)",
    "sujet": "",
    "t": 1798682864
+  },
+  {
+   "resume": "La CAF modifie officiellement le calendrier de la CAN 2027 (UEFA.com)",
+   "sujet": "CAF",
+   "t": 1798687895
   }
  ],
  "programme_jour": "2026-12-31",
