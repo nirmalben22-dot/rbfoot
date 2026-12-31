@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "fc03b6777ebb570d",
-  "635bdce49c1af198",
-  "724c18ee1edb2f87",
-  "d37f5d7989705373",
-  "4cc183f8b4db85c5",
-  "d3400f2ef378f8e7",
-  "a92271c88ff18bcd",
   "359afc232dd1f2cb",
   "4909671345c1e79d",
   "a741daa08c57cab7",
@@ -1500,7 +1493,14 @@
   "89b142af666f5e26",
   "c0b13810d439803f",
   "a0da16909813378a",
-  "8c83db9800da8344"
+  "8c83db9800da8344",
+  "f9b2aaca989a6f95",
+  "7a42e904f0df418b",
+  "c8c763b1eb56fbf5",
+  "0504cd1b52f8cac5",
+  "24e18e3a1945eddc",
+  "8f93482cfd921bbf",
+  "def23576d12b5960"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798738084.610095,
- "dernier_passage_actus": 1798737930.319975,
+ "dernier_appel_direct": 1798738361.0809824,
+ "dernier_passage_actus": 1798738439.176352,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1615,14 +1615,11 @@
    "Goal|Penalty|53|None|304317|12698",
    "Goal|Normal Goal|90|5|385189|21581"
   ],
-  "401900843": []
+  "401900843": [
+   "Goal|Normal Goal|29|None|242736|2276"
+  ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Manchester United et le Bayern Munich en bataille pour Igor Matanovic (BBC Sport)",
-   "t": 1798658651
-  },
   {
    "genre": "actu",
    "resume": "Le Paris Saint Germain reprend l entrainement au Campus de Poissy (L'Équipe)",
@@ -2017,6 +2014,11 @@
    "genre": "actu",
    "resume": "Hatem Ben Arfa — Boumsong estime que Ben Arfa était le Cristiano Ronaldo gaucher (www.lyonfoot.com)",
    "t": 1798737283
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Youssef En-Nesyri fait trembler les filets (29') ! Al Ittihad-Al Taawoun",
+   "t": 1798738368
   }
  ],
  "matchs": {
