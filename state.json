@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "fb74cb4f213dc1d3",
-  "1b689c733fa7a495",
-  "bdf6df1a6a62e931",
-  "4aef9e977f586b7d",
   "cd294d7b64d36ed7",
   "3aeac4d04f7faa72",
   "36d2d12b8cc12dac",
@@ -1500,12 +1496,16 @@
   "85d815c715171730",
   "b8ce3c1314ee99bf",
   "7eb2321b42d328ca",
-  "18e0f6d062a48d68"
+  "18e0f6d062a48d68",
+  "d15b2a07e09cf6ef",
+  "c088c1d9b7417e05",
+  "d5abbd082df28fcb",
+  "6784ba79be6fdb61"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 21
+   "n": 22
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798739876.5399106,
- "dernier_passage_actus": 1798739693.9434733,
+ "dernier_appel_direct": 1798740166.1351712,
+ "dernier_passage_actus": 1798740223.605551,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1620,11 +1620,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Paris Saint Germain reprend l entrainement au Campus de Poissy (L'Équipe)",
-   "t": 1798659213
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Marcus Rashford fait trembler les filets (2') ! Manchester United-Sunderland",
@@ -2019,6 +2014,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Youssef En-Nesyri fait trembler les filets (29') ! Al Ittihad-Al Taawoun",
    "t": 1798738368
+  },
+  {
+   "genre": "actu",
+   "resume": "Harry Maguire — Le penalty sur Maguire contre Arsenal était une erreur selon la commission (AOL.co.uk)",
+   "t": 1798740233
   }
  ],
  "matchs": {
@@ -3627,6 +3627,11 @@
    "resume": "Hatem Ben Arfa — Boumsong estime que Ben Arfa était le Cristiano Ronaldo gaucher (www.lyonfoot.com)",
    "sujet": "Hatem Ben Arfa",
    "t": 1798737283
+  },
+  {
+   "resume": "Harry Maguire — Le penalty sur Maguire contre Arsenal était une erreur selon la commission (AOL.co.uk)",
+   "sujet": "Harry Maguire",
+   "t": 1798740233
   }
  ],
  "programme_jour": "2026-12-31",
