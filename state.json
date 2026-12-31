@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "359f3198561f64d8",
-  "3c402e598d11890b",
-  "18f60c51c8bfe6dc",
-  "7efdd08215fdedcb",
-  "a98dc5b01ae7154d",
-  "f196503dac646e67",
-  "9db43de1a6f61bf2",
-  "9e74b18d44153c35",
-  "cd559ac70d96f1a5",
-  "f3f787a241c23c88",
   "8b601fcab9231029",
   "849e7c52db6ea95a",
   "50863f4d9c4ba6e1",
@@ -1500,12 +1490,22 @@
   "9ec14a667a53b1ce",
   "52d9086419e57fd6",
   "4110291b3f89f79e",
-  "8f97638cd490e023"
+  "8f97638cd490e023",
+  "f853c0a21745c51d",
+  "31cf769598a55a3d",
+  "bb4c0c5dc6f10c50",
+  "22ec2b99b82e9db6",
+  "72db89d3af93f3a5",
+  "f3764dd872e50dbf",
+  "bffe4aafe770c1d4",
+  "e4a2de4166af0d25",
+  "b2651c0c5cc0473e",
+  "f4adc38e662ecbf1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 27
+   "n": 30
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798743775.33242,
- "dernier_passage_actus": 1798743826.3549967,
+ "dernier_passage_actus": 1798744271.071775,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,21 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Jack Rudoni fait trembler les filets (27') ! Coventry City-Brentford",
-   "t": 1798660681
-  },
-  {
-   "genre": "actu",
-   "resume": "Un gardien marque pour la premiere fois de l histoire de Birmingham (Record)",
-   "t": 1798660734
-  },
-  {
-   "genre": "actu",
-   "resume": "Le gardien bresilien Diogenes meurt en tentant de sauver son bebe (RMC Sport)",
-   "t": 1798661340
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Christos Tzolis fait trembler les filets (41') ! Fulham-Arsenal",
@@ -2016,6 +2001,21 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Al Ittihad-Al Taawoun",
    "t": 1798743783
+  },
+  {
+   "genre": "actu",
+   "resume": "Arsenal entre dans la course pour signer une star à cent millions (LiveScore)",
+   "t": 1798744276
+  },
+  {
+   "genre": "actu",
+   "resume": "Fenerbahçe et Besiktas ciblent des renforts en Serie A (AllFootball)",
+   "t": 1798744285
+  },
+  {
+   "genre": "actu",
+   "resume": "Elton Mokolo analyse l'impact du mercato sur l'Olympique de Marseille (RMC Sport)",
+   "t": 1798744293
   }
  ],
  "matchs": {
@@ -3645,6 +3645,21 @@
    "resume": "Arsenal fonce sur Alex Scott estimé à 100 millions (Yardbarker)",
    "sujet": "Alex Scott",
    "t": 1798742647
+  },
+  {
+   "resume": "Arsenal entre dans la course pour signer une star à cent millions (LiveScore)",
+   "sujet": "",
+   "t": 1798744276
+  },
+  {
+   "resume": "Fenerbahçe et Besiktas ciblent des renforts en Serie A (AllFootball)",
+   "sujet": "",
+   "t": 1798744285
+  },
+  {
+   "resume": "Elton Mokolo analyse l'impact du mercato sur l'Olympique de Marseille (RMC Sport)",
+   "sujet": "",
+   "t": 1798744293
   }
  ],
  "programme_jour": "2026-12-31",
