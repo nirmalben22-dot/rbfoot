@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "a9f15f2aa39d3040",
-  "a33c0c56477c3cbe",
-  "ca016215ca283b0f",
-  "dfa79389aad2bfda",
-  "17daf1e93ebceca6",
-  "34fc48a6f4bd04d1",
-  "b49a61d46e26ff13",
-  "67fb46834f68b35c",
-  "9b6406828260a0b1",
-  "4a2a7debac118191",
   "f23cae29d2c70436",
   "7aedde1f425de5a8",
   "cc7fdc11d29288c7",
@@ -1500,12 +1490,22 @@
   "24903f0665634b06",
   "b2c16c416270e86e",
   "29fb54506482b6ab",
-  "196d9b9bb246ab55"
+  "196d9b9bb246ab55",
+  "2ee36f4b39285ce1",
+  "11a6bd8c3b6ffc3b",
+  "5a834ed9a388e184",
+  "0778a34b6fce6359",
+  "d8c9ba22fda9d9e5",
+  "261f0746511b8417",
+  "82c3a722e7bd6dad",
+  "630584a009c007be",
+  "665a080d1a5b5649",
+  "f0b593d70b0b462b"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 16
+   "n": 18
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798731164.21412,
+ "dernier_passage_actus": 1798731722.4171054,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,16 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Manchester United-Sunderland",
-   "t": 1798655752
-  },
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Fulham-Arsenal",
-   "t": 1798655770
-  },
   {
    "genre": "actu",
    "resume": "Aaron Ramsey quitte Oxford pour entraîner Bristol City en Championship (L'Équipe)",
@@ -2016,6 +2006,16 @@
    "genre": "actu",
    "resume": "Nasser Al-Khelaïfi — Nasser Al Khelaifi fixe les objectifs majeurs du PSG (RMC Sport)",
    "t": 1798731177
+  },
+  {
+   "genre": "actu",
+   "resume": "Sporting CP cible le défenseur lyonnais Moussa Niakhaté (Get French Football News)",
+   "t": 1798731731
+  },
+  {
+   "genre": "actu",
+   "resume": "Noah Codjo-Evora — La folle ascension de Noah Codjo Evora jusqu au Bayern Munich (L'Équipe)",
+   "t": 1798731737
   }
  ],
  "matchs": {
@@ -3596,6 +3596,16 @@
    "resume": "Nasser Al-Khelaïfi — Nasser Al Khelaifi fixe les objectifs majeurs du PSG (RMC Sport)",
    "sujet": "Nasser Al-Khelaïfi",
    "t": 1798731177
+  },
+  {
+   "resume": "Sporting CP cible le défenseur lyonnais Moussa Niakhaté (Get French Football News)",
+   "sujet": "Moussa Niakhaté",
+   "t": 1798731731
+  },
+  {
+   "resume": "Noah Codjo-Evora — La folle ascension de Noah Codjo Evora jusqu au Bayern Munich (L'Équipe)",
+   "sujet": "Noah Codjo-Evora",
+   "t": 1798731737
   }
  ],
  "programme_jour": "2026-12-31",
