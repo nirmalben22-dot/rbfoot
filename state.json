@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f23cae29d2c70436",
-  "7aedde1f425de5a8",
-  "cc7fdc11d29288c7",
-  "4a93caa3c7c60245",
-  "7bb17d50b88ff2d6",
-  "7827d87c7d42d570",
-  "9f5e29f21db092fe",
-  "bde4d7df7091a233",
   "f02316839a07d010",
   "199a59dc86d8789c",
   "f0c083e4a3d5dcf2",
@@ -1500,12 +1492,20 @@
   "82c3a722e7bd6dad",
   "630584a009c007be",
   "665a080d1a5b5649",
-  "f0b593d70b0b462b"
+  "f0b593d70b0b462b",
+  "f382049a06886af0",
+  "77ca3be085f49871",
+  "46141b6a7f4621ce",
+  "30fd7ecd79972fa2",
+  "b516a74104302a2b",
+  "3a4e7a9c4a0d7276",
+  "ce577021832fe4ff",
+  "24fe003e290f2de6"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 18
+   "n": 19
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798731722.4171054,
+ "dernier_passage_actus": 1798732294.7688677,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Aaron Ramsey quitte Oxford pour entraîner Bristol City en Championship (L'Équipe)",
-   "t": 1798656680
-  },
   {
    "genre": "actu",
    "resume": "Jean-Alain Boumsong prend la défense de Karim Benzema sur son entourage (RMC Sport)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Noah Codjo-Evora — La folle ascension de Noah Codjo Evora jusqu au Bayern Munich (L'Équipe)",
    "t": 1798731737
+  },
+  {
+   "genre": "actu",
+   "resume": "Robert Lewandowski fait son retour au centre d entraînement du FC Barcelone (RMC Sport)",
+   "t": 1798732302
   }
  ],
  "matchs": {
@@ -3606,6 +3606,11 @@
    "resume": "Noah Codjo-Evora — La folle ascension de Noah Codjo Evora jusqu au Bayern Munich (L'Équipe)",
    "sujet": "Noah Codjo-Evora",
    "t": 1798731737
+  },
+  {
+   "resume": "Robert Lewandowski fait son retour au centre d entraînement du FC Barcelone (RMC Sport)",
+   "sujet": "Robert Lewandowski",
+   "t": 1798732302
   }
  ],
  "programme_jour": "2026-12-31",
