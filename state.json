@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "d8ed5885880d6cb8",
-  "0a11b7c72dd89ca5",
-  "eee37405cb4531e4",
-  "6259cb4bd864740f",
   "8b5210635e2aa5bc",
   "e3abf141eae491bb",
   "2fcc1b2d44d8ae3f",
@@ -1500,12 +1496,16 @@
   "bec106242fa07d96",
   "4e4d7b56784f73ec",
   "2b37becb74ba5765",
-  "f4d792391c02f202"
+  "f4d792391c02f202",
+  "2f44824a21a86c66",
+  "21e8cb85fd6fe224",
+  "21dfddb53f7c00d2",
+  "8c79b3184f1d34f9"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 12
+   "n": 13
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 13
+   "n": 14
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798727299.2257156,
+ "dernier_passage_actus": 1798727788.357799,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "KHVITCHA KVARATSKHELIA SACRÉ JOUEUR GÉORGIEN DE L ANNÉE POUR LA 6E FOIS (L'Équipe)",
-   "t": 1798652876
-  },
   {
    "genre": "actu",
    "resume": "Tottenham passe à l offensive pour Gustavo Varela (Foot Mercato)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Premier contrat pro à Arsenal pour la pépite Max Dowman (L'Équipe)",
    "t": 1798727315
+  },
+  {
+   "genre": "actu",
+   "resume": "Fabián Ruiz — Fabian Ruiz se confie sur Luis Enrique et le PSG (L'Équipe)",
+   "t": 1798727805
   }
  ],
  "matchs": {
@@ -3576,6 +3576,11 @@
    "resume": "Premier contrat pro à Arsenal pour la pépite Max Dowman (L'Équipe)",
    "sujet": "Max Dowman",
    "t": 1798727315
+  },
+  {
+   "resume": "Fabián Ruiz — Fabian Ruiz se confie sur Luis Enrique et le PSG (L'Équipe)",
+   "sujet": "Fabián Ruiz",
+   "t": 1798727805
   }
  ],
  "programme_jour": "2026-12-31",
