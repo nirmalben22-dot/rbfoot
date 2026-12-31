@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "8f73e3ed0fe221b0",
-  "9250de7b9a65b655",
-  "71c06861f8b68a1f",
-  "feff8b9e94de77a7",
-  "332dff2576e457df",
-  "830c275572e45fdb",
-  "f169af692e6dd91d",
-  "8814821be0b8a675",
-  "ccbb536e2a16f184",
-  "4633b68ff435094e",
-  "75b70405ce35ffbe",
-  "fc165d70235583ca",
-  "16f5eafddcf938e0",
-  "689bf3e746690768",
-  "bfc0ec82200b27fc",
-  "a67358c01c7c9a40",
-  "7f80497519c55182",
-  "5e38d68bc6e69e50",
-  "a19a15649d8c9924",
-  "c29474c110c0688f",
-  "4473857c1fd13067",
-  "61db7d57af7d66e7",
-  "b8910f6916371f54",
-  "ed195b8d4af2480e",
-  "ad76cc78f2a0da35",
-  "a89d749eb71e7693",
-  "c721ba537ca0cfce",
-  "394148dd481a5f39",
-  "42ef5ada8088294f",
-  "6bf503574db936be",
-  "ec2d894a0c341a70",
-  "3fb1313e02a7f357",
-  "fd6fd5d7b170acb1",
-  "b91ef979afd05e24",
-  "7cb4a3cb60ce362e",
-  "374fd549dcb8cea8",
-  "bf511109cd602395",
-  "a54c4c11543a681a",
-  "29e650bd7dc671d8",
-  "0ca41b4c1af20688",
   "625616c38e6877a2",
   "25e14bd874866dff",
   "3be9bfc5975a48fb",
@@ -1500,12 +1460,52 @@
   "66d4deaec52d526a",
   "4339eaa6e179d9b5",
   "ce606f9ceb280a80",
-  "a59cadb35bd09a83"
+  "a59cadb35bd09a83",
+  "5ede82cce64f3a40",
+  "820448274f73e819",
+  "ea33e64f0c934c75",
+  "f815ac9eb1663c7c",
+  "368d3a0778a547ec",
+  "a207785da61f36d3",
+  "eb105e7394cacb3e",
+  "e60ffb9db56bf34e",
+  "f68138225e21849a",
+  "4e0972271ae3b15d",
+  "8de2a9896e6bc718",
+  "60b4747bc0912345",
+  "f96a526b2df3ec3b",
+  "f8bbd04690ac682d",
+  "b8faad94476453de",
+  "d76cdf3bbcc8e730",
+  "a576d0a23109113a",
+  "028793428062510a",
+  "dd6a1069d513bdcd",
+  "63efc555f8efd244",
+  "8e63e931169c57d6",
+  "9521c7f3b764f395",
+  "d8ffe2fec66eceb4",
+  "447c9535e6d1540b",
+  "1a0d9234d57581c1",
+  "60fc6c2e1e082937",
+  "451019e7acb32f81",
+  "c9310e669f3f1f40",
+  "5fe52a94e2de614e",
+  "87a13accb83e7da0",
+  "ca7afc097fa21dcd",
+  "7875a13fce93a895",
+  "860d15e79f1af833",
+  "1c84c3c3da2c70d2",
+  "e8371d6b63ed8750",
+  "2c6face5560a6536",
+  "4697a40529e533d6",
+  "55ab38555b2b5811",
+  "b574434d5f00cdd3",
+  "f556ff81797f4066"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 4
+   "n": 5
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 5
+   "n": 6
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798718487.7093847,
+ "dernier_passage_actus": 1798719091.9483836,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Désiré Doué — Le milieu du Paris Saint Germain Desire Doue victime d une grave blessure (Get French Football News)",
-   "t": 1798645589
-  },
   {
    "genre": "actu",
    "resume": "Joan Laporta — Le FC Barcelone ne devrait pas faire de folies cet hiver sur le marché des transferts (Foot Mercato)",
@@ -2016,6 +2011,11 @@
    "genre": "direct",
    "resume": "Programme du jour (1 affiches)",
    "t": 1798707644
+  },
+  {
+   "genre": "actu",
+   "resume": "Mauro Icardi recale sechement Gaziantep avec une punchline cinglante (Foot Mercato)",
+   "t": 1798719106
   }
  ],
  "matchs": {
@@ -3536,10 +3536,15 @@
    "resume": "Nouveau coup dur pour Bradley Barcola avec Liverpool (RMC Sport)",
    "sujet": "Bradley Barcola",
    "t": 1798694269
+  },
+  {
+   "resume": "Mauro Icardi recale sechement Gaziantep avec une punchline cinglante (Foot Mercato)",
+   "sujet": "Mauro Icardi",
+   "t": 1798719106
   }
  ],
  "programme_jour": "2026-12-31",
- "programme_maj": 1798697142.6510177,
+ "programme_maj": 1798719034.9941308,
  "programme_publie_jour": "2026-12-31",
  "programme_source": "espn"
 }
