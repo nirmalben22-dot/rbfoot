@@ -1512,8 +1512,8 @@
    "n": 4
   },
   "compos_publiees": {
-   "jour": "2026-12-30",
-   "n": 4
+   "jour": "2026-12-31",
+   "n": 1
   },
   "stories_publiees": {
    "jour": "2026-12-31",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Jean-Alain Boumsong prend la défense de Karim Benzema sur son entourage (RMC Sport)",
-   "t": 1798657288
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Ipswich Town-Chelsea",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Robert Lewandowski fait son retour au centre d entraînement du FC Barcelone (RMC Sport)",
    "t": 1798732302
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Al Ittihad-Al Taawoun",
+   "t": 1798733144
   }
  ],
  "matchs": {
@@ -2161,6 +2161,7 @@
   "401900843": {
    "affiche": "Al Ittihad - Al Taawoun",
    "competition": "Saudi Pro League",
+   "compo_publiee": true,
    "coup_envoi": 1798736400,
    "espn_slug": "ksa.1",
    "league_id": 307
