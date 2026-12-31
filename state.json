@@ -1,9 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f718bbea43296fda",
-  "17569328bfb3764b",
-  "b04643ef9cf67672",
   "b98cdb5745d1d608",
   "8209aee1909ee184",
   "12b4142c2c82aa2b",
@@ -1500,12 +1497,15 @@
   "a725284a55d663c6",
   "070158bc93140591",
   "927576d1c316d97a",
-  "1c221095dff4c565"
+  "1c221095dff4c565",
+  "aadff866bf718773",
+  "d39101527fa1ba77",
+  "0eae28bea8ed239d"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 26
+   "n": 27
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798742256.8162463,
- "dernier_passage_actus": 1798742037.7369926,
+ "dernier_appel_direct": 1798742559.4188945,
+ "dernier_passage_actus": 1798742636.7822888,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1621,11 +1621,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Hakan Çalhanoğlu tout proche d une prolongation à l Inter Milan (Sky Sport)",
-   "t": 1798660186
-  },
   {
    "genre": "actu",
    "resume": "Diogo Jota officiel forfait pour le choc entre Arsenal et Liverpool (Premier League)",
@@ -2020,6 +2015,11 @@
    "genre": "actu",
    "resume": "Le Real Madrid officialise la signature de JJ Gabriel (RMC Sport)",
    "t": 1798742045
+  },
+  {
+   "genre": "actu",
+   "resume": "Arsenal fonce sur Alex Scott estimé à 100 millions (Yardbarker)",
+   "t": 1798742647
   }
  ],
  "matchs": {
@@ -3653,6 +3653,11 @@
    "resume": "Le Real Madrid officialise la signature de JJ Gabriel (RMC Sport)",
    "sujet": "JJ Gabriel",
    "t": 1798742045
+  },
+  {
+   "resume": "Arsenal fonce sur Alex Scott estimé à 100 millions (Yardbarker)",
+   "sujet": "Alex Scott",
+   "t": 1798742647
   }
  ],
  "programme_jour": "2026-12-31",
