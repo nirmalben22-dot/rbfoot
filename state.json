@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "140cd068f7199c51",
-  "e58c8b3dfae69a03",
-  "ae123049a3e272c9",
-  "1380a3d4c67e3954",
-  "7bd49aa68b228a4e",
-  "9ba619ebe3b1d21c",
-  "1f0ff34b6a9eebd3",
-  "db4b0b8cf7376f41",
-  "fa896d1096e60050",
   "07b7b6b6d2a380ae",
   "5e10839c07ec4b02",
   "6b8658474cdad58b",
@@ -1500,12 +1491,21 @@
   "1d3058f7380bb668",
   "ee184ca67805099f",
   "5d7847eb2f735e8c",
-  "5ac6b214b9b50cfd"
+  "5ac6b214b9b50cfd",
+  "092018c58b260ebf",
+  "7732f117d596c8ba",
+  "fe0a17cbbf05ec09",
+  "c9e9a461627794d6",
+  "9d7c25fbca0fc0eb",
+  "bb20727c0831695d",
+  "75035243f286235f",
+  "17f75935b51b6fb7",
+  "540265b977c4c818"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 23
+   "n": 25
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798741059.9535425,
- "dernier_passage_actus": 1798740807.6713843,
+ "dernier_appel_direct": 1798741384.0324883,
+ "dernier_passage_actus": 1798741472.5821998,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1616,25 +1616,11 @@
    "Goal|Normal Goal|90|5|385189|21581"
   ],
   "401900843": [
-   "Goal|Normal Goal|29|None|242736|2276"
+   "Goal|Normal Goal|29|None|242736|2276",
+   "Goal|Normal Goal|57|None|185520|18459"
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Jaidon Anthony fait trembler les filets (5') ! Coventry City-Brentford",
-   "t": 1798659388
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Harvey Barnes fait trembler les filets (10') ! Newcastle United-Nottingham Forest",
-   "t": 1798659694
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Calvin Bassey fait trembler les filets (12') ! Fulham-Arsenal",
-   "t": 1798659937
-  },
   {
    "genre": "actu",
    "resume": "Grégory Lorenzi envoie un tacle avant son retour à Brest (Foot Mercato)",
@@ -2019,6 +2005,21 @@
    "genre": "actu",
    "resume": "Le milieu André débarque officiellement à Naples en vidéo (Sky Sport)",
    "t": 1798740816
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Abderrazak Hamdallah fait trembler les filets (57') ! Al Ittihad-Al Taawoun",
+   "t": 1798741293
+  },
+  {
+   "genre": "actu",
+   "resume": "Adidas va rééditer le mythique maillot 1994 du Nigeria (Footy Headlines)",
+   "t": 1798741480
+  },
+  {
+   "genre": "actu",
+   "resume": "Ignatius Ganago se dirige vers un départ libre du FC Nantes (Foot Mercato)",
+   "t": 1798741486
   }
  ],
  "matchs": {
@@ -3637,6 +3638,16 @@
    "resume": "Le milieu André débarque officiellement à Naples en vidéo (Sky Sport)",
    "sujet": "André",
    "t": 1798740816
+  },
+  {
+   "resume": "Adidas va rééditer le mythique maillot 1994 du Nigeria (Footy Headlines)",
+   "sujet": "Nigeria",
+   "t": 1798741480
+  },
+  {
+   "resume": "Ignatius Ganago se dirige vers un départ libre du FC Nantes (Foot Mercato)",
+   "sujet": "Ignatius Ganago",
+   "t": 1798741486
   }
  ],
  "programme_jour": "2026-12-31",
