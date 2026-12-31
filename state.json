@@ -1,19 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "440c8a6a19812fd8",
-  "813fe8579d5d50bd",
-  "f413e60107824036",
-  "a191e1b21cd25bbe",
-  "abad64b6dec297e8",
-  "289cbe3a9ea6ffd0",
-  "70fedfaf54651a20",
-  "2ed03279b80ec89b",
-  "6ca59dbd1572d6da",
-  "a291dabfb955f90a",
-  "0e71b99eff05953a",
-  "f842dd963beddb81",
-  "53c6d67751585bc5",
   "7d953b0cd46c3e20",
   "9c6b87297eebc179",
   "dac69b4d105ac961",
@@ -1500,12 +1487,25 @@
   "be2ff0e65f3a5d71",
   "5ce1d9b1700d6a73",
   "2f99fcc386f671bc",
-  "ba5a02116397b459"
+  "ba5a02116397b459",
+  "686ce314483a3e73",
+  "d44c6f7177c3273e",
+  "0b3b7f35378ccc2d",
+  "c1be196a7a0a8294",
+  "faec6af103cd11b6",
+  "d5c65819c658e38c",
+  "9ab05b5c1c46dd8c",
+  "459fc3f815f786e6",
+  "2d3ad024f9be53d6",
+  "9ebb4e4575b620a2",
+  "d0ed23f7a371e9a6",
+  "c02b7805088e019b",
+  "5d935e43094b6411"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2026-12-31",
-   "n": 6
+   "n": 7
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2026-12-31",
-   "n": 7
+   "n": 8
   }
  },
  "dernier_appel_direct": 1798669228.1215987,
- "dernier_passage_actus": 1798722429.45246,
+ "dernier_passage_actus": 1798723002.7484744,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1617,11 +1617,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Robbie Savage — Le fils sauve son pere du licenciement en Angleterre (RMC Sport)",
-   "t": 1798649227
-  },
   {
    "genre": "actu",
    "resume": "Une offre XXL se prépare pour Diego Simeone (Foot Mercato)",
@@ -2016,6 +2011,11 @@
    "genre": "actu",
    "resume": "Leandro Paredes sacré Roi d'Amérique pour l'année 2026 (KarloBag.eu)",
    "t": 1798721874
+  },
+  {
+   "genre": "actu",
+   "resume": "Valence est tout proche d un accord pour le pret d Artem Dovbyk (KarloBag.eu)",
+   "t": 1798723017
   }
  ],
  "matchs": {
@@ -3546,6 +3546,11 @@
    "resume": "Leandro Paredes sacré Roi d'Amérique pour l'année 2026 (KarloBag.eu)",
    "sujet": "Leandro Paredes",
    "t": 1798721874
+  },
+  {
+   "resume": "Valence est tout proche d un accord pour le pret d Artem Dovbyk (KarloBag.eu)",
+   "sujet": "Artem Dovbyk",
+   "t": 1798723017
   }
  ],
  "programme_jour": "2026-12-31",
