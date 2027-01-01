@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798816956.840418,
+ "dernier_appel_direct": 1798817259.4826865,
  "dernier_passage_actus": 1798817067.0542753,
  "evenements_vus": {
   "401878730": [
@@ -1588,7 +1588,8 @@
   "401900838": [
    "Goal|Normal Goal|9|None|259732|8346",
    "Goal|Own Goal|45|1|401339|130899",
-   "Goal|Normal Goal|49|None|259732|8346"
+   "Goal|Normal Goal|49|None|259732|8346",
+   "Goal|Normal Goal|67|None|239483|130899"
   ],
   "401900843": [
    "Goal|Normal Goal|29|None|242736|2276",
@@ -1599,11 +1600,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Masterclass Marcus Rashford (Manchester United-Sunderland)",
-   "t": 1798665787
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Fulham-Arsenal",
@@ -1998,6 +1994,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Galeno fait trembler les filets (49') ! Neom SC-Al Ahli",
    "t": 1798815996
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Georgios Masouras fait trembler les filets (67') ! Neom SC-Al Ahli",
+   "t": 1798817169
   }
  ],
  "matchs": {
