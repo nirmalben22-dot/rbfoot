@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "bf1b50531c1c02ab",
-  "d958beacee644e5b",
-  "b74ade403aba13d4",
-  "b187c4c976771f05",
-  "f21035136f8c1582",
-  "4e936e623cc3262a",
-  "fa7b5d331a6fac82",
-  "ac0c0af658cc5856",
-  "601015ef9da49506",
-  "af22fea405a4419a",
-  "694a40e6089572b4",
   "ff2c0e57b046917b",
   "904c8af0a0d9a630",
   "a0e0789e88c14ecc",
@@ -1500,12 +1489,23 @@
   "8a9a45f276cd98b4",
   "b94327cf387efecc",
   "d2fbd1d6d71f28df",
-  "07a9d844eae88c51"
+  "07a9d844eae88c51",
+  "3b850e1388691def",
+  "6ace56dfdf96ec06",
+  "70bb04a94dedd3b7",
+  "349f375ebc640f85",
+  "5d6ca3bb7624cff8",
+  "cdddb3612b73351b",
+  "75db8936ec062969",
+  "8bb549cccfcc7b9f",
+  "9aef8660821c3209",
+  "4032e03563ee509d",
+  "7a2c58931b609c45"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 25
+   "n": 27
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798826853.5276413,
- "dernier_passage_actus": 1798826624.537725,
+ "dernier_appel_direct": 1798827165.5319912,
+ "dernier_passage_actus": 1798827222.9550984,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1604,16 +1604,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Masterclass Moisés Caicedo (Chelsea-Ipswich Town)",
-   "t": 1798668474
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Lewis Koumas fait trembler les filets (87') ! Aston Villa-Liverpool",
-   "t": 1798668652
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Florian Wirtz fait trembler les filets (89') ! Aston Villa-Liverpool",
@@ -2003,6 +1993,16 @@
    "genre": "actu",
    "resume": "Sofiane Diop — Sofiane et Edan Diop s lancent un defi avant le derby (L'Équipe)",
    "t": 1798825426
+  },
+  {
+   "genre": "actu",
+   "resume": "Kenan Yıldız — Kenan Yildiz recale Arsenal et choisit le PSG (Foot Mercato)",
+   "t": 1798827229
+  },
+  {
+   "genre": "actu",
+   "resume": "L ancien attaquant de l OM Vitinha vers la Serie A (Coeur Marseillais)",
+   "t": 1798827238
   }
  ],
  "matchs": {
@@ -3767,6 +3767,16 @@
    "resume": "Sofiane Diop — Sofiane et Edan Diop s lancent un defi avant le derby (L'Équipe)",
    "sujet": "Sofiane Diop",
    "t": 1798825426
+  },
+  {
+   "resume": "Kenan Yıldız — Kenan Yildiz recale Arsenal et choisit le PSG (Foot Mercato)",
+   "sujet": "Kenan Yıldız",
+   "t": 1798827229
+  },
+  {
+   "resume": "L ancien attaquant de l OM Vitinha vers la Serie A (Coeur Marseillais)",
+   "sujet": "Vitinha",
+   "t": 1798827238
   }
  ],
  "programme_jour": "2027-01-01",
