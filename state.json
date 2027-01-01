@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798814555.495144,
+ "dernier_appel_direct": 1798814893.111713,
  "dernier_passage_actus": 1798814726.9323738,
  "evenements_vus": {
   "401878730": [
@@ -1586,7 +1586,8 @@
    "Chance|Big Miss|81|None|411399|"
   ],
   "401900838": [
-   "Goal|Normal Goal|9|None|259732|8346"
+   "Goal|Normal Goal|9|None|259732|8346",
+   "Goal|Own Goal|45|1|401339|130899"
   ],
   "401900843": [
    "Goal|Normal Goal|29|None|242736|2276",
@@ -1597,11 +1598,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Fábio Carvalho fait trembler les filets (87') ! Coventry City-Brentford",
-   "t": 1798665634
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Manchester United-Sunderland",
@@ -1996,6 +1992,11 @@
    "genre": "actu",
    "resume": "Lassana Diarra — La FIFA modifie son règlement sur les transferts après l'affaire Diarra (RMC Sport)",
    "t": 1798814735
+  },
+  {
+   "genre": "direct",
+   "resume": "😱 BUT CONTRE SON CAMP de Abubacarr Kinteh (45+1') ! Neom SC-Al Ahli",
+   "t": 1798814803
   }
  ],
  "matchs": {
