@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "5dcddfa0fa7c6718",
-  "55b2f1caf330ce92",
-  "14e64ca537457fd8",
-  "479b56de52090e40",
-  "071bc74b0c510ba3",
-  "78a5ac77483dd44b",
-  "8ba027da84b69616",
-  "b5c5677a48fdcf14",
-  "f0b9012f3c14b47c",
-  "fce9db20b4ba92d7",
-  "77aced8ef3888a19",
   "f31a648413a59058",
   "ae25a28ba5df66bf",
   "c526d9d88e3124c6",
@@ -1500,12 +1489,23 @@
   "de7f70deb1b2947d",
   "bb639ba8f5916f95",
   "f8e086d40c21fa4d",
-  "70dae1fd45aefe05"
+  "70dae1fd45aefe05",
+  "d9761d3829c1c187",
+  "7ed170f372e040bb",
+  "d7aee561f4455cff",
+  "3396496ef67211ce",
+  "5875c7c0bc3f4746",
+  "ea8585377f719cf1",
+  "530935526de989b5",
+  "c28eca73d773916f",
+  "1325a70383b875ae",
+  "49851aa4a4c0d496",
+  "b03d927efa3dd3b4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 22
+   "n": 24
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798823858.785263,
- "dernier_passage_actus": 1798823622.5295072,
+ "dernier_appel_direct": 1798824156.7475448,
+ "dernier_passage_actus": 1798824231.3569267,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1604,16 +1604,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (83') ! Ipswich Town-Chelsea",
-   "t": 1798667793
-  },
-  {
-   "genre": "actu",
-   "resume": "David Raya offre une passe decisive incroyable avec Arsenal (RMC Sport)",
-   "t": 1798668216
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Ipswich Town-Chelsea",
@@ -2003,6 +1993,16 @@
    "genre": "actu",
    "resume": "Xabi Alonso accepte enfin les excuses de Wesley Fofana à Chelsea (Foot Mercato)",
    "t": 1798823630
+  },
+  {
+   "genre": "actu",
+   "resume": "Robinio Vaz introuvable depuis dix jours après être parti en France (RMC Sport)",
+   "t": 1798824237
+  },
+  {
+   "genre": "actu",
+   "resume": "Faitout Maouassa valide son essai à Angers et va signer en Ligue 1 (Foot Mercato)",
+   "t": 1798824242
   }
  ],
  "matchs": {
@@ -3752,6 +3752,16 @@
    "resume": "Xabi Alonso accepte enfin les excuses de Wesley Fofana à Chelsea (Foot Mercato)",
    "sujet": "Wesley Fofana",
    "t": 1798823630
+  },
+  {
+   "resume": "Robinio Vaz introuvable depuis dix jours après être parti en France (RMC Sport)",
+   "sujet": "Robinio Vaz",
+   "t": 1798824237
+  },
+  {
+   "resume": "Faitout Maouassa valide son essai à Angers et va signer en Ligue 1 (Foot Mercato)",
+   "sujet": "Faitout Maouassa",
+   "t": 1798824242
   }
  ],
  "programme_jour": "2027-01-01",
