@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798827763.090526,
+ "dernier_appel_direct": 1798828072.7533271,
  "dernier_passage_actus": 1798827816.728974,
  "evenements_vus": {
   "401878730": [
@@ -1605,11 +1605,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Aston Villa-Liverpool",
-   "t": 1798669236
-  },
   {
    "genre": "direct",
    "resume": "Masterclass Florian Wirtz (Liverpool-Aston Villa)",
@@ -2004,6 +1999,11 @@
    "genre": "actu",
    "resume": "Wesley Saïd quitte Al-Shamal pour un prêt en provenance de l'ancien Lensois (L'Équipe)",
    "t": 1798827830
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Al Nassr-Al Hilal",
+   "t": 1798828081
   }
  ],
  "matchs": {
@@ -2118,6 +2118,7 @@
    "coup_envoi": 1798821000,
    "envoi_publie": true,
    "espn_slug": "ksa.1",
+   "fini": true,
    "league_id": 307,
    "suivi": true
   },
