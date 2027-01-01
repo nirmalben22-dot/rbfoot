@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "ff2c0e57b046917b",
-  "904c8af0a0d9a630",
-  "a0e0789e88c14ecc",
-  "d8a658c2bd2e3ee1",
-  "0c096c2b762d8e79",
-  "a39a0b9084e368d0",
-  "a52584fbba4c83e9",
-  "e51133a47cbcd557",
-  "56232f4d9913bdf4",
-  "40ccc650eb73daf9",
-  "c0ba14c0bdcf233a",
   "7bff909e7509802c",
   "431bcaf6d9dd769d",
   "42378c1d0e9bf704",
@@ -1500,12 +1489,23 @@
   "8bb549cccfcc7b9f",
   "9aef8660821c3209",
   "4032e03563ee509d",
-  "7a2c58931b609c45"
+  "7a2c58931b609c45",
+  "3ba27f1a9979203c",
+  "70eee43cfaa3e5d8",
+  "ba510c6a911a01d4",
+  "2d0800f5198a17ef",
+  "34f987f2f7624f2d",
+  "d4b3270820e0b09b",
+  "15628a0d963ab82a",
+  "f9013115a34e624f",
+  "0d2e18938391ac2c",
+  "940dc6f327d05623",
+  "55abefc0d875d928"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 27
+   "n": 28
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798827458.4542542,
- "dernier_passage_actus": 1798827222.9550984,
+ "dernier_appel_direct": 1798827763.090526,
+ "dernier_passage_actus": 1798827816.728974,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1593,7 +1593,8 @@
    "Goal|Normal Goal|90|6|421308|130899"
   ],
   "401900840": [
-   "Goal|Normal Goal|29|None|287054|929"
+   "Goal|Normal Goal|29|None|287054|929",
+   "Card|Red Card|90|1|270415|817"
   ],
   "401900843": [
    "Goal|Normal Goal|29|None|242736|2276",
@@ -1604,16 +1605,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Florian Wirtz fait trembler les filets (89') ! Aston Villa-Liverpool",
-   "t": 1798668662
-  },
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Estoril-Alverca",
-   "t": 1798668669
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Aston Villa-Liverpool",
@@ -2003,6 +1994,16 @@
    "genre": "actu",
    "resume": "L ancien attaquant de l OM Vitinha vers la Serie A (Coeur Marseillais)",
    "t": 1798827238
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨🟥 CARTON ROUGE ! Abdulrahman Ghareeb (Al Nassr) est EXPULSÉ (90+1') ! Al Nassr-Al Hilal",
+   "t": 1798827770
+  },
+  {
+   "genre": "actu",
+   "resume": "Wesley Saïd quitte Al-Shamal pour un prêt en provenance de l'ancien Lensois (L'Équipe)",
+   "t": 1798827830
   }
  ],
  "matchs": {
@@ -3777,6 +3778,11 @@
    "resume": "L ancien attaquant de l OM Vitinha vers la Serie A (Coeur Marseillais)",
    "sujet": "Vitinha",
    "t": 1798827238
+  },
+  {
+   "resume": "Wesley Saïd quitte Al-Shamal pour un prêt en provenance de l'ancien Lensois (L'Équipe)",
+   "sujet": "Wesley Saïd",
+   "t": 1798827830
   }
  ],
  "programme_jour": "2027-01-01",
