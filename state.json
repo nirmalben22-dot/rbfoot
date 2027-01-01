@@ -1,46 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "28c87a81758ed9b7",
-  "2edd06cefe9e216b",
-  "f0e2304fab926d8d",
-  "fd8927e9efa3e61d",
-  "76e356898e53da69",
-  "730308a20e064d1d",
-  "e002f4be4ad23a2e",
-  "535d38a080aa990a",
-  "72aacaa7249c2990",
-  "f2f8fe805da0e0cc",
-  "c0c552beb47fd88e",
-  "98abef0c2b8f8f83",
-  "96278a424ad076fd",
-  "8ff6e5f31b5d2531",
-  "17b946946d0094b8",
-  "4dccecfee398a5c1",
-  "fc9d2440b6a695dc",
-  "dbe45617b1a2f851",
-  "5e5621c25a6367d9",
-  "9dd2af73eb07b840",
-  "3613d9e0426ef113",
-  "b698ff8901cf28a9",
-  "8a32f1913d1dcee2",
-  "54661631d1c1488b",
-  "e0d7422b7f436632",
-  "fb7ed07451df5393",
-  "746b8540c4e4d0dd",
-  "f39783f39c7aa7dd",
-  "ebb2633c95e63fe7",
-  "d1177fba3768e03e",
-  "8b024c568f41fb8b",
-  "7890ee2bf38f712b",
-  "d2758dd16576442e",
-  "8580837f120f1c84",
-  "745c68195272c434",
-  "062dac22da3e97cc",
-  "cb16a9fb08ce3f9a",
-  "23a81e63513636a1",
-  "f1fc8be516ff353e",
-  "a7cd855f21f025c7",
   "adbe7b6dd22cd49d",
   "b239733d765a99a8",
   "b75e8208ea1ea779",
@@ -1500,12 +1460,52 @@
   "3b6d8e74bc8db5ec",
   "e80d0bc2a0c9317a",
   "d9242895ad580c58",
-  "7544957a712c910e"
+  "7544957a712c910e",
+  "9167886b0fc388ca",
+  "a02827d193f2686a",
+  "cb6e099bcb776be5",
+  "3dcb95499faa1a89",
+  "eb9de69473682be3",
+  "e553498ff26d9bfa",
+  "0937e0a401fc6586",
+  "2d6f90448662b2bb",
+  "320e6cedc319957e",
+  "12c31e6e83852d59",
+  "dbae907392664b02",
+  "c93c01fca679b5c0",
+  "c4707934ee5335e3",
+  "d4bf0679f8ef97fd",
+  "a24eb2c71fb21f00",
+  "11232c119f88a33d",
+  "bbf8f00ced7627b5",
+  "e21f146959e57c1f",
+  "dd758d0a1baf5972",
+  "c38e539e17274915",
+  "e4b14b535211c8b0",
+  "cfbe21b1f424428c",
+  "65fb3bcc4f8e8229",
+  "0ca2994a98369520",
+  "3a089187b83ef132",
+  "18f587f987b313ea",
+  "65aed13be801970a",
+  "3cf53be4a912944d",
+  "16626b00f13c79fb",
+  "becf4c0825489171",
+  "a88f160cacfb36a0",
+  "c9e35a3f61c36561",
+  "f2f6ad5851dee505",
+  "15365570aa30487d",
+  "4388c88f11f1d4fc",
+  "0eac490f570501b6",
+  "2c7f44ff3fdb4dfc",
+  "91ef1633b2140c1b",
+  "768da2997e24e79e",
+  "81525b4d7552afdb"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 2
+   "n": 4
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2027-01-01",
-   "n": 3
+   "n": 5
   }
  },
  "dernier_appel_direct": 1798743775.33242,
- "dernier_passage_actus": 1798805055.444739,
+ "dernier_passage_actus": 1798805652.7641973,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1594,16 +1594,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Saïf Kareem — Un gardien expulsé après vingt secondes de jeu en Irak (L'Équipe)",
-   "t": 1798663134
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Liam Delap fait trembler les filets (49') ! Newcastle United-Nottingham Forest",
-   "t": 1798663242
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Pau Torres fait trembler les filets (21') ! Aston Villa-Liverpool",
@@ -1993,6 +1983,16 @@
    "genre": "direct",
    "resume": "Programme du jour (3 affiches)",
    "t": 1798794036
+  },
+  {
+   "genre": "actu",
+   "resume": "Inquiétude en Angleterre autour de l'ancien Marseillais Robinio Vaz (Foot Mercato)",
+   "t": 1798805668
+  },
+  {
+   "genre": "actu",
+   "resume": "Ayyoub Bouaddi impressionne et s'impose déjà à Manchester City (L'Équipe)",
+   "t": 1798805683
   }
  ],
  "matchs": {
@@ -3636,10 +3636,20 @@
    "resume": "Le bulletin de mi saison des joueurs francais en Premier League (L'Équipe)",
    "sujet": "",
    "t": 1798780275
+  },
+  {
+   "resume": "Inquiétude en Angleterre autour de l'ancien Marseillais Robinio Vaz (Foot Mercato)",
+   "sujet": "Robinio Vaz",
+   "t": 1798805668
+  },
+  {
+   "resume": "Ayyoub Bouaddi impressionne et s'impose déjà à Manchester City (L'Équipe)",
+   "sujet": "Ayyoub Bouaddi",
+   "t": 1798805683
   }
  ],
  "programme_jour": "2027-01-01",
- "programme_maj": 1798783521.5140028,
+ "programme_maj": 1798805449.077664,
  "programme_publie_jour": "2027-01-01",
  "programme_source": "espn"
 }
