@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "a207785da61f36d3",
-  "eb105e7394cacb3e",
-  "e60ffb9db56bf34e",
-  "f68138225e21849a",
-  "4e0972271ae3b15d",
-  "8de2a9896e6bc718",
-  "60b4747bc0912345",
-  "f96a526b2df3ec3b",
-  "f8bbd04690ac682d",
-  "b8faad94476453de",
-  "d76cdf3bbcc8e730",
-  "a576d0a23109113a",
   "028793428062510a",
   "dd6a1069d513bdcd",
   "63efc555f8efd244",
@@ -1500,12 +1488,24 @@
   "82c45e31af0d75c1",
   "9617c45453658661",
   "6b6c4d91cfbae11e",
-  "13cf6d1bde6e454a"
+  "13cf6d1bde6e454a",
+  "eea3c6239213a3f2",
+  "32328a66628fee97",
+  "669feec85bdb5b74",
+  "d3308b1189f13868",
+  "d4585c09172be121",
+  "8235906bc0eed846",
+  "084e063f9b61a3fd",
+  "20b4b49714600bdc",
+  "8ad41a0288a1591a",
+  "5f7e840781755db2",
+  "4d6962d2deede77a",
+  "ea33e64f0c934c75"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 37
+   "n": 38
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
- "dernier_passage_actus": 1798841532.723354,
+ "dernier_passage_actus": 1798842096.0872452,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Fabián Ruiz — Fabian Ruiz se confie sur Luis Enrique et le PSG (L'Équipe)",
-   "t": 1798727805
-  },
   {
    "genre": "actu",
    "resume": "Filipe Luís ferme la porte au départ de Lamine Camara (Get French Football News)",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "William Saliba de retour de blessure pour sauver la défense d Arsenal (L'Équipe)",
    "t": 1798840912
+  },
+  {
+   "genre": "actu",
+   "resume": "Rayan Cherki ne veut pas quitter Manchester City cet hiver (RMC Sport)",
+   "t": 1798842102
   }
  ],
  "matchs": {
@@ -3691,6 +3691,11 @@
    "resume": "William Saliba de retour de blessure pour sauver la défense d Arsenal (L'Équipe)",
    "sujet": "William Saliba",
    "t": 1798840912
+  },
+  {
+   "resume": "Rayan Cherki ne veut pas quitter Manchester City cet hiver (RMC Sport)",
+   "sujet": "Rayan Cherki",
+   "t": 1798842102
   }
  ],
  "programme_jour": "2027-01-01",
