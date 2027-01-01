@@ -1,19 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "7eba6a662a6f2b8b",
-  "499a287310b973e3",
-  "448ea0d538f15a61",
-  "c9fc97d316b9b560",
-  "0567fbf3ea5ca7a6",
-  "7a584de3578e4f57",
-  "054118997b5b6b1b",
-  "7569c82860bb57f8",
-  "eb229ff97bc215c0",
-  "33a5e601432f16ed",
-  "362bc60e3a757d0d",
-  "e0ad1b1cede71607",
-  "883081c1202e26b3",
   "903ef456bfb1edc4",
   "a1116ccb3fe0f98e",
   "b11f5627e181fadd",
@@ -1500,12 +1487,25 @@
   "945fe8be06ac2a0e",
   "d22f523d25ee567f",
   "3d13a9085f3d7b0e",
-  "104e5cf7ea8547bd"
+  "104e5cf7ea8547bd",
+  "b3a292a115990f26",
+  "ae641c77123062ea",
+  "0f14b1e5db8dac67",
+  "7ee303a5a2e01729",
+  "45d24d0f52bb3364",
+  "c7d2dbeb1280ecf2",
+  "1a3ad75435b49be3",
+  "75def3033213c835",
+  "0a68b64c462fc02c",
+  "76671aef88e2fc0e",
+  "05fb954f2294aa17",
+  "e83d2b78ddea41b6",
+  "84245f3db697e90b"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 24
+   "n": 25
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798825054.9153447,
- "dernier_passage_actus": 1798824862.7866874,
+ "dernier_appel_direct": 1798825354.7657738,
+ "dernier_passage_actus": 1798825413.0870767,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1604,11 +1604,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Ipswich Town-Chelsea",
-   "t": 1798668468
-  },
   {
    "genre": "direct",
    "resume": "Masterclass Moisés Caicedo (Chelsea-Ipswich Town)",
@@ -2003,6 +1998,11 @@
    "genre": "actu",
    "resume": "Faitout Maouassa valide son essai à Angers et va signer en Ligue 1 (Foot Mercato)",
    "t": 1798824242
+  },
+  {
+   "genre": "actu",
+   "resume": "Sofiane Diop — Sofiane et Edan Diop s lancent un defi avant le derby (L'Équipe)",
+   "t": 1798825426
   }
  ],
  "matchs": {
@@ -3762,6 +3762,11 @@
    "resume": "Faitout Maouassa valide son essai à Angers et va signer en Ligue 1 (Foot Mercato)",
    "sujet": "Faitout Maouassa",
    "t": 1798824242
+  },
+  {
+   "resume": "Sofiane Diop — Sofiane et Edan Diop s lancent un defi avant le derby (L'Équipe)",
+   "sujet": "Sofiane Diop",
+   "t": 1798825426
   }
  ],
  "programme_jour": "2027-01-01",
