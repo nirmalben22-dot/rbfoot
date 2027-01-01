@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e227eff97b189b7b",
-  "2a64633b96434635",
-  "3477ff6c5106915c",
-  "4b2a2712e2b62235",
-  "f571c893ac290a30",
-  "5f4b1cc5c5d35e9d",
-  "90dab0eb1a475cae",
-  "94bf3d99f5394682",
-  "85437590f07d9ed3",
-  "d61c807b59e2908c",
-  "73b55fc5472661a4",
   "5dcddfa0fa7c6718",
   "55b2f1caf330ce92",
   "14e64ca537457fd8",
@@ -1500,12 +1489,23 @@
   "4117d6b18a1356b3",
   "f0f738b71c7e1872",
   "7ce7675d11fed20a",
-  "39cd7be5473280e3"
+  "39cd7be5473280e3",
+  "1845798822d2de73",
+  "a56197b7ac1b8d00",
+  "223581c9b27d3469",
+  "7971004a2716380e",
+  "53751b340c359e50",
+  "4a9fc5a369022826",
+  "ac15e5ef9438b1c7",
+  "de7f70deb1b2947d",
+  "bb639ba8f5916f95",
+  "f8e086d40c21fa4d",
+  "70dae1fd45aefe05"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 21
+   "n": 22
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798823255.8347294,
- "dernier_passage_actus": 1798823017.716766,
+ "dernier_appel_direct": 1798823556.7548702,
+ "dernier_passage_actus": 1798823622.5295072,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1604,11 +1604,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Federico Chiesa fait trembler les filets (71') ! Aston Villa-Liverpool",
-   "t": 1798667555
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! João Pedro fait trembler les filets (83') ! Ipswich Town-Chelsea",
@@ -2003,6 +1998,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Sultan Mandash fait trembler les filets (29') ! Al Nassr-Al Hilal",
    "t": 1798822838
+  },
+  {
+   "genre": "actu",
+   "resume": "Xabi Alonso accepte enfin les excuses de Wesley Fofana à Chelsea (Foot Mercato)",
+   "t": 1798823630
   }
  ],
  "matchs": {
@@ -3747,6 +3747,11 @@
    "resume": "Richarlison quitte Tottenham et signe officiellement à Trabzonspor (Foot Mercato)",
    "sujet": "Richarlison",
    "t": 1798822591
+  },
+  {
+   "resume": "Xabi Alonso accepte enfin les excuses de Wesley Fofana à Chelsea (Foot Mercato)",
+   "sujet": "Wesley Fofana",
+   "t": 1798823630
   }
  ],
  "programme_jour": "2027-01-01",
