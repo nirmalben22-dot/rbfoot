@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "8ff849a3dd24ca7d",
-  "74c91e313f0c5230",
-  "c694575265dfd0fb",
-  "21d9c240f9a0b260",
-  "49c5c44b53a59fac",
-  "4a49963a78c048b9",
-  "344599f559c8dc00",
-  "5ff5d6bcc20a6758",
   "7106e24c9806d43c",
   "80c1d27eab6f8363",
   "9ba3145dd47db247",
@@ -1500,12 +1492,20 @@
   "f1c3907267b8ac17",
   "96b7195c45d9c1e8",
   "c3cf2a4f9863ee05",
-  "dfddfaaa7dec9dba"
+  "dfddfaaa7dec9dba",
+  "6028957f56e376af",
+  "ba92b96df9aa1c9d",
+  "3f567d5481483f01",
+  "f00570fe8fb646cc",
+  "c58e27be30d5963a",
+  "528ab0f124ceab0e",
+  "da19ccc403ce56ed",
+  "400c26dd29dc19ff"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 14
+   "n": 15
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798817259.4826865,
- "dernier_passage_actus": 1798817067.0542753,
+ "dernier_appel_direct": 1798817563.171542,
+ "dernier_passage_actus": 1798817652.4406207,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1600,11 +1600,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Fulham-Arsenal",
-   "t": 1798665795
-  },
   {
    "genre": "actu",
    "resume": "Fabian Rieder vise un transfert record vers Arsenal depuis l Augsbourg (Foot Mercato)",
@@ -1999,6 +1994,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Georgios Masouras fait trembler les filets (67') ! Neom SC-Al Ahli",
    "t": 1798817169
+  },
+  {
+   "genre": "actu",
+   "resume": "André Villas-Boas allume le rival Benfica sans filtre (Record)",
+   "t": 1798817663
   }
  ],
  "matchs": {
@@ -3704,6 +3704,11 @@
    "resume": "Lassana Diarra — La FIFA modifie son règlement sur les transferts après l'affaire Diarra (RMC Sport)",
    "sujet": "Lassana Diarra",
    "t": 1798814735
+  },
+  {
+   "resume": "André Villas-Boas allume le rival Benfica sans filtre (Record)",
+   "sujet": "André Villas-Boas",
+   "t": 1798817663
   }
  ],
  "programme_jour": "2027-01-01",
