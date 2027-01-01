@@ -1,7 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "0824edad994f4f13",
   "084e063f9b61a3fd",
   "92f8de65e6f645a4",
   "1321b2350249bf2c",
@@ -1500,12 +1499,13 @@
   "fb24603fc11fa582",
   "f0e2304fab926d8d",
   "cddb08c0b3e3f583",
-  "93ea5805cc4cafd2"
+  "93ea5805cc4cafd2",
+  "12f703899138b793"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 29
+   "n": 30
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798828072.7533271,
- "dernier_passage_actus": 1798832476.0042028,
+ "dernier_passage_actus": 1798833075.9966838,
  "evenements_vus": {
   "401879189": [
    "Goal|Normal Goal|37|None|289877|363",
@@ -1568,11 +1568,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "La CAF revoit la répartition des matchs de la CAN 2027 (Linfodrome)",
-   "t": 1798682864
-  },
   {
    "genre": "actu",
    "resume": "La CAF modifie officiellement le calendrier de la CAN 2027 (UEFA.com)",
@@ -1967,6 +1962,11 @@
    "genre": "actu",
    "resume": "Samir Nasri dézingue la gestion de Rayan Cherki (Foot Mercato)",
    "t": 1798828884
+  },
+  {
+   "genre": "actu",
+   "resume": "Le PSG très sollicité pour le jeune ailier Khalil Ayari (Foot Mercato)",
+   "t": 1798833082
   }
  ],
  "matchs": {
@@ -3699,6 +3699,11 @@
    "resume": "Samir Nasri dézingue la gestion de Rayan Cherki (Foot Mercato)",
    "sujet": "Samir Nasri",
    "t": 1798828884
+  },
+  {
+   "resume": "Le PSG très sollicité pour le jeune ailier Khalil Ayari (Foot Mercato)",
+   "sujet": "Khalil Ayari",
+   "t": 1798833082
   }
  ],
  "programme_jour": "2027-01-01",
