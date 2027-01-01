@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1cb631908d98695a",
-  "ac2c5e38063149fd",
-  "3a536d8a914b8d5a",
-  "97fb4e32c9d16f7e",
-  "ac82f491b3aab92f",
   "247daa6cb6bb1bdd",
   "6556777fa2c28118",
   "71e11ea4a2485709",
@@ -1500,12 +1495,17 @@
   "d75941a93e2fb40c",
   "67e54e72c65289ba",
   "1aa3a82fb3cacb89",
-  "e89104e544e66946"
+  "e89104e544e66946",
+  "80dcee3237ebfcea",
+  "debdae1b1dc7e3f8",
+  "ecb894c3d3ad32fe",
+  "e9fe64be153393ec",
+  "83473dea15191a66"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 16
+   "n": 18
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798818969.5823665,
- "dernier_passage_actus": 1798820820.4677548,
+ "dernier_appel_direct": 1798821182.7213302,
+ "dernier_passage_actus": 1798821334.8990278,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1592,6 +1592,7 @@
    "Goal|Normal Goal|67|None|239483|130899",
    "Goal|Normal Goal|90|6|421308|130899"
   ],
+  "401900840": [],
   "401900843": [
    "Goal|Normal Goal|29|None|242736|2276",
    "Goal|Normal Goal|57|None|185520|18459",
@@ -1601,16 +1602,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Newcastle United-Nottingham Forest",
-   "t": 1798666044
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT SUR PENALTY ! Justin Kluivert transforme à la 90+2' ! Crystal Palace-AFC Bournemouth",
-   "t": 1798666051
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Crystal Palace-AFC Bournemouth",
@@ -2000,6 +1991,16 @@
    "genre": "actu",
    "resume": "Youcef Belaili elue meilleur joueur etranger de l annee en Tunisie (Foot-Africa.com)",
    "t": 1798819580
+  },
+  {
+   "genre": "actu",
+   "resume": "Zakaria Aboukhlal vers un prêt à Auxerre (Foot Mercato)",
+   "t": 1798821342
+  },
+  {
+   "genre": "actu",
+   "resume": "Modou Kéba Cissé — Modou Keba Cisse attire les convoitises à Aston Villa (Foot Mercato)",
+   "t": 1798821349
   }
  ],
  "matchs": {
@@ -2112,8 +2113,10 @@
    "competition": "Saudi Pro League",
    "compo_publiee": true,
    "coup_envoi": 1798821000,
+   "envoi_publie": true,
    "espn_slug": "ksa.1",
-   "league_id": 307
+   "league_id": 307,
+   "suivi": true
   },
   "401900843": {
    "affiche": "Al Ittihad - Al Taawoun",
@@ -3717,6 +3720,16 @@
    "resume": "Youcef Belaili elue meilleur joueur etranger de l annee en Tunisie (Foot-Africa.com)",
    "sujet": "Youcef Belaili",
    "t": 1798819580
+  },
+  {
+   "resume": "Zakaria Aboukhlal vers un prêt à Auxerre (Foot Mercato)",
+   "sujet": "Zakaria Aboukhlal",
+   "t": 1798821342
+  },
+  {
+   "resume": "Modou Kéba Cissé — Modou Keba Cisse attire les convoitises à Aston Villa (Foot Mercato)",
+   "sujet": "Modou Kéba Cissé",
+   "t": 1798821349
   }
  ],
  "programme_jour": "2027-01-01",
