@@ -1512,7 +1512,7 @@
    "n": 4
   },
   "compos_publiees": {
-   "jour": "2026-12-31",
+   "jour": "2027-01-01",
    "n": 1
   },
   "stories_publiees": {
@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798817563.171542,
+ "dernier_appel_direct": 1798817874.7596872,
  "dernier_passage_actus": 1798817652.4406207,
  "evenements_vus": {
   "401878730": [
@@ -1600,11 +1600,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Fabian Rieder vise un transfert record vers Arsenal depuis l Augsbourg (Foot Mercato)",
-   "t": 1798665848
-  },
   {
    "genre": "direct",
    "resume": "🚨🟥 CARTON ROUGE ! Dan Burn (Newcastle United) est EXPULSÉ (90+3') ! Newcastle United-Nottingham Forest",
@@ -1999,6 +1994,11 @@
    "genre": "actu",
    "resume": "André Villas-Boas allume le rival Benfica sans filtre (Record)",
    "t": 1798817663
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Al Nassr-Al Hilal",
+   "t": 1798817739
   }
  ],
  "matchs": {
@@ -2108,6 +2108,7 @@
   "401900840": {
    "affiche": "Al Nassr - Al Hilal",
    "competition": "Saudi Pro League",
+   "compo_publiee": true,
    "coup_envoi": 1798821000,
    "espn_slug": "ksa.1",
    "league_id": 307
