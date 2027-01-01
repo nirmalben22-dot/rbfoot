@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "12ff2be76f7c600d",
-  "b2775345fecfcd23",
-  "96733cfa8ff80ca4",
-  "363f0344e524e722",
-  "f861e19951b34fdc",
-  "abec7934b5016d04",
-  "b0abf4808cdcb865",
   "7668528d11c883b1",
   "52ff60c5854bbac6",
   "b49a0bbd2bfc7866",
@@ -1500,12 +1493,19 @@
   "809034faff7757e6",
   "2728d843c6ad0bc9",
   "05f32bac8548b875",
-  "c7e1cb3b25882436"
+  "c7e1cb3b25882436",
+  "2bc4c8625b776832",
+  "15480227020fc3ad",
+  "f95e50bc421dc98e",
+  "c5b856fc7a19bb88",
+  "e0ba2eb8a6ef4d77",
+  "eda55d73cd58fd7c",
+  "b7d3b97bd669c7d5"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 40
+   "n": 41
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
- "dernier_passage_actus": 1798844164.174434,
+ "dernier_passage_actus": 1798844779.5410633,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Nasser Al-Khelaïfi — Nasser Al Khelaifi fixe les objectifs majeurs du PSG (RMC Sport)",
-   "t": 1798731177
-  },
   {
    "genre": "actu",
    "resume": "Sporting CP cible le défenseur lyonnais Moussa Niakhaté (Get French Football News)",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "Hull City veut casser le pret d Harvey Elliott (DaveOCKOP)",
    "t": 1798843275
+  },
+  {
+   "genre": "actu",
+   "resume": "Uli Hoeness prend position pour l avenir de Jamal Musiala au Bayern (Foot Mercato)",
+   "t": 1798844785
   }
  ],
  "matchs": {
@@ -3706,6 +3706,11 @@
    "resume": "Hull City veut casser le pret d Harvey Elliott (DaveOCKOP)",
    "sujet": "Harvey Elliott",
    "t": 1798843275
+  },
+  {
+   "resume": "Uli Hoeness prend position pour l avenir de Jamal Musiala au Bayern (Foot Mercato)",
+   "sujet": "Uli Hoeness",
+   "t": 1798844785
   }
  ],
  "programme_jour": "2027-01-01",
