@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798815766.4455562,
+ "dernier_appel_direct": 1798816086.3548644,
  "dernier_passage_actus": 1798815902.1628516,
  "evenements_vus": {
   "401878730": [
@@ -1587,7 +1587,8 @@
   ],
   "401900838": [
    "Goal|Normal Goal|9|None|259732|8346",
-   "Goal|Own Goal|45|1|401339|130899"
+   "Goal|Own Goal|45|1|401339|130899",
+   "Goal|Normal Goal|49|None|259732|8346"
   ],
   "401900843": [
    "Goal|Normal Goal|29|None|242736|2276",
@@ -1598,11 +1599,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Manchester United-Sunderland",
-   "t": 1798665781
-  },
   {
    "genre": "direct",
    "resume": "Masterclass Marcus Rashford (Manchester United-Sunderland)",
@@ -1997,6 +1993,11 @@
    "genre": "direct",
    "resume": "😱 BUT CONTRE SON CAMP de Abubacarr Kinteh (45+1') ! Neom SC-Al Ahli",
    "t": 1798814803
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Galeno fait trembler les filets (49') ! Neom SC-Al Ahli",
+   "t": 1798815996
   }
  ],
  "matchs": {
