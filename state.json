@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "e334faf43cdee691",
-  "85056930196fd674",
-  "b97aa1a042d79ec9",
-  "30a62ea6b4225d31",
-  "339901d094d437b3",
-  "9f47e2d57620d99b",
-  "b5e7851481f69e99",
-  "5a69921ecbf90636",
-  "9c29f84f9d40bb51",
-  "7f16b23d172b5074",
-  "e07fc12f3bb67896",
   "3c39a2f23135a88c",
   "5fe17d22ccfdb262",
   "3b9cd6d9a2f1f03d",
@@ -1500,12 +1489,23 @@
   "900ef723f5edf844",
   "7fd5a9e7619d1348",
   "beee91ceaa2d5f85",
-  "ab6fdb3b9133b3c4"
+  "ab6fdb3b9133b3c4",
+  "59bc4941d4d36aa6",
+  "5326c26fc3f0a47a",
+  "a14026963e35b0ee",
+  "a0e6892bc6a59e9a",
+  "5f61945136f4770e",
+  "40df56d2408d6294",
+  "25541f9b7540c580",
+  "2600fa5aff3684e9",
+  "426565d7b4c3f09c",
+  "3b68f6be49942ee7",
+  "8587dc7e825b8b5c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 1
+   "n": 2
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2027-01-01",
-   "n": 1
+   "n": 2
   }
  },
  "dernier_appel_direct": 1798743775.33242,
- "dernier_passage_actus": 1798779683.6626585,
+ "dernier_passage_actus": 1798780263.9118445,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1594,11 +1594,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "David Trezeguet prend publiquement la defense de Randal Kolo Muani (Foot Mercato)",
-   "t": 1798661961
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Yanis Begraoui fait trembler les filets (3') ! Estoril-Alverca",
@@ -1993,6 +1988,11 @@
    "genre": "actu",
    "resume": "Roberto Fernández — Everton passe a l action pour recruter Roberto Fernandez (RG.org)",
    "t": 1798768285
+  },
+  {
+   "genre": "actu",
+   "resume": "Le bulletin de mi saison des joueurs francais en Premier League (L'Équipe)",
+   "t": 1798780275
   }
  ],
  "matchs": {
@@ -3631,6 +3631,11 @@
    "resume": "Roberto Fernández — Everton passe a l action pour recruter Roberto Fernandez (RG.org)",
    "sujet": "Roberto Fernández",
    "t": 1798768285
+  },
+  {
+   "resume": "Le bulletin de mi saison des joueurs francais en Premier League (L'Équipe)",
+   "sujet": "",
+   "t": 1798780275
   }
  ],
  "programme_jour": "2027-01-01",
