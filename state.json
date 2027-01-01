@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "bed6df014729d590",
-  "9292684e23f949f2",
-  "d7c7fd55ff49aa7b",
-  "953b5d8f9383c389",
-  "a9f642f6bcf57e2f",
-  "a36061b7f19271a0",
-  "e3f3712bc5ce9876",
-  "fa0f5553bfbf3935",
-  "64c81b7296ea6e4c",
   "b3c9a8019f614ace",
   "821831adb49d0882",
   "aa1a0e0f353cdb57",
@@ -1500,12 +1491,21 @@
   "a62fbc69d114ae7d",
   "7a547af8d42830a5",
   "567a6dcae25b0702",
-  "8d33ba253d9a3baa"
+  "8d33ba253d9a3baa",
+  "6d81e351af974cc7",
+  "2c9a0ee19cf41a28",
+  "115cd4c800921c8e",
+  "b08b43d4dbd001d3",
+  "7b501c5cab0c5e5d",
+  "a4cc7e0475478d92",
+  "611792cb2aeb0fe7",
+  "52f1dc73812f62af",
+  "d28feebf4cce4f2a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 31
+   "n": 32
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,10 +1520,12 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798834056.6712556,
- "dernier_passage_actus": 1798833811.3405254,
+ "dernier_appel_direct": 1798834363.8903823,
+ "dernier_passage_actus": 1798834409.2192583,
  "evenements_vus": {
-  "401879182": [],
+  "401879182": [
+   "Goal|Normal Goal|9|None|270641|357"
+  ],
   "401879189": [
    "Goal|Normal Goal|37|None|289877|363",
    "Goal|Normal Goal|50|None|289877|363",
@@ -1569,16 +1571,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "SC Farense — Le club de Farense sanctionné après une interview insolite (Record)",
-   "t": 1798690287
-  },
-  {
-   "genre": "actu",
-   "resume": "Nouveau coup dur pour Bradley Barcola avec Liverpool (RMC Sport)",
-   "t": 1798694269
-  },
   {
    "genre": "direct",
    "resume": "Programme du jour (1 affiches)",
@@ -1968,6 +1960,16 @@
    "genre": "actu",
    "resume": "Lisandro Martínez veut quitter Manchester United pour signer à l'Atlético (Foot Mercato)",
    "t": 1798833818
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Noah Okafor fait trembler les filets (9') ! Leeds United-Everton",
+   "t": 1798834318
+  },
+  {
+   "genre": "actu",
+   "resume": "Jordan Ayew établit un nouveau record historique en Championship (Foot-Africa.com)",
+   "t": 1798834418
   }
  ],
  "matchs": {
@@ -3712,6 +3714,11 @@
    "resume": "Lisandro Martínez veut quitter Manchester United pour signer à l'Atlético (Foot Mercato)",
    "sujet": "Lisandro Martínez",
    "t": 1798833818
+  },
+  {
+   "resume": "Jordan Ayew établit un nouveau record historique en Championship (Foot-Africa.com)",
+   "sujet": "Jordan Ayew",
+   "t": 1798834418
   }
  ],
  "programme_jour": "2027-01-01",
