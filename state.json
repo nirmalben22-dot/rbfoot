@@ -1517,7 +1517,7 @@
   },
   "stories_publiees": {
    "jour": "2027-01-01",
-   "n": 2
+   "n": 3
   }
  },
  "dernier_appel_direct": 1798743775.33242,
@@ -1594,11 +1594,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Yanis Begraoui fait trembler les filets (3') ! Estoril-Alverca",
-   "t": 1798662080
-  },
   {
    "genre": "actu",
    "resume": "Saïf Kareem — Un gardien expulsé après vingt secondes de jeu en Irak (L'Équipe)",
@@ -1993,6 +1988,11 @@
    "genre": "actu",
    "resume": "Le bulletin de mi saison des joueurs francais en Premier League (L'Équipe)",
    "t": 1798780275
+  },
+  {
+   "genre": "direct",
+   "resume": "Programme du jour (3 affiches)",
+   "t": 1798794036
   }
  ],
  "matchs": {
@@ -3640,6 +3640,6 @@
  ],
  "programme_jour": "2027-01-01",
  "programme_maj": 1798783521.5140028,
- "programme_publie_jour": "2026-12-31",
+ "programme_publie_jour": "2027-01-01",
  "programme_source": "espn"
 }
