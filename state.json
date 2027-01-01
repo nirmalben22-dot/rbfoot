@@ -1520,13 +1520,14 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798836156.6157732,
+ "dernier_appel_direct": 1798836457.0226526,
  "dernier_passage_actus": 1798836204.0166144,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
    "Chance|Big Miss|21|None|197717|",
-   "Goal|Normal Goal|24|None|251658|357"
+   "Goal|Normal Goal|24|None|251658|357",
+   "Goal|Normal Goal|45|None|197717|357"
   ],
   "401900838": [
    "Goal|Normal Goal|9|None|259732|8346",
@@ -1548,11 +1549,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Leandro Paredes sacré Roi d'Amérique pour l'année 2026 (KarloBag.eu)",
-   "t": 1798721874
-  },
   {
    "genre": "actu",
    "resume": "Valence est tout proche d un accord pour le pret d Artem Dovbyk (KarloBag.eu)",
@@ -1947,6 +1943,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Sean Longstaff fait trembler les filets (24') ! Leeds United-Everton",
    "t": 1798835172
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Dominic Calvert-Lewin fait trembler les filets (45') ! Leeds United-Everton",
+   "t": 1798836465
   }
  ],
  "matchs": {
