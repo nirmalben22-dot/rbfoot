@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "008c867cca62b5e5",
-  "d7e3ce26aac6f08e",
-  "bb0749728ae72be7",
-  "ac9301a86943baef",
-  "5ddedf685d7ebb04",
-  "6db9b13f217c7ab9",
-  "66eb1af2406378e7",
-  "ef75c96c359d08e6",
   "2e99d53a53a55261",
   "8df9078de75977c0",
   "974dd22bfdbc2aa7",
@@ -1500,12 +1492,20 @@
   "5d97fa7d2d08b36c",
   "8c10635acd9ece19",
   "fc7e56136bff4246",
-  "26430d5b4d0cf6a7"
+  "26430d5b4d0cf6a7",
+  "01a824f469b154d4",
+  "559776311d4b902e",
+  "33ea8139890f16e8",
+  "a3061118331e0195",
+  "60f65a20fc911f5e",
+  "b9a39e0a28808b89",
+  "79aad71b237a8cfa",
+  "a41111d354a04434"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 13
+   "n": 14
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798814252.8060913,
- "dernier_passage_actus": 1798814011.8670907,
+ "dernier_appel_direct": 1798814555.495144,
+ "dernier_passage_actus": 1798814726.9323738,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1597,11 +1597,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Trey Nyoni fait trembler les filets (45+8') ! Aston Villa-Liverpool",
-   "t": 1798665040
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Fábio Carvalho fait trembler les filets (87') ! Coventry City-Brentford",
@@ -1996,6 +1991,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Galeno fait trembler les filets (9') ! Neom SC-Al Ahli",
    "t": 1798812639
+  },
+  {
+   "genre": "actu",
+   "resume": "Lassana Diarra — La FIFA modifie son règlement sur les transferts après l'affaire Diarra (RMC Sport)",
+   "t": 1798814735
   }
  ],
  "matchs": {
@@ -3696,6 +3696,11 @@
    "resume": "Danny Namaso va se faire opérer et ratera plusieurs mois (L'Équipe)",
    "sujet": "Danny Namaso",
    "t": 1798811199
+  },
+  {
+   "resume": "Lassana Diarra — La FIFA modifie son règlement sur les transferts après l'affaire Diarra (RMC Sport)",
+   "sujet": "Lassana Diarra",
+   "t": 1798814735
   }
  ],
  "programme_jour": "2027-01-01",
