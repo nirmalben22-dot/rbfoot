@@ -1,22 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "48e655fee73c988f",
-  "851ea7be07fb3e5a",
-  "6901e5557fe13f6b",
-  "dc625c616dad17b9",
-  "b6034917fb89f65d",
-  "2d11db7279989760",
-  "51ed9a68e40eee35",
-  "950bb160980db73c",
-  "85ae2f81deb5a18e",
-  "0e66af2510e48836",
-  "4e12e1af749065a6",
-  "33b7c3371789e04d",
-  "c9e21c8e592a1f29",
-  "fe9aed0feb4050a8",
-  "a7e47e7ed461a0fe",
-  "fbe115d61b27cf2b",
   "99bae05496d130da",
   "1e44e34cff598db3",
   "8a0e4540495f737d",
@@ -1500,12 +1484,28 @@
   "2c79157f8b0d9291",
   "ad01fbec350e2b12",
   "a9fdaf00c3ef0d3c",
-  "84fa1a98b29650dc"
+  "84fa1a98b29650dc",
+  "6077aad87f311553",
+  "8be33acf30b5c9ca",
+  "23fe2566bd7fe076",
+  "b4292d8e1afd2196",
+  "16fa745889502e5f",
+  "e564ef2d4105f86b",
+  "041a298daae0e7e6",
+  "aa57b67f6c5e709b",
+  "c574b60ed3c3eaf5",
+  "9f1c98c37c374929",
+  "5a1c2eb25e2e0be6",
+  "0a5a5fe7a52ec0d6",
+  "0c36684e61dab472",
+  "3c4424ab1b7759ac",
+  "616137c4369037b1",
+  "374b058331ffd8ac"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 28
+   "n": 29
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798828072.7533271,
- "dernier_passage_actus": 1798828279.7125247,
+ "dernier_passage_actus": 1798828874.4520013,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1605,11 +1605,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Masterclass Florian Wirtz (Liverpool-Aston Villa)",
-   "t": 1798669247
-  },
   {
    "genre": "actu",
    "resume": "La CAF revoit la répartition des matchs de la CAN 2027 (Linfodrome)",
@@ -2004,6 +1999,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Al Nassr-Al Hilal",
    "t": 1798828081
+  },
+  {
+   "genre": "actu",
+   "resume": "Samir Nasri dézingue la gestion de Rayan Cherki (Foot Mercato)",
+   "t": 1798828884
   }
  ],
  "matchs": {
@@ -3784,6 +3784,11 @@
    "resume": "Wesley Saïd quitte Al-Shamal pour un prêt en provenance de l'ancien Lensois (L'Équipe)",
    "sujet": "Wesley Saïd",
    "t": 1798827830
+  },
+  {
+   "resume": "Samir Nasri dézingue la gestion de Rayan Cherki (Foot Mercato)",
+   "sujet": "Samir Nasri",
+   "t": 1798828884
   }
  ],
  "programme_jour": "2027-01-01",
