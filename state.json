@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "99cc909c4f4efd3d",
-  "dcbbaefe0a48453a",
-  "69f2cfd6d588b527",
-  "d83a819578eba516",
-  "500a176f42ec0907",
-  "59f782930d142881",
-  "d1b4d740f9846156",
-  "20f21ff517e19e8e",
-  "375473e7fa8d7299",
   "bf50f329fc16d8ad",
   "f8e0b590e40dbfe9",
   "cb1b140d5eaf98c4",
@@ -1500,12 +1491,21 @@
   "804138f5522a773f",
   "4357a8cddab71d0f",
   "2a1ca823b0545f65",
-  "fdf03a37e9ad809d"
+  "fdf03a37e9ad809d",
+  "c5244203c1cebf71",
+  "d4d8a689e3c02095",
+  "927eb059529e13de",
+  "a3c8cb9de8f92c60",
+  "0b364cbcbdd2b926",
+  "1e6ab1e116dbc6db",
+  "edcbcaaf85b62791",
+  "57b0fda66ac71dbf",
+  "5e4a3eac0e98c0af"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 33
+   "n": 34
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798837052.25125,
- "dernier_passage_actus": 1798836801.2675474,
+ "dernier_appel_direct": 1798837383.1857853,
+ "dernier_passage_actus": 1798837437.6306388,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1549,11 +1549,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Valence est tout proche d un accord pour le pret d Artem Dovbyk (KarloBag.eu)",
-   "t": 1798723017
-  },
   {
    "genre": "actu",
    "resume": "Permis retiré pour la jeune pépite du Bayern Munich Lennart Karl (Foot Mercato)",
@@ -1948,6 +1943,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Dominic Calvert-Lewin fait trembler les filets (45') ! Leeds United-Everton",
    "t": 1798836465
+  },
+  {
+   "genre": "actu",
+   "resume": "L AC Milan lance les négociations pour Amad Diallo (Sky Sport)",
+   "t": 1798837446
   }
  ],
  "matchs": {
@@ -3668,6 +3668,11 @@
    "resume": "Medhi Benatia défend vivement son bilan à l'OM (Foot Mercato)",
    "sujet": "Medhi Benatia",
    "t": 1798835009
+  },
+  {
+   "resume": "L AC Milan lance les négociations pour Amad Diallo (Sky Sport)",
+   "sujet": "Amad Diallo",
+   "t": 1798837446
   }
  ],
  "programme_jour": "2027-01-01",
