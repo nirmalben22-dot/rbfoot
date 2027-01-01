@@ -1,13 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "8ff48d6c4e7fd452",
-  "1f00c8fa20503e42",
-  "4fbbf4f54916e438",
-  "be7fa3784a45e916",
-  "d094305b19ca01a7",
-  "77f42d31fa860745",
-  "4ddc52425938647b",
   "c8467e7517e83df2",
   "c69b5bc263cdfe05",
   "ca7c7734bfc83671",
@@ -1500,12 +1493,19 @@
   "52e1755467815122",
   "a83be210f5f582cf",
   "82c1235251da0fc5",
-  "9871295fc24b57c4"
+  "9871295fc24b57c4",
+  "321923130c4663ed",
+  "114745d8708afc2d",
+  "4d550db3e86b5dd9",
+  "e82f4a1c3e6b08cf",
+  "cca803ca28159a62",
+  "351b72b5c9727901",
+  "02ebdebb8a37009b"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 34
+   "n": 35
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,15 +1520,16 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798839455.481257,
- "dernier_passage_actus": 1798839206.032238,
+ "dernier_appel_direct": 1798839766.520144,
+ "dernier_passage_actus": 1798839809.394006,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
    "Chance|Big Miss|21|None|197717|",
    "Goal|Normal Goal|24|None|251658|357",
    "Goal|Normal Goal|45|None|197717|357",
-   "Chance|Big Miss|49|None|253173|"
+   "Chance|Big Miss|49|None|253173|",
+   "Goal|Normal Goal|80|None|302162|368"
   ],
   "401900838": [
    "Goal|Normal Goal|9|None|259732|8346",
@@ -1550,16 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Permis retiré pour la jeune pépite du Bayern Munich Lennart Karl (Foot Mercato)",
-   "t": 1798724226
-  },
-  {
-   "genre": "actu",
-   "resume": "Bruno Genesio jette un gros froid sur le mercato d hiver de l OM (Foot Mercato)",
-   "t": 1798724238
-  },
   {
    "genre": "actu",
    "resume": "Santos va verser l intégralité du salaire de Diógenes (Foot-Africa.com)",
@@ -1949,6 +1940,16 @@
    "genre": "actu",
    "resume": "L AC Milan lance les négociations pour Amad Diallo (Sky Sport)",
    "t": 1798837446
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Charly Alcaraz fait trembler les filets (80') ! Leeds United-Everton",
+   "t": 1798839721
+  },
+  {
+   "genre": "actu",
+   "resume": "Le futur maillot domicile de Fenerbahce fuite sur la toile (Footy Headlines)",
+   "t": 1798839814
   }
  ],
  "matchs": {
@@ -3674,6 +3675,11 @@
    "resume": "L AC Milan lance les négociations pour Amad Diallo (Sky Sport)",
    "sujet": "Amad Diallo",
    "t": 1798837446
+  },
+  {
+   "resume": "Le futur maillot domicile de Fenerbahce fuite sur la toile (Footy Headlines)",
+   "sujet": "",
+   "t": 1798839814
   }
  ],
  "programme_jour": "2027-01-01",
