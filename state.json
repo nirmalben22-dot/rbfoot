@@ -1,19 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "0176345d5fd64987",
-  "c481057fe9638a4a",
-  "445e9941dd0fcb8a",
-  "74130615749706ae",
-  "84f64e3697769d7c",
-  "acd58b00a19b3306",
-  "9dc028818b0a6e54",
-  "b2ecc507e4b1a481",
-  "31e8925abffe4cf0",
-  "45ab0836209b8d50",
-  "b9198cc455681abc",
-  "e857f4cf0441647e",
-  "6ed5f06d24fa61e5",
   "2aa2bb2cbcecb05d",
   "3f22883a54c40537",
   "2f1273c7d85c5ba7",
@@ -1500,12 +1487,25 @@
   "ff089d3faec64aaf",
   "391d51c0b948efc8",
   "d3e588d7d9f3c1d1",
-  "73f33e826f6b9b5a"
+  "73f33e826f6b9b5a",
+  "0b7f57af869e1df1",
+  "98c3e46442232b4f",
+  "21d63f5338fd3ee2",
+  "65bac5bf69f20b1b",
+  "cc756d5a1282f7c4",
+  "6420821c004789da",
+  "97708907aee4413e",
+  "9e920d72174c4e54",
+  "302ce293d2ff0dd0",
+  "429610d1881f6a08",
+  "1b503462a94abce9",
+  "bc341293c0f99f88",
+  "eb81b2a84456c00c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 20
+   "n": 21
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798822055.8717294,
- "dernier_passage_actus": 1798821818.8521225,
+ "dernier_appel_direct": 1798822357.8561177,
+ "dernier_passage_actus": 1798822583.5950794,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1602,11 +1602,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Alexis Mac Allister fait trembler les filets (62') ! Aston Villa-Liverpool",
-   "t": 1798667133
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Morgan Rogers fait trembler les filets (78') ! Ipswich Town-Chelsea",
@@ -2001,6 +1996,11 @@
    "genre": "actu",
    "resume": "Le football africain en deuil apres le deces d Arthur Sales (Foot Mercato)",
    "t": 1798821839
+  },
+  {
+   "genre": "actu",
+   "resume": "Richarlison quitte Tottenham et signe officiellement à Trabzonspor (Foot Mercato)",
+   "t": 1798822591
   }
  ],
  "matchs": {
@@ -3740,6 +3740,11 @@
    "resume": "Le football africain en deuil apres le deces d Arthur Sales (Foot Mercato)",
    "sujet": "Arthur Sales",
    "t": 1798821839
+  },
+  {
+   "resume": "Richarlison quitte Tottenham et signe officiellement à Trabzonspor (Foot Mercato)",
+   "sujet": "Richarlison",
+   "t": 1798822591
   }
  ],
  "programme_jour": "2027-01-01",
