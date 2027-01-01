@@ -1,31 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f3ddb2a1ee92647d",
-  "3c0ed9996da56f53",
-  "d911392455ebd7dc",
-  "f7d31ec81a895f07",
-  "7654a2a62de89759",
-  "33b33d3830af36de",
-  "41496d8953a0a8bc",
-  "b676943ad31f49f4",
-  "2078b82219eb170b",
-  "4c971c1cf50476ba",
-  "11565ff6f3838254",
-  "b6b91e3e0d605cbe",
-  "8bec23da7e1c0a64",
-  "02fa085d30b8e6df",
-  "d6f55fc09b5647c2",
-  "1270ed190d458399",
-  "24aada31b01b22ee",
-  "ba9f391641a4a632",
-  "c386399e88911e5e",
-  "28c7c56aa74ce4f3",
-  "4cda49869459939e",
-  "126d593d7a085c7a",
-  "c609c2074f77a722",
-  "f549f5c9fce53f25",
-  "d975e58b61b66d6b",
   "af97b80e87a9ce07",
   "cb45ee263ae86398",
   "4e719e9b825d2923",
@@ -1500,12 +1475,37 @@
   "21baf1a2027adfee",
   "50b51d9cea8fd8a2",
   "0970982f7977c218",
-  "390140387fe00eb7"
+  "390140387fe00eb7",
+  "41dd07985e91a310",
+  "1a12139351dcf9f7",
+  "25452945578d597f",
+  "913671974aecdc54",
+  "004540a8ebb87410",
+  "67ed272e84696c2b",
+  "433e6180142e8a9a",
+  "5f804742c86444a3",
+  "81c923357d0a2bee",
+  "422596604628daf1",
+  "eba16488f089d2a5",
+  "735921df7decad7e",
+  "cc51321a8b5e495b",
+  "15de01a96472c215",
+  "ba5f1f623b055255",
+  "6196b6b6d2710d5c",
+  "73410c798a9374e2",
+  "699fc8ad2c9d202f",
+  "d06bff7a57ea3572",
+  "3b1b7c25554cff8b",
+  "b86ceb00a9d5a14c",
+  "23000296af6e3af8",
+  "6ccf2d86130a4df3",
+  "350142b2cf655892",
+  "29779642e85fe3f3"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 5
+   "n": 6
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2027-01-01",
-   "n": 6
+   "n": 7
   }
  },
  "dernier_appel_direct": 1798743775.33242,
- "dernier_passage_actus": 1798807797.040401,
+ "dernier_passage_actus": 1798808195.6231968,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1594,11 +1594,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT SUR PENALTY ! John McGinn transforme à la 26' ! Aston Villa-Liverpool",
-   "t": 1798663400
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Morgan Gibbs-White fait trembler les filets (62') ! Newcastle United-Nottingham Forest",
@@ -1993,6 +1988,11 @@
    "genre": "actu",
    "resume": "Luis de la Fuente lance un avertissement avant le choc contre la France (Foot Mercato)",
    "t": 1798807281
+  },
+  {
+   "genre": "actu",
+   "resume": "L'agent de Romelu Lukaku dément tout accord (Walfoot.be)",
+   "t": 1798808210
   }
  ],
  "matchs": {
@@ -3651,6 +3651,11 @@
    "resume": "Luis de la Fuente lance un avertissement avant le choc contre la France (Foot Mercato)",
    "sujet": "Luis de la Fuente",
    "t": 1798807281
+  },
+  {
+   "resume": "L'agent de Romelu Lukaku dément tout accord (Walfoot.be)",
+   "sujet": "Romelu Lukaku",
+   "t": 1798808210
   }
  ],
  "programme_jour": "2027-01-01",
