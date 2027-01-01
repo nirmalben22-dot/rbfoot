@@ -1,9 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "a59cadb35bd09a83",
-  "5ede82cce64f3a40",
-  "820448274f73e819",
   "ea33e64f0c934c75",
   "f815ac9eb1663c7c",
   "368d3a0778a547ec",
@@ -1500,12 +1497,15 @@
   "1cb5c9a45e1d838a",
   "52657114fedf1914",
   "000792da81898d4e",
-  "23a64d69c5354b2e"
+  "23a64d69c5354b2e",
+  "c226048bc0f98084",
+  "52b2c998e3c16a28",
+  "82c45e31af0d75c1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 36
+   "n": 37
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
- "dernier_passage_actus": 1798840401.2072625,
+ "dernier_passage_actus": 1798840902.8123832,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Premier contrat pro à Arsenal pour la pépite Max Dowman (L'Équipe)",
-   "t": 1798727315
-  },
   {
    "genre": "actu",
    "resume": "Fabián Ruiz — Fabian Ruiz se confie sur Luis Enrique et le PSG (L'Équipe)",
@@ -1950,6 +1945,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Leeds United-Everton",
    "t": 1798840526
+  },
+  {
+   "genre": "actu",
+   "resume": "William Saliba de retour de blessure pour sauver la défense d Arsenal (L'Équipe)",
+   "t": 1798840912
   }
  ],
  "matchs": {
@@ -3686,6 +3686,11 @@
    "resume": "Le Paris Saint-Germain s'active pour prolonger deux cadres de son attaque (PlanetePSG.com)",
    "sujet": "",
    "t": 1798840406
+  },
+  {
+   "resume": "William Saliba de retour de blessure pour sauver la défense d Arsenal (L'Équipe)",
+   "sujet": "William Saliba",
+   "t": 1798840912
   }
  ],
  "programme_jour": "2027-01-01",
