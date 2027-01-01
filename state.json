@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "c8467e7517e83df2",
-  "c69b5bc263cdfe05",
-  "ca7c7734bfc83671",
-  "1a94694dc2cb95b9",
-  "f54df3a241985bdf",
-  "ef8a9942075052b4",
-  "66d4deaec52d526a",
-  "4339eaa6e179d9b5",
-  "ce606f9ceb280a80",
   "a59cadb35bd09a83",
   "5ede82cce64f3a40",
   "820448274f73e819",
@@ -1500,12 +1491,21 @@
   "e82f4a1c3e6b08cf",
   "cca803ca28159a62",
   "351b72b5c9727901",
-  "02ebdebb8a37009b"
+  "02ebdebb8a37009b",
+  "b0c8abc3c2e9d49f",
+  "70de2fb4178a65a8",
+  "8ca51ce59b03d026",
+  "d094305b19ca01a7",
+  "0bc3f6ba3912ee78",
+  "1cb5c9a45e1d838a",
+  "52657114fedf1914",
+  "000792da81898d4e",
+  "23a64d69c5354b2e"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 35
+   "n": 36
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798840058.318423,
- "dernier_passage_actus": 1798839809.394006,
+ "dernier_appel_direct": 1798840357.621358,
+ "dernier_passage_actus": 1798840401.2072625,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Santos va verser l intégralité du salaire de Diógenes (Foot-Africa.com)",
-   "t": 1798725467
-  },
   {
    "genre": "actu",
    "resume": "Daniel Farke prolonge officiellement à la tête de Leeds United jusqu en 2029 (Foot Mercato)",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "Le futur maillot domicile de Fenerbahce fuite sur la toile (Footy Headlines)",
    "t": 1798839814
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Paris Saint-Germain s'active pour prolonger deux cadres de son attaque (PlanetePSG.com)",
+   "t": 1798840406
   }
  ],
  "matchs": {
@@ -3680,6 +3680,11 @@
    "resume": "Le futur maillot domicile de Fenerbahce fuite sur la toile (Footy Headlines)",
    "sujet": "",
    "t": 1798839814
+  },
+  {
+   "resume": "Le Paris Saint-Germain s'active pour prolonger deux cadres de son attaque (PlanetePSG.com)",
+   "sujet": "",
+   "t": 1798840406
   }
  ],
  "programme_jour": "2027-01-01",
