@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "90d32a7afe57c184",
-  "fae8e09ce792794a",
-  "e025196523571161",
-  "448462c89a84a1c5",
-  "4f7951798e31b9e5",
-  "47c459fc927a0f89",
-  "bee64abe99692a69",
-  "056deaf7c564e5de",
-  "f5aa043aaf5ee8ba",
-  "9c9a8b4f7c99d4c7",
-  "494c5696bb52e879",
   "ddc42026d4733da4",
   "e4ce86a2f1e4b415",
   "e7dd5951a8c1d4bb",
@@ -1500,12 +1489,23 @@
   "d007ec3a412725da",
   "aa5945db15232c6f",
   "130cd7ec69f29261",
-  "7377e58c27fd3c6c"
+  "7377e58c27fd3c6c",
+  "0becd85e7a6e0fff",
+  "f880b076cd67c3a9",
+  "3a72cabf2c7cad56",
+  "b72e8baf8ab1f051",
+  "f8896a16f6086e38",
+  "297b5a3463969bcf",
+  "1397f8a79bb784e2",
+  "a3fd30c20f762cbc",
+  "778ef3c0e3c6e9da",
+  "4712c941a613c05d",
+  "44a2f941ab255e18"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 11
+   "n": 12
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2027-01-01",
-   "n": 12
+   "n": 13
   }
  },
  "dernier_appel_direct": 1798743775.33242,
- "dernier_passage_actus": 1798810034.1059792,
+ "dernier_passage_actus": 1798810654.244879,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1594,11 +1594,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨🟥 CARTON ROUGE ! Tyrone Mings (Aston Villa) est EXPULSÉ (40') ! Aston Villa-Liverpool",
-   "t": 1798664308
-  },
   {
    "genre": "actu",
    "resume": "Alexis Mac Allister sort du silence sur sa situation à Liverpool (Foot-Africa.com)",
@@ -1993,6 +1988,11 @@
    "genre": "actu",
    "resume": "Olivier Pantaloni dénonce le bruit des agents pour le mercato (Foot Mercato)",
    "t": 1798810063
+  },
+  {
+   "genre": "actu",
+   "resume": "Hamza Igamane inscrit dans la liste de Ligue des champions avec le LOSC (Foot Mercato)",
+   "t": 1798810666
   }
  ],
  "matchs": {
@@ -3681,6 +3681,11 @@
    "resume": "Olivier Pantaloni dénonce le bruit des agents pour le mercato (Foot Mercato)",
    "sujet": "Olivier Pantaloni",
    "t": 1798810063
+  },
+  {
+   "resume": "Hamza Igamane inscrit dans la liste de Ligue des champions avec le LOSC (Foot Mercato)",
+   "sujet": "Hamza Igamane",
+   "t": 1798810666
   }
  ],
  "programme_jour": "2027-01-01",
