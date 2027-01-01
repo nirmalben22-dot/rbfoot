@@ -1,8 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "9ab855d9593a2197",
-  "224cdcd3387e1c4c",
   "113459eb78f4492b",
   "d078b539d17e7275",
   "035b069a168d9e96",
@@ -1500,12 +1498,14 @@
   "a2d4a1da4147fb91",
   "6816ca5675d50df8",
   "4e24331d8dfa5f67",
-  "380771bc84fee912"
+  "380771bc84fee912",
+  "515e8c8578a3e0c4",
+  "b53b0fbf97ffc827"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2026-12-31",
-   "n": 32
+   "jour": "2027-01-01",
+   "n": 1
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1516,12 +1516,12 @@
    "n": 1
   },
   "stories_publiees": {
-   "jour": "2026-12-31",
-   "n": 15
+   "jour": "2027-01-01",
+   "n": 1
   }
  },
  "dernier_appel_direct": 1798743775.33242,
- "dernier_passage_actus": 1798767686.2087548,
+ "dernier_passage_actus": 1798768268.4149668,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1594,11 +1594,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Wesley Fofana sur le banc à Chelsea malgré ses excuses (L'Équipe)",
-   "t": 1798661955
-  },
   {
    "genre": "actu",
    "resume": "David Trezeguet prend publiquement la defense de Randal Kolo Muani (Foot Mercato)",
@@ -1993,6 +1988,11 @@
    "genre": "actu",
    "resume": "Everton passe à l action pour recruter un joueur de Tottenham (CaughtOffside)",
    "t": 1798752074
+  },
+  {
+   "genre": "actu",
+   "resume": "Roberto Fernández — Everton passe a l action pour recruter Roberto Fernandez (RG.org)",
+   "t": 1798768285
   }
  ],
  "matchs": {
@@ -3626,6 +3626,11 @@
    "resume": "Everton passe à l action pour recruter un joueur de Tottenham (CaughtOffside)",
    "sujet": "",
    "t": 1798752074
+  },
+  {
+   "resume": "Roberto Fernández — Everton passe a l action pour recruter Roberto Fernandez (RG.org)",
+   "sujet": "Roberto Fernández",
+   "t": 1798768285
   }
  ],
  "programme_jour": "2027-01-01",
