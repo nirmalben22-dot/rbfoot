@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b3c9a8019f614ace",
-  "821831adb49d0882",
-  "aa1a0e0f353cdb57",
-  "9bf51775b472a3f3",
-  "193367d06b477ae8",
-  "ddb05f2c8542310f",
-  "f2e3d9e35231595e",
-  "acce87351595e2f7",
-  "10bd9e75e10c016c",
-  "c6f5f89114be9ed0",
-  "368517bc82bd54ad",
-  "16e6b30210727c18",
   "1192654835b1f207",
   "54021c9862b93ba2",
   "bab736f83778d698",
@@ -1500,12 +1488,24 @@
   "a4cc7e0475478d92",
   "611792cb2aeb0fe7",
   "52f1dc73812f62af",
-  "d28feebf4cce4f2a"
+  "d28feebf4cce4f2a",
+  "24fd0fa2da5cb528",
+  "cdb0352bdf976944",
+  "19bd3767d27da1c6",
+  "1255590aea4dae38",
+  "ae3ed722df2b6fdb",
+  "715852dd940bccf8",
+  "174e1d829e9c5f24",
+  "e6c82678edc91095",
+  "38be8477f8a56f47",
+  "9ab451ea2b013506",
+  "63301513009d1c00",
+  "dd5006f3f817b7fd"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 32
+   "n": 33
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,11 +1520,12 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798834654.984786,
- "dernier_passage_actus": 1798834409.2192583,
+ "dernier_appel_direct": 1798834953.5135868,
+ "dernier_passage_actus": 1798835003.2454515,
  "evenements_vus": {
   "401879182": [
-   "Goal|Normal Goal|9|None|270641|357"
+   "Goal|Normal Goal|9|None|270641|357",
+   "Chance|Big Miss|21|None|197717|"
   ],
   "401900838": [
    "Goal|Normal Goal|9|None|259732|8346",
@@ -1546,11 +1547,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Programme du jour (1 affiches)",
-   "t": 1798707644
-  },
   {
    "genre": "actu",
    "resume": "Mauro Icardi recale sechement Gaziantep avec une punchline cinglante (Foot Mercato)",
@@ -1945,6 +1941,11 @@
    "genre": "actu",
    "resume": "Jordan Ayew établit un nouveau record historique en Championship (Foot-Africa.com)",
    "t": 1798834418
+  },
+  {
+   "genre": "actu",
+   "resume": "Medhi Benatia défend vivement son bilan à l'OM (Foot Mercato)",
+   "t": 1798835009
   }
  ],
  "matchs": {
@@ -3660,6 +3661,11 @@
    "resume": "Jordan Ayew établit un nouveau record historique en Championship (Foot-Africa.com)",
    "sujet": "Jordan Ayew",
    "t": 1798834418
+  },
+  {
+   "resume": "Medhi Benatia défend vivement son bilan à l'OM (Foot Mercato)",
+   "sujet": "Medhi Benatia",
+   "t": 1798835009
   }
  ],
  "programme_jour": "2027-01-01",
