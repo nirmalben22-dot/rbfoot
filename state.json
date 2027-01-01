@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "0640d97cedc9787f",
-  "8b76dcaff7a0c2dd",
-  "1077748f9c00256d",
-  "143cf8a0c7666799",
-  "e6e1a222fb8127e4",
-  "72e332567d8362f0",
-  "c064ade1657758c6",
-  "4e08e43072596322",
   "b8963c5e76bcb07c",
   "3508282f567cef0f",
   "53f6e189fe208a41",
@@ -1500,7 +1492,15 @@
   "108633396bd3ddd3",
   "61effa8c93a84fd1",
   "65168b8f4ff0dc87",
-  "5c255801fd11f6c6"
+  "5c255801fd11f6c6",
+  "f21fb83ec71a5460",
+  "7f90efc560a7726b",
+  "951af25c2f0e3b5b",
+  "12409482565eb1b9",
+  "4a82f0c660b07d23",
+  "73f149444074f158",
+  "11e292d52e1c35c7",
+  "1c56bc4fef631adf"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798743775.33242,
- "dernier_passage_actus": 1798761064.0063577,
+ "dernier_passage_actus": 1798761678.8475204,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -2006,6 +2006,13 @@
    "league_id": 39,
    "suivi": true
   },
+  "401879182": {
+   "affiche": "Leeds United - Everton",
+   "competition": "Premier League",
+   "coup_envoi": 1798833600,
+   "espn_slug": "eng.1",
+   "league_id": 39
+  },
   "401879187": {
    "affiche": "Newcastle United - Nottingham Forest",
    "competition": "Premier League",
@@ -2082,6 +2089,20 @@
    "fini": true,
    "league_id": 94,
    "suivi": true
+  },
+  "401900838": {
+   "affiche": "Neom SC - Al Ahli",
+   "competition": "Saudi Pro League",
+   "coup_envoi": 1798812000,
+   "espn_slug": "ksa.1",
+   "league_id": 307
+  },
+  "401900840": {
+   "affiche": "Al Nassr - Al Hilal",
+   "competition": "Saudi Pro League",
+   "coup_envoi": 1798821000,
+   "espn_slug": "ksa.1",
+   "league_id": 307
   },
   "401900843": {
    "affiche": "Al Ittihad - Al Taawoun",
@@ -3607,8 +3628,8 @@
    "t": 1798752074
   }
  ],
- "programme_jour": "2026-12-31",
- "programme_maj": 1798740924.4424915,
+ "programme_jour": "2027-01-01",
+ "programme_maj": 1798761634.916188,
  "programme_publie_jour": "2026-12-31",
  "programme_source": "espn"
 }
