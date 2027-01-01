@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "247daa6cb6bb1bdd",
-  "6556777fa2c28118",
-  "71e11ea4a2485709",
-  "0c727118f015e475",
-  "3c2ac873707a0212",
-  "12afc199ececaa4f",
-  "257281d3334c9ba6",
-  "1cd9e0d87cbf1e07",
-  "7a2fdea66512152e",
-  "a7440f2a99514d20",
   "0176345d5fd64987",
   "c481057fe9638a4a",
   "445e9941dd0fcb8a",
@@ -1500,12 +1490,22 @@
   "debdae1b1dc7e3f8",
   "ecb894c3d3ad32fe",
   "e9fe64be153393ec",
-  "83473dea15191a66"
+  "83473dea15191a66",
+  "b4d5db8b4f40752c",
+  "06f33117e9bca954",
+  "d5dbb58b4beddbc3",
+  "1adc98036b8a8ac9",
+  "b4a97c7710c30f9b",
+  "1a6928878b1d400a",
+  "ff089d3faec64aaf",
+  "391d51c0b948efc8",
+  "d3e588d7d9f3c1d1",
+  "73f33e826f6b9b5a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 18
+   "n": 20
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798821503.7683122,
- "dernier_passage_actus": 1798821334.8990278,
+ "dernier_appel_direct": 1798821756.8886733,
+ "dernier_passage_actus": 1798821818.8521225,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1602,16 +1602,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Crystal Palace-AFC Bournemouth",
-   "t": 1798666243
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Steven Baseya fait trembler les filets (60') ! Estoril-Alverca",
-   "t": 1798666625
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Alexis Mac Allister fait trembler les filets (62') ! Aston Villa-Liverpool",
@@ -2001,6 +1991,16 @@
    "genre": "actu",
    "resume": "Modou Kéba Cissé — Modou Keba Cisse attire les convoitises à Aston Villa (Foot Mercato)",
    "t": 1798821349
+  },
+  {
+   "genre": "actu",
+   "resume": "Serge Aurier entame sa nouvelle vie d entraineur au RC Lens (Foot Mercato)",
+   "t": 1798821832
+  },
+  {
+   "genre": "actu",
+   "resume": "Le football africain en deuil apres le deces d Arthur Sales (Foot Mercato)",
+   "t": 1798821839
   }
  ],
  "matchs": {
@@ -3730,6 +3730,16 @@
    "resume": "Modou Kéba Cissé — Modou Keba Cisse attire les convoitises à Aston Villa (Foot Mercato)",
    "sujet": "Modou Kéba Cissé",
    "t": 1798821349
+  },
+  {
+   "resume": "Serge Aurier entame sa nouvelle vie d entraineur au RC Lens (Foot Mercato)",
+   "sujet": "Serge Aurier",
+   "t": 1798821832
+  },
+  {
+   "resume": "Le football africain en deuil apres le deces d Arthur Sales (Foot Mercato)",
+   "sujet": "Arthur Sales",
+   "t": 1798821839
   }
  ],
  "programme_jour": "2027-01-01",
