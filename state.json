@@ -1,12 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1a5057233a8844c4",
-  "7ba55da4e1e82ea9",
-  "e614f2be77a1863a",
-  "e80f5997d1af2f63",
-  "bdb9e64c04a9d388",
-  "906487067fec108a",
   "90d32a7afe57c184",
   "fae8e09ce792794a",
   "e025196523571161",
@@ -1500,12 +1494,18 @@
   "f3a76cf3bb12d645",
   "2ac3cdf2c2b95f49",
   "69255f4b9725076d",
-  "ea4cdfb93718eb96"
+  "ea4cdfb93718eb96",
+  "e4c82a132e5e727f",
+  "cfa26e143d412a1d",
+  "d007ec3a412725da",
+  "aa5945db15232c6f",
+  "130cd7ec69f29261",
+  "7377e58c27fd3c6c"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 9
+   "n": 11
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2027-01-01",
-   "n": 10
+   "n": 12
   }
  },
  "dernier_appel_direct": 1798743775.33242,
- "dernier_passage_actus": 1798809422.9523158,
+ "dernier_passage_actus": 1798810034.1059792,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1594,16 +1594,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Bruno Fernandes fait trembler les filets (67') ! Manchester United-Sunderland",
-   "t": 1798664245
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨🟥 CARTON ROUGE ! Frank Onyeka (Coventry City) est EXPULSÉ (66') ! Coventry City-Brentford",
-   "t": 1798664299
-  },
   {
    "genre": "direct",
    "resume": "🚨🟥 CARTON ROUGE ! Tyrone Mings (Aston Villa) est EXPULSÉ (40') ! Aston Villa-Liverpool",
@@ -1993,6 +1983,16 @@
    "genre": "actu",
    "resume": "Franjo Ivanovic quitte officiellement le RC Lens et retourne a Benfica (L'Équipe)",
    "t": 1798809461
+  },
+  {
+   "genre": "actu",
+   "resume": "Gennaro Gattuso lâche ses vérités et s'exprime sans filtre (Sky Sport)",
+   "t": 1798810049
+  },
+  {
+   "genre": "actu",
+   "resume": "Olivier Pantaloni dénonce le bruit des agents pour le mercato (Foot Mercato)",
+   "t": 1798810063
   }
  ],
  "matchs": {
@@ -3671,6 +3671,16 @@
    "resume": "Franjo Ivanovic quitte officiellement le RC Lens et retourne a Benfica (L'Équipe)",
    "sujet": "Franjo Ivanovic",
    "t": 1798809461
+  },
+  {
+   "resume": "Gennaro Gattuso lâche ses vérités et s'exprime sans filtre (Sky Sport)",
+   "sujet": "Gennaro Gattuso",
+   "t": 1798810049
+  },
+  {
+   "resume": "Olivier Pantaloni dénonce le bruit des agents pour le mercato (Foot Mercato)",
+   "sujet": "Olivier Pantaloni",
+   "t": 1798810063
   }
  ],
  "programme_jour": "2027-01-01",
