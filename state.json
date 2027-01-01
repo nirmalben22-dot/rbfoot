@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "63efc555f8efd244",
-  "8e63e931169c57d6",
-  "9521c7f3b764f395",
-  "d8ffe2fec66eceb4",
-  "447c9535e6d1540b",
-  "1a0d9234d57581c1",
-  "60fc6c2e1e082937",
-  "451019e7acb32f81",
   "c9310e669f3f1f40",
   "5fe52a94e2de614e",
   "87a13accb83e7da0",
@@ -1500,12 +1492,20 @@
   "4d6962d2deede77a",
   "ea33e64f0c934c75",
   "6422102340f8caee",
-  "f15d40701c75de79"
+  "f15d40701c75de79",
+  "1ce2237e751dc01c",
+  "adaadf6b6e14d0f7",
+  "ef91c428f3cf7c0e",
+  "4861b981a9874f35",
+  "a66a7153db434cee",
+  "3302b7005eec761e",
+  "db27e128a63f52cc",
+  "08d17d25b581e7db"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 38
+   "n": 40
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
- "dernier_passage_actus": 1798842673.330301,
+ "dernier_passage_actus": 1798843261.9356673,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,16 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Filipe Luís ferme la porte au départ de Lamine Camara (Get French Football News)",
-   "t": 1798730347
-  },
-  {
-   "genre": "actu",
-   "resume": "Alexis Sanchez résilie son contrat et quitte Montréal (Foot Mercato)",
-   "t": 1798731171
-  },
   {
    "genre": "actu",
    "resume": "Nasser Al-Khelaïfi — Nasser Al Khelaifi fixe les objectifs majeurs du PSG (RMC Sport)",
@@ -1950,6 +1940,16 @@
    "genre": "actu",
    "resume": "Rayan Cherki ne veut pas quitter Manchester City cet hiver (RMC Sport)",
    "t": 1798842102
+  },
+  {
+   "genre": "actu",
+   "resume": "Bukayo Saka proche d un retour avec Arsenal face a Ipswich (Sky Sports)",
+   "t": 1798843268
+  },
+  {
+   "genre": "actu",
+   "resume": "Hull City veut casser le pret d Harvey Elliott (DaveOCKOP)",
+   "t": 1798843275
   }
  ],
  "matchs": {
@@ -3696,6 +3696,16 @@
    "resume": "Rayan Cherki ne veut pas quitter Manchester City cet hiver (RMC Sport)",
    "sujet": "Rayan Cherki",
    "t": 1798842102
+  },
+  {
+   "resume": "Bukayo Saka proche d un retour avec Arsenal face a Ipswich (Sky Sports)",
+   "sujet": "Bukayo Saka",
+   "t": 1798843268
+  },
+  {
+   "resume": "Hull City veut casser le pret d Harvey Elliott (DaveOCKOP)",
+   "sujet": "Harvey Elliott",
+   "t": 1798843275
   }
  ],
  "programme_jour": "2027-01-01",
