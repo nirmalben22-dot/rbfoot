@@ -1,9 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "7c0ea1660eb35184",
-  "303846e9d214f829",
-  "ae2d90535e30b0e4",
   "b82198a628128bdd",
   "6f026e18be8e1c14",
   "83b56ab5b3bc9f5c",
@@ -1500,12 +1497,15 @@
   "c911797b32fc6d24",
   "41223f04987e7c32",
   "cf9f7fb142f267a5",
-  "dc7119d9d1434c18"
+  "dc7119d9d1434c18",
+  "f4729c37e317fc29",
+  "e465ca32b73695cf",
+  "2bb14e832b0185a9"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 41
+   "n": 42
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
- "dernier_passage_actus": 1798845965.7207506,
+ "dernier_passage_actus": 1798846578.1656258,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Sporting CP cible le défenseur lyonnais Moussa Niakhaté (Get French Football News)",
-   "t": 1798731731
-  },
   {
    "genre": "actu",
    "resume": "Noah Codjo-Evora — La folle ascension de Noah Codjo Evora jusqu au Bayern Munich (L'Équipe)",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "Uli Hoeness prend position pour l avenir de Jamal Musiala au Bayern (Foot Mercato)",
    "t": 1798844785
+  },
+  {
+   "genre": "actu",
+   "resume": "Kenan Yildiz a choisi le Paris Saint Germain pour son avenir (https://www.433foot.fr/)",
+   "t": 1798846586
   }
  ],
  "matchs": {
@@ -3711,6 +3711,11 @@
    "resume": "Uli Hoeness prend position pour l avenir de Jamal Musiala au Bayern (Foot Mercato)",
    "sujet": "Uli Hoeness",
    "t": 1798844785
+  },
+  {
+   "resume": "Kenan Yildiz a choisi le Paris Saint Germain pour son avenir (https://www.433foot.fr/)",
+   "sujet": "Kenan Yildiz",
+   "t": 1798846586
   }
  ],
  "programme_jour": "2027-01-01",
