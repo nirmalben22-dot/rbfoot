@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1f67a938b6df5a08",
-  "a0954e48373a15f5",
-  "9737ad673dca05ac",
-  "d9bdf85141f3131c",
-  "f23175293ee4771a",
-  "3f8681cf41cf2cb1",
-  "0ef9ed58f3749b34",
-  "7437bc1aa1751d6c",
   "d270d1691ab93336",
   "98a21fed04e2b07d",
   "815080b5851f94e1",
@@ -1500,12 +1492,20 @@
   "927d815ab4fd0541",
   "3b031c94309ac4a1",
   "39595c67ac15a10c",
-  "c06c4f92003d3b12"
+  "c06c4f92003d3b12",
+  "475679582d66772b",
+  "5335c8c7928c511b",
+  "b3bbd36f2a944d83",
+  "c81e8c479b400c15",
+  "cfb0358a05cace66",
+  "c87857357cf6cd14",
+  "b9e597a674acae31",
+  "c1075a85034437fd"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 15
+   "n": 16
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1521,7 +1521,7 @@
   }
  },
  "dernier_appel_direct": 1798818969.5823665,
- "dernier_passage_actus": 1798819021.5020611,
+ "dernier_passage_actus": 1798819571.2031713,
  "evenements_vus": {
   "401878730": [
    "Goal|Normal Goal|5|None|307657|337",
@@ -1601,11 +1601,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Coventry City-Brentford",
-   "t": 1798665992
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Newcastle United-Nottingham Forest",
@@ -2000,6 +1995,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Neom SC-Al Ahli",
    "t": 1798818977
+  },
+  {
+   "genre": "actu",
+   "resume": "Youcef Belaili elue meilleur joueur etranger de l annee en Tunisie (Foot-Africa.com)",
+   "t": 1798819580
   }
  ],
  "matchs": {
@@ -3712,6 +3712,11 @@
    "resume": "André Villas-Boas allume le rival Benfica sans filtre (Record)",
    "sujet": "André Villas-Boas",
    "t": 1798817663
+  },
+  {
+   "resume": "Youcef Belaili elue meilleur joueur etranger de l annee en Tunisie (Foot-Africa.com)",
+   "sujet": "Youcef Belaili",
+   "t": 1798819580
   }
  ],
  "programme_jour": "2027-01-01",
