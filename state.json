@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "084e063f9b61a3fd",
-  "92f8de65e6f645a4",
-  "1321b2350249bf2c",
-  "028fb6037d7896ec",
-  "574decef14defa79",
-  "9613a7719ff97fec",
-  "df515528a3a794b5",
-  "fc81e7ed386e8a69",
-  "1292abee03ecbc84",
   "bed6df014729d590",
   "9292684e23f949f2",
   "d7c7fd55ff49aa7b",
@@ -1500,12 +1491,21 @@
   "f0e2304fab926d8d",
   "cddb08c0b3e3f583",
   "93ea5805cc4cafd2",
-  "12f703899138b793"
+  "12f703899138b793",
+  "b59479836735eedc",
+  "b47eaceab7223bf2",
+  "7507d78ce1a4c52c",
+  "17ef272c8059d79d",
+  "1a52a6a22df6ecd5",
+  "a62fbc69d114ae7d",
+  "7a547af8d42830a5",
+  "567a6dcae25b0702",
+  "8d33ba253d9a3baa"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-01",
-   "n": 30
+   "n": 31
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,9 +1520,10 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798828072.7533271,
- "dernier_passage_actus": 1798833075.9966838,
+ "dernier_appel_direct": 1798833761.6587834,
+ "dernier_passage_actus": 1798833811.3405254,
  "evenements_vus": {
+  "401879182": [],
   "401879189": [
    "Goal|Normal Goal|37|None|289877|363",
    "Goal|Normal Goal|50|None|289877|363",
@@ -1568,11 +1569,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "La CAF modifie officiellement le calendrier de la CAN 2027 (UEFA.com)",
-   "t": 1798687895
-  },
   {
    "genre": "actu",
    "resume": "SC Farense — Le club de Farense sanctionné après une interview insolite (Record)",
@@ -1967,6 +1963,11 @@
    "genre": "actu",
    "resume": "Le PSG très sollicité pour le jeune ailier Khalil Ayari (Foot Mercato)",
    "t": 1798833082
+  },
+  {
+   "genre": "actu",
+   "resume": "Lisandro Martínez veut quitter Manchester United pour signer à l'Atlético (Foot Mercato)",
+   "t": 1798833818
   }
  ],
  "matchs": {
@@ -1974,8 +1975,10 @@
    "affiche": "Leeds United - Everton",
    "competition": "Premier League",
    "coup_envoi": 1798833600,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879189": {
    "affiche": "Ipswich Town - Chelsea",
@@ -3704,6 +3707,11 @@
    "resume": "Le PSG très sollicité pour le jeune ailier Khalil Ayari (Foot Mercato)",
    "sujet": "Khalil Ayari",
    "t": 1798833082
+  },
+  {
+   "resume": "Lisandro Martínez veut quitter Manchester United pour signer à l'Atlético (Foot Mercato)",
+   "sujet": "Lisandro Martínez",
+   "t": 1798833818
   }
  ],
  "programme_jour": "2027-01-01",
