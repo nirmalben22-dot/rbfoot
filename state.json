@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798840357.621358,
+ "dernier_appel_direct": 1798840518.0381873,
  "dernier_passage_actus": 1798840401.2072625,
  "evenements_vus": {
   "401879182": [
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Daniel Farke prolonge officiellement à la tête de Leeds United jusqu en 2029 (Foot Mercato)",
-   "t": 1798726610
-  },
   {
    "genre": "actu",
    "resume": "Premier contrat pro à Arsenal pour la pépite Max Dowman (L'Équipe)",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "Le Paris Saint-Germain s'active pour prolonger deux cadres de son attaque (PlanetePSG.com)",
    "t": 1798840406
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Leeds United-Everton",
+   "t": 1798840526
   }
  ],
  "matchs": {
@@ -1959,6 +1959,7 @@
    "coup_envoi": 1798833600,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
