@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "29df12e4af34cd0b",
-  "d395d2a84ed12c65",
-  "be6ea1376895264a",
-  "6871de0bd4699547",
-  "615fac0964130825",
-  "5f0d2402c642986b",
-  "6dee0134229d8ea5",
-  "bebd378495fff5ae",
-  "b7bfe66e4b10b5ee",
-  "f279d67e63bbeff0",
-  "07a7fdf690d59f7c",
-  "3e3bc8c33f758824",
   "63b33826ff7f1d23",
   "34a608c4a92d9c25",
   "5b35d62c4c0c5c36",
@@ -1500,12 +1488,24 @@
   "46d6091cbe00f37a",
   "7eb813722fc54908",
   "a4d26ab198f3d9c8",
-  "e8d292fa0ba9f26d"
+  "e8d292fa0ba9f26d",
+  "9bfbefbae6aef9da",
+  "cfff13db34de4951",
+  "bdddd490a2605606",
+  "70edfde465ffec17",
+  "4f2537652d46f964",
+  "566afe19f1d210c9",
+  "2a8488bea25e6b10",
+  "b672f93dad365df5",
+  "fcc24756930ff5f8",
+  "f7be6853906b2324",
+  "882b871372d7fe03",
+  "a4ea5d81e9d4431a"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 26
+   "n": 27
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798911159.479728,
- "dernier_passage_actus": 1798910936.3581889,
+ "dernier_appel_direct": 1798911474.933046,
+ "dernier_passage_actus": 1798911538.9399126,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1551,7 +1551,9 @@
    "Goal|Normal Goal|23|None|319265|4057"
   ],
   "401876367": [
-   "Goal|Normal Goal|65|None|192015|6997"
+   "Goal|Normal Goal|65|None|192015|6997",
+   "Goal|Normal Goal|77|None|192015|6997",
+   "Goal|Normal Goal|79|None|259743|176"
   ],
   "401878728": [
    "Goal|Normal Goal|9|None|301327|331",
@@ -1636,21 +1638,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Djibril Sow fait trembler les filets (24') ! Cagliari-Genoa",
-   "t": 1798890994
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Alessandro Sugamele fait trembler les filets (28') ! Cagliari-Genoa",
-   "t": 1798891248
-  },
-  {
-   "genre": "actu",
-   "resume": "Rodrygo de retour a l entrainement du Real Madrid apres dix mois d absence (Foot Mercato)",
-   "t": 1798892131
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Alessandro Sugamele fait trembler les filets (47') ! Cagliari-Genoa",
@@ -2035,6 +2022,21 @@
    "genre": "actu",
    "resume": "Le Maroc va accueillir la Coupe du monde des clubs FIFA en deux mille vingt neuf (Foot-Africa.com)",
    "t": 1798910941
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Ludovic Ajorque fait trembler les filets (77') ! Brest-Marseille",
+   "t": 1798911429
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Amine Gouiri fait trembler les filets (79') ! Brest-Marseille",
+   "t": 1798911481
+  },
+  {
+   "genre": "actu",
+   "resume": "Le geste classe de Tolu Arokodare pour les personnes dans le besoin (L'Équipe)",
+   "t": 1798911544
   }
  ],
  "matchs": {
@@ -4122,6 +4124,11 @@
    "resume": "Le Maroc va accueillir la Coupe du monde des clubs FIFA en deux mille vingt neuf (Foot-Africa.com)",
    "sujet": "",
    "t": 1798910941
+  },
+  {
+   "resume": "Le geste classe de Tolu Arokodare pour les personnes dans le besoin (L'Équipe)",
+   "sujet": "Tolu Arokodare",
+   "t": 1798911544
   }
  ],
  "programme_jour": "2027-01-02",
