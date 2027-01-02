@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "71b5e7e8549e13de",
-  "034611d6d8289f97",
-  "7f9fcc5075724818",
-  "65acb46450804b3d",
-  "20164986af1352bd",
-  "bfdc938fbbac0742",
-  "916c7192cfb9efba",
-  "cd3eb76d003cdfb0",
-  "da5d9d9c98f8700e",
-  "c5828cbb2fb01435",
-  "67d476b50eb94c03",
-  "8789139ba41e19a6",
   "6b1909816a867208",
   "5c7779d68ca93ef6",
   "ed7d8b2f8bb804c6",
@@ -1500,7 +1488,19 @@
   "9190008d54a297c9",
   "7dc937e3f3d794c5",
   "ad69b6f499963ea6",
-  "19afaea5bc8c16df"
+  "19afaea5bc8c16df",
+  "c2564f0edd6566b1",
+  "b0496faec2d06976",
+  "d03da2be4ef0273e",
+  "1e6fba77d51deb5b",
+  "e246a67fa3d38adb",
+  "aba8c190fee13816",
+  "1b604b5978a17e59",
+  "145556ae3e9085bb",
+  "2ba36bf28cf910c7",
+  "b0142165c25f097e",
+  "965794bac68cfe2c",
+  "78c48787606da374"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798901558.7323403,
- "dernier_passage_actus": 1798901359.2848558,
+ "dernier_appel_direct": 1798901861.9822016,
+ "dernier_passage_actus": 1798901915.3490303,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1584,11 +1584,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Galeno fait trembler les filets (49') ! Neom SC-Al Ahli",
-   "t": 1798815996
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Georgios Masouras fait trembler les filets (67') ! Neom SC-Al Ahli",
@@ -1983,6 +1978,11 @@
    "genre": "actu",
    "resume": "Rennes entre dans la course pour Zakaria Aboukhlal (Get French Football News)",
    "t": 1798900837
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Rayo Vallecano-Atlético Madrid",
+   "t": 1798901771
   }
  ],
  "matchs": {
@@ -2141,6 +2141,7 @@
    "coup_envoi": 1798894800,
    "envoi_publie": true,
    "espn_slug": "esp.1",
+   "fini": true,
    "league_id": 140,
    "suivi": true
   },
