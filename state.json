@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "3645ee4a3861a738",
-  "f2325223dfd8aa2d",
-  "34404f983b07e4d6",
-  "9829033d709df616",
   "f964e3cea810d651",
   "0e41140d191f2574",
   "8491c47c87a05f03",
@@ -1500,12 +1496,16 @@
   "5f8a8a50c5087315",
   "12b568e9dd735a74",
   "b75090ac62aca1e6",
-  "711b46a7dd899bee"
+  "711b46a7dd899bee",
+  "20331b6f373a9d3f",
+  "413866fbedb05348",
+  "aba67fca2b9aa258",
+  "99968e8da4dd1886"
  ],
  "compteurs": {
   "actus_publiees": {
-   "jour": "2027-01-01",
-   "n": 42
+   "jour": "2027-01-02",
+   "n": 1
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1516,12 +1516,12 @@
    "n": 1
   },
   "stories_publiees": {
-   "jour": "2027-01-01",
-   "n": 15
+   "jour": "2027-01-02",
+   "n": 1
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
- "dernier_passage_actus": 1798847764.4752338,
+ "dernier_passage_actus": 1798848362.775778,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Noah Codjo-Evora — La folle ascension de Noah Codjo Evora jusqu au Bayern Munich (L'Équipe)",
-   "t": 1798731737
-  },
   {
    "genre": "actu",
    "resume": "Robert Lewandowski fait son retour au centre d entraînement du FC Barcelone (RMC Sport)",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "Kenan Yildiz a choisi le Paris Saint Germain pour son avenir (https://www.433foot.fr/)",
    "t": 1798846586
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Paris FC est le club à surveiller cet hiver sur le mercato (L'Équipe)",
+   "t": 1798848373
   }
  ],
  "matchs": {
@@ -3870,6 +3870,11 @@
    "resume": "Kenan Yildiz a choisi le Paris Saint Germain pour son avenir (https://www.433foot.fr/)",
    "sujet": "Kenan Yildiz",
    "t": 1798846586
+  },
+  {
+   "resume": "Le Paris FC est le club à surveiller cet hiver sur le mercato (L'Équipe)",
+   "sujet": "",
+   "t": 1798848373
   }
  ],
  "programme_jour": "2027-01-02",
