@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "6950689359887ce0",
-  "bfc68eff234a8c0a",
-  "893e8fc6e0729703",
-  "1f2c3e8a14aafd48",
-  "43ac5c8c316c695f",
-  "e0c3c70f3bb35db5",
-  "a52a606252501a77",
-  "53319468328e7d62",
-  "8de513672ac1c65c",
-  "af3900805a68f759",
-  "3b6d8e74bc8db5ec",
   "e80d0bc2a0c9317a",
   "d9242895ad580c58",
   "7544957a712c910e",
@@ -1500,7 +1489,18 @@
   "a1f32d3051aee5b3",
   "c93362deb718acc1",
   "c396040970c10842",
-  "bc0e49f8246007e1"
+  "bc0e49f8246007e1",
+  "6de32ec4349cc0a4",
+  "cfdc314eb45e3df5",
+  "55f4c62b18b3a1ab",
+  "d0d1a0630b8d41f1",
+  "d3d6b9a623d049f6",
+  "a9955de8f5e81c4f",
+  "9ea2624cbf68860a",
+  "e5a83734797861e2",
+  "430e156010a7f310",
+  "854bc5cc0b0b53e9",
+  "cccf09c881dad4bb"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798915967.9990902,
- "dernier_passage_actus": 1798915711.5690637,
+ "dernier_appel_direct": 1798916266.1297045,
+ "dernier_passage_actus": 1798916324.1143084,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1649,11 +1649,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Liverpool-Coventry City",
-   "t": 1798898761
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Arsenal-Ipswich Town",
@@ -2048,6 +2043,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Jon Martín fait trembler les filets (59') ! Real Sociedad-Osasuna",
    "t": 1798915831
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ AS Roma-Frosinone",
+   "t": 1798916130
   }
  ],
  "matchs": {
@@ -2095,6 +2095,7 @@
    "coup_envoi": 1798909200,
    "envoi_publie": true,
    "espn_slug": "ita.1",
+   "fini": true,
    "league_id": 135,
    "suivi": true
   },
