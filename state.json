@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "071525e169dd6b0d",
-  "43aaedee314d4d37",
-  "f5ac768309432eae",
-  "e047fbd28e5e8681",
-  "bfb294d556145692",
-  "a39b22e50a8d9e82",
-  "8858b4c142bf7dc5",
-  "93a1d77c5e9ed18a",
   "ff4e53bbe5b2cbb9",
   "c33b79d37d3d91f5",
   "6a5fe3b397eeb099",
@@ -1500,12 +1492,20 @@
   "466550613ca4d16d",
   "5196e0e25e5a2bcd",
   "c15a5bde70e51f3c",
-  "cca33597bfe04d73"
+  "cca33597bfe04d73",
+  "a2d6e5aebd89ef9a",
+  "0ba0190170889e27",
+  "ae86b47710ccde78",
+  "d9ffb4c879292af6",
+  "984a59aafb57732a",
+  "cb0345bf5e100072",
+  "b5b7cf853e1c5261",
+  "6280bbb86648fdf5"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 20
+   "n": 21
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798905777.6005206,
- "dernier_passage_actus": 1798905626.662429,
+ "dernier_appel_direct": 1798906055.2285156,
+ "dernier_passage_actus": 1798906119.5530686,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1616,11 +1616,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨🟥 CARTON ROUGE ! Abdulrahman Ghareeb (Al Nassr) est EXPULSÉ (90+1') ! Al Nassr-Al Hilal",
-   "t": 1798827770
-  },
   {
    "genre": "actu",
    "resume": "Wesley Saïd quitte Al-Shamal pour un prêt en provenance de l'ancien Lensois (L'Équipe)",
@@ -2015,6 +2010,11 @@
    "genre": "direct",
    "resume": "Masterclass Mateo Pellegrino (Fiorentina-Lazio)",
    "t": 1798905430
+  },
+  {
+   "genre": "actu",
+   "resume": "Andrew Omobamidele fait son retour officiel a Strasbourg (Foot Mercato)",
+   "t": 1798906126
   }
  ],
  "matchs": {
@@ -4069,6 +4069,11 @@
    "resume": "Luciano Spalletti répond franchement aux rumeurs de transfert de Kenan Yildiz (Sky Sport)",
    "sujet": "Luciano Spalletti",
    "t": 1798905050
+  },
+  {
+   "resume": "Andrew Omobamidele fait son retour officiel a Strasbourg (Foot Mercato)",
+   "sujet": "Andrew Omobamidele",
+   "t": 1798906126
   }
  ],
  "programme_jour": "2027-01-02",
