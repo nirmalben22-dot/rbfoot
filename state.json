@@ -1,22 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "3cef0492ffb42cb9",
-  "9fc43872c6ea3791",
-  "a79255bd654b89c6",
-  "bce14e5a0d0348ca",
-  "6f14cbe9534f1c39",
-  "b57d791b192e7c94",
-  "65862a7a9f4555b2",
-  "af4696a420766ee0",
-  "13b5f35537ff85c0",
-  "135a6660f966abcc",
-  "145868971d9c450a",
-  "486faf821216f1f7",
-  "2a20c45275a8d632",
-  "d5837e0d0596a9d6",
-  "7203bac5e8f9143d",
-  "96e862d767e3ead1",
   "863f7e4308148fe1",
   "85d815c715171730",
   "b8ce3c1314ee99bf",
@@ -1500,12 +1484,28 @@
   "3414cc5f2bc532ee",
   "2b1e26d02e61993a",
   "a0722c9be2ceef86",
-  "74e55cd52d8ded10"
+  "74e55cd52d8ded10",
+  "5f0bd3fd2dad6345",
+  "30f7f9f73b437684",
+  "158b50d7c5c403a9",
+  "86b5483855b43c9d",
+  "d2146e4de815b6d1",
+  "c8d66a933f3c79dc",
+  "ed0f14a830e4c1b1",
+  "6e765bf547f2b45b",
+  "c2cc9a7938d8e640",
+  "a66a518f16e0c8f9",
+  "168d87e50de2c318",
+  "423f909779f7a672",
+  "3eb815e000347308",
+  "bf693d127dd26fb6",
+  "48b7137c11d87106",
+  "08efd216be9d8ae4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 6
+   "n": 7
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 12
+   "n": 13
   }
  },
- "dernier_appel_direct": 1798895277.030406,
- "dernier_passage_actus": 1798895121.4010892,
+ "dernier_appel_direct": 1798895556.9046884,
+ "dernier_passage_actus": 1798895710.2766051,
  "evenements_vus": {
   "401875057": [
    "Goal|Normal Goal|24|None|222446|3263",
@@ -1561,11 +1561,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Arsenal fonce sur Alex Scott estimé à 100 millions (Yardbarker)",
-   "t": 1798742647
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Ahmed Sharahili fait trembler les filets (88') ! Al Ittihad-Al Taawoun",
@@ -1960,6 +1955,11 @@
    "genre": "actu",
    "resume": "Harrison Neal licencie par Fleetwood Town pour comportement discriminatoire (BBC Sport)",
    "t": 1798894434
+  },
+  {
+   "genre": "actu",
+   "resume": "Rafa Benítez — Rafa Benitez fait son retour officiel en Premier League à Ipswich Town (RMC Sport)",
+   "t": 1798895721
   }
  ],
  "matchs": {
@@ -3917,6 +3917,11 @@
    "resume": "Harrison Neal licencie par Fleetwood Town pour comportement discriminatoire (BBC Sport)",
    "sujet": "Harrison Neal",
    "t": 1798894434
+  },
+  {
+   "resume": "Rafa Benítez — Rafa Benitez fait son retour officiel en Premier League à Ipswich Town (RMC Sport)",
+   "sujet": "Rafa Benítez",
+   "t": 1798895721
   }
  ],
  "programme_jour": "2027-01-02",
