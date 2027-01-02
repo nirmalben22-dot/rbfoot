@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1e5c9ce50d12bfa6",
-  "9941e8bc1f8bdad3",
-  "88f592086a7b407a",
-  "ddff40b53b1ff20e",
-  "180e00911576afc2",
-  "42da09f383465aa4",
-  "b65373786838f771",
-  "1f6b1c78e5dfc7e2",
-  "3ceb536ba441f1ce",
-  "58034621ab54acdf",
-  "8bd91f862f720be2",
-  "823b7cbeda98ea59",
   "bf6867e15378fc71",
   "8969b88d9e5df308",
   "69db99cf96951ffb",
@@ -1500,7 +1488,19 @@
   "702559d542fc9bcb",
   "fc2141731fa8b968",
   "8acafa1917b5790e",
-  "6649a277ff50e8a7"
+  "6649a277ff50e8a7",
+  "aca8735b5beea485",
+  "0c1d7f5455adfaa1",
+  "0b531e79882be4e5",
+  "11f49a1a67cc2cf8",
+  "786a920f4b153ec5",
+  "e559853a7de0cb13",
+  "d3628f5dd9dbe1b3",
+  "743cc8bbe7c910bf",
+  "e65d7a4b07c6af53",
+  "21b24025a64bb2e0",
+  "27687b84334b737d",
+  "f496ded6f8bd405a"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798912370.0810418,
- "dernier_passage_actus": 1798912149.744113,
+ "dernier_appel_direct": 1798912661.7916818,
+ "dernier_passage_actus": 1798912728.9027312,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1642,11 +1642,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Rafa Benítez — Rafa Benitez fait son retour officiel en Premier League à Ipswich Town (RMC Sport)",
-   "t": 1798895721
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Julián Álvarez fait trembler les filets (21') ! Rayo Vallecano-Atlético Madrid",
@@ -2041,6 +2036,11 @@
    "genre": "actu",
    "resume": "Dame Gueye quitte Le Mans pour rejoindre Sochaux (Foot Mercato)",
    "t": 1798912155
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Brest-Marseille",
+   "t": 1798912571
   }
  ],
  "matchs": {
@@ -2126,6 +2126,7 @@
    "coup_envoi": 1798905600,
    "envoi_publie": true,
    "espn_slug": "fra.1",
+   "fini": true,
    "league_id": 61,
    "suivi": true
   },
