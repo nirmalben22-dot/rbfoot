@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798896175.565824,
+ "dernier_appel_direct": 1798896507.2098172,
  "dernier_passage_actus": 1798896335.0356815,
  "evenements_vus": {
   "401875057": [
@@ -1566,11 +1566,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! George Ilenikhena fait trembler les filets (90+5') ! Al Ittihad-Al Taawoun",
-   "t": 1798743640
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Al Ittihad-Al Taawoun",
@@ -1965,6 +1960,11 @@
    "genre": "actu",
    "resume": "Le Real Betis réclame 60 millions d'euros pour Abde Ezzalzouli (Foot Mercato)",
    "t": 1798896347
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Cagliari-Genoa",
+   "t": 1798896371
   }
  ],
  "matchs": {
@@ -1995,6 +1995,7 @@
    "coup_envoi": 1798889400,
    "envoi_publie": true,
    "espn_slug": "ita.1",
+   "fini": true,
    "league_id": 135,
    "suivi": true
   },
