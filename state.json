@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "3503dff551cbe722",
-  "a2ee24c9481a7176",
-  "999fdfc3b6eddc7a",
-  "b6f23680f079097a",
-  "8a9ffd4d51f81f12",
   "3a343d4c13cea2ee",
   "13689586bf7200ee",
   "c9334c4eb0ed6b14",
@@ -1500,7 +1495,12 @@
   "3f109cef2f5e8604",
   "24e29c72f987433b",
   "b8e7044783950669",
-  "bc042831167e8850"
+  "bc042831167e8850",
+  "ac14fec9fbd078bc",
+  "e4fad05e84ac79b0",
+  "f11caa27b70cd31d",
+  "4863b4fde6a9f657",
+  "8ae1ef08850c1d13"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798906956.304112,
- "dernier_passage_actus": 1798906767.1111176,
+ "dernier_appel_direct": 1798907276.800289,
+ "dernier_passage_actus": 1798907421.6675158,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1566,7 +1566,8 @@
    "Chance|Crossbar|20|None|287869|"
   ],
   "401879181": [
-   "Goal|Normal Goal|42|None|256015|388"
+   "Goal|Normal Goal|42|None|256015|388",
+   "Goal|Normal Goal|69|None|356075|364"
   ],
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1582,7 +1583,8 @@
    "Goal|Normal Goal|31|None|301894|337",
    "Goal|Normal Goal|38|None|297370|384",
    "Chance|Big Miss|49|None|315530|",
-   "Goal|Normal Goal|58|None|225564|337"
+   "Goal|Normal Goal|58|None|225564|337",
+   "Goal|Normal Goal|67|None|307657|337"
   ],
   "401879185": [
    "Chance|Big Miss|30|None|258906|",
@@ -1621,16 +1623,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Noah Okafor fait trembler les filets (9') ! Leeds United-Everton",
-   "t": 1798834318
-  },
-  {
-   "genre": "actu",
-   "resume": "Jordan Ayew établit un nouveau record historique en Championship (Foot-Africa.com)",
-   "t": 1798834418
-  },
   {
    "genre": "actu",
    "resume": "Medhi Benatia défend vivement son bilan à l'OM (Foot Mercato)",
@@ -2020,6 +2012,16 @@
    "genre": "actu",
    "resume": "Modou Kéba Cissé — Aston Villa refuse de prêter Cissé à l'OL (DailyMercato)",
    "t": 1798906781
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Trey Nyoni fait trembler les filets (69') ! Liverpool-Coventry City",
+   "t": 1798907224
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Jaidon Anthony fait trembler les filets (67') ! Brentford-Crystal Palace",
+   "t": 1798907231
   }
  ],
  "matchs": {
