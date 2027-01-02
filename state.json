@@ -1,16 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "778b4e515d834005",
-  "1868bbc04456216a",
-  "645a6011e488e6e4",
-  "150ef3ba2a252972",
-  "74e03edec2799f1f",
-  "ea998be6d6082a76",
-  "34deaaed7e5025ca",
-  "13b6c4613df32cbb",
-  "8873a599ff86196b",
-  "ccf9560f43da0776",
   "29df12e4af34cd0b",
   "d395d2a84ed12c65",
   "be6ea1376895264a",
@@ -1500,12 +1490,22 @@
   "164ae27c2addcd0e",
   "4611ee05131d9277",
   "486912aa8b956c97",
-  "a540616f757cab65"
+  "a540616f757cab65",
+  "39506b6533bd3a56",
+  "8a887d7f76277032",
+  "5fc7a776705de4d6",
+  "a547355502d2e280",
+  "75c7b292850193dc",
+  "eaeb83f6a09f8deb",
+  "46d6091cbe00f37a",
+  "7eb813722fc54908",
+  "a4d26ab198f3d9c8",
+  "e8d292fa0ba9f26d"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 25
+   "n": 26
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798910558.0057602,
- "dernier_passage_actus": 1798910302.9086077,
+ "dernier_appel_direct": 1798910869.8775973,
+ "dernier_passage_actus": 1798910936.3581889,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1547,8 +1547,12 @@
    "Chance|Big Miss|83|None|259975|",
    "Chance|Post|89|None|275444|"
   ],
-  "401875076": [],
-  "401876367": [],
+  "401875076": [
+   "Goal|Normal Goal|23|None|319265|4057"
+  ],
+  "401876367": [
+   "Goal|Normal Goal|65|None|192015|6997"
+  ],
   "401878728": [
    "Goal|Normal Goal|9|None|301327|331",
    "Goal|Own Goal|47|None|246771|360",
@@ -1557,6 +1561,7 @@
    "Goal|Normal Goal|69|None|192278|331",
    "Goal|Normal Goal|82|None|132659|331"
   ],
+  "401878729": [],
   "401879178": [
    "Chance|Big Miss|23|None|214188|",
    "Goal|Normal Goal|50|None|178051|306",
@@ -1605,6 +1610,7 @@
    "Chance|Big Miss|74|None|256607|",
    "Goal|Normal Goal|83|None|203669|359"
   ],
+  "401882748": [],
   "401882750": [
    "Chance|Big Miss|6|None|273499|",
    "Goal|Normal Goal|21|None|277206|1068",
@@ -1630,21 +1636,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Hansi Flick — Le FC Barcelone se déplace sur la pelouse de l'Espanyol (RMC Sport)",
-   "t": 1798868282
-  },
-  {
-   "genre": "direct",
-   "resume": "Programme du jour (9 affiches)",
-   "t": 1798880462
-  },
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Brighton & Hove Albion-Manchester United",
-   "t": 1798889737
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Djibril Sow fait trembler les filets (24') ! Cagliari-Genoa",
@@ -2029,6 +2020,21 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Levante-Valencia",
    "t": 1798909825
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Antonio Raimondo fait trembler les filets (23') ! AS Roma-Frosinone",
+   "t": 1798910727
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Ludovic Ajorque fait trembler les filets (65') ! Brest-Marseille",
+   "t": 1798910734
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Maroc va accueillir la Coupe du monde des clubs FIFA en deux mille vingt neuf (Foot-Africa.com)",
+   "t": 1798910941
   }
  ],
  "matchs": {
@@ -4107,6 +4113,11 @@
    "resume": "AS Roma fonce sur Alejandro Garnacho pour son attaque (Sky Sport)",
    "sujet": "Alejandro Garnacho",
    "t": 1798908692
+  },
+  {
+   "resume": "Le Maroc va accueillir la Coupe du monde des clubs FIFA en deux mille vingt neuf (Foot-Africa.com)",
+   "sujet": "",
+   "t": 1798910941
   }
  ],
  "programme_jour": "2027-01-02",
