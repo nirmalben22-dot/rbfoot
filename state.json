@@ -1512,15 +1512,15 @@
    "n": 4
   },
   "compos_publiees": {
-   "jour": "2027-01-01",
+   "jour": "2027-01-02",
    "n": 1
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 5
+   "n": 6
   }
  },
- "dernier_appel_direct": 1798889558.3307254,
+ "dernier_appel_direct": 1798889872.824397,
  "dernier_passage_actus": 1798869360.4655795,
  "evenements_vus": {
   "401875057": [],
@@ -1552,11 +1552,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Youssef En-Nesyri fait trembler les filets (29') ! Al Ittihad-Al Taawoun",
-   "t": 1798738368
-  },
   {
    "genre": "actu",
    "resume": "Harry Maguire — Le penalty sur Maguire contre Arsenal était une erreur selon la commission (AOL.co.uk)",
@@ -1951,6 +1946,11 @@
    "genre": "direct",
    "resume": "Programme du jour (9 affiches)",
    "t": 1798880462
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Brighton & Hove Albion-Manchester United",
+   "t": 1798889737
   }
  ],
  "matchs": {
@@ -2029,6 +2029,7 @@
   "401878728": {
    "affiche": "Brighton & Hove Albion - Manchester United",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798893000,
    "espn_slug": "eng.1",
    "league_id": 39
