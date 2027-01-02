@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "63b33826ff7f1d23",
-  "34a608c4a92d9c25",
-  "5b35d62c4c0c5c36",
-  "9ab2b92a3c155022",
-  "0421ad9c48ddac14",
-  "5e6f3e4f15ace34c",
-  "3d0346dad351ad07",
-  "31ca5fda8dde0caf",
   "1e5c9ce50d12bfa6",
   "9941e8bc1f8bdad3",
   "88f592086a7b407a",
@@ -1500,12 +1492,20 @@
   "fcc24756930ff5f8",
   "f7be6853906b2324",
   "882b871372d7fe03",
-  "a4ea5d81e9d4431a"
+  "a4ea5d81e9d4431a",
+  "fa39a0e88e2bf2cc",
+  "87cf9a38e997d37e",
+  "4e9391328d7b08b3",
+  "e4e77ce9bfb42401",
+  "702559d542fc9bcb",
+  "fc2141731fa8b968",
+  "8acafa1917b5790e",
+  "6649a277ff50e8a7"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 27
+   "n": 28
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798911757.7655535,
- "dernier_passage_actus": 1798911538.9399126,
+ "dernier_appel_direct": 1798912066.1550171,
+ "dernier_passage_actus": 1798912149.744113,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1563,7 +1563,9 @@
    "Goal|Normal Goal|69|None|192278|331",
    "Goal|Normal Goal|82|None|132659|331"
   ],
-  "401878729": [],
+  "401878729": [
+   "Goal|Normal Goal|17|None|357719|349"
+  ],
   "401879178": [
    "Chance|Big Miss|23|None|214188|",
    "Goal|Normal Goal|50|None|178051|306",
@@ -1612,7 +1614,9 @@
    "Chance|Big Miss|74|None|256607|",
    "Goal|Normal Goal|83|None|203669|359"
   ],
-  "401882748": [],
+  "401882748": [
+   "Goal|Normal Goal|11|None|303906|97"
+  ],
   "401882750": [
    "Chance|Big Miss|6|None|273499|",
    "Goal|Normal Goal|21|None|277206|1068",
@@ -1638,21 +1642,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Alessandro Sugamele fait trembler les filets (47') ! Cagliari-Genoa",
-   "t": 1798893529
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Maxim De Cuyper fait trembler les filets (9') ! Brighton & Hove Albion-Manchester United",
-   "t": 1798893643
-  },
-  {
-   "genre": "actu",
-   "resume": "Harrison Neal licencie par Fleetwood Town pour comportement discriminatoire (BBC Sport)",
-   "t": 1798894434
-  },
   {
    "genre": "actu",
    "resume": "Rafa Benítez — Rafa Benitez fait son retour officiel en Premier League à Ipswich Town (RMC Sport)",
@@ -2037,6 +2026,21 @@
    "genre": "actu",
    "resume": "Le geste classe de Tolu Arokodare pour les personnes dans le besoin (L'Équipe)",
    "t": 1798911544
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Raúl Moro fait trembler les filets (11') ! Real Sociedad-Osasuna",
+   "t": 1798911930
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Rayan fait trembler les filets (17') ! AFC Bournemouth-Aston Villa",
+   "t": 1798912078
+  },
+  {
+   "genre": "actu",
+   "resume": "Dame Gueye quitte Le Mans pour rejoindre Sochaux (Foot Mercato)",
+   "t": 1798912155
   }
  ],
  "matchs": {
@@ -4129,6 +4133,11 @@
    "resume": "Le geste classe de Tolu Arokodare pour les personnes dans le besoin (L'Équipe)",
    "sujet": "Tolu Arokodare",
    "t": 1798911544
+  },
+  {
+   "resume": "Dame Gueye quitte Le Mans pour rejoindre Sochaux (Foot Mercato)",
+   "sujet": "Dame Gueye",
+   "t": 1798912155
   }
  ],
  "programme_jour": "2027-01-02",
