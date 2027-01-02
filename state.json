@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798904867.897134,
+ "dernier_appel_direct": 1798905214.8786097,
  "dernier_passage_actus": 1798905034.1731026,
  "evenements_vus": {
   "401875014": [
@@ -1536,7 +1536,8 @@
   "401875042": [
    "Goal|Normal Goal|7|None|336394|239",
    "Chance|Big Miss|12|None|251141|",
-   "Goal|Normal Goal|29|None|276636|17530"
+   "Goal|Normal Goal|29|None|276636|17530",
+   "Goal|Normal Goal|86|None|213725|239"
   ],
   "401875057": [
    "Goal|Normal Goal|24|None|222446|3263",
@@ -1614,11 +1615,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Faitout Maouassa valide son essai à Angers et va signer en Ligue 1 (Foot Mercato)",
-   "t": 1798824242
-  },
   {
    "genre": "actu",
    "resume": "Sofiane Diop — Sofiane et Edan Diop s lancent un defi avant le derby (L'Équipe)",
@@ -2013,6 +2009,11 @@
    "genre": "actu",
    "resume": "Luciano Spalletti répond franchement aux rumeurs de transfert de Kenan Yildiz (Sky Sport)",
    "t": 1798905050
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Ché Adams fait trembler les filets (86') ! Torino-Venezia",
+   "t": 1798905077
   }
  ],
  "matchs": {
