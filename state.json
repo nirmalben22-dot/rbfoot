@@ -1,23 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "bf6867e15378fc71",
-  "8969b88d9e5df308",
-  "69db99cf96951ffb",
-  "efb9ddd9241101e8",
-  "41c91f9798b53312",
-  "103fc02d7a6fd183",
-  "00f802a941733792",
-  "5856dddcf3a284c1",
-  "ef7af124e454b536",
-  "b05c2fcddff5e55c",
-  "8a66289cf7b4d6db",
-  "0df02588c059aeb2",
-  "900ef723f5edf844",
-  "7fd5a9e7619d1348",
-  "beee91ceaa2d5f85",
-  "ab6fdb3b9133b3c4",
-  "59bc4941d4d36aa6",
   "5326c26fc3f0a47a",
   "a14026963e35b0ee",
   "a0e6892bc6a59e9a",
@@ -1500,12 +1483,29 @@
   "e65d7a4b07c6af53",
   "21b24025a64bb2e0",
   "27687b84334b737d",
-  "f496ded6f8bd405a"
+  "f496ded6f8bd405a",
+  "0a26f3e96a14ff6a",
+  "37c4fb7bd8765ae3",
+  "b20b72e9f2a6516f",
+  "0e2b43ffc5486cc6",
+  "e0f90c876775b4b2",
+  "7e3f630f79fa4c15",
+  "e343bdd6c1283e42",
+  "ece2a7af39d66538",
+  "948134591571d65c",
+  "824ade50f308d780",
+  "112d500471892b5b",
+  "51a91cdf1fa0d510",
+  "8a347646c734b02c",
+  "3ceb536ba441f1ce",
+  "67326fef1e830b92",
+  "37a2013aac1d4e86",
+  "48a83967d013518d"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 28
+   "n": 30
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798912964.5948367,
- "dernier_passage_actus": 1798912728.9027312,
+ "dernier_appel_direct": 1798913259.1657617,
+ "dernier_passage_actus": 1798913346.871953,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1642,16 +1642,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Julián Álvarez fait trembler les filets (21') ! Rayo Vallecano-Atlético Madrid",
-   "t": 1798896130
-  },
-  {
-   "genre": "actu",
-   "resume": "Le Real Betis réclame 60 millions d'euros pour Abde Ezzalzouli (Foot Mercato)",
-   "t": 1798896347
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Cagliari-Genoa",
@@ -2041,6 +2031,16 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Brest-Marseille",
    "t": 1798912571
+  },
+  {
+   "genre": "actu",
+   "resume": "Deux matchs de Saudi Pro League reportés suite aux frappes en Iran (RMC Sport)",
+   "t": 1798913354
+  },
+  {
+   "genre": "actu",
+   "resume": "Amine Harit exprime ses regrets amers après la défaite de l OM (Foot Mercato)",
+   "t": 1798913360
   }
  ],
  "matchs": {
@@ -4139,10 +4139,20 @@
    "resume": "Dame Gueye quitte Le Mans pour rejoindre Sochaux (Foot Mercato)",
    "sujet": "Dame Gueye",
    "t": 1798912155
+  },
+  {
+   "resume": "Deux matchs de Saudi Pro League reportés suite aux frappes en Iran (RMC Sport)",
+   "sujet": "",
+   "t": 1798913354
+  },
+  {
+   "resume": "Amine Harit exprime ses regrets amers après la défaite de l OM (Foot Mercato)",
+   "sujet": "Amine Harit",
+   "t": 1798913360
   }
  ],
  "programme_jour": "2027-01-02",
- "programme_maj": 1798891521.4713745,
+ "programme_maj": 1798913123.683836,
  "programme_publie_jour": "2027-01-02",
  "programme_source": "espn"
 }
