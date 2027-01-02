@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798906055.2285156,
+ "dernier_appel_direct": 1798906370.7333302,
  "dernier_passage_actus": 1798906119.5530686,
  "evenements_vus": {
   "401875014": [
@@ -1557,7 +1557,8 @@
    "Goal|Normal Goal|82|None|132659|331"
   ],
   "401879178": [
-   "Chance|Big Miss|23|None|214188|"
+   "Chance|Big Miss|23|None|214188|",
+   "Goal|Normal Goal|50|None|178051|306"
   ],
   "401879179": [
    "Chance|Big Miss|15|None|263110|",
@@ -1579,10 +1580,12 @@
    "Goal|Normal Goal|7|None|315668|384",
    "Chance|Big Miss|24|None|315530|",
    "Goal|Normal Goal|31|None|301894|337",
-   "Goal|Normal Goal|38|None|297370|384"
+   "Goal|Normal Goal|38|None|297370|384",
+   "Chance|Big Miss|49|None|315530|"
   ],
   "401879185": [
-   "Chance|Big Miss|30|None|258906|"
+   "Chance|Big Miss|30|None|258906|",
+   "Chance|Big Miss|51|None|251400|"
   ],
   "401882750": [
    "Chance|Big Miss|6|None|273499|",
@@ -1616,11 +1619,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Wesley Saïd quitte Al-Shamal pour un prêt en provenance de l'ancien Lensois (L'Équipe)",
-   "t": 1798827830
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Al Nassr-Al Hilal",
@@ -2015,6 +2013,11 @@
    "genre": "actu",
    "resume": "Andrew Omobamidele fait son retour officiel a Strasbourg (Foot Mercato)",
    "t": 1798906126
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Semi Ajayi fait trembler les filets (50') ! Sunderland-Hull City",
+   "t": 1798906278
   }
  ],
  "matchs": {
