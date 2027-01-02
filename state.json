@@ -1,7 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "37147593405db520",
   "8e0f5bc1e8521d51",
   "631d44efc5691115",
   "48b6defd22ccfe45",
@@ -1500,12 +1499,13 @@
   "db2dab5acb52337e",
   "a21d205efa6e6390",
   "a89f63c2ed7c0634",
-  "2d8e449ceef70662"
+  "2d8e449ceef70662",
+  "b18c3bdd29040d69"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 1
+   "n": 2
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 1
+   "n": 2
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
- "dernier_passage_actus": 1798852587.1077914,
+ "dernier_passage_actus": 1798853162.3470948,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Robert Lewandowski fait son retour au centre d entraînement du FC Barcelone (RMC Sport)",
-   "t": 1798732302
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Al Ittihad-Al Taawoun",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "Le Paris FC est le club à surveiller cet hiver sur le mercato (L'Équipe)",
    "t": 1798848373
+  },
+  {
+   "genre": "actu",
+   "resume": "Parme s'apprête à signer Mattia Zanotti pour trois millions d'euros (AllFootball)",
+   "t": 1798853177
   }
  ],
  "matchs": {
@@ -3875,6 +3875,11 @@
    "resume": "Le Paris FC est le club à surveiller cet hiver sur le mercato (L'Équipe)",
    "sujet": "",
    "t": 1798848373
+  },
+  {
+   "resume": "Parme s'apprête à signer Mattia Zanotti pour trois millions d'euros (AllFootball)",
+   "sujet": "Mattia Zanotti",
+   "t": 1798853177
   }
  ],
  "programme_jour": "2027-01-02",
