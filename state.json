@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "050e2b575abd0104",
-  "5fd1faff2135ae26",
-  "c71f444d117d242e",
-  "077d471f049f8b25",
-  "a065b4563e82bb3d",
-  "720c8af599bd8d45",
-  "bb9dbc15dc2bce42",
-  "b5a646cab9008313",
-  "70c4726598c2cb40",
-  "2dae4d2484d54fc1",
-  "7991ad8590f7c7d2",
   "6844fc7070357097",
   "f5ca969d6529c4a7",
   "955ea42b4bea0042",
@@ -1500,12 +1489,23 @@
   "e431d26f6a78192a",
   "c9e51664652a3a0e",
   "47f574996418c2b9",
-  "872f31c4cff7ee90"
+  "872f31c4cff7ee90",
+  "2b342636ac08079f",
+  "66d9be29370bd630",
+  "f8914ca4ab7feeb9",
+  "19a18f6dfe32e4f1",
+  "88b932dbd8fd9bf6",
+  "1abc1f6499510dec",
+  "8f4af85c0fb646c6",
+  "2533fed9c596b946",
+  "1d670113012b98b1",
+  "22dbe9e08bb6886a",
+  "9762bd370718fa96"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 18
+   "n": 20
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798904583.1683817,
- "dernier_passage_actus": 1798904406.4600463,
+ "dernier_appel_direct": 1798904867.897134,
+ "dernier_passage_actus": 1798905034.1731026,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1530,7 +1530,8 @@
    "Goal|Normal Goal|49|None|312757|109",
    "Goal|Normal Goal|53|None|312757|109",
    "Goal|Normal Goal|64|None|360061|109",
-   "Chance|Post|66|None|291550|"
+   "Chance|Post|66|None|291550|",
+   "Goal|Penalty|84|None|282228|112"
   ],
   "401875042": [
    "Goal|Normal Goal|7|None|336394|239",
@@ -1613,21 +1614,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Sultan Mandash fait trembler les filets (29') ! Al Nassr-Al Hilal",
-   "t": 1798822838
-  },
-  {
-   "genre": "actu",
-   "resume": "Xabi Alonso accepte enfin les excuses de Wesley Fofana à Chelsea (Foot Mercato)",
-   "t": 1798823630
-  },
-  {
-   "genre": "actu",
-   "resume": "Robinio Vaz introuvable depuis dix jours après être parti en France (RMC Sport)",
-   "t": 1798824237
-  },
   {
    "genre": "actu",
    "resume": "Faitout Maouassa valide son essai à Angers et va signer en Ligue 1 (Foot Mercato)",
@@ -2012,6 +1998,21 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Victor Torp fait trembler les filets (42') ! Liverpool-Coventry City",
    "t": 1798904594
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT SUR PENALTY ! Kenneth Taylor transforme à la 84' ! Fiorentina-Lazio",
+   "t": 1798904822
+  },
+  {
+   "genre": "actu",
+   "resume": "Florian Thauvin annonce sa décision officielle pour la suite de sa saison (Get French Football News)",
+   "t": 1798905041
+  },
+  {
+   "genre": "actu",
+   "resume": "Luciano Spalletti répond franchement aux rumeurs de transfert de Kenan Yildiz (Sky Sport)",
+   "t": 1798905050
   }
  ],
  "matchs": {
@@ -4051,6 +4052,16 @@
    "resume": "Luis Campos confirme l interêt du PSG pour Kenan Yildiz (Foot Sur 7)",
    "sujet": "Luis Campos",
    "t": 1798904413
+  },
+  {
+   "resume": "Florian Thauvin annonce sa décision officielle pour la suite de sa saison (Get French Football News)",
+   "sujet": "Florian Thauvin",
+   "t": 1798905041
+  },
+  {
+   "resume": "Luciano Spalletti répond franchement aux rumeurs de transfert de Kenan Yildiz (Sky Sport)",
+   "sujet": "Luciano Spalletti",
+   "t": 1798905050
   }
  ],
  "programme_jour": "2027-01-02",
