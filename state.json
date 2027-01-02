@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798908597.7239957,
+ "dernier_appel_direct": 1798908856.5516613,
  "dernier_passage_actus": 1798908674.553616,
  "evenements_vus": {
   "401875014": [
@@ -1593,7 +1593,8 @@
    "Goal|Normal Goal|58|None|225564|337",
    "Goal|Normal Goal|67|None|307657|337",
    "Goal|Normal Goal|78|None|301894|337",
-   "Goal|Normal Goal|87|None|273495|384"
+   "Goal|Normal Goal|87|None|273495|384",
+   "Chance|Post|90|3|297370|"
   ],
   "401879185": [
    "Chance|Big Miss|30|None|258906|",
@@ -1634,21 +1635,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "William Saliba de retour de blessure pour sauver la défense d Arsenal (L'Équipe)",
-   "t": 1798840912
-  },
-  {
-   "genre": "actu",
-   "resume": "Rayan Cherki ne veut pas quitter Manchester City cet hiver (RMC Sport)",
-   "t": 1798842102
-  },
-  {
-   "genre": "actu",
-   "resume": "Bukayo Saka proche d un retour avec Arsenal face a Ipswich (Sky Sports)",
-   "t": 1798843268
-  },
   {
    "genre": "actu",
    "resume": "Hull City veut casser le pret d Harvey Elliott (DaveOCKOP)",
@@ -2033,6 +2019,21 @@
    "genre": "actu",
    "resume": "AS Roma fonce sur Alejandro Garnacho pour son attaque (Sky Sport)",
    "t": 1798908692
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Liverpool-Coventry City",
+   "t": 1798908766
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Arsenal-Ipswich Town",
+   "t": 1798908866
+  },
+  {
+   "genre": "direct",
+   "resume": "Masterclass Martin Ødegaard (Arsenal-Ipswich Town)",
+   "t": 1798908873
   }
  ],
  "matchs": {
@@ -2162,6 +2163,7 @@
    "coup_envoi": 1798902000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
@@ -2191,7 +2193,9 @@
    "coup_envoi": 1798902000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
+   "masterclass_publiee": true,
    "suivi": true
   },
   "401882748": {
