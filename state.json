@@ -1,21 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "5326c26fc3f0a47a",
-  "a14026963e35b0ee",
-  "a0e6892bc6a59e9a",
-  "5f61945136f4770e",
-  "40df56d2408d6294",
-  "25541f9b7540c580",
-  "2600fa5aff3684e9",
-  "426565d7b4c3f09c",
-  "3b68f6be49942ee7",
-  "8587dc7e825b8b5c",
-  "3f85b7a78f1a6151",
-  "d0a57a1736f9ca40",
-  "8d1e50d061726960",
-  "2b87d1ac512b5ecc",
-  "0637defaa3765aa7",
   "6e8cc1cb1f389937",
   "8f19c6b2054b20b3",
   "8b382a4c18928150",
@@ -1500,12 +1485,27 @@
   "3ceb536ba441f1ce",
   "67326fef1e830b92",
   "37a2013aac1d4e86",
-  "48a83967d013518d"
+  "48a83967d013518d",
+  "2b5a904370654751",
+  "a2a58df88607a889",
+  "37fda2fc1e8fa8af",
+  "4fae6ef603ca3f30",
+  "979b1ce5cdc922f8",
+  "7f74799195b3ed88",
+  "0aef232fdc396589",
+  "1d38fc59e0318021",
+  "1dc5442f3eadc368",
+  "5bccc6869c16b1e5",
+  "a0d4845fbbc0b805",
+  "2663db3b07a6aaac",
+  "41ce86e7e98e0080",
+  "4019d2373958eed5",
+  "ad3c0e728b447ee0"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 30
+   "n": 31
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798913564.818839,
- "dernier_passage_actus": 1798913346.871953,
+ "dernier_appel_direct": 1798913876.0995233,
+ "dernier_passage_actus": 1798913940.2721746,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1549,7 +1549,8 @@
   ],
   "401875076": [
    "Goal|Normal Goal|23|None|319265|4057",
-   "Goal|Normal Goal|48|None|323974|104"
+   "Goal|Normal Goal|48|None|323974|104",
+   "Goal|Normal Goal|52|None|340705|104"
   ],
   "401876367": [
    "Goal|Normal Goal|65|None|192015|6997",
@@ -1643,16 +1644,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "😱 BUT CONTRE SON CAMP de Pascal Struijk (47') ! Brighton & Hove Albion-Manchester United",
-   "t": 1798896978
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Jack Hinshelwood fait trembler les filets (49') ! Brighton & Hove Albion-Manchester United",
-   "t": 1798897228
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Bryan Mbeumo fait trembler les filets (51') ! Brighton & Hove Albion-Manchester United",
@@ -2042,6 +2033,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Matìas Soulè fait trembler les filets (48') ! AS Roma-Frosinone",
    "t": 1798913428
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Daniele Ghilardi fait trembler les filets (52') ! AS Roma-Frosinone",
+   "t": 1798913740
+  },
+  {
+   "genre": "actu",
+   "resume": "Yoane Wissa ciblé par Al Nassr pour rejoindre Cristiano Ronaldo (Foot RDC)",
+   "t": 1798913947
   }
  ],
  "matchs": {
@@ -4150,6 +4151,11 @@
    "resume": "Amine Harit exprime ses regrets amers après la défaite de l OM (Foot Mercato)",
    "sujet": "Amine Harit",
    "t": 1798913360
+  },
+  {
+   "resume": "Yoane Wissa ciblé par Al Nassr pour rejoindre Cristiano Ronaldo (Foot RDC)",
+   "sujet": "Yoane Wissa",
+   "t": 1798913947
   }
  ],
  "programme_jour": "2027-01-02",
