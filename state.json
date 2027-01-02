@@ -1,20 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "b12596663597716c",
-  "bbd804d9dcc68af2",
-  "1d3feffae0c871b0",
-  "8abd80a01e46f794",
-  "a69ac00a2ba10e86",
-  "6b4ea0714fcd1214",
-  "91903ae5337139a8",
-  "fbd8fde95bf49a52",
-  "dcb97f37f481a1a4",
-  "43b3f0b63042b9ad",
-  "fa66436536c47063",
-  "5e8ea2a51f010916",
-  "5c2fc5f4e8d097ce",
-  "bc8ee7a32a5853b4",
   "4ad2448c2c225dbb",
   "31d9b9cd1a306c8d",
   "64b63ea12fbbcf98",
@@ -1500,7 +1486,21 @@
   "50366661e4315c1d",
   "1b485b9fdf397707",
   "c851822c46cbe26d",
-  "b12310916e497288"
+  "b12310916e497288",
+  "c164537ac21d9eb3",
+  "1b488eafc1e08a7a",
+  "fca45d95f7487bd6",
+  "17e6b1735ced0abd",
+  "bdce740d83f8f907",
+  "1afe3b76de5d6f1c",
+  "216a88e11fbba322",
+  "7b98114c15a1a2f9",
+  "8432bfc621519d7a",
+  "91682f171b845bbb",
+  "9a95edcc4286d60c",
+  "0360d15118a02fdb",
+  "078dbbb6c299dd56",
+  "c030834dbde2cc65"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,15 +1520,16 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798903378.6007915,
- "dernier_passage_actus": 1798903134.2421284,
+ "dernier_appel_direct": 1798903671.4741635,
+ "dernier_passage_actus": 1798903745.312809,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
    "Goal|Normal Goal|12|None|297784|109",
    "Goal|Normal Goal|24|None|250850|112",
    "Goal|Normal Goal|49|None|312757|109",
-   "Goal|Normal Goal|53|None|312757|109"
+   "Goal|Normal Goal|53|None|312757|109",
+   "Goal|Normal Goal|64|None|360061|109"
   ],
   "401875042": [
    "Goal|Normal Goal|7|None|336394|239",
@@ -1551,7 +1552,9 @@
    "Goal|Normal Goal|69|None|192278|331",
    "Goal|Normal Goal|82|None|132659|331"
   ],
-  "401879178": [],
+  "401879178": [
+   "Chance|Big Miss|23|None|214188|"
+  ],
   "401879179": [
    "Chance|Big Miss|15|None|263110|",
    "Chance|Post|20|None|287869|",
@@ -1567,7 +1570,8 @@
    "Goal|Normal Goal|80|None|302162|368"
   ],
   "401879184": [
-   "Goal|Normal Goal|7|None|315668|384"
+   "Goal|Normal Goal|7|None|315668|384",
+   "Chance|Big Miss|24|None|315530|"
   ],
   "401879185": [],
   "401882750": [
@@ -1577,7 +1581,9 @@
    "Goal|Normal Goal|45|None|125200|101",
    "Goal|Normal Goal|68|None|323838|1068"
   ],
-  "401882753": [],
+  "401882753": [
+   "Chance|Big Miss|8|None|362752|"
+  ],
   "401900838": [
    "Goal|Normal Goal|9|None|259732|8346",
    "Goal|Own Goal|45|1|401339|130899",
@@ -1598,11 +1604,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Youcef Belaili elue meilleur joueur etranger de l annee en Tunisie (Foot-Africa.com)",
-   "t": 1798819580
-  },
   {
    "genre": "actu",
    "resume": "Zakaria Aboukhlal vers un prêt à Auxerre (Foot Mercato)",
@@ -1997,6 +1998,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Mateo Pellegrino fait trembler les filets (53') ! Fiorentina-Lazio",
    "t": 1798902977
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Cher Ndour fait trembler les filets (64') ! Fiorentina-Lazio",
+   "t": 1798903624
   }
  ],
  "matchs": {
