@@ -1,7 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "715a2a422938ae4e",
   "36b42ad753fc1414",
   "2f149313638de2a9",
   "8cee6c2a5e23ab28",
@@ -1500,12 +1499,13 @@
   "61d3d6024d38ff73",
   "4192bc5a038e389c",
   "f4bd63f18f2e845a",
-  "85d7b8a174748bc9"
+  "85d7b8a174748bc9",
+  "c49cba0650c115e4"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 2
+   "n": 3
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 2
+   "n": 3
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
- "dernier_passage_actus": 1798863976.528624,
+ "dernier_passage_actus": 1798864587.6666133,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Al Ittihad-Al Taawoun",
-   "t": 1798733144
-  },
   {
    "genre": "actu",
    "resume": "Inquiétudes et retards sur l organisation de la CAN 2027 (L'Équipe)",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "Parme s'apprête à signer Mattia Zanotti pour trois millions d'euros (AllFootball)",
    "t": 1798853177
+  },
+  {
+   "genre": "actu",
+   "resume": "Walid Regragui débarque officiellement sur le banc de Rennes en Ligue 1 (L'Équipe)",
+   "t": 1798864602
   }
  ],
  "matchs": {
@@ -3880,6 +3880,11 @@
    "resume": "Parme s'apprête à signer Mattia Zanotti pour trois millions d'euros (AllFootball)",
    "sujet": "Mattia Zanotti",
    "t": 1798853177
+  },
+  {
+   "resume": "Walid Regragui débarque officiellement sur le banc de Rennes en Ligue 1 (L'Équipe)",
+   "sujet": "Walid Regragui",
+   "t": 1798864602
   }
  ],
  "programme_jour": "2027-01-02",
