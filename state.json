@@ -1,17 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "d6ec882aa33914db",
-  "4aadf573ef84721c",
-  "3e181cbb2af7b628",
-  "9ec14a667a53b1ce",
-  "52d9086419e57fd6",
-  "4110291b3f89f79e",
-  "8f97638cd490e023",
-  "f853c0a21745c51d",
-  "31cf769598a55a3d",
-  "bb4c0c5dc6f10c50",
-  "22ec2b99b82e9db6",
   "72db89d3af93f3a5",
   "f3764dd872e50dbf",
   "bffe4aafe770c1d4",
@@ -1500,12 +1489,23 @@
   "c9b96d1228e64c2c",
   "fc5b077d0c05e26e",
   "52f9540471e52805",
-  "acf22db7fa2bcd6a"
+  "acf22db7fa2bcd6a",
+  "9b0e4c4386b5d117",
+  "d4424a37e7fa427d",
+  "e832cced0ca3e858",
+  "b1c0444e884f8f14",
+  "587d6ef5f26fba7f",
+  "919a5a2fd2f2d640",
+  "f67d9ef24ce7dff8",
+  "8468cebd356cad07",
+  "fd1ac34140c4abf0",
+  "8e63e931169c57d6",
+  "48787f5b58c9e725"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 8
+   "n": 9
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798898274.7920136,
- "dernier_passage_actus": 1798898067.691312,
+ "dernier_appel_direct": 1798898573.0568483,
+ "dernier_passage_actus": 1798898645.7975478,
  "evenements_vus": {
   "401875014": [],
   "401875042": [],
@@ -1537,7 +1537,8 @@
    "Goal|Normal Goal|9|None|301327|331",
    "Goal|Own Goal|47|None|246771|360",
    "Goal|Normal Goal|49|None|328011|331",
-   "Goal|Normal Goal|51|None|271170|360"
+   "Goal|Normal Goal|51|None|271170|360",
+   "Goal|Normal Goal|69|None|192278|331"
   ],
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1573,16 +1574,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Arsenal fonce sur une star de Premier League à 100 millions (Football365)",
-   "t": 1798750275
-  },
-  {
-   "genre": "actu",
-   "resume": "Everton passe à l action pour recruter un joueur de Tottenham (CaughtOffside)",
-   "t": 1798752074
-  },
   {
    "genre": "actu",
    "resume": "Roberto Fernández — Everton passe a l action pour recruter Roberto Fernandez (RG.org)",
@@ -1972,6 +1963,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Álvaro García fait trembler les filets (45') ! Rayo Vallecano-Atlético Madrid",
    "t": 1798897618
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Diego Gómez fait trembler les filets (69') ! Brighton & Hove Albion-Manchester United",
+   "t": 1798898437
+  },
+  {
+   "genre": "actu",
+   "resume": "José Mourinho — Jose Mourinho ferme totalement la porte a un depart de Vinicius Junior (L'Équipe)",
+   "t": 1798898657
   }
  ],
  "matchs": {
@@ -1986,15 +1987,19 @@
    "affiche": "Fiorentina - Lazio",
    "competition": "Serie A",
    "coup_envoi": 1798898400,
+   "envoi_publie": true,
    "espn_slug": "ita.1",
-   "league_id": 135
+   "league_id": 135,
+   "suivi": true
   },
   "401875042": {
    "affiche": "Torino - Venezia",
    "competition": "Serie A",
    "coup_envoi": 1798898400,
+   "envoi_publie": true,
    "espn_slug": "ita.1",
-   "league_id": 135
+   "league_id": 135,
+   "suivi": true
   },
   "401875057": {
    "affiche": "Cagliari - Genoa",
@@ -3940,6 +3945,11 @@
    "resume": "Le Real Betis réclame 60 millions d'euros pour Abde Ezzalzouli (Foot Mercato)",
    "sujet": "Abde Ezzalzouli",
    "t": 1798896347
+  },
+  {
+   "resume": "José Mourinho — Jose Mourinho ferme totalement la porte a un depart de Vinicius Junior (L'Équipe)",
+   "sujet": "José Mourinho",
+   "t": 1798898657
   }
  ],
  "programme_jour": "2027-01-02",
