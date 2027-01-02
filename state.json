@@ -1517,15 +1517,16 @@
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 9
+   "n": 10
   }
  },
- "dernier_appel_direct": 1798893182.2517192,
+ "dernier_appel_direct": 1798893506.352642,
  "dernier_passage_actus": 1798893353.7784872,
  "evenements_vus": {
   "401875057": [
    "Goal|Normal Goal|24|None|222446|3263",
-   "Goal|Normal Goal|28|None|387844|2925"
+   "Goal|Normal Goal|28|None|387844|2925",
+   "Goal|Normal Goal|47|None|387844|2925"
   ],
   "401878728": [],
   "401879182": [
@@ -1556,11 +1557,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Adidas va rééditer le mythique maillot 1994 du Nigeria (Footy Headlines)",
-   "t": 1798741480
-  },
   {
    "genre": "actu",
    "resume": "Ignatius Ganago se dirige vers un départ libre du FC Nantes (Foot Mercato)",
@@ -1955,6 +1951,11 @@
    "genre": "actu",
    "resume": "Rodrygo de retour a l entrainement du Real Madrid apres dix mois d absence (Foot Mercato)",
    "t": 1798892131
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Alessandro Sugamele fait trembler les filets (47') ! Cagliari-Genoa",
+   "t": 1798893529
   }
  ],
  "matchs": {
