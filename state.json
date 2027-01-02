@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798915057.9688795,
+ "dernier_appel_direct": 1798915369.7669182,
  "dernier_passage_actus": 1798915105.899451,
  "evenements_vus": {
   "401875014": [
@@ -1550,7 +1550,8 @@
   "401875076": [
    "Goal|Normal Goal|23|None|319265|4057",
    "Goal|Normal Goal|48|None|323974|104",
-   "Goal|Normal Goal|52|None|340705|104"
+   "Goal|Normal Goal|52|None|340705|104",
+   "Card|Red Card|80|None|334986|4057"
   ],
   "401876367": [
    "Goal|Normal Goal|65|None|192015|6997",
@@ -1566,7 +1567,8 @@
    "Goal|Normal Goal|82|None|132659|331"
   ],
   "401878729": [
-   "Goal|Normal Goal|17|None|357719|349"
+   "Goal|Normal Goal|17|None|357719|349",
+   "Chance|Big Miss|53|None|102368|"
   ],
   "401879178": [
    "Chance|Big Miss|23|None|214188|",
@@ -1644,11 +1646,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Bryan Mbeumo fait trembler les filets (51') ! Brighton & Hove Albion-Manchester United",
-   "t": 1798897236
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Álvaro García fait trembler les filets (45') ! Rayo Vallecano-Atlético Madrid",
@@ -2043,6 +2040,11 @@
    "genre": "actu",
    "resume": "Yoane Wissa ciblé par Al Nassr pour rejoindre Cristiano Ronaldo (Foot RDC)",
    "t": 1798913947
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨🟥 CARTON ROUGE ! Enzo Tchato (Frosinone) est EXPULSÉ (80') ! AS Roma-Frosinone",
+   "t": 1798915279
   }
  ],
  "matchs": {
