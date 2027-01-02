@@ -1,38 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "bfa7e6f438e12e0b",
-  "d7162f9c80d26220",
-  "ede96c0cdf6cefd9",
-  "370a35a13aa51252",
-  "83bf6101de283166",
-  "889fe23a7d5d5cc4",
-  "1e8e91fb7855ddd2",
-  "77273609cb7dcbfb",
-  "82423633c1a2e2c5",
-  "c2d19715b27e6732",
-  "96f568fd4f770663",
-  "5ec96f60ef4664cb",
-  "f9a8220e4e729842",
-  "ebd7789806cf75c7",
-  "9a0fae1b939ea8cd",
-  "57aaf3388f16a8e5",
-  "78c5cd30fabc35e7",
-  "0612265c08bb431f",
-  "9979897e4806acb0",
-  "96ca47554f7bc281",
-  "9eecbdc7a98fe1b9",
-  "89b142af666f5e26",
-  "c0b13810d439803f",
-  "a0da16909813378a",
-  "8c83db9800da8344",
-  "f9b2aaca989a6f95",
-  "7a42e904f0df418b",
-  "c8c763b1eb56fbf5",
-  "0504cd1b52f8cac5",
-  "24e18e3a1945eddc",
-  "8f93482cfd921bbf",
-  "def23576d12b5960",
   "190e7931e5f1a207",
   "a99a9933f499b2c6",
   "45c1ce1e06399b81",
@@ -1500,12 +1468,44 @@
   "cf6a2007e385bb09",
   "f30fc462e38cd635",
   "666d4173f419dd34",
-  "cc3c559d3013f855"
+  "cc3c559d3013f855",
+  "c2481165fa655bb3",
+  "dd0d4c126dc1cb39",
+  "ff6557a62468dbc1",
+  "9bef56e9721b1d65",
+  "9e9da67d71a8786c",
+  "b6531d7c00e82366",
+  "035401dfc8cefd08",
+  "ffb7d7ced43d4ed2",
+  "c5b53baf36177e28",
+  "d954e466ead02e0e",
+  "48cc2c83d8587696",
+  "1b202a0ccc0c440c",
+  "f4575b508612e30d",
+  "8a3bd7e38922a77e",
+  "cb22729fce38b01d",
+  "801850a71de5a06f",
+  "24e3134c37c876ea",
+  "a2551aded8d4df3e",
+  "7d240381ab70ea1f",
+  "070e1130de78fb72",
+  "5f117e84b1c411d5",
+  "15341ea13fb4f164",
+  "fb16a779d41d96c2",
+  "7baa1c80d113c2bc",
+  "611d5f74a7ff36ba",
+  "5d0b720ae3b6e8f7",
+  "1c94372b0b709497",
+  "0d867f9e7709893b",
+  "4fa9debf53871366",
+  "ccbb2074b5106106",
+  "de95248300eee789",
+  "b47973450bb49644"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 5
+   "n": 6
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,16 +1517,17 @@
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 11
+   "n": 12
   }
  },
- "dernier_appel_direct": 1798894066.8839571,
- "dernier_passage_actus": 1798893853.8298285,
+ "dernier_appel_direct": 1798894359.8859174,
+ "dernier_passage_actus": 1798894422.9929392,
  "evenements_vus": {
   "401875057": [
    "Goal|Normal Goal|24|None|222446|3263",
    "Goal|Normal Goal|28|None|387844|2925",
-   "Goal|Normal Goal|47|None|387844|2925"
+   "Goal|Normal Goal|47|None|387844|2925",
+   "Chance|Big Miss|61|None|361506|"
   ],
   "401878728": [
    "Goal|Normal Goal|9|None|301327|331"
@@ -1559,11 +1560,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Real Madrid officialise la signature de JJ Gabriel (RMC Sport)",
-   "t": 1798742045
-  },
   {
    "genre": "actu",
    "resume": "Arsenal fonce sur Alex Scott estimé à 100 millions (Yardbarker)",
@@ -1958,6 +1954,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Maxim De Cuyper fait trembler les filets (9') ! Brighton & Hove Albion-Manchester United",
    "t": 1798893643
+  },
+  {
+   "genre": "actu",
+   "resume": "Harrison Neal licencie par Fleetwood Town pour comportement discriminatoire (BBC Sport)",
+   "t": 1798894434
   }
  ],
  "matchs": {
@@ -3908,6 +3909,11 @@
    "resume": "Rodrygo de retour a l entrainement du Real Madrid apres dix mois d absence (Foot Mercato)",
    "sujet": "Rodrygo",
    "t": 1798892131
+  },
+  {
+   "resume": "Harrison Neal licencie par Fleetwood Town pour comportement discriminatoire (BBC Sport)",
+   "sujet": "Harrison Neal",
+   "t": 1798894434
   }
  ],
  "programme_jour": "2027-01-02",
