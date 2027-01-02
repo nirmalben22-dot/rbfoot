@@ -1,11 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "72db89d3af93f3a5",
-  "f3764dd872e50dbf",
-  "bffe4aafe770c1d4",
-  "e4a2de4166af0d25",
-  "b2651c0c5cc0473e",
   "f4adc38e662ecbf1",
   "3cdccd9dbbfdbc91",
   "4c7644d5e9e22cd7",
@@ -1500,12 +1495,17 @@
   "8468cebd356cad07",
   "fd1ac34140c4abf0",
   "8e63e931169c57d6",
-  "48787f5b58c9e725"
+  "48787f5b58c9e725",
+  "9ba9e43fd890b589",
+  "bf3696542d4ce22d",
+  "b628afaef46719c4",
+  "e9e9e212ab23b4fe",
+  "be4ff0b12e4d0bf1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 9
+   "n": 11
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1513,17 +1513,19 @@
   },
   "compos_publiees": {
    "jour": "2027-01-02",
-   "n": 1
+   "n": 3
   },
   "stories_publiees": {
    "jour": "2027-01-02",
    "n": 15
   }
  },
- "dernier_appel_direct": 1798898573.0568483,
- "dernier_passage_actus": 1798898645.7975478,
+ "dernier_appel_direct": 1798898915.6658425,
+ "dernier_passage_actus": 1798898985.2419832,
  "evenements_vus": {
-  "401875014": [],
+  "401875014": [
+   "Goal|Normal Goal|5|None|312757|109"
+  ],
   "401875042": [],
   "401875057": [
    "Goal|Normal Goal|24|None|222446|3263",
@@ -1574,31 +1576,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Roberto Fernández — Everton passe a l action pour recruter Roberto Fernandez (RG.org)",
-   "t": 1798768285
-  },
-  {
-   "genre": "actu",
-   "resume": "Le bulletin de mi saison des joueurs francais en Premier League (L'Équipe)",
-   "t": 1798780275
-  },
-  {
-   "genre": "direct",
-   "resume": "Programme du jour (3 affiches)",
-   "t": 1798794036
-  },
-  {
-   "genre": "actu",
-   "resume": "Inquiétude en Angleterre autour de l'ancien Marseillais Robinio Vaz (Foot Mercato)",
-   "t": 1798805668
-  },
-  {
-   "genre": "actu",
-   "resume": "Ayyoub Bouaddi impressionne et s'impose déjà à Manchester City (L'Équipe)",
-   "t": 1798805683
-  },
   {
    "genre": "actu",
    "resume": "Luis de la Fuente lance un avertissement avant le choc contre la France (Foot Mercato)",
@@ -1973,6 +1950,31 @@
    "genre": "actu",
    "resume": "José Mourinho — Jose Mourinho ferme totalement la porte a un depart de Vinicius Junior (L'Équipe)",
    "t": 1798898657
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Liverpool-Coventry City",
+   "t": 1798898761
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Arsenal-Ipswich Town",
+   "t": 1798898779
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Mateo Pellegrino fait trembler les filets (5') ! Fiorentina-Lazio",
+   "t": 1798898929
+  },
+  {
+   "genre": "actu",
+   "resume": "Imbroglio contractuel total entre Chelsea et Aston Villa pour Alejandro Garnacho (Foot Mercato)",
+   "t": 1798898991
+  },
+  {
+   "genre": "actu",
+   "resume": "Rennes refuse de vendre Mahamadou Nagida à Manchester United cet hiver (Get French Football News)",
+   "t": 1798898999
   }
  ],
  "matchs": {
@@ -2087,6 +2089,7 @@
   "401879181": {
    "affiche": "Liverpool - Coventry City",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798902000,
    "espn_slug": "eng.1",
    "league_id": 39
@@ -2111,6 +2114,7 @@
   "401879185": {
    "affiche": "Arsenal - Ipswich Town",
    "competition": "Premier League",
+   "compo_publiee": true,
    "coup_envoi": 1798902000,
    "espn_slug": "eng.1",
    "league_id": 39
@@ -3950,6 +3954,16 @@
    "resume": "José Mourinho — Jose Mourinho ferme totalement la porte a un depart de Vinicius Junior (L'Équipe)",
    "sujet": "José Mourinho",
    "t": 1798898657
+  },
+  {
+   "resume": "Imbroglio contractuel total entre Chelsea et Aston Villa pour Alejandro Garnacho (Foot Mercato)",
+   "sujet": "Alejandro Garnacho",
+   "t": 1798898991
+  },
+  {
+   "resume": "Rennes refuse de vendre Mahamadou Nagida à Manchester United cet hiver (Get French Football News)",
+   "sujet": "Mahamadou Nagida",
+   "t": 1798898999
   }
  ],
  "programme_jour": "2027-01-02",
