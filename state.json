@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798915657.6374972,
+ "dernier_appel_direct": 1798915967.9990902,
  "dernier_passage_actus": 1798915711.5690637,
  "evenements_vus": {
   "401875014": [
@@ -1621,7 +1621,8 @@
    "Goal|Normal Goal|83|None|203669|359"
   ],
   "401882748": [
-   "Goal|Normal Goal|11|None|303906|97"
+   "Goal|Normal Goal|11|None|303906|97",
+   "Goal|Normal Goal|59|None|366885|89"
   ],
   "401882750": [
    "Chance|Big Miss|6|None|273499|",
@@ -1648,11 +1649,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "José Mourinho — Jose Mourinho ferme totalement la porte a un depart de Vinicius Junior (L'Équipe)",
-   "t": 1798898657
-  },
   {
    "genre": "direct",
    "resume": "Compo officielle Liverpool-Coventry City",
@@ -2047,6 +2043,11 @@
    "genre": "actu",
    "resume": "Jérémy Jacquet — Le défenseur francais Jeremy Jacquet indisponible plusieurs semaines avec Liverpool (L'Équipe)",
    "t": 1798915721
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Jon Martín fait trembler les filets (59') ! Real Sociedad-Osasuna",
+   "t": 1798915831
   }
  ],
  "matchs": {
