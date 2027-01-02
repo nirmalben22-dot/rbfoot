@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798905475.4949174,
+ "dernier_appel_direct": 1798905777.6005206,
  "dernier_passage_actus": 1798905626.662429,
  "evenements_vus": {
   "401875014": [
@@ -2096,8 +2096,10 @@
    "competition": "Ligue 1",
    "compo_publiee": true,
    "coup_envoi": 1798905600,
+   "envoi_publie": true,
    "espn_slug": "fra.1",
-   "league_id": 61
+   "league_id": 61,
+   "suivi": true
   },
   "401878728": {
    "affiche": "Brighton & Hove Albion - Manchester United",
