@@ -1517,13 +1517,15 @@
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 6
+   "n": 7
   }
  },
- "dernier_appel_direct": 1798890754.0723357,
+ "dernier_appel_direct": 1798891084.7058015,
  "dernier_passage_actus": 1798869360.4655795,
  "evenements_vus": {
-  "401875057": [],
+  "401875057": [
+   "Goal|Normal Goal|24|None|222446|3263"
+  ],
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
    "Chance|Big Miss|21|None|197717|",
@@ -1552,11 +1554,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Harry Maguire — Le penalty sur Maguire contre Arsenal était une erreur selon la commission (AOL.co.uk)",
-   "t": 1798740233
-  },
   {
    "genre": "actu",
    "resume": "Le milieu André débarque officiellement à Naples en vidéo (Sky Sport)",
@@ -1951,6 +1948,11 @@
    "genre": "direct",
    "resume": "Compo officielle Brighton & Hove Albion-Manchester United",
    "t": 1798889737
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Djibril Sow fait trembler les filets (24') ! Cagliari-Genoa",
+   "t": 1798890994
   }
  ],
  "matchs": {
