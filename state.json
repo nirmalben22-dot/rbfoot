@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798907579.2811484,
+ "dernier_appel_direct": 1798907881.9615355,
  "dernier_passage_actus": 1798907421.6675158,
  "evenements_vus": {
   "401875014": [
@@ -1564,7 +1564,8 @@
    "Chance|Big Miss|15|None|263110|",
    "Chance|Post|20|None|287869|",
    "Chance|Crossbar|20|None|287869|",
-   "Goal|Normal Goal|73|None|291638|393"
+   "Goal|Normal Goal|73|None|291638|393",
+   "Card|Red Card|74|None|307114|393"
   ],
   "401879181": [
    "Goal|Normal Goal|42|None|256015|388",
@@ -1585,7 +1586,8 @@
    "Goal|Normal Goal|38|None|297370|384",
    "Chance|Big Miss|49|None|315530|",
    "Goal|Normal Goal|58|None|225564|337",
-   "Goal|Normal Goal|67|None|307657|337"
+   "Goal|Normal Goal|67|None|307657|337",
+   "Goal|Normal Goal|78|None|301894|337"
   ],
   "401879185": [
    "Chance|Big Miss|30|None|258906|",
@@ -1625,16 +1627,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Sean Longstaff fait trembler les filets (24') ! Leeds United-Everton",
-   "t": 1798835172
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Dominic Calvert-Lewin fait trembler les filets (45') ! Leeds United-Everton",
-   "t": 1798836465
-  },
   {
    "genre": "actu",
    "resume": "L AC Milan lance les négociations pour Amad Diallo (Sky Sport)",
@@ -2024,6 +2016,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Neco Williams fait trembler les filets (73') ! Nottingham Forest-Fulham",
    "t": 1798907587
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨🟥 CARTON ROUGE ! Liam Delap (Nottingham Forest) est EXPULSÉ (74') ! Nottingham Forest-Fulham",
+   "t": 1798907731
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Igor Thiago fait trembler les filets (78') ! Brentford-Crystal Palace",
+   "t": 1798907836
   }
  ],
  "matchs": {
