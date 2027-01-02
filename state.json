@@ -1,15 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "863f7e4308148fe1",
-  "85d815c715171730",
-  "b8ce3c1314ee99bf",
-  "7eb2321b42d328ca",
-  "18e0f6d062a48d68",
-  "d15b2a07e09cf6ef",
-  "c088c1d9b7417e05",
-  "d5abbd082df28fcb",
-  "6784ba79be6fdb61",
   "eae0580ea9f90072",
   "74f35afb83719de5",
   "1d3058f7380bb668",
@@ -1500,12 +1491,21 @@
   "3eb815e000347308",
   "bf693d127dd26fb6",
   "48b7137c11d87106",
-  "08efd216be9d8ae4"
+  "08efd216be9d8ae4",
+  "6904a550e6b77c32",
+  "35e7b61223d9ae56",
+  "6bc9cc99d99de68c",
+  "55cc098d88af9dd1",
+  "8c5faa01093324a5",
+  "21c9604e4499a01f",
+  "1d5936c35c938f6b",
+  "568fcae0553f357d",
+  "b7867b97127e6121"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 7
+   "n": 8
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,18 +1517,19 @@
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 13
+   "n": 15
   }
  },
- "dernier_appel_direct": 1798895896.364758,
- "dernier_passage_actus": 1798895710.2766051,
+ "dernier_appel_direct": 1798896175.565824,
+ "dernier_passage_actus": 1798896335.0356815,
  "evenements_vus": {
   "401875057": [
    "Goal|Normal Goal|24|None|222446|3263",
    "Goal|Normal Goal|28|None|387844|2925",
    "Goal|Normal Goal|47|None|387844|2925",
    "Chance|Big Miss|61|None|361506|",
-   "Chance|Big Miss|83|None|259975|"
+   "Chance|Big Miss|83|None|259975|",
+   "Chance|Post|89|None|275444|"
   ],
   "401878728": [
    "Goal|Normal Goal|9|None|301327|331"
@@ -1541,7 +1542,10 @@
    "Chance|Big Miss|49|None|253173|",
    "Goal|Normal Goal|80|None|302162|368"
   ],
-  "401882750": [],
+  "401882750": [
+   "Chance|Big Miss|6|None|273499|",
+   "Goal|Normal Goal|21|None|277206|1068"
+  ],
   "401900838": [
    "Goal|Normal Goal|9|None|259732|8346",
    "Goal|Own Goal|45|1|401339|130899",
@@ -1562,16 +1566,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Ahmed Sharahili fait trembler les filets (88') ! Al Ittihad-Al Taawoun",
-   "t": 1798743163
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Mohammed Al Aqel fait trembler les filets (90+3') ! Al Ittihad-Al Taawoun",
-   "t": 1798743418
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! George Ilenikhena fait trembler les filets (90+5') ! Al Ittihad-Al Taawoun",
@@ -1961,6 +1955,16 @@
    "genre": "actu",
    "resume": "Rafa Benítez — Rafa Benitez fait son retour officiel en Premier League à Ipswich Town (RMC Sport)",
    "t": 1798895721
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Julián Álvarez fait trembler les filets (21') ! Rayo Vallecano-Atlético Madrid",
+   "t": 1798896130
+  },
+  {
+   "genre": "actu",
+   "resume": "Le Real Betis réclame 60 millions d'euros pour Abde Ezzalzouli (Foot Mercato)",
+   "t": 1798896347
   }
  ],
  "matchs": {
@@ -3923,6 +3927,11 @@
    "resume": "Rafa Benítez — Rafa Benitez fait son retour officiel en Premier League à Ipswich Town (RMC Sport)",
    "sujet": "Rafa Benítez",
    "t": 1798895721
+  },
+  {
+   "resume": "Le Real Betis réclame 60 millions d'euros pour Abde Ezzalzouli (Foot Mercato)",
+   "sujet": "Abde Ezzalzouli",
+   "t": 1798896347
   }
  ],
  "programme_jour": "2027-01-02",
