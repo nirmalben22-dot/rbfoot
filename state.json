@@ -1,10 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "d5c65819c658e38c",
-  "9ab05b5c1c46dd8c",
-  "459fc3f815f786e6",
-  "2d3ad024f9be53d6",
   "9ebb4e4575b620a2",
   "d0ed23f7a371e9a6",
   "c02b7805088e019b",
@@ -1500,12 +1496,16 @@
   "b547451a36ce812c",
   "e35d768e350a1b9c",
   "5f23c258346f262c",
-  "134269e306003864"
+  "134269e306003864",
+  "5c57d5efbcbfcf68",
+  "0c6554249046b216",
+  "b308d618f46f01c5",
+  "e10a3112e1fcf9a0"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 3
+   "n": 4
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1517,11 +1517,11 @@
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 3
+   "n": 4
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
- "dernier_passage_actus": 1798867558.637412,
+ "dernier_passage_actus": 1798868269.5036871,
  "evenements_vus": {
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Inquiétudes et retards sur l organisation de la CAN 2027 (L'Équipe)",
-   "t": 1798735335
-  },
   {
    "genre": "actu",
    "resume": "Hatem Ben Arfa — Boumsong estime que Ben Arfa était le Cristiano Ronaldo gaucher (www.lyonfoot.com)",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "Walid Regragui débarque officiellement sur le banc de Rennes en Ligue 1 (L'Équipe)",
    "t": 1798864602
+  },
+  {
+   "genre": "actu",
+   "resume": "Hansi Flick — Le FC Barcelone se déplace sur la pelouse de l'Espanyol (RMC Sport)",
+   "t": 1798868282
   }
  ],
  "matchs": {
@@ -3885,6 +3885,11 @@
    "resume": "Walid Regragui débarque officiellement sur le banc de Rennes en Ligue 1 (L'Équipe)",
    "sujet": "Walid Regragui",
    "t": 1798864602
+  },
+  {
+   "resume": "Hansi Flick — Le FC Barcelone se déplace sur la pelouse de l'Espanyol (RMC Sport)",
+   "sujet": "Hansi Flick",
+   "t": 1798868282
   }
  ],
  "programme_jour": "2027-01-02",
