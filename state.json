@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798909069.1773572,
+ "dernier_appel_direct": 1798909453.8185375,
  "dernier_passage_actus": 1798909281.9649484,
  "evenements_vus": {
   "401875014": [
@@ -1630,16 +1630,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Le Paris FC est le club à surveiller cet hiver sur le mercato (L'Équipe)",
-   "t": 1798848373
-  },
-  {
-   "genre": "actu",
-   "resume": "Parme s'apprête à signer Mattia Zanotti pour trois millions d'euros (AllFootball)",
-   "t": 1798853177
-  },
   {
    "genre": "actu",
    "resume": "Walid Regragui débarque officiellement sur le banc de Rennes en Ligue 1 (L'Équipe)",
@@ -2029,6 +2019,16 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Axel Disasi fait trembler les filets (90+9') ! Brentford-Crystal Palace",
    "t": 1798909077
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Brentford-Crystal Palace",
+   "t": 1798909309
+  },
+  {
+   "genre": "direct",
+   "resume": "Masterclass Igor Thiago (Brentford-Crystal Palace)",
+   "t": 1798909318
   }
  ],
  "matchs": {
@@ -2074,8 +2074,10 @@
    "affiche": "AS Roma - Frosinone",
    "competition": "Serie A",
    "coup_envoi": 1798909200,
+   "envoi_publie": true,
    "espn_slug": "ita.1",
-   "league_id": 135
+   "league_id": 135,
+   "suivi": true
   },
   "401876360": {
    "affiche": "Troyes - Stade Rennais",
@@ -2180,7 +2182,9 @@
    "coup_envoi": 1798902000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
+   "masterclass_publiee": true,
    "suivi": true
   },
   "401879185": {
