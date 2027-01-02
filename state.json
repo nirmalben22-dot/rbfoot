@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798913259.1657617,
+ "dernier_appel_direct": 1798913564.818839,
  "dernier_passage_actus": 1798913346.871953,
  "evenements_vus": {
   "401875014": [
@@ -1548,7 +1548,8 @@
    "Chance|Post|89|None|275444|"
   ],
   "401875076": [
-   "Goal|Normal Goal|23|None|319265|4057"
+   "Goal|Normal Goal|23|None|319265|4057",
+   "Goal|Normal Goal|48|None|323974|104"
   ],
   "401876367": [
    "Goal|Normal Goal|65|None|192015|6997",
@@ -1642,11 +1643,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Cagliari-Genoa",
-   "t": 1798896371
-  },
   {
    "genre": "direct",
    "resume": "😱 BUT CONTRE SON CAMP de Pascal Struijk (47') ! Brighton & Hove Albion-Manchester United",
@@ -2041,6 +2037,11 @@
    "genre": "actu",
    "resume": "Amine Harit exprime ses regrets amers après la défaite de l OM (Foot Mercato)",
    "t": 1798913360
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Matìas Soulè fait trembler les filets (48') ! AS Roma-Frosinone",
+   "t": 1798913428
   }
  ],
  "matchs": {
