@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f4adc38e662ecbf1",
-  "3cdccd9dbbfdbc91",
-  "4c7644d5e9e22cd7",
-  "d326cfc870bee428",
-  "ecd03cef730bebfe",
-  "27929b31f6c964d4",
-  "497c78ad1eddb682",
-  "e22fea6aa3f2456f",
   "1cf6cba2cf7414af",
   "f6ce4f8689004b2f",
   "55043a8261d36ba8",
@@ -1500,12 +1492,20 @@
   "bf3696542d4ce22d",
   "b628afaef46719c4",
   "e9e9e212ab23b4fe",
-  "be4ff0b12e4d0bf1"
+  "be4ff0b12e4d0bf1",
+  "164fe522140da48f",
+  "630584a009c007be",
+  "551a37f27fa380f0",
+  "1e9de26521df668c",
+  "265d489155df7220",
+  "57487b2fb0ff44b6",
+  "d0ed23f7a371e9a6",
+  "aa81667feecdbca5"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 11
+   "n": 13
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,14 +1520,16 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798899205.6144288,
- "dernier_passage_actus": 1798898985.2419832,
+ "dernier_appel_direct": 1798899464.6344814,
+ "dernier_passage_actus": 1798899620.4262629,
  "evenements_vus": {
   "401875014": [
-   "Goal|Normal Goal|5|None|312757|109"
+   "Goal|Normal Goal|5|None|312757|109",
+   "Goal|Normal Goal|12|None|297784|109"
   ],
   "401875042": [
-   "Goal|Normal Goal|7|None|336394|239"
+   "Goal|Normal Goal|7|None|336394|239",
+   "Chance|Big Miss|12|None|251141|"
   ],
   "401875057": [
    "Goal|Normal Goal|24|None|222446|3263",
@@ -1579,21 +1581,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "LE DEBUT DU CONTRAT HISTORIQUE ENTRE NIKE ET L ALLEMAGNE (Footy Headlines)",
-   "t": 1798808951
-  },
-  {
-   "genre": "actu",
-   "resume": "AC Milan contraint de changer ses plans apres la blessure d Endrick (Foot Mercato)",
-   "t": 1798809441
-  },
-  {
-   "genre": "actu",
-   "resume": "Franjo Ivanovic quitte officiellement le RC Lens et retourne a Benfica (L'Équipe)",
-   "t": 1798809461
-  },
   {
    "genre": "actu",
    "resume": "Gennaro Gattuso lâche ses vérités et s'exprime sans filtre (Sky Sport)",
@@ -1978,6 +1965,21 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Pascal Gross fait trembler les filets (82') ! Brighton & Hove Albion-Manchester United",
    "t": 1798899115
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Wilfried Gnonto fait trembler les filets (12') ! Fiorentina-Lazio",
+   "t": 1798899328
+  },
+  {
+   "genre": "actu",
+   "resume": "Bojan Zekovic quitte Lyon pour s engager à Monaco (L'Équipe)",
+   "t": 1798899628
+  },
+  {
+   "genre": "actu",
+   "resume": "Liam Rosenior fixe le cap pour le mercato du Paris FC (L'Équipe)",
+   "t": 1798899637
   }
  ],
  "matchs": {
@@ -3967,6 +3969,16 @@
    "resume": "Rennes refuse de vendre Mahamadou Nagida à Manchester United cet hiver (Get French Football News)",
    "sujet": "Mahamadou Nagida",
    "t": 1798898999
+  },
+  {
+   "resume": "Bojan Zekovic quitte Lyon pour s engager à Monaco (L'Équipe)",
+   "sujet": "Bojan Zekovic",
+   "t": 1798899628
+  },
+  {
+   "resume": "Liam Rosenior fixe le cap pour le mercato du Paris FC (L'Équipe)",
+   "sujet": "Liam Rosenior",
+   "t": 1798899637
   }
  ],
  "programme_jour": "2027-01-02",
