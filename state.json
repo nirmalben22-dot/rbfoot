@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "6b1909816a867208",
-  "5c7779d68ca93ef6",
-  "ed7d8b2f8bb804c6",
-  "823caeaa087882a6",
-  "b58410c376fc2def",
-  "f5ba2a6e4a578ff9",
-  "a0099db288f62ff9",
-  "2b6ba9ff7f5c7611",
   "770dc0e85c49bbb5",
   "40b399d6c59433a5",
   "8ee1f8486282c508",
@@ -1500,12 +1492,20 @@
   "2ba36bf28cf910c7",
   "b0142165c25f097e",
   "965794bac68cfe2c",
-  "78c48787606da374"
+  "78c48787606da374",
+  "2c00730fe767325a",
+  "4b57cb3d9c389e5b",
+  "17a69a77d6f31372",
+  "04f2a223028d08fb",
+  "5db3d94e1778f058",
+  "1ee9549e51fb42c1",
+  "b14c5d3d29f3e79c",
+  "77236028d15ca4ab"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 16
+   "n": 17
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798902169.6638517,
- "dernier_passage_actus": 1798901915.3490303,
+ "dernier_appel_direct": 1798902462.593544,
+ "dernier_passage_actus": 1798902678.508335,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1589,11 +1589,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Georgios Masouras fait trembler les filets (67') ! Neom SC-Al Ahli",
-   "t": 1798817169
-  },
   {
    "genre": "actu",
    "resume": "André Villas-Boas allume le rival Benfica sans filtre (Record)",
@@ -1988,6 +1983,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Rayo Vallecano-Atlético Madrid",
    "t": 1798901771
+  },
+  {
+   "genre": "actu",
+   "resume": "Ilian Ounissi quitte Troyes pour rejoindre Manchester City en prêt (L'Équipe)",
+   "t": 1798902686
   }
  ],
  "matchs": {
@@ -2090,8 +2090,10 @@
    "affiche": "Sunderland - Hull City",
    "competition": "Premier League",
    "coup_envoi": 1798902000,
+   "envoi_publie": true,
    "espn_slug": "eng.1",
-   "league_id": 39
+   "league_id": 39,
+   "suivi": true
   },
   "401879179": {
    "affiche": "Nottingham Forest - Fulham",
@@ -4012,6 +4014,11 @@
    "resume": "Rennes entre dans la course pour Zakaria Aboukhlal (Get French Football News)",
    "sujet": "Zakaria Aboukhlal",
    "t": 1798900837
+  },
+  {
+   "resume": "Ilian Ounissi quitte Troyes pour rejoindre Manchester City en prêt (L'Équipe)",
+   "sujet": "Ilian Ounissi",
+   "t": 1798902686
   }
  ],
  "programme_jour": "2027-01-02",
