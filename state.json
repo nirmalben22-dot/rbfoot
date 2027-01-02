@@ -1513,20 +1513,21 @@
   },
   "compos_publiees": {
    "jour": "2027-01-02",
-   "n": 3
+   "n": 4
   },
   "stories_publiees": {
    "jour": "2027-01-02",
    "n": 15
   }
  },
- "dernier_appel_direct": 1798902462.593544,
+ "dernier_appel_direct": 1798902870.3853443,
  "dernier_passage_actus": 1798902678.508335,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
    "Goal|Normal Goal|12|None|297784|109",
-   "Goal|Normal Goal|24|None|250850|112"
+   "Goal|Normal Goal|24|None|250850|112",
+   "Goal|Normal Goal|49|None|312757|109"
   ],
   "401875042": [
    "Goal|Normal Goal|7|None|336394|239",
@@ -1560,7 +1561,9 @@
    "Chance|Big Miss|49|None|253173|",
    "Goal|Normal Goal|80|None|302162|368"
   ],
-  "401879184": [],
+  "401879184": [
+   "Goal|Normal Goal|7|None|315668|384"
+  ],
   "401879185": [],
   "401882750": [
    "Chance|Big Miss|6|None|273499|",
@@ -1569,6 +1572,7 @@
    "Goal|Normal Goal|45|None|125200|101",
    "Goal|Normal Goal|68|None|323838|1068"
   ],
+  "401882753": [],
   "401900838": [
    "Goal|Normal Goal|9|None|259732|8346",
    "Goal|Own Goal|45|1|401339|130899",
@@ -1589,21 +1593,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "André Villas-Boas allume le rival Benfica sans filtre (Record)",
-   "t": 1798817663
-  },
-  {
-   "genre": "direct",
-   "resume": "Compo officielle Al Nassr-Al Hilal",
-   "t": 1798817739
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Ahmed Al Anazi fait trembler les filets (90+6') ! Neom SC-Al Ahli",
-   "t": 1798818924
-  },
   {
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Neom SC-Al Ahli",
@@ -1988,6 +1977,21 @@
    "genre": "actu",
    "resume": "Ilian Ounissi quitte Troyes pour rejoindre Manchester City en prêt (L'Équipe)",
    "t": 1798902686
+  },
+  {
+   "genre": "direct",
+   "resume": "Compo officielle Brest-Marseille",
+   "t": 1798902718
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Mateo Pellegrino fait trembler les filets (49') ! Fiorentina-Lazio",
+   "t": 1798902725
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Darío Osorio fait trembler les filets (7') ! Brentford-Crystal Palace",
+   "t": 1798902734
   }
  ],
  "matchs": {
@@ -2064,6 +2068,7 @@
   "401876367": {
    "affiche": "Brest - Marseille",
    "competition": "Ligue 1",
+   "compo_publiee": true,
    "coup_envoi": 1798905600,
    "espn_slug": "fra.1",
    "league_id": 61
