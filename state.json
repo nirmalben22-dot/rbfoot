@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "1cf6cba2cf7414af",
-  "f6ce4f8689004b2f",
-  "55043a8261d36ba8",
-  "9397968a3fdf4b1b",
-  "25b506416af72e4e",
-  "ae103d1188823c86",
-  "1de76f5af7b82043",
-  "74418abe72c7cda1",
-  "50bc020dbbd9bfca",
-  "776072a796705012",
-  "c848c845f2872d7e",
-  "14bbf08501b4409a",
   "f987760d98e68819",
   "bc81d218b8f57d4f",
   "2b4b83440ec970a3",
@@ -1500,12 +1488,24 @@
   "265d489155df7220",
   "57487b2fb0ff44b6",
   "d0ed23f7a371e9a6",
-  "aa81667feecdbca5"
+  "aa81667feecdbca5",
+  "a3eaba13cd09d521",
+  "fc2e8a1c4c168e3f",
+  "dce8b930175933c9",
+  "2bd400b759dae820",
+  "fdeae5f6b4291bb1",
+  "e89d0fdf2d031c9b",
+  "532ad292e9ce29d7",
+  "17e35a8169503660",
+  "d44437b9b85f3d8b",
+  "56370848148327ac",
+  "43c68597f7e1f101",
+  "a519a22184127e34"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 13
+   "n": 15
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,12 +1520,13 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798899786.1427047,
- "dernier_passage_actus": 1798899620.4262629,
+ "dernier_appel_direct": 1798900075.0940464,
+ "dernier_passage_actus": 1798900157.2862172,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
-   "Goal|Normal Goal|12|None|297784|109"
+   "Goal|Normal Goal|12|None|297784|109",
+   "Goal|Normal Goal|24|None|250850|112"
   ],
   "401875042": [
    "Goal|Normal Goal|7|None|336394|239",
@@ -1581,26 +1582,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Gennaro Gattuso lâche ses vérités et s'exprime sans filtre (Sky Sport)",
-   "t": 1798810049
-  },
-  {
-   "genre": "actu",
-   "resume": "Olivier Pantaloni dénonce le bruit des agents pour le mercato (Foot Mercato)",
-   "t": 1798810063
-  },
-  {
-   "genre": "actu",
-   "resume": "Hamza Igamane inscrit dans la liste de Ligue des champions avec le LOSC (Foot Mercato)",
-   "t": 1798810666
-  },
-  {
-   "genre": "actu",
-   "resume": "Danny Namaso va se faire opérer et ratera plusieurs mois (L'Équipe)",
-   "t": 1798811199
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Galeno fait trembler les filets (9') ! Neom SC-Al Ahli",
@@ -1980,6 +1961,26 @@
    "genre": "actu",
    "resume": "Liam Rosenior fixe le cap pour le mercato du Paris FC (L'Équipe)",
    "t": 1798899637
+  },
+  {
+   "genre": "direct",
+   "resume": "TERMINÉ ⏱️ Brighton & Hove Albion-Manchester United",
+   "t": 1798899930
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Davide Frattesi fait trembler les filets (24') ! Fiorentina-Lazio",
+   "t": 1798900030
+  },
+  {
+   "genre": "actu",
+   "resume": "L OL COMPTE CONSERVER MOUSSA NIAKHATÉ ET RECHERCHE UN ATTAQUANT (RMC Sport)",
+   "t": 1798900164
+  },
+  {
+   "genre": "actu",
+   "resume": "DIDIER DIGARD VEUT DÉGRAISSER L EFFECTIF DE LENS CET HIVER (L'Équipe)",
+   "t": 1798900172
   }
  ],
  "matchs": {
@@ -2067,6 +2068,7 @@
    "coup_envoi": 1798893000,
    "envoi_publie": true,
    "espn_slug": "eng.1",
+   "fini": true,
    "league_id": 39,
    "suivi": true
   },
@@ -3979,6 +3981,16 @@
    "resume": "Liam Rosenior fixe le cap pour le mercato du Paris FC (L'Équipe)",
    "sujet": "Liam Rosenior",
    "t": 1798899637
+  },
+  {
+   "resume": "L OL COMPTE CONSERVER MOUSSA NIAKHATÉ ET RECHERCHE UN ATTAQUANT (RMC Sport)",
+   "sujet": "Moussa Niakhaté",
+   "t": 1798900164
+  },
+  {
+   "resume": "DIDIER DIGARD VEUT DÉGRAISSER L EFFECTIF DE LENS CET HIVER (L'Équipe)",
+   "sujet": "Didier Digard",
+   "t": 1798900172
   }
  ],
  "programme_jour": "2027-01-02",
