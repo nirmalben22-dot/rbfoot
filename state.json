@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798896761.4778216,
+ "dernier_appel_direct": 1798897068.3252196,
  "dernier_passage_actus": 1798896896.8766165,
  "evenements_vus": {
   "401875057": [
@@ -1532,7 +1532,8 @@
    "Chance|Post|89|None|275444|"
   ],
   "401878728": [
-   "Goal|Normal Goal|9|None|301327|331"
+   "Goal|Normal Goal|9|None|301327|331",
+   "Goal|Own Goal|47|None|246771|360"
   ],
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1544,7 +1545,8 @@
   ],
   "401882750": [
    "Chance|Big Miss|6|None|273499|",
-   "Goal|Normal Goal|21|None|277206|1068"
+   "Goal|Normal Goal|21|None|277206|1068",
+   "Chance|Crossbar|31|None|336634|"
   ],
   "401900838": [
    "Goal|Normal Goal|9|None|259732|8346",
@@ -1566,11 +1568,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "TERMINÉ ⏱️ Al Ittihad-Al Taawoun",
-   "t": 1798743783
-  },
   {
    "genre": "actu",
    "resume": "Arsenal entre dans la course pour signer une star à cent millions (LiveScore)",
@@ -1965,6 +1962,11 @@
    "genre": "direct",
    "resume": "TERMINÉ ⏱️ Cagliari-Genoa",
    "t": 1798896371
+  },
+  {
+   "genre": "direct",
+   "resume": "😱 BUT CONTRE SON CAMP de Pascal Struijk (47') ! Brighton & Hove Albion-Manchester United",
+   "t": 1798896978
   }
  ],
  "matchs": {
