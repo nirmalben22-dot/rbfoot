@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "5c2650b867b59caa",
-  "a493d2f7b5afd17e",
-  "4193df5e8ef44d9a",
-  "f6eafc9c9458a580",
-  "64d5549261b94f8e",
-  "9c2288d15bcd369f",
-  "dc4a1e87ec7b3c7f",
-  "2dbd1d0b2656ce88",
   "6950689359887ce0",
   "bfc68eff234a8c0a",
   "893e8fc6e0729703",
@@ -1500,12 +1492,20 @@
   "241f7302e5de7195",
   "d915b77218198852",
   "0889b046d6b58875",
-  "a40c843a0b7b6d4b"
+  "a40c843a0b7b6d4b",
+  "05727147b265443c",
+  "f481f7c0a3338a64",
+  "129913c1faf68e81",
+  "159fdc85ed7cc152",
+  "a1f32d3051aee5b3",
+  "c93362deb718acc1",
+  "c396040970c10842",
+  "bc0e49f8246007e1"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 31
+   "n": 32
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798915369.7669182,
- "dernier_passage_actus": 1798915105.899451,
+ "dernier_appel_direct": 1798915657.6374972,
+ "dernier_passage_actus": 1798915711.5690637,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1568,7 +1568,9 @@
   ],
   "401878729": [
    "Goal|Normal Goal|17|None|357719|349",
-   "Chance|Big Miss|53|None|102368|"
+   "Chance|Big Miss|53|None|102368|",
+   "Chance|Big Miss|57|None|214375|",
+   "Goal|Normal Goal|59|None|162843|362"
   ],
   "401879178": [
    "Chance|Big Miss|23|None|214188|",
@@ -1646,16 +1648,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Álvaro García fait trembler les filets (45') ! Rayo Vallecano-Atlético Madrid",
-   "t": 1798897618
-  },
-  {
-   "genre": "direct",
-   "resume": "🚨⚽ BUUUT ! Diego Gómez fait trembler les filets (69') ! Brighton & Hove Albion-Manchester United",
-   "t": 1798898437
-  },
   {
    "genre": "actu",
    "resume": "José Mourinho — Jose Mourinho ferme totalement la porte a un depart de Vinicius Junior (L'Équipe)",
@@ -2045,6 +2037,16 @@
    "genre": "direct",
    "resume": "🚨🟥 CARTON ROUGE ! Enzo Tchato (Frosinone) est EXPULSÉ (80') ! AS Roma-Frosinone",
    "t": 1798915279
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! John McGinn fait trembler les filets (59') ! AFC Bournemouth-Aston Villa",
+   "t": 1798915665
+  },
+  {
+   "genre": "actu",
+   "resume": "Jérémy Jacquet — Le défenseur francais Jeremy Jacquet indisponible plusieurs semaines avec Liverpool (L'Équipe)",
+   "t": 1798915721
   }
  ],
  "matchs": {
@@ -4158,6 +4160,11 @@
    "resume": "Yoane Wissa ciblé par Al Nassr pour rejoindre Cristiano Ronaldo (Foot RDC)",
    "sujet": "Yoane Wissa",
    "t": 1798913947
+  },
+  {
+   "resume": "Jérémy Jacquet — Le défenseur francais Jeremy Jacquet indisponible plusieurs semaines avec Liverpool (L'Équipe)",
+   "sujet": "Jérémy Jacquet",
+   "t": 1798915721
   }
  ],
  "programme_jour": "2027-01-02",
