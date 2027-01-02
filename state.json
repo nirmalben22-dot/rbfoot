@@ -1517,7 +1517,7 @@
   },
   "stories_publiees": {
    "jour": "2027-01-02",
-   "n": 4
+   "n": 5
   }
  },
  "dernier_appel_direct": 1798840518.0381873,
@@ -1551,11 +1551,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Hatem Ben Arfa — Boumsong estime que Ben Arfa était le Cristiano Ronaldo gaucher (www.lyonfoot.com)",
-   "t": 1798737283
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Youssef En-Nesyri fait trembler les filets (29') ! Al Ittihad-Al Taawoun",
@@ -1950,6 +1945,11 @@
    "genre": "actu",
    "resume": "Hansi Flick — Le FC Barcelone se déplace sur la pelouse de l'Espanyol (RMC Sport)",
    "t": 1798868282
+  },
+  {
+   "genre": "direct",
+   "resume": "Programme du jour (9 affiches)",
+   "t": 1798880462
   }
  ],
  "matchs": {
@@ -3894,6 +3894,6 @@
  ],
  "programme_jour": "2027-01-02",
  "programme_maj": 1798869919.5247693,
- "programme_publie_jour": "2027-01-01",
+ "programme_publie_jour": "2027-01-02",
  "programme_source": "espn"
 }
