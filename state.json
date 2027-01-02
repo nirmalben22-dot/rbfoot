@@ -1520,7 +1520,7 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798903068.5991485,
+ "dernier_appel_direct": 1798903378.6007915,
  "dernier_passage_actus": 1798903134.2421284,
  "evenements_vus": {
   "401875014": [
@@ -1553,7 +1553,9 @@
   ],
   "401879178": [],
   "401879179": [
-   "Chance|Big Miss|15|None|263110|"
+   "Chance|Big Miss|15|None|263110|",
+   "Chance|Post|20|None|287869|",
+   "Chance|Crossbar|20|None|287869|"
   ],
   "401879181": [],
   "401879182": [
