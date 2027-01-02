@@ -1,18 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "5ac6b214b9b50cfd",
-  "092018c58b260ebf",
-  "7732f117d596c8ba",
-  "fe0a17cbbf05ec09",
-  "c9e9a461627794d6",
-  "9d7c25fbca0fc0eb",
-  "bb20727c0831695d",
-  "75035243f286235f",
-  "17f75935b51b6fb7",
-  "540265b977c4c818",
-  "a725284a55d663c6",
-  "070158bc93140591",
   "927576d1c316d97a",
   "1c221095dff4c565",
   "aadff866bf718773",
@@ -1500,7 +1488,19 @@
   "48f4736b07e71ccb",
   "1250667e2ea5830e",
   "526cd703ee9b5448",
-  "eb4757bb0ca5f1b7"
+  "eb4757bb0ca5f1b7",
+  "057003ceb7b25bfe",
+  "1ce91b3b82ab8bc9",
+  "87cf1e316918f2dc",
+  "edcbfc965a56d349",
+  "a2cc26e5d05f3113",
+  "a8b3f4b3ed8ba1b9",
+  "b9ccdcb5fa9e616a",
+  "74027dfa73c6b151",
+  "8b22af120cc0dc7e",
+  "059fad8bf048df7a",
+  "4c32b9aca93ed6bd",
+  "b0d80b76fffd68a4"
  ],
  "compteurs": {
   "actus_publiees": {
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798897068.3252196,
- "dernier_passage_actus": 1798896896.8766165,
+ "dernier_appel_direct": 1798897371.297272,
+ "dernier_passage_actus": 1798897435.4162,
  "evenements_vus": {
   "401875057": [
    "Goal|Normal Goal|24|None|222446|3263",
@@ -1533,7 +1533,9 @@
   ],
   "401878728": [
    "Goal|Normal Goal|9|None|301327|331",
-   "Goal|Own Goal|47|None|246771|360"
+   "Goal|Own Goal|47|None|246771|360",
+   "Goal|Normal Goal|49|None|328011|331",
+   "Goal|Normal Goal|51|None|271170|360"
   ],
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1568,16 +1570,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Arsenal entre dans la course pour signer une star à cent millions (LiveScore)",
-   "t": 1798744276
-  },
-  {
-   "genre": "actu",
-   "resume": "Fenerbahçe et Besiktas ciblent des renforts en Serie A (AllFootball)",
-   "t": 1798744285
-  },
   {
    "genre": "actu",
    "resume": "Elton Mokolo analyse l'impact du mercato sur l'Olympique de Marseille (RMC Sport)",
@@ -1967,6 +1959,16 @@
    "genre": "direct",
    "resume": "😱 BUT CONTRE SON CAMP de Pascal Struijk (47') ! Brighton & Hove Albion-Manchester United",
    "t": 1798896978
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Jack Hinshelwood fait trembler les filets (49') ! Brighton & Hove Albion-Manchester United",
+   "t": 1798897228
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Bryan Mbeumo fait trembler les filets (51') ! Brighton & Hove Albion-Manchester United",
+   "t": 1798897236
   }
  ],
  "matchs": {
