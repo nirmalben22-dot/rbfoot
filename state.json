@@ -1520,13 +1520,15 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798898915.6658425,
+ "dernier_appel_direct": 1798899205.6144288,
  "dernier_passage_actus": 1798898985.2419832,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109"
   ],
-  "401875042": [],
+  "401875042": [
+   "Goal|Normal Goal|7|None|336394|239"
+  ],
   "401875057": [
    "Goal|Normal Goal|24|None|222446|3263",
    "Goal|Normal Goal|28|None|387844|2925",
@@ -1540,7 +1542,8 @@
    "Goal|Own Goal|47|None|246771|360",
    "Goal|Normal Goal|49|None|328011|331",
    "Goal|Normal Goal|51|None|271170|360",
-   "Goal|Normal Goal|69|None|192278|331"
+   "Goal|Normal Goal|69|None|192278|331",
+   "Goal|Normal Goal|82|None|132659|331"
   ],
   "401879182": [
    "Goal|Normal Goal|9|None|270641|357",
@@ -1576,16 +1579,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "actu",
-   "resume": "Luis de la Fuente lance un avertissement avant le choc contre la France (Foot Mercato)",
-   "t": 1798807281
-  },
-  {
-   "genre": "actu",
-   "resume": "L'agent de Romelu Lukaku dément tout accord (Walfoot.be)",
-   "t": 1798808210
-  },
   {
    "genre": "actu",
    "resume": "LE DEBUT DU CONTRAT HISTORIQUE ENTRE NIKE ET L ALLEMAGNE (Footy Headlines)",
@@ -1975,6 +1968,16 @@
    "genre": "actu",
    "resume": "Rennes refuse de vendre Mahamadou Nagida à Manchester United cet hiver (Get French Football News)",
    "t": 1798898999
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Cesare Casadei fait trembler les filets (7') ! Torino-Venezia",
+   "t": 1798899062
+  },
+  {
+   "genre": "direct",
+   "resume": "🚨⚽ BUUUT ! Pascal Gross fait trembler les filets (82') ! Brighton & Hove Albion-Manchester United",
+   "t": 1798899115
   }
  ],
  "matchs": {
