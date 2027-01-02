@@ -1,14 +1,6 @@
 {
  "actus_initialisees": true,
  "actus_vues": [
-  "f987760d98e68819",
-  "bc81d218b8f57d4f",
-  "2b4b83440ec970a3",
-  "97fd26e87ae1f75a",
-  "7250d521fdd81a42",
-  "cc7efc97fde50071",
-  "7e55b6ac3fdebc70",
-  "718763227992fdce",
   "f92757462d8ac6be",
   "55e31391daac69ee",
   "a68c193c72e8c2e5",
@@ -1500,12 +1492,20 @@
   "d44437b9b85f3d8b",
   "56370848148327ac",
   "43c68597f7e1f101",
-  "a519a22184127e34"
+  "a519a22184127e34",
+  "38474a12d857eb3b",
+  "82d8459b449d9d9e",
+  "a5d932517d9d8e45",
+  "cb1559ee49ae46a0",
+  "494a77108bd3ddb7",
+  "5626b96f2469df5a",
+  "9d21b756758d7b7c",
+  "3ee58d1344d61b0f"
  ],
  "compteurs": {
   "actus_publiees": {
    "jour": "2027-01-02",
-   "n": 15
+   "n": 16
   },
   "appels_api_football": {
    "jour": "2026-12-25",
@@ -1520,8 +1520,8 @@
    "n": 15
   }
  },
- "dernier_appel_direct": 1798900379.88274,
- "dernier_passage_actus": 1798900157.2862172,
+ "dernier_appel_direct": 1798900679.5286305,
+ "dernier_passage_actus": 1798900829.7665868,
  "evenements_vus": {
   "401875014": [
    "Goal|Normal Goal|5|None|312757|109",
@@ -1584,11 +1584,6 @@
   ]
  },
  "historique": [
-  {
-   "genre": "direct",
-   "resume": "😱 BUT CONTRE SON CAMP de Abubacarr Kinteh (45+1') ! Neom SC-Al Ahli",
-   "t": 1798814803
-  },
   {
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Galeno fait trembler les filets (49') ! Neom SC-Al Ahli",
@@ -1983,6 +1978,11 @@
    "genre": "direct",
    "resume": "🚨⚽ BUUUT ! Enrique Perez fait trembler les filets (29') ! Torino-Venezia",
    "t": 1798900334
+  },
+  {
+   "genre": "actu",
+   "resume": "Rennes entre dans la course pour Zakaria Aboukhlal (Get French Football News)",
+   "t": 1798900837
   }
  ],
  "matchs": {
@@ -3993,6 +3993,11 @@
    "resume": "DIDIER DIGARD VEUT DÉGRAISSER L EFFECTIF DE LENS CET HIVER (L'Équipe)",
    "sujet": "Didier Digard",
    "t": 1798900172
+  },
+  {
+   "resume": "Rennes entre dans la course pour Zakaria Aboukhlal (Get French Football News)",
+   "sujet": "Zakaria Aboukhlal",
+   "t": 1798900837
   }
  ],
  "programme_jour": "2027-01-02",
